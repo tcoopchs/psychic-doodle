@@ -1,0 +1,830 @@
+"""Deterministic 3-turn guided reading state machine + stateless HMAC tokens.
+
+Architecture (v2 — Teaching Tool, Not a Worksheet):
+- Deterministic Python enforces structure, pacing, and honest accounting:
+  * Upfront skill framing + optional "How this skill works" guide
+  * Verbatim passage display + subtle per-question "Watch for..." coaching cue
+  * Hard 3-turn ceiling per question (students never get trapped or agitated):
+      Turn 1 (ATTEMPT_1): open try -> unaided win OR tailored Coaching Nudge 1
+      Turn 2 (ATTEMPT_2): retry after nudge -> guided win OR recorded MISS + explain why
+      Turn 3 (TWO_CHOICE): weigh Choice A vs Choice B ($0 deterministic) -> explain & move on
+  * Guaranteed accounting: u + g + x == done (u=unaided, g=guided, x=miss, wc=weigh-in caught)
+  * Stateless HMAC-SHA256 signed session & completion tokens (no DB, no PII)
+
+- Bounded LLM Coach (`SemanticGrader.grade_and_coach`) handles adaptive teaching:
+  * Recognizes 4 distinct verdicts: correct, true_off_target ("both right and wrong"),
+    partial, and miss
+  * Tailors Coaching Nudge 1 to what the student actually wrote while pointing back
+    to `target_clue` in the passage (never revealing the answer prematurely)
+  * On a 2nd miss, calmly explains WHY the student's answer missed before the 2-choice weigh-in
+"""
+from __future__ import annotations
+
+import base64
+import hashlib
+import hmac
+import json
+import re
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Any
+
+from .grader import GradeResult, SemanticGrader
+
+
+SCRIPT = {
+    "not_yet": "No rush. Click Start Reading (or type read) whenever you're ready.",
+    "bridge": "Let's move on to the next question.",
+    "stop_confirm": "Stop here? Type yes and I will end the lesson and generate your signed summary ticket.",
+    "two_choice_remind": "Pick A or B (or click one of the two choices above) so we can lock this in and move on.",
+}
+
+DECLINE_WORDS = {"no", "nope", "not yet", "cancel"}
+REFUSAL_WORDS = {"", "idk", "i don't know", "i dont know", "dont know", "don't know", "no", "nope", "huh", "?", "pass", "skip"}
+STOP_COMMANDS = {"stop", "quit", "end", "i want to stop", "stop lesson", "end lesson"}
+YES_WORDS = {"yes", "y", "yeah", "yep", "ok", "okay", "sure"}
+
+
+def _tokens(text: str) -> list[str]:
+    return re.findall(r"[a-z0-9]+(?:'[a-z]+)?", text.lower())
+
+
+def is_refusal(text: str) -> bool:
+    norm = re.sub(r"[\s.!]+$", "", text.strip().lower())
+    return norm in REFUSAL_WORDS or len(_tokens(norm)) == 0
+
+
+def is_near_copy(student_text: str, reference_text: str, run_length: int = 8) -> bool:
+    """Deterministic near-copy helper (8-word consecutive run or >=85% same-length overlap)."""
+    s_toks = _tokens(student_text)
+    t_toks = _tokens(reference_text)
+    if len(s_toks) < 4 or not t_toks:
+        return False
+
+    if len(s_toks) >= run_length and len(t_toks) >= run_length:
+        ref_ngrams = {tuple(t_toks[i : i + run_length]) for i in range(len(t_toks) - run_length + 1)}
+        for i in range(len(s_toks) - run_length + 1):
+            if tuple(s_toks[i : i + run_length]) in ref_ngrams:
+                return True
+
+    if len(s_toks) >= 6 and abs(len(s_toks) - len(t_toks)) <= 2:
+        t_set = set(t_toks)
+        overlap = sum(1 for tok in s_toks if tok in t_set) / len(s_toks)
+        if overlap >= 0.85:
+            return True
+
+    return False
+
+
+def is_passage_copy(student_text: str, passage_text: str) -> tuple[bool, str]:
+    """Detect when a student copies and pastes directly from the passage.
+
+    Balances precision and fairness:
+    - Does NOT flag short factual quotes or domain phrases (e.g. "crash rates per vehicle mile").
+    - Flags:
+      1. Any verbatim consecutive run of >= 10 words lifted from the passage, OR
+      2. Any verbatim consecutive run of >= 8 words that makes up >= 50% of the student's answer, OR
+      3. High sentence-level lift (>= 8 words and >= 85% token match to a single passage sentence,
+         catching a copy-paste with 1-2 words swapped).
+    """
+    s_toks = _tokens(student_text)
+    p_toks = _tokens(passage_text)
+    if len(s_toks) < 8 or len(p_toks) < 8:
+        return False, ""
+
+    # 1. Longest consecutive verbatim token run shared with passage
+    longest_run = 0
+    for run_len in (10, 8):
+        if len(s_toks) >= run_len and len(p_toks) >= run_len:
+            p_ngrams = {tuple(p_toks[i : i + run_len]) for i in range(len(p_toks) - run_len + 1)}
+            for i in range(len(s_toks) - run_len + 1):
+                if tuple(s_toks[i : i + run_len]) in p_ngrams:
+                    longest_run = max(longest_run, run_len)
+                    break
+
+    if longest_run >= 10:
+        return True, "Verbatim copy-paste of 10+ consecutive words from the passage."
+
+    if longest_run >= 8 and (longest_run / len(s_toks)) >= 0.50:
+        return True, "Verbatim copy-paste of 8+ consecutive words making up most of the answer."
+
+    # 2. Single-sentence near-copy (catches copying a sentence and swapping 1-2 words)
+    sentences = [s.strip() for s in re.split(r"[.!?]+", passage_text) if s.strip()]
+    for sent in sentences:
+        sent_toks = _tokens(sent)
+        if len(sent_toks) < 8:
+            continue
+        if abs(len(s_toks) - len(sent_toks)) <= 3:
+            sent_set = set(sent_toks)
+            overlap = sum(1 for tok in s_toks if tok in sent_set) / len(s_toks)
+            if overlap >= 0.85:
+                return True, f"Near-verbatim sentence copy ({int(overlap * 100)}% word match to a passage sentence)."
+
+    return False, ""
+
+
+def parse_two_choice(student_text: str, options: list[dict[str, str]]) -> str | None:
+    """Deterministically parse Choice A / B from click or typed input."""
+    raw = student_text.strip().lower()
+    clean = re.sub(r"[^a-z0-9\s]", "", raw).strip()
+    valid_keys = {opt["key"].upper(): opt["text"].lower() for opt in options}
+
+    # Exact letter or "choice a" / "option b" / "a"
+    m = re.match(r"^(?:choice|option)?\s*([a-b])$", clean)
+    if m and m.group(1).upper() in valid_keys:
+        return m.group(1).upper()
+
+    # Check if student pasted a distinctive chunk of one option text
+    if len(clean) >= 10:
+        matches = [k for k, txt in valid_keys.items() if clean in re.sub(r"[^a-z0-9\s]", "", txt)]
+        if len(matches) == 1:
+            return matches[0]
+    return None
+
+
+@dataclass
+class SessionState:
+    lesson_id: str
+    phase: str = "READY"  # READY | ATTEMPT_1 | ATTEMPT_2 | TWO_CHOICE | STOP_CONFIRM | DONE | STOPPED
+    item_index: int = 0
+    attempt_1_text: str = ""
+    attempt_1_verdict: str = ""
+    two_choice_reminded: bool = False
+    yellow_card_used: bool = False
+    yellow_cards: int = 0
+    results: list[str] = field(default_factory=list)  # "unaided" | "guided" | "miss"
+    weigh_in_caught: int = 0
+    shown_parts: list[str] = field(default_factory=list)
+    prev_phase_before_stop: str = "ATTEMPT_1"
+    carry: str = "1.0..0"
+
+    def to_dict(self) -> dict[str, Any]:
+        return {
+            "lesson_id": self.lesson_id,
+            "phase": self.phase,
+            "item_index": self.item_index,
+            "attempt_1_text": self.attempt_1_text,
+            "attempt_1_verdict": self.attempt_1_verdict,
+            "two_choice_reminded": self.two_choice_reminded,
+            "yellow_card_used": self.yellow_card_used,
+            "yellow_cards": self.yellow_cards,
+            "results": self.results,
+            "weigh_in_caught": self.weigh_in_caught,
+            "shown_parts": self.shown_parts,
+            "prev_phase_before_stop": self.prev_phase_before_stop,
+            "carry": self.carry,
+        }
+
+    @classmethod
+    def from_dict(cls, data: dict[str, Any]) -> "SessionState":
+        return cls(**data)
+
+
+class TokenSigner:
+    """Stateless HMAC-SHA256 signer for session state & completion tickets."""
+
+    def __init__(self, secret: str):
+        self._secret = secret.encode("utf-8")
+
+    def _sig(self, payload_b64: str) -> str:
+        return hmac.new(self._secret, payload_b64.encode("ascii"), hashlib.sha256).hexdigest()[:24]
+
+    def sign_state(self, state: SessionState) -> str:
+        raw = json.dumps(state.to_dict(), separators=(",", ":"), sort_keys=True).encode("utf-8")
+        b64 = base64.urlsafe_b64encode(raw).decode("ascii")
+        return f"{b64}.{self._sig(b64)}"
+
+    def verify_state(self, token: str) -> SessionState:
+        if "." not in token:
+            raise ValueError("Malformed state token.")
+        b64, sig = token.rsplit(".", 1)
+        if not hmac.compare_digest(sig, self._sig(b64)):
+            raise ValueError("Invalid state token signature (tampered or wrong secret).")
+        raw = base64.urlsafe_b64decode(b64.encode("ascii"))
+        return SessionState.from_dict(json.loads(raw.decode("utf-8")))
+
+    def sign_ticket(self, state: SessionState, stopped: bool = False) -> str:
+        u = sum(1 for r in state.results if r == "unaided")
+        g = sum(1 for r in state.results if r == "guided")
+        x = sum(1 for r in state.results if r == "miss")
+        done = len(state.results)
+        assert u + g + x == done  # Guaranteed by construction
+        anchor = 1 if (state.results and state.results[0] == "unaided") else 0
+        body = (
+            f"v4|from={state.lesson_id}|done={done}|u={u}|g={g}|x={x}"
+            f"|wc={state.weigh_in_caught}|yc={state.yellow_cards}|an={anchor}|carry={state.carry}"
+        )
+        if stopped:
+            body += "|stop=1"
+        sig = hmac.new(self._secret, body.encode("utf-8"), hashlib.sha256).hexdigest()[:16]
+        return f"{body}|sig={sig}"
+
+    def verify_ticket(self, ticket: str) -> dict[str, Any]:
+        if "|sig=" not in ticket:
+            raise ValueError("Unsigned ticket.")
+        body, sig = ticket.rsplit("|sig=", 1)
+        expected = hmac.new(self._secret, body.encode("utf-8"), hashlib.sha256).hexdigest()[:16]
+        if not hmac.compare_digest(sig, expected):
+            raise ValueError("Ticket signature mismatch.")
+        fields: dict[str, str] = {}
+        for part in body.split("|")[1:]:
+            k, v = part.split("=", 1)
+            fields[k] = v
+        return fields
+
+
+class LessonEngine:
+    def __init__(self, lesson: dict[str, Any], grader: SemanticGrader, signer: TokenSigner):
+        self.lesson = lesson
+        self.grader = grader
+        self.signer = signer
+        self.items: list[dict[str, Any]] = lesson["items"]
+
+    @classmethod
+    def from_file(cls, path: str | Path, grader: SemanticGrader, signer: TokenSigner) -> "LessonEngine":
+        lesson = json.loads(Path(path).read_text(encoding="utf-8"))
+        return cls(lesson, grader, signer)
+
+    def _passage_for_item(self, item: dict[str, Any]) -> tuple[str, str]:
+        part_key = item["show_part"]
+        passage = self.lesson["passage"]
+        if part_key == "all":
+            ordered = [passage[k] for k in sorted(passage.keys())]
+            return "Full Passage", "\n\n".join(ordered)
+        label = f"Passage — {part_key.replace('_', ' ').title()}"
+        return label, passage[part_key]
+
+    def _build_item_display(self, state: SessionState) -> dict[str, Any]:
+        item = self.items[state.item_index]
+        part_key = item["show_part"]
+        label, text = self._passage_for_item(item)
+        should_show_passage = (part_key == "all") or (part_key not in state.shown_parts)
+        if should_show_passage and part_key not in state.shown_parts:
+            state.shown_parts.append(part_key)
+        return {
+            "item_number": state.item_index + 1,
+            "total_items": len(self.items),
+            "item_type": item["type"],
+            "passage_label": label if should_show_passage else None,
+            "passage_text": text if should_show_passage else None,
+            "prompt": item["prompt"],
+            "watch_for": item.get("watch_for"),
+            "turn_label": "Try 1 of 2",
+        }
+
+    def _build_two_choices_view(self, item: dict[str, Any]) -> dict[str, Any]:
+        tc = item["two_choices"]
+        return {
+            "prompt": tc["prompt"],
+            "options": [{"key": opt["key"], "text": opt["text"]} for opt in tc["options"]],
+            "turn_label": "Turn 3 of 3 — Weigh Two Choices",
+        }
+
+    def _turn_number(self, phase: str) -> int:
+        return {"ATTEMPT_1": 1, "ATTEMPT_2": 2, "TWO_CHOICE": 3}.get(phase, 0)
+
+    def start(self, carry: str = "1.0..0") -> dict[str, Any]:
+        state = SessionState(lesson_id=self.lesson["lesson_id"], phase="READY", carry=carry)
+        return self._response(
+            state=state,
+            messages=[],
+            debug={"handler": "deterministic:opening_briefing", "used_llm": False, "reason": "Session initialized with skill framing."},
+        )
+
+    def step(self, state_token: str, student_input: str) -> dict[str, Any]:
+        state = self.signer.verify_state(state_token)
+        text = student_input.strip()
+        lower = text.lower()
+
+        if state.phase in ("DONE", "STOPPED"):
+            return self._response(
+                state=state,
+                messages=[{"role": "tutor", "kind": "tutor", "text": "This lesson is already finished. Click Restart to try again."}],
+                debug={"handler": "deterministic:terminal", "used_llm": False},
+            )
+
+        # 1. Opening gate
+        if state.phase == "READY":
+            if lower in DECLINE_WORDS:
+                return self._response(
+                    state=state,
+                    messages=[{"role": "tutor", "kind": "tutor", "text": SCRIPT["not_yet"]}],
+                    debug={"handler": "deterministic:declined_start", "used_llm": False},
+                )
+            state.phase = "ATTEMPT_1"
+            item_view = self._build_item_display(state)
+            return self._response(
+                state=state,
+                messages=[{"role": "tutor", "kind": "meta", "text": f"Source note: {self.lesson['meta']['attribution']}"}],
+                item_view=item_view,
+                debug={"handler": "deterministic:open_lesson", "used_llm": False, "reason": "Opened item 1."},
+            )
+
+        # 2. Stop confirmation flow
+        if state.phase == "STOP_CONFIRM":
+            if lower in YES_WORDS:
+                state.phase = "STOPPED"
+                ticket = self.signer.sign_ticket(state, stopped=True)
+                return self._response(
+                    state=state,
+                    messages=[{
+                        "role": "tutor",
+                        "kind": "tutor",
+                        "text": f"We'll stop here. Completed {len(state.results)} of {len(self.items)}.",
+                    }],
+                    ticket=ticket,
+                    debug={"handler": "deterministic:stop_confirmed", "used_llm": False},
+                )
+            state.phase = state.prev_phase_before_stop
+            item = self.items[state.item_index]
+            two_choices_view = self._build_two_choices_view(item) if state.phase == "TWO_CHOICE" else None
+            return self._response(
+                state=state,
+                messages=[{"role": "tutor", "kind": "tutor", "text": f"Continuing. Question: {item['prompt']}"}],
+                two_choices_view=two_choices_view,
+                debug={"handler": "deterministic:stop_cancelled", "used_llm": False},
+            )
+
+        if lower in STOP_COMMANDS:
+            state.prev_phase_before_stop = state.phase
+            state.phase = "STOP_CONFIRM"
+            return self._response(
+                state=state,
+                messages=[{"role": "tutor", "kind": "tutor", "text": SCRIPT["stop_confirm"]}],
+                debug={"handler": "deterministic:stop_prompt", "used_llm": False},
+            )
+
+        item = self.items[state.item_index]
+        _, passage_excerpt = self._passage_for_item(item)
+
+        if state.phase == "ATTEMPT_1":
+            return self._handle_attempt_1(state, item, passage_excerpt, text)
+        if state.phase == "ATTEMPT_2":
+            return self._handle_attempt_2(state, item, passage_excerpt, text)
+        if state.phase == "TWO_CHOICE":
+            return self._handle_two_choice(state, item, text)
+
+        raise ValueError(f"Unknown session phase: {state.phase}")
+
+    def _full_passage_text(self) -> str:
+        passage = self.lesson["passage"]
+        return "\n\n".join(passage[k] for k in sorted(passage.keys()))
+
+    def _handle_copy_paste(
+        self,
+        state: SessionState,
+        item: dict[str, Any],
+        attempt_number: int,
+        reason: str,
+        handler: str,
+        used_llm: bool,
+        custom_feedback: str | None = None,
+        extra_debug: dict[str, Any] | None = None,
+    ) -> dict[str, Any]:
+        """Yellow Card flow for copy-pasting from the passage.
+
+        - 1st copy-paste on an item: Yellow Card warning! Calls the student out clearly
+          and asks them to answer in their own words (keeps their current try).
+        - 2nd copy-paste on the same item: Counts as a foul / failed attempt so a student
+          cannot stall the 3-turn cap by repeatedly pasting.
+        """
+        state.yellow_cards += 1
+        debug = {
+            "handler": handler,
+            "used_llm": used_llm,
+            "verdict": "copy_paste",
+            "reason": reason,
+            **(extra_debug or {}),
+        }
+
+        if not state.yellow_card_used:
+            state.yellow_card_used = True
+            msg = custom_feedback or (
+                "Hold up — that looks copied straight from the passage. "
+                "You need to show *your* understanding, not paste the author's sentence. "
+                "Put the idea in your own words as if you were explaining it to a classmate, and try again."
+            )
+            return self._response(
+                state=state,
+                messages=[{
+                    "role": "tutor",
+                    "kind": "yellow_card",
+                    "badge": "YELLOW CARD — Copy-Paste Detected",
+                    "text": msg,
+                }],
+                debug=debug,
+            )
+
+        # Second copy-paste on the same question -> counts as a failed attempt!
+        if attempt_number == 1:
+            state.phase = "ATTEMPT_2"
+            state.attempt_1_text = "(copied from passage)"
+            state.attempt_1_verdict = "copy_paste"
+            msg = (
+                "That's a second copy-paste on this question, so this counts as your first try. "
+                "Look at the highlighted line below and explain what it means in your own words — keep it short and natural."
+            )
+            return self._response(
+                state=state,
+                messages=[{
+                    "role": "tutor",
+                    "kind": "yellow_card",
+                    "badge": "SECOND YELLOW — Try 1 Used",
+                    "text": msg,
+                    "clue": item["target_clue"],
+                }],
+                debug=debug,
+            )
+
+        # Second copy-paste during Attempt 2 -> immediately record miss + Two-Choice weigh-in
+        msg = (
+            "That's another copy-paste from the passage, so we have to record this question as a miss. "
+            "Weigh the two choices below so you still walk away with the reasoning."
+        )
+        return self._enter_two_choice(state, item, miss_message=msg, debug=debug)
+
+    def _advance_or_finish(
+        self,
+        state: SessionState,
+        outcome: str | None,
+        messages: list[dict[str, Any]],
+        debug: dict[str, Any],
+    ) -> dict[str, Any]:
+        if outcome is not None:
+            state.results.append(outcome)
+        state.item_index += 1
+        state.attempt_1_text = ""
+        state.attempt_1_verdict = ""
+        state.two_choice_reminded = False
+        state.yellow_card_used = False
+
+        if state.item_index >= len(self.items):
+            state.phase = "DONE"
+            ticket = self.signer.sign_ticket(state, stopped=False)
+            messages.append({"role": "tutor", "kind": "ok", "text": "That wraps up the reading. Here is your summary and signed ticket."})
+            return self._response(state=state, messages=messages, ticket=ticket, debug=debug)
+
+        state.phase = "ATTEMPT_1"
+        messages.append({"role": "tutor", "kind": "meta", "text": SCRIPT["bridge"]})
+        item_view = self._build_item_display(state)
+        return self._response(state=state, messages=messages, item_view=item_view, debug=debug)
+
+    def _enter_two_choice(
+        self,
+        state: SessionState,
+        item: dict[str, Any],
+        miss_message: str,
+        debug: dict[str, Any],
+    ) -> dict[str, Any]:
+        """Record the miss immediately after 2 failed attempts and present A vs B weigh-in."""
+        state.results.append("miss")
+        state.phase = "TWO_CHOICE"
+        state.two_choice_reminded = False
+        return self._response(
+            state=state,
+            messages=[{"role": "tutor", "kind": "miss", "text": miss_message}],
+            two_choices_view=self._build_two_choices_view(item),
+            debug=debug,
+        )
+
+    def _handle_attempt_1(
+        self,
+        state: SessionState,
+        item: dict[str, Any],
+        passage_excerpt: str,
+        student_text: str,
+    ) -> dict[str, Any]:
+        # Fast deterministic refusal/blank check ($0) -> Coaching Nudge 1 with target clue
+        if is_refusal(student_text):
+            state.phase = "ATTEMPT_2"
+            state.attempt_1_text = student_text
+            state.attempt_1_verdict = "miss"
+            nudge = (
+                "No problem — let's zero in on one part of the text together. "
+                "Re-read the line highlighted below and give it a try in your own words."
+            )
+            return self._response(
+                state=state,
+                messages=[{"role": "tutor", "kind": "coach", "text": nudge, "clue": item["target_clue"]}],
+                debug={
+                    "handler": "deterministic:refusal_nudge_1",
+                    "used_llm": False,
+                    "verdict": "miss",
+                    "reason": "Blank or refusal on Try 1; gave text-pointer coaching nudge ($0).",
+                },
+            )
+
+        # Layer 1: Instant $0 deterministic passage copy-paste detector -> Yellow Card!
+        copied, copy_reason = is_passage_copy(student_text, self._full_passage_text())
+        if copied:
+            return self._handle_copy_paste(
+                state=state,
+                item=item,
+                attempt_number=1,
+                reason=copy_reason,
+                handler="deterministic:copy_paste_yellow_card",
+                used_llm=False,
+            )
+
+        res: GradeResult = self.grader.grade_and_coach(
+            skill_name=self.lesson["meta"]["skill_name"],
+            learning_goal=self.lesson["meta"]["learning_goal"],
+            attempt_number=1,
+            passage_excerpt=passage_excerpt,
+            prompt=item["prompt"],
+            target_clue=item["target_clue"],
+            coaching_guidance=item.get("coaching_guidance", ""),
+            grading_rubric=item["grading"],
+            student_answer=student_text,
+        )
+        debug = {
+            "handler": f"coach_grader:{res.backend}",
+            "used_llm": res.used_llm,
+            "verdict": res.verdict,
+            "reason": res.reason,
+            "latency_ms": res.latency_ms,
+            "prompt_chars": res.prompt_chars,
+            "est_tokens": round(res.prompt_chars / 4),
+            "grader_payload": res.raw_payload,
+        }
+
+        # Layer 2: LLM caught sneaky lightly-rearranged copy-paste -> Yellow Card!
+        if res.verdict == "copy_paste":
+            return self._handle_copy_paste(
+                state=state,
+                item=item,
+                attempt_number=1,
+                reason=res.reason,
+                handler=f"coach_grader:{res.backend}:copy_paste",
+                used_llm=res.used_llm,
+                custom_feedback=res.student_feedback,
+                extra_debug={
+                    "latency_ms": res.latency_ms,
+                    "prompt_chars": res.prompt_chars,
+                    "est_tokens": round(res.prompt_chars / 4),
+                    "grader_payload": res.raw_payload,
+                },
+            )
+
+        if res.verdict == "correct":
+            return self._advance_or_finish(
+                state,
+                outcome="unaided",
+                messages=[{"role": "tutor", "kind": "ok", "text": res.student_feedback}],
+                debug=debug,
+            )
+
+        # Any non-correct verdict (true_off_target, partial, or miss) counts as Turn 1 -> Attempt 2
+        state.phase = "ATTEMPT_2"
+        state.attempt_1_text = student_text
+        state.attempt_1_verdict = res.verdict
+        return self._response(
+            state=state,
+            messages=[{
+                "role": "tutor",
+                "kind": "coach",
+                "text": res.student_feedback,
+                "clue": item["target_clue"],
+                "verdict_tag": res.verdict,
+            }],
+            debug=debug,
+        )
+
+    def _handle_attempt_2(
+        self,
+        state: SessionState,
+        item: dict[str, Any],
+        passage_excerpt: str,
+        student_text: str,
+    ) -> dict[str, Any]:
+        # Fast deterministic refusal/blank check ($0) -> record miss & move to Two-Choice
+        if is_refusal(student_text):
+            msg = (
+                "We'll record this one as a miss since we didn't get a second try in. "
+                "Before we move on, weigh these two choices to see how the text clue connects to the question."
+            )
+            return self._enter_two_choice(
+                state,
+                item,
+                miss_message=msg,
+                debug={
+                    "handler": "deterministic:refusal_attempt_2_miss",
+                    "used_llm": False,
+                    "verdict": "miss",
+                    "reason": "Blank or refusal on Try 2; recorded as miss and opened two-choice weigh-in ($0).",
+                },
+            )
+
+        # Layer 1: Instant $0 deterministic passage copy-paste detector -> Yellow Card!
+        copied, copy_reason = is_passage_copy(student_text, self._full_passage_text())
+        if copied:
+            return self._handle_copy_paste(
+                state=state,
+                item=item,
+                attempt_number=2,
+                reason=copy_reason,
+                handler="deterministic:copy_paste_yellow_card",
+                used_llm=False,
+            )
+
+        res: GradeResult = self.grader.grade_and_coach(
+            skill_name=self.lesson["meta"]["skill_name"],
+            learning_goal=self.lesson["meta"]["learning_goal"],
+            attempt_number=2,
+            passage_excerpt=passage_excerpt,
+            prompt=item["prompt"],
+            target_clue=item["target_clue"],
+            coaching_guidance=item.get("coaching_guidance", ""),
+            grading_rubric=item["grading"],
+            student_answer=student_text,
+            previous_attempt=state.attempt_1_text,
+        )
+        debug = {
+            "handler": f"coach_grader:{res.backend}",
+            "used_llm": res.used_llm,
+            "verdict": res.verdict,
+            "reason": res.reason,
+            "latency_ms": res.latency_ms,
+            "prompt_chars": res.prompt_chars,
+            "est_tokens": round(res.prompt_chars / 4),
+            "grader_payload": res.raw_payload,
+        }
+
+        if res.verdict == "copy_paste":
+            return self._handle_copy_paste(
+                state=state,
+                item=item,
+                attempt_number=2,
+                reason=res.reason,
+                handler=f"coach_grader:{res.backend}:copy_paste",
+                used_llm=res.used_llm,
+                custom_feedback=res.student_feedback,
+                extra_debug={
+                    "latency_ms": res.latency_ms,
+                    "prompt_chars": res.prompt_chars,
+                    "est_tokens": round(res.prompt_chars / 4),
+                    "grader_payload": res.raw_payload,
+                },
+            )
+
+        if res.verdict == "correct":
+            return self._advance_or_finish(
+                state,
+                outcome="guided",
+                messages=[{"role": "tutor", "kind": "ok", "text": res.student_feedback}],
+                debug=debug,
+            )
+
+        # 2nd failed attempt -> immediately recorded as miss; ensure feedback clearly notes miss + why
+        miss_msg = res.student_feedback
+        if "miss" not in miss_msg.lower():
+            miss_msg = f"Recorded as a miss — {miss_msg}"
+        return self._enter_two_choice(state, item, miss_message=miss_msg, debug=debug)
+
+    def _handle_two_choice(
+        self,
+        state: SessionState,
+        item: dict[str, Any],
+        student_text: str,
+    ) -> dict[str, Any]:
+        """Turn 3 of 3 (final step after a miss): deterministic $0 A-vs-B weigh-in, then always move on."""
+        tc = item["two_choices"]
+        correct_key = tc["correct_key"].upper()
+        explanation = item["grading"]["miss_explanation"]
+
+        if is_refusal(student_text):
+            msg = f"That stays a miss. Here's why the evidence points to Choice {correct_key}: {explanation}"
+            return self._advance_or_finish(
+                state,
+                outcome=None,  # Miss already recorded after Attempt 2
+                messages=[{"role": "tutor", "kind": "miss", "text": msg}],
+                debug={
+                    "handler": "deterministic:two_choice_refusal",
+                    "used_llm": False,
+                    "verdict": "miss",
+                    "reason": "Student skipped weigh-in; explained why and moved on ($0).",
+                },
+            )
+
+        picked = parse_two_choice(student_text, tc["options"])
+        if picked is None:
+            if not state.two_choice_reminded:
+                state.two_choice_reminded = True
+                return self._response(
+                    state=state,
+                    messages=[{"role": "tutor", "kind": "tutor", "text": SCRIPT["two_choice_remind"]}],
+                    two_choices_view=self._build_two_choices_view(item),
+                    debug={
+                        "handler": "deterministic:two_choice_invalid_remind",
+                        "used_llm": False,
+                        "reason": "Input was not A or B; reminded once.",
+                    },
+                )
+            msg = f"That stays a miss. Choice {correct_key} is the one backed by the passage: {explanation}"
+            return self._advance_or_finish(
+                state,
+                outcome=None,
+                messages=[{"role": "tutor", "kind": "miss", "text": msg}],
+                debug={
+                    "handler": "deterministic:two_choice_invalid_advance",
+                    "used_llm": False,
+                    "verdict": "miss",
+                    "reason": "Unrecognized input twice on weigh-in; explained and advanced ($0).",
+                },
+            )
+
+        if picked == correct_key:
+            state.weigh_in_caught += 1
+            msg = (
+                f"Yes — Choice {correct_key} is the one backed by the passage. {tc['why_right']} "
+                "(This question stays recorded as a miss from your first two tries, and now you've got the reasoning.)"
+            )
+            return self._advance_or_finish(
+                state,
+                outcome=None,
+                messages=[{"role": "tutor", "kind": "ok", "text": msg}],
+                debug={
+                    "handler": "deterministic:two_choice_caught",
+                    "used_llm": False,
+                    "verdict": "weigh_in_caught",
+                    "reason": f"Student selected correct Choice {correct_key} on Turn 3 weigh-in ($0).",
+                },
+            )
+
+        msg = f"Still a miss — {tc['why_wrong']}"
+        return self._advance_or_finish(
+            state,
+            outcome=None,
+            messages=[{"role": "tutor", "kind": "miss", "text": msg}],
+            debug={
+                "handler": "deterministic:two_choice_missed",
+                "used_llm": False,
+                "verdict": "miss",
+                "reason": f"Student picked Choice {picked} instead of {correct_key}; explained why and advanced ($0).",
+            },
+        )
+
+    def _response(
+        self,
+        state: SessionState,
+        messages: list[dict[str, Any]],
+        item_view: dict[str, Any] | None = None,
+        two_choices_view: dict[str, Any] | None = None,
+        ticket: str | None = None,
+        debug: dict[str, Any] | None = None,
+    ) -> dict[str, Any]:
+        u = sum(1 for r in state.results if r == "unaided")
+        g = sum(1 for r in state.results if r == "guided")
+        x = sum(1 for r in state.results if r == "miss")
+        summary = None
+        if state.phase in ("DONE", "STOPPED"):
+            summary = {
+                "done": len(state.results),
+                "total": len(self.items),
+                "unaided": u,
+                "guided": g,
+                "missed": x,
+                "weigh_in_caught": state.weigh_in_caught,
+                "yellow_cards": state.yellow_cards,
+            }
+        return {
+            "state_token": self.signer.sign_state(state),
+            "phase": state.phase,
+            "turn": self._turn_number(state.phase),
+            "max_turns": 3,
+            "lesson_meta": {
+                "title": self.lesson["meta"]["title"],
+                "band_label": self.lesson["meta"]["band_label"],
+                "skill": self.lesson["meta"]["skill"],
+                "skill_name": self.lesson["meta"]["skill_name"],
+                "learning_goal": self.lesson["meta"]["learning_goal"],
+                "skill_frame": self.lesson["meta"]["skill_frame"],
+            },
+            "skill_guide": self.lesson.get("skill_guide"),
+            "progress": {
+                "item_index": min(state.item_index + 1, len(self.items)),
+                "total_items": len(self.items),
+                "done": len(state.results),
+            },
+            "messages": messages,
+            "item_view": item_view,
+            "two_choices_view": two_choices_view,
+            "summary": summary,
+            "ticket": ticket,
+            "inspector": {
+                "phase": state.phase,
+                "turn": self._turn_number(state.phase),
+                "results": state.results,
+                "counts": {
+                    "done": len(state.results),
+                    "u": u,
+                    "g": g,
+                    "x": x,
+                    "wc": state.weigh_in_caught,
+                    "yc": state.yellow_cards,
+                    "anchor": 1 if (state.results and state.results[0] == "unaided") else 0,
+                },
+                "grader_backend": self.grader.backend,
+                **(debug or {}),
+            },
+        }

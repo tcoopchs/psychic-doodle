@@ -1,0 +1,349 @@
+#!/usr/bin/env python3
+"""Instant $0 unit tests for the 3-turn Guided Reading Coach engine & lesson sanity.
+
+Run:
+    python3 -m unittest discover -s tests -v
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+import unittest
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+from coach import server as coach_server
+from coach.engine import (
+    LessonEngine,
+    TokenSigner,
+    is_near_copy,
+    is_passage_copy,
+    is_refusal,
+    parse_two_choice,
+)
+from coach.grader import SemanticGrader
+
+LESSON_PATH = REPO_ROOT / "lessons" / "argument_evidence_band_10_1_demo.json"
+
+
+def count_syllables(word: str) -> int:
+    w = re.sub(r"[^a-z]", "", word.lower())
+    if not w:
+        return 0
+    if len(w) <= 3:
+        return 1
+    w = re.sub(r"(?:[^laeiouy]es|ed|[^laeiouy]e)$", "", w)
+    w = re.sub(r"^y", "", w)
+    groups = re.findall(r"[aeiouy]{1,2}", w)
+    return max(1, len(groups))
+
+
+def flesch_kincaid_grade(text: str) -> float:
+    sentences = [s for s in re.split(r"[.!?]+", text) if s.strip()]
+    words = re.findall(r"[A-Za-z]+", text)
+    syllables = sum(count_syllables(w) for w in words)
+    return 0.39 * (len(words) / len(sentences)) + 11.8 * (syllables / len(words)) - 15.59
+
+
+class TestLessonSanity(unittest.TestCase):
+    def setUp(self):
+        self.lesson = json.loads(LESSON_PATH.read_text(encoding="utf-8"))
+
+    def test_no_bloated_protocol_or_dead_fields(self):
+        self.assertNotIn("tutoring_instructions", self.lesson)
+        self.assertNotIn("server_routes", self.lesson)
+        for item in self.lesson["items"]:
+            self.assertNotIn("help", item["grading"])
+            self.assertNotIn("if_they_say", item["grading"])
+
+    def test_teaching_metadata_complete(self):
+        self.assertIn("skill_guide", self.lesson)
+        self.assertTrue(self.lesson["meta"].get("learning_goal"))
+        self.assertTrue(self.lesson["skill_guide"].get("checks"))
+        self.assertTrue(self.lesson["skill_guide"].get("worked_example"))
+        for item in self.lesson["items"]:
+            self.assertTrue(item.get("watch_for"), f"Missing watch_for on {item['id']}")
+            self.assertTrue(item.get("target_clue"), f"Missing target_clue on {item['id']}")
+            tc = item.get("two_choices")
+            self.assertIsNotNone(tc, f"Missing two_choices on {item['id']}")
+            keys = [o["key"] for o in tc["options"]]
+            self.assertEqual(keys, ["A", "B"])
+            self.assertIn(tc["correct_key"], keys)
+
+    def test_no_character_split_corruption(self):
+        for item in self.lesson["items"]:
+            for nr in item["grading"].get("not_required", []):
+                self.assertGreaterEqual(len(nr), 4, f"Suspicious short string in not_required: {nr!r}")
+
+    def test_no_duplicate_passage_parts(self):
+        parts = list(self.lesson["passage"].values())
+        for i in range(len(parts)):
+            for j in range(i + 1, len(parts)):
+                s_i = set(re.findall(r"[a-z]+", parts[i].lower()))
+                s_j = set(re.findall(r"[a-z]+", parts[j].lower()))
+                overlap = len(s_i & s_j) / min(len(s_i), len(s_j))
+                self.assertLess(overlap, 0.70, f"Parts {i+1} and {j+1} overlap too heavily ({overlap:.2f})")
+
+    def test_readability_near_grade_10(self):
+        full_text = "\n\n".join(self.lesson["passage"].values())
+        fk = flesch_kincaid_grade(full_text)
+        self.assertGreaterEqual(fk, 9.0, f"FK {fk:.2f} too low for 10th grade")
+        self.assertLessEqual(fk, 11.5, f"FK {fk:.2f} too high for 10th grade")
+
+
+class TestDeterministicHelpers(unittest.TestCase):
+    def test_near_copy_detection(self):
+        ref = "The lane closure diverted a third of daily traffic off Mercer Avenue."
+        self.assertTrue(is_near_copy("Basically the lane closure diverted a third of daily traffic right away", ref))
+        self.assertFalse(is_near_copy("Construction closed lanes and sent commuters onto side streets.", ref))
+
+    def test_passage_copy_detection(self):
+        passage = (
+            "Based on those two numbers, they recommended spending four million dollars to install permanent cameras along six major corridors. "
+            "That work forced about a third of daily commuters onto side streets."
+        )
+        # Direct copy-paste of full sentence -> flagged
+        self.assertTrue(is_passage_copy("Based on those two numbers, they recommended spending four million dollars to install permanent cameras along six major corridors.", passage)[0])
+        # Copy-paste with 1 word swapped -> flagged
+        self.assertTrue(is_passage_copy("That work pushed about a third of daily commuters onto side streets.", passage)[0])
+        # Genuine student answer in own words using short factual terms -> NOT flagged
+        self.assertFalse(is_passage_copy("They want $4 million for permanent cameras on six corridors because crashes dropped 42%.", passage)[0])
+
+    def test_parse_two_choice(self):
+        opts = [{"key": "A", "text": "Spend $4 million on cameras"}, {"key": "B", "text": "Extend the pilot"}]
+        self.assertEqual(parse_two_choice("a", opts), "A")
+        self.assertEqual(parse_two_choice("Choice B", opts), "B")
+        self.assertEqual(parse_two_choice("option a", opts), "A")
+        self.assertIsNone(parse_two_choice("something else", opts))
+
+    def test_refusals(self):
+        for bad in ["", "   ", "idk", "I don't know", "no", "nope", "?"]:
+            self.assertTrue(is_refusal(bad), f"Expected refusal for {bad!r}")
+
+
+class TestGuidedCoachFlows(unittest.TestCase):
+    def setUp(self):
+        self.signer = TokenSigner(secret="test-secret-key")
+        self.engine = LessonEngine.from_file(LESSON_PATH, SemanticGrader("local"), self.signer)
+
+    def test_smooth_run_all_unaided_and_signed_ticket(self):
+        r = self.engine.start()
+        self.assertEqual(r["phase"], "READY")
+        self.assertIsNotNone(r["skill_guide"])
+        self.assertTrue(r["lesson_meta"]["learning_goal"])
+
+        # Declining stays in READY
+        r = self.engine.step(r["state_token"], "not yet")
+        self.assertEqual(r["phase"], "READY")
+
+        # Start opens Q1 with passage + watch_for cue
+        r = self.engine.step(r["state_token"], "read")
+        self.assertEqual(r["phase"], "ATTEMPT_1")
+        self.assertIsNotNone(r["item_view"]["passage_text"])
+        self.assertTrue(r["item_view"]["watch_for"])
+
+        # Q1
+        r = self.engine.step(
+            r["state_token"],
+            "They recommend spending $4 million to install permanent cameras across six corridors, citing a 42% drop in crashes from 12 to 7.",
+        )
+        self.assertEqual(r["inspector"]["counts"]["u"], 1)
+        self.assertEqual(r["inspector"]["counts"]["anchor"], 1)
+
+        # Q2 (confounding variable application — replaces old cloze copy task)
+        r = self.engine.step(
+            r["state_token"],
+            "Utility crews closed two lanes to replace a water main, which diverted a third of commuters and cut traffic volume by 34%.",
+        )
+        self.assertEqual(r["inspector"]["counts"]["u"], 2)
+
+        # Q3
+        r = self.engine.step(
+            r["state_token"],
+            "With 34% fewer cars on Mercer Avenue, raw crash totals could drop just from less traffic rather than safer driving.",
+        )
+        self.assertEqual(r["inspector"]["counts"]["u"], 3)
+
+        # Q4
+        r = self.engine.step(
+            r["state_token"],
+            "August was an unusual thunderstorm spike far above the 7.5 monthly average, so September's seven crashes were normal.",
+        )
+        self.assertEqual(r["inspector"]["counts"]["u"], 4)
+
+        # Q5 (genuinely in student's own words, not copy-pasted)
+        r = self.engine.step(
+            r["state_token"],
+            "Measure crash rates per mile over multiple normal months and compare Mercer Avenue to a comparable control street with no cameras.",
+        )
+        self.assertEqual(r["phase"], "DONE")
+        self.assertIsNotNone(r["ticket"])
+        self.assertEqual(r["summary"]["unaided"], 5)
+
+        fields = self.signer.verify_ticket(r["ticket"])
+        self.assertEqual(fields["done"], "5")
+        self.assertEqual(fields["u"], "5")
+        self.assertEqual(fields["g"], "0")
+        self.assertEqual(fields["x"], "0")
+        self.assertEqual(fields["wc"], "0")
+        self.assertEqual(fields["yc"], "0")
+        self.assertEqual(fields["an"], "1")
+
+    def test_copy_paste_yellow_card_warning_and_second_offense_foul(self):
+        r = self.engine.start()
+        r = self.engine.step(r["state_token"], "read")
+
+        # Q1: Copy-paste directly from Part 1 -> Yellow Card warning (keeps Try 1, logs yc=1, $0)
+        pasted_q1 = "Based on those two numbers, they recommended spending four million dollars to install permanent cameras along six major corridors."
+        r = self.engine.step(r["state_token"], pasted_q1)
+        self.assertEqual(r["phase"], "ATTEMPT_1")
+        self.assertEqual(r["messages"][0]["kind"], "yellow_card")
+        self.assertEqual(r["inspector"]["verdict"], "copy_paste")
+        self.assertFalse(r["inspector"]["used_llm"])
+        self.assertEqual(r["inspector"]["counts"]["yc"], 1)
+
+        # Student then answers Q1 in their own words -> accepted cleanly!
+        r = self.engine.step(
+            r["state_token"],
+            "Officials want to spend $4 million putting permanent cameras on six corridors because crashes fell 42% from 12 to 7.",
+        )
+        self.assertEqual(r["phase"], "ATTEMPT_1")  # now on Q2
+        self.assertEqual(r["progress"]["item_index"], 2)
+        self.assertEqual(r["inspector"]["counts"]["u"], 1)
+        self.assertEqual(r["inspector"]["counts"]["yc"], 1)
+
+        # Q2: Copy-paste once -> Yellow Card warning (stays ATTEMPT_1)
+        pasted_q2 = "For three of the four weeks in September, utility crews closed two southbound lanes on Mercer Avenue to replace a water main."
+        r = self.engine.step(r["state_token"], pasted_q2)
+        self.assertEqual(r["phase"], "ATTEMPT_1")
+        self.assertEqual(r["messages"][0]["kind"], "yellow_card")
+        self.assertEqual(r["inspector"]["counts"]["yc"], 2)
+
+        # Q2: Copy-paste a SECOND time -> Second Yellow burns Try 1 (moves to ATTEMPT_2)
+        r = self.engine.step(r["state_token"], pasted_q2)
+        self.assertEqual(r["phase"], "ATTEMPT_2")
+        self.assertEqual(r["messages"][0]["kind"], "yellow_card")
+        self.assertEqual(r["inspector"]["counts"]["yc"], 3)
+
+        # Q2: Copy-paste a THIRD time on Try 2 -> immediately records miss & enters TWO_CHOICE
+        r = self.engine.step(r["state_token"], pasted_q2)
+        self.assertEqual(r["phase"], "TWO_CHOICE")
+        self.assertEqual(r["inspector"]["counts"]["x"], 1)
+        self.assertEqual(r["inspector"]["counts"]["yc"], 4)
+
+    def test_true_off_target_and_partial_coaching_counts_toward_3_turn_cap(self):
+        r = self.engine.start()
+        r = self.engine.step(r["state_token"], "read")
+
+        # Q1 Try 1: "both right and wrong" in student's own words (true_off_target: bar chart / local news)
+        r = self.engine.step(r["state_token"], "The local news published a bar chart about the crash numbers.")
+        self.assertEqual(r["phase"], "ATTEMPT_2")
+        self.assertEqual(r["turn"], 2)
+        self.assertEqual(r["inspector"]["verdict"], "true_off_target")
+        self.assertIn("true from the passage", r["messages"][0]["text"].lower())
+        self.assertTrue(r["messages"][0].get("clue"))  # points to target_clue
+
+        # Q1 Try 2: completes answer -> recorded as 'guided' (2 turns total)
+        r = self.engine.step(
+            r["state_token"],
+            "They want $4 million for permanent cameras on six corridors because crashes fell 42% from 12 to 7.",
+        )
+        self.assertEqual(r["phase"], "ATTEMPT_1")  # moved to Q2
+        self.assertEqual(r["progress"]["item_index"], 2)
+        self.assertEqual(r["inspector"]["counts"]["g"], 1)
+        self.assertEqual(r["inspector"]["counts"]["anchor"], 0)
+
+        # Q2 Try 1: partial (names lane closure, leaves out traffic drop) -> counts against 3-turn cap
+        r = self.engine.step(r["state_token"], "Utility crews closed two lanes for a water main.")
+        self.assertEqual(r["phase"], "ATTEMPT_2")
+        self.assertEqual(r["inspector"]["verdict"], "partial")
+        self.assertIn("good start", r["messages"][0]["text"].lower())
+
+        # Q2 Try 2: still partial -> IMMEDIATELY recorded as miss + Two-Choice weigh-in!
+        r = self.engine.step(r["state_token"], "Utility construction closed two lanes in September.")
+        self.assertEqual(r["phase"], "TWO_CHOICE")
+        self.assertEqual(r["turn"], 3)
+        self.assertEqual(r["inspector"]["counts"]["x"], 1)  # Miss already recorded!
+        self.assertIn("miss", r["messages"][0]["text"].lower())
+        self.assertIsNotNone(r["two_choices_view"])
+
+        # Q2 Turn 3: picks right choice (B) -> moves on immediately, stays recorded as miss, wc=1
+        r = self.engine.step(r["state_token"], "B")
+        self.assertEqual(r["phase"], "ATTEMPT_1")  # moved to Q3
+        self.assertEqual(r["progress"]["item_index"], 3)
+        self.assertEqual(r["inspector"]["counts"]["x"], 1)
+        self.assertEqual(r["inspector"]["counts"]["wc"], 1)
+        self.assertFalse(r["inspector"]["used_llm"])  # $0 deterministic weigh-in
+
+    def test_two_misses_then_wrong_choice_explains_why_and_moves_on(self):
+        r = self.engine.start()
+        r = self.engine.step(r["state_token"], "read")
+
+        # Q1 Try 1: idk ($0 refusal -> nudge 1)
+        r = self.engine.step(r["state_token"], "idk")
+        self.assertEqual(r["phase"], "ATTEMPT_2")
+        self.assertFalse(r["inspector"]["used_llm"])
+
+        # Q1 Try 2: wrong -> recorded as miss -> Two-Choice
+        r = self.engine.step(r["state_token"], "They want to ban all cars downtown.")
+        self.assertEqual(r["phase"], "TWO_CHOICE")
+        self.assertEqual(r["inspector"]["counts"]["x"], 1)
+
+        # Q1 Turn 3: picks wrong choice (B, correct is A) -> explains why & moves on!
+        r = self.engine.step(r["state_token"], "B")
+        self.assertEqual(r["phase"], "ATTEMPT_1")  # now on Q2
+        self.assertEqual(r["progress"]["item_index"], 2)
+        self.assertIn("miss", r["messages"][0]["text"].lower())
+        self.assertEqual(r["inspector"]["counts"]["x"], 1)
+        self.assertEqual(r["inspector"]["counts"]["wc"], 0)
+
+    def test_stop_mid_two_choice_preserves_recorded_miss_and_hmac_tamper(self):
+        r = self.engine.start()
+        r = self.engine.step(r["state_token"], "read")
+
+        # Tampering with state token fails
+        bad_token = r["state_token"][:-4] + "0000"
+        with self.assertRaises(ValueError):
+            self.engine.step(bad_token, "anything")
+
+        # Fail Q1 twice -> enters TWO_CHOICE with miss already recorded
+        r = self.engine.step(r["state_token"], "idk")
+        r = self.engine.step(r["state_token"], "idk")
+        self.assertEqual(r["phase"], "TWO_CHOICE")
+        self.assertEqual(r["inspector"]["counts"]["x"], 1)
+
+        # Stop while in TWO_CHOICE
+        r = self.engine.step(r["state_token"], "stop")
+        self.assertEqual(r["phase"], "STOP_CONFIRM")
+        r = self.engine.step(r["state_token"], "yes")
+        self.assertEqual(r["phase"], "STOPPED")
+
+        fields = self.signer.verify_ticket(r["ticket"])
+        self.assertEqual(fields["stop"], "1")
+        self.assertEqual(fields["done"], "1")
+        self.assertEqual(fields["x"], "1")
+        self.assertEqual(fields["u"], "0")
+
+        # Ticket tamper detection
+        forged = r["ticket"].replace("x=1", "x=0")
+        with self.assertRaises(ValueError):
+            self.signer.verify_ticket(forged)
+
+
+class TestServerDefaults(unittest.TestCase):
+    def test_default_lesson_and_reading_tip_copy(self):
+        self.assertTrue(coach_server.DEFAULT_LESSON.is_file())
+        self.assertEqual(coach_server.DEFAULT_LESSON, LESSON_PATH)
+        self.assertIn("Reading Tip:", coach_server.HTML_PAGE)
+        self.assertNotIn("Coach's lens", coach_server.HTML_PAGE)
+        server_src = Path(coach_server.__file__).read_text(encoding="utf-8")
+        self.assertIn("Reading Tip:", server_src)
+        self.assertNotIn("Coach's lens", server_src)
+
+
+if __name__ == "__main__":
+    unittest.main()

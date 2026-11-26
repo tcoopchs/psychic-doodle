@@ -1,0 +1,311 @@
+{
+  "schema_version": 5,
+  "lesson_id": "argument_evidence_band_10_1_demo",
+  "meta": {
+    "title": "The Pilot That Proved Too Much",
+    "skill": "argument_evidence",
+    "skill_name": "Evaluating Evidence",
+    "target_grade": 10,
+    "band_label": "Band 10.1",
+    "learning_goal": "Spot outside factors and shaky baselines that make a persuasive statistic prove less than officials claim.",
+    "skill_frame": "Today's skill — Evaluating Evidence: check what a number actually proves before buying the conclusion.",
+    "attribution": "Original text written for this prototype demonstration. No external work."
+  },
+  "skill_guide": {
+    "heading": "How to Test a Number-Backed Claim",
+    "summary": "Numbers look objective, so writers often let a big percentage carry an entire argument. Strong readers pause and ask whether the evidence actually isolates the cause being claimed.",
+    "checks": [
+      "1. Pin down the claim: What exact action is the writer pushing, and what number are they using to sell it?",
+      "2. Hunt for outside changes (confounding variables): Did anything else shift at the same time that could also explain the result?",
+      "3. Check the starting baseline: Was the 'before' number normal, or an unusual spike that would have dropped anyway?"
+    ],
+    "worked_example": {
+      "claim": "A gym claims its new locker-room playlist boosted attendance by 40% in January compared with December.",
+      "flaw": "Two things shifted at once: January always brings New Year's resolutions (confounding variable), and December attendance is unusually low because of holiday travel (shaky baseline). The playlist might have done nothing at all."
+    }
+  },
+  "passage": {
+    "part_1": "In October, the city transit department released a short report on its thirty-day speed-camera pilot along Mercer Avenue. The opening page claimed that collisions fell by forty-two percent in September, dropping from twelve in August to seven. Officials called that drop decisive proof that automated tickets change driver behavior right away. Based on those two numbers, they recommended spending four million dollars to install permanent cameras along six major corridors. Local news outlets shared the report's bar chart, which showed two neat columns: twelve crashes before the pilot and seven after. Almost no one examined the raw traffic logs buried at the back of the council packet.",
+    "part_2": "Those traffic logs tell a much more complicated story. For three of the four weeks in September, utility crews closed two southbound lanes on Mercer Avenue to replace a water main. That work forced about a third of daily commuters onto side streets. Road counters confirm that total traffic volume on Mercer Avenue fell by thirty-four percent during the pilot month. Over the same period, minor collisions on the detour streets rose from four to nine. In a study, an outside factor that shifts at the same time as the program being tested is called a confounding variable, because it keeps analysts from telling which change caused the result. Since the department tracked raw crash totals instead of crash rates per vehicle mile, its headline figure mixes camera effects with traffic diversion.",
+    "part_3": "The August figure introduces a second flaw in the report's reasoning. Over the prior eighteen months, Mercer Avenue averaged about seven and a half collisions per month, with most months landing between five and nine. August's total of twelve was an unusual spike caused largely by two severe thunderstorms during evening rush hour. After an extreme high month, the next month's count tends to drift back toward the long-term average even when no policy changes. Statisticians call this pattern regression to the mean. Comparing September's seven crashes to August's spike makes the cameras look far more effective than the evidence supports. Measured against the eighteen-month baseline, September looked normal. To establish whether cameras truly reduce collisions, the city would need to track crash rates per vehicle mile across several months of normal traffic and compare Mercer Avenue with a similar corridor that has no cameras."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What policy action does the transit department recommend, and what specific statistic does it cite to justify that recommendation?",
+      "watch_for": "Watch for two pieces in this paragraph: what officials want to spend money on, and the exact before-and-after number they use to justify it.",
+      "target_clue": "The opening page claimed that collisions fell by forty-two percent in September, dropping from twelve in August to seven. ... Based on those two numbers, they recommended spending four million dollars to install permanent cameras along six major corridors.",
+      "coaching_guidance": "If the student gives only the recommendation or only the statistic, affirm the half they got and ask them to look back at the other sentence for the missing half. If they mention a true detail like the bar chart or news outlets, validate that it's in the text and redirect them to the officials' recommendation and numbers.",
+      "grading": {
+        "core_idea": "It recommends spending $4 million to install permanent speed cameras along six corridors, citing a 42% drop in collisions (from 12 in August to 7 in September).",
+        "accept_ideas": [
+          "Installing permanent speed cameras across six corridors (for $4 million) based on a 42% drop in crashes from August to September.",
+          "Spending four million dollars on permanent cameras because collisions fell from twelve to seven during the September pilot."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the recommended policy action (spending $4M on permanent cameras across six corridors)",
+            "terms": ["permanent", "camera", "cameras", "4 million", "four million", "six corridor", "expand", "install"]
+          },
+          {
+            "label": "the cited statistic (a 42% drop from 12 crashes to 7)",
+            "terms": ["42", "forty-two", "12 to 7", "twelve to seven", "dropped", "fell", "reduction"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["bar chart", "news", "media", "council packet", "traffic logs", "thirty-day", "30-day", "pilot"],
+            "note": "that detail is really in paragraph 1 (the bar chart, news coverage, or raw logs), but it isn't the policy officials recommended or the crash statistic they cited"
+          }
+        ],
+        "not_required": [
+          "The name Mercer Avenue",
+          "Local news outlets or the bar chart"
+        ],
+        "confirm": "You pinned down both halves of the department's pitch: spending $4 million on permanent cameras across six corridors, backed by the claimed 42% crash drop (12 to 7).",
+        "miss_explanation": "Officials recommended spending $4 million to install permanent speed cameras on six corridors, using the claimed 42% collision drop (from 12 in August to 7 in September) as their justification."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — which one accurately captures both the recommendation and the statistic?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Spend $4 million to install permanent speed cameras on six corridors, justified by a 42% drop in crashes (from 12 to 7)."
+          },
+          {
+            "key": "B",
+            "text": "Extend the thirty-day speed-camera trial on Mercer Avenue because local news outlets published a bar chart supporting the pilot."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A names both the $4 million expansion to six corridors and the 42% (12 to 7) collision drop officials used to justify it.",
+        "why_wrong": "Choice B mixes up media coverage with the department's actual recommendation: officials wanted $4 million for permanent cameras on six corridors based on the 42% drop from 12 to 7."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "The passage defines a confounding variable as an outside factor that shifts at the same time as the program being tested. What was the confounding variable during Mercer Avenue's pilot, and how did it change traffic?",
+      "watch_for": "Watch for something that happened on Mercer Avenue in September that had nothing to do with speed cameras — and notice what it did to the number of cars on the road.",
+      "target_clue": "For three of the four weeks in September, utility crews closed two southbound lanes on Mercer Avenue to replace a water main. That work forced about a third of daily commuters onto side streets. Road counters confirm that total traffic volume on Mercer Avenue fell by thirty-four percent during the pilot month.",
+      "coaching_guidance": "Point the student to what utility crews did during September and what happened to traffic volume on Mercer Avenue. If they mention detour-street crashes rising from 4 to 9, acknowledge that's true from the text, then ask what outside event caused drivers to detour in the first place and how it changed traffic on Mercer Avenue.",
+      "grading": {
+        "core_idea": "Utility crews closed two lanes for three weeks to replace a water main, which diverted about a third of commuters onto side streets and cut Mercer Avenue traffic volume by 34%.",
+        "accept_ideas": [
+          "The water-main lane closure forced about a third of commuters onto side streets, dropping traffic on Mercer Avenue by 34%.",
+          "Utility construction closed two lanes for most of September, which cut total traffic volume on Mercer Avenue by about a third."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the outside factor (utility crews closing two lanes / water-main construction)",
+            "terms": ["lane", "lanes", "closure", "closed", "utility", "water main", "construction", "crew"]
+          },
+          {
+            "label": "how it changed traffic (cut volume by 34% / diverted about a third of commuters onto side streets)",
+            "terms": ["34", "thirty-four", "third", "volume", "fewer cars", "less traffic", "divert", "detour", "side street", "commuter"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["four to nine", "4 to 9", "minor collisions", "raw crash", "vehicle mile", "traffic logs"],
+            "note": "that's a real detail from Part 2, but it's a side effect or measurement issue rather than the outside event itself and how it reduced traffic on Mercer Avenue"
+          }
+        ],
+        "not_required": [
+          "The exact rise from four to nine collisions on detour streets",
+          "The word 'southbound'"
+        ],
+        "confirm": "You identified the exact confounding variable — the three-week water-main lane closure — and how it pulled roughly a third of traffic (34%) off Mercer Avenue.",
+        "miss_explanation": "The confounding variable was utility crews closing two lanes for three weeks to replace a water main, which diverted about a third of commuters onto side streets and cut traffic volume on Mercer Avenue by 34%."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two explanations — which one identifies the actual confounding variable and its effect on traffic?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Minor collisions on side streets rose from four to nine, which made Mercer Avenue drivers slow down out of caution."
+          },
+          {
+            "key": "B",
+            "text": "Utility crews closed two lanes for a water-main replacement, pushing about a third of commuters onto side streets and cutting traffic volume by 34%."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B names both the outside event (the water-main lane closure) and its direct effect on Mercer Avenue traffic (a 34% drop in volume).",
+        "why_wrong": "Choice A confuses an effect with the cause: minor crashes rose on side streets *because* utility crews closed two lanes and diverted a third of Mercer Avenue's traffic."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Why does that lane closure prevent the department's raw crash total from proving that speed cameras changed driver behavior?",
+      "watch_for": "Watch for why tracking raw crash counts — instead of crashes per mile driven — breaks down when a third of the cars disappear.",
+      "target_clue": "Since the department tracked raw crash totals instead of crash rates per vehicle mile, its headline figure mixes camera effects with traffic diversion.",
+      "coaching_guidance": "Ask the student to think about what happens to raw crash counts when 34% fewer cars drive down a road, even if every remaining driver drives the exact same way. If they only repeat that lanes closed or side-street crashes rose, validate that true fact and push them to connect fewer cars to why raw totals can't prove safer driving.",
+      "grading": {
+        "core_idea": "With 34% fewer vehicles on Mercer Avenue, raw crash totals could fall simply because fewer cars were on the road rather than because cameras made drivers drive more safely.",
+        "accept_ideas": [
+          "Fewer cars were driving on Mercer Avenue because of the detour, so a drop in total crashes might just reflect less traffic rather than better driving.",
+          "Raw crash counts mix camera deterrence with a 34% drop in traffic volume, so you cannot tell whether cameras or fewer cars lowered crashes.",
+          "Without crash rates per vehicle mile, a drop in total crashes when a third of traffic leaves doesn't prove drivers changed their behavior."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "that fewer cars / less traffic alone can lower raw crash totals",
+            "terms": ["fewer cars", "less traffic", "fewer vehicles", "less cars", "drop in traffic", "volume", "34", "third", "traffic diversion"]
+          },
+          {
+            "label": "why that blocks proving cameras changed driver behavior",
+            "terms": ["safer", "behavior", "prove", "cause", "separate", "isolate", "tell", "rate", "raw", "mixes", "camera"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["four to nine", "4 to 9", "water main", "three of the four", "two southbound"],
+            "note": "those facts from Part 2 are accurate, but they describe what happened rather than *why* fewer cars ruin a raw crash total as proof of safer driving"
+          }
+        ],
+        "not_required": [
+          "The exact crash increase from 4 to 9 on detour streets",
+          "The phrase 'water-main replacement'"
+        ],
+        "confirm": "Exactly — when traffic volume drops by a third, a raw crash count falls even if nobody drives more carefully, so the data can't separate cameras from fewer cars.",
+        "miss_explanation": "Because the lane closure cut Mercer Avenue traffic by 34% and the department only tracked raw crash counts, fewer crashes could simply come from having far fewer cars on the road — not from cameras making drivers safer."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two reasons — which one explains why the raw crash total fails to prove the cameras changed driver behavior?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The speed cameras had to be shut off during utility work, so drivers never actually received any automated tickets."
+          },
+          {
+            "key": "B",
+            "text": "With a third of traffic diverted away, raw crash totals could drop just because fewer cars were on the road — not because drivers slowed down."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B captures the causal problem: raw totals don't adjust for traffic volume, so fewer cars can look like safer driving.",
+        "why_wrong": "The passage never says the cameras were shut off. The real flaw is Choice B: with 34% fewer cars on Mercer Avenue, raw crash counts can drop without any change in driver behavior."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "Why is August a misleading baseline for judging September's seven crashes?",
+      "watch_for": "Compare August's twelve crashes to what Mercer Avenue normally looked like over the previous eighteen months.",
+      "target_clue": "Over the prior eighteen months, Mercer Avenue averaged about seven and a half collisions per month, with most months landing between five and nine. August's total of twelve was an unusual spike caused largely by two severe thunderstorms during evening rush hour.",
+      "coaching_guidance": "If the student only says 'there were thunderstorms in August,' validate that true fact and ask how August's 12 compares to the 18-month normal average of 7.5 — and what that means about September's 7.",
+      "grading": {
+        "core_idea": "August's twelve crashes were an unusual thunderstorm-driven spike well above the 18-month average of 7.5, so September's seven crashes were just a normal return to the average rather than proof of improvement.",
+        "accept_ideas": [
+          "August was an unusually high outlier (12 crashes from storms) compared to the 7.5 monthly average, so September's 7 crashes were normal.",
+          "Comparing September to an extreme high month exaggerates the drop because crash counts naturally drift back toward the long-term average (regression to the mean).",
+          "Mercer Avenue normally averaged 7.5 crashes a month, so September's 7 was ordinary and August's 12 was an abnormal spike."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "that August's 12 was an unusual spike/outlier (not a normal month)",
+            "terms": ["spike", "outlier", "unusual", "abnormal", "extreme", "higher than normal", "storm", "thunderstorm", "anomal"]
+          },
+          {
+            "label": "how it compares to the normal baseline (7.5 average / September's 7 was normal)",
+            "terms": ["7.5", "seven and a half", "average", "normal", "ordinary", "baseline", "mean", "regression", "five and nine", "5 and 9", "drift"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["evening rush hour", "two severe", "policy changes"],
+            "note": "that detail is in Part 3, but to show why August is a *misleading baseline*, connect August's unusual storm spike to the normal 7.5 monthly average"
+          }
+        ],
+        "not_required": [
+          "The technical phrase 'regression to the mean'",
+          "The exact 5-to-9 monthly range"
+        ],
+        "confirm": "You caught the baseline flaw: August was a storm-driven outlier above the 7.5 monthly average, which means September's seven crashes looked completely normal.",
+        "miss_explanation": "Mercer Avenue normally averaged 7.5 crashes a month, so August's twelve crashes were an unusual storm-driven spike. Comparing September's ordinary total of seven against that spike exaggerates how well the cameras worked."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two explanations — which one shows why August is a misleading baseline?",
+        "options": [
+          {
+            "key": "A",
+            "text": "August's 12 crashes were an unusual storm spike well above the 7.5 monthly average, so September's 7 crashes were just a normal month."
+          },
+          {
+            "key": "B",
+            "text": "August had heavier road construction than September, so the city's traffic counters failed to record August's real crash count."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A compares August's storm spike against the 18-month average of 7.5 and shows that September's 7 was simply ordinary.",
+        "why_wrong": "The construction happened in September, not August. Choice A gives the real flaw: August's 12 crashes were an abnormal storm spike far above the 7.5 average, making September's 7 look ordinary."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "According to the passage, what study design would be needed to actually test whether speed cameras reduce collisions on Mercer Avenue?",
+      "watch_for": "Watch for how a real test fixes both problems you uncovered — the shifting traffic volume and the one-month baseline.",
+      "target_clue": "To establish whether cameras truly reduce collisions, the city would need to track crash rates per vehicle mile across several months of normal traffic and compare Mercer Avenue with a similar corridor that has no cameras.",
+      "coaching_guidance": "This is the synthesis question requiring both halves: (1) tracking crash rates per vehicle mile across multiple months of normal traffic, AND (2) comparing against a similar corridor without cameras. If the student gives only one half, validate it and prompt them to look at the final sentence for what else the city must compare Mercer Avenue against (or how it must measure crashes).",
+      "grading": {
+        "core_idea": "Track crash rates per vehicle mile across several months of normal traffic and compare Mercer Avenue with a similar corridor that has no cameras.",
+        "accept_ideas": [
+          "Measure crash rates per vehicle mile over multiple months of normal traffic alongside a similar control corridor without cameras.",
+          "Track crashes per mile across several normal months and compare Mercer Avenue to a comparable street without speed cameras."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "measuring crash rates per vehicle mile across several months of normal traffic",
+            "terms": ["rate", "per vehicle mile", "per mile", "several months", "multiple months", "normal traffic"]
+          },
+          {
+            "label": "comparing Mercer Avenue with a similar corridor that has no cameras",
+            "terms": ["similar corridor", "comparable", "control", "without cameras", "no cameras", "another corridor", "compare"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["four million", "4 million", "six corridors", "raw traffic logs", "bar chart"],
+            "note": "that's from the earlier part of the passage — look at the very last sentence of Part 3 for the two things a real study needs"
+          }
+        ],
+        "not_required": [
+          "Specific statistical formulas",
+          "The cost of running the study"
+        ],
+        "confirm": "Strong synthesis — rates per vehicle mile over several normal months fix both the volume drop and the one-month spike, and a comparable no-camera corridor gives a real control.",
+        "miss_explanation": "A valid test needs two things from the final sentence: tracking crash rates per vehicle mile across several months of normal traffic, and comparing Mercer Avenue with a similar corridor that has no cameras."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two study designs — which one fixes all the evidence flaws in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Repeat the exact same 30-day raw crash count on Mercer Avenue next month once utility crews finish the water-main work."
+          },
+          {
+            "key": "B",
+            "text": "Track crash rates per vehicle mile over several months of normal traffic and compare Mercer Avenue to a similar corridor with no cameras."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B adjusts for traffic volume (rates per vehicle mile), smooths out one-month spikes (several months), and adds a control corridor without cameras.",
+        "why_wrong": "Choice A still uses raw crash counts over a single 30-day window with no control street. Choice B fixes every flaw: rates per vehicle mile over several normal months plus a comparable corridor without cameras."
+      }
+    }
+  ]
+}
