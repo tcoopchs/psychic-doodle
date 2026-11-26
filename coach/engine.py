@@ -172,6 +172,7 @@ class SessionState:
     yellow_cards: int = 0
     results: list[str] = field(default_factory=list)  # "unaided" | "guided" | "miss"
     weigh_in_caught: int = 0
+    weigh_in_items: list[int] = field(default_factory=list)  # 0-based indices caught on Turn 3
     shown_parts: list[str] = field(default_factory=list)
     prev_phase_before_stop: str = "ATTEMPT_1"
     carry: str = DEFAULT_CARRY
@@ -188,6 +189,7 @@ class SessionState:
             "yellow_cards": self.yellow_cards,
             "results": self.results,
             "weigh_in_caught": self.weigh_in_caught,
+            "weigh_in_items": self.weigh_in_items,
             "shown_parts": self.shown_parts,
             "prev_phase_before_stop": self.prev_phase_before_stop,
             "carry": self.carry,
@@ -755,6 +757,8 @@ class LessonEngine:
 
         if picked == correct_key:
             state.weigh_in_caught += 1
+            if state.item_index not in state.weigh_in_items:
+                state.weigh_in_items.append(state.item_index)
             msg = (
                 f"Yes — Choice {correct_key} is the one backed by the passage. {tc['why_right']} "
                 "(This question stays recorded as a miss from your first two tries, and now you've got the reasoning.)"
@@ -783,6 +787,41 @@ class LessonEngine:
                 "reason": f"Student picked Choice {picked} instead of {correct_key}; explained why and advanced ($0).",
             },
         )
+
+    def _build_question_rail(self, state: SessionState) -> list[dict[str, Any]]:
+        """Build per-question progress & face-indicator statuses for the student rail."""
+        active_phase = state.prev_phase_before_stop if state.phase == "STOP_CONFIRM" else state.phase
+        in_progress = active_phase in ("ATTEMPT_1", "ATTEMPT_2", "TWO_CHOICE")
+        rail: list[dict[str, Any]] = []
+        for idx in range(len(self.items)):
+            is_current = in_progress and idx == state.item_index
+            if is_current:
+                if active_phase == "ATTEMPT_1":
+                    status, note = "attempt_1", "In progress"
+                elif active_phase == "ATTEMPT_2":
+                    status, note = "attempt_2", "Try 2 — check the clue"
+                else:
+                    status, note = "weigh_in", "Weigh A vs B"
+            elif idx < len(state.results):
+                res = state.results[idx]
+                if res == "unaided":
+                    status, note = "unaided", "On your own"
+                elif res == "guided":
+                    status, note = "guided", "Got it with a nudge"
+                elif idx in state.weigh_in_items:
+                    status, note = "miss_caught", "Saw the clue"
+                else:
+                    status, note = "miss", "Tough one"
+            else:
+                status, note = "upcoming", ""
+            rail.append({
+                "number": idx + 1,
+                "label": f"Question {idx + 1}",
+                "status": status,
+                "note": note,
+                "current": is_current,
+            })
+        return rail
 
     def _response(
         self,
@@ -826,6 +865,7 @@ class LessonEngine:
                 "total_items": len(self.items),
                 "done": len(state.results),
             },
+            "question_rail": self._build_question_rail(state),
             "messages": messages,
             "item_view": item_view,
             "two_choices_view": two_choices_view,

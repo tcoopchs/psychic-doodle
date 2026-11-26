@@ -338,6 +338,49 @@ class TestGuidedCoachFlows(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.signer.verify_ticket(forged)
 
+    def test_question_rail_tracks_live_and_final_face_states(self):
+        # READY: all 5 upcoming
+        r = self.engine.start()
+        self.assertEqual([q["status"] for q in r["question_rail"]], ["upcoming"] * 5)
+
+        # Open Q1 -> Q1 attempt_1
+        r = self.engine.step(r["state_token"], "read")
+        self.assertEqual([q["status"] for q in r["question_rail"]], ["attempt_1", "upcoming", "upcoming", "upcoming", "upcoming"])
+
+        # Q1 Try 1 off-target -> Q1 live attempt_2
+        r = self.engine.step(r["state_token"], "Local news shared a bar chart.")
+        self.assertEqual(r["question_rail"][0]["status"], "attempt_2")
+        self.assertTrue(r["question_rail"][0]["current"])
+
+        # Q1 Try 2 correct -> Q1 guided, Q2 attempt_1
+        r = self.engine.step(
+            r["state_token"],
+            "They want $4 million for permanent cameras on six corridors because crashes fell 42% from 12 to 7.",
+        )
+        self.assertEqual([q["status"] for q in r["question_rail"][:2]], ["guided", "attempt_1"])
+
+        # Q2 miss twice -> Q2 live weigh_in; pick right choice (B) -> Q2 miss_caught, Q3 attempt_1
+        r = self.engine.step(r["state_token"], "idk")
+        self.assertEqual(r["question_rail"][1]["status"], "attempt_2")
+        r = self.engine.step(r["state_token"], "idk")
+        self.assertEqual(r["question_rail"][1]["status"], "weigh_in")
+        r = self.engine.step(r["state_token"], "B")
+        self.assertEqual([q["status"] for q in r["question_rail"][:3]], ["guided", "miss_caught", "attempt_1"])
+
+        # Q3 unaided -> Q3 unaided, Q4 attempt_1
+        r = self.engine.step(
+            r["state_token"],
+            "With 34% fewer cars on Mercer Avenue, raw crash totals could drop just from less traffic rather than safer driving.",
+        )
+        self.assertEqual([q["status"] for q in r["question_rail"][:4]], ["guided", "miss_caught", "unaided", "attempt_1"])
+
+        # Q4 miss twice + wrong choice on weigh-in -> Q4 miss, Q5 attempt_1
+        r = self.engine.step(r["state_token"], "idk")
+        r = self.engine.step(r["state_token"], "idk")
+        wrong_key = "A" if self.engine.items[3]["two_choices"]["correct_key"] == "B" else "B"
+        r = self.engine.step(r["state_token"], wrong_key)
+        self.assertEqual([q["status"] for q in r["question_rail"]], ["guided", "miss_caught", "unaided", "miss", "attempt_1"])
+
 
 class TestServerDefaults(unittest.TestCase):
     def test_default_lesson_and_reading_tip_copy(self):
@@ -345,6 +388,10 @@ class TestServerDefaults(unittest.TestCase):
         self.assertEqual(coach_server.DEFAULT_LESSON, LESSON_PATH)
         self.assertIn("Reading Tip:", coach_server.HTML_PAGE)
         self.assertNotIn("Coach's lens", coach_server.HTML_PAGE)
+        self.assertIn('id="questionRail"', coach_server.HTML_PAGE)
+        self.assertIn("function renderQuestionRail", coach_server.HTML_PAGE)
+        self.assertIn("function scrollToQuestion", coach_server.HTML_PAGE)
+        self.assertIn('item.status !== "upcoming"', coach_server.HTML_PAGE)
         server_src = Path(coach_server.__file__).read_text(encoding="utf-8")
         self.assertIn("Reading Tip:", server_src)
         self.assertNotIn("Coach's lens", server_src)

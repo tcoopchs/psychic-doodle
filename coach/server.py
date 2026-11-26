@@ -167,18 +167,137 @@ HTML_PAGE = """<!DOCTYPE html>
   .guide-example strong { color: var(--coach); }
 
   main {
-    max-width: 1240px;
+    max-width: 1360px;
     margin: 16px auto;
     padding: 0 16px 32px;
     display: grid;
-    grid-template-columns: 1fr 390px;
-    gap: 18px;
+    grid-template-columns: minmax(0, 1fr) 225px 340px;
+    gap: 16px;
     align-items: start;
   }
-  main.hide-inspector { grid-template-columns: minmax(0, 780px); justify-content: center; }
+  main.hide-inspector { grid-template-columns: minmax(0, 760px) 225px; justify-content: center; }
   main.hide-inspector #inspectorPanel { display: none; }
-  @media (max-width: 960px) {
-    main { grid-template-columns: 1fr; }
+  @media (max-width: 1120px) {
+    main { grid-template-columns: minmax(0, 1fr) 225px; }
+    #inspectorPanel { grid-column: 1 / -1; }
+  }
+  @media (max-width: 760px) {
+    main, main.hide-inspector { grid-template-columns: 1fr; }
+    #railPanel { order: -1; }
+    .rail-list { flex-direction: row; flex-wrap: wrap; }
+    .rail-item { flex: 1 1 135px; }
+  }
+  .rail-head {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border);
+    font-weight: 700;
+    font-size: 0.88rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .rail-count {
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .rail-list {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .rail-item {
+    width: 100%;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 11px;
+    border-radius: 9px;
+    border: 1px solid var(--border);
+    background: #fcfcfd;
+    transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
+  }
+  button.rail-item.rail-link {
+    cursor: pointer;
+  }
+  button.rail-item.rail-link:hover {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px rgba(29, 78, 216, 0.12);
+  }
+  button.rail-item.rail-link:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+  }
+  .rail-item.status-upcoming {
+    cursor: default;
+    opacity: 0.78;
+  }
+  @keyframes questionFlash {
+    0% { box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.35); }
+    100% { box-shadow: 0 0 0 0 rgba(29, 78, 216, 0); }
+  }
+  .question-box.flash-focus {
+    animation: questionFlash 0.9s ease-out;
+  }
+  .rail-item.current {
+    border-color: #93c5fd;
+    background: var(--accent-soft);
+  }
+  .rail-item.status-attempt_2 {
+    border-color: var(--coach-border);
+    background: var(--coach-soft);
+  }
+  .rail-item.status-weigh_in {
+    border-color: #fde68a;
+    background: var(--warn-soft);
+  }
+  .rail-item.status-unaided {
+    border-color: var(--ok-border);
+    background: var(--ok-soft);
+  }
+  .rail-item.status-guided {
+    border-color: #99f6e4;
+    background: #f0fdfa;
+  }
+  .rail-item.status-miss_caught {
+    border-color: #cbd5e1;
+    background: #f8fafc;
+  }
+  .rail-item.status-miss {
+    border-color: var(--miss-border);
+    background: var(--miss-soft);
+  }
+  .rail-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+  .rail-label {
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.25;
+  }
+  .rail-item.status-upcoming .rail-label {
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .rail-note {
+    font-size: 0.73rem;
+    color: var(--muted);
+    margin-top: 2px;
+    line-height: 1.2;
+  }
+  .rail-face {
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
   }
   .card {
     background: var(--card);
@@ -556,6 +675,14 @@ HTML_PAGE = """<!DOCTYPE html>
     </div>
   </section>
 
+  <aside id="railPanel" class="card" aria-label="Question Progress">
+    <div class="rail-head">
+      <span>Questions</span>
+      <span id="railCount" class="rail-count">0 / 5</span>
+    </div>
+    <div id="questionRail" class="rail-list"></div>
+  </aside>
+
   <aside id="inspectorPanel" class="card">
     <div class="inspector-head">
       <span>Engine Inspector (Dev View)</span>
@@ -692,9 +819,12 @@ function renderBriefing(meta) {
 
 function renderItemView(view) {
   if (!view) return;
+  let hasPassageAnchor = false;
   if (view.passage_text) {
     const box = document.createElement("div");
     box.className = "passage-box";
+    box.id = `question-anchor-${view.item_number}`;
+    hasPassageAnchor = true;
     const lbl = document.createElement("div");
     lbl.className = "passage-label";
     lbl.textContent = view.passage_label;
@@ -706,6 +836,10 @@ function renderItemView(view) {
   }
   const q = document.createElement("div");
   q.className = "question-box";
+  q.id = `question-card-${view.item_number}`;
+  if (!hasPassageAnchor) {
+    q.dataset.anchorFallback = "true";
+  }
 
   const top = document.createElement("div");
   top.className = "question-top";
@@ -822,6 +956,80 @@ function renderSummaryAndTicket(summary, ticket) {
   feed.scrollTop = feed.scrollHeight;
 }
 
+function faceSvg(status, note) {
+  const title = note || "Not started";
+  // Minimalist 28x28 inline SVG faces (two eyes + calm expression; never cartoon or harsh)
+  const svgs = {
+    upcoming: `<svg viewBox="0 0 28 28" width="28" height="28" role="img" aria-label="${title}"><title>${title}</title><circle cx="14" cy="14" r="11" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6" stroke-dasharray="3 2.5"/></svg>`,
+    attempt_1: `<svg viewBox="0 0 28 28" width="28" height="28" role="img" aria-label="${title}"><title>${title}</title><circle cx="14" cy="14" r="11.5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="10.2" cy="12" r="1.4" fill="#1d4ed8"/><circle cx="17.8" cy="12" r="1.4" fill="#1d4ed8"/><line x1="11" y1="17.5" x2="17" y2="17.5" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/></svg>`,
+    attempt_2: `<svg viewBox="0 0 28 28" width="28" height="28" role="img" aria-label="${title}"><title>${title}</title><circle cx="14" cy="14" r="11.5" fill="#eef2ff" stroke="#4338ca" stroke-width="1.8"/><path d="M8.5 9.6 L11.8 9.2" stroke="#4338ca" stroke-width="1.4" stroke-linecap="round"/><path d="M16.2 8.4 Q18 7.5 19.6 8.8" fill="none" stroke="#4338ca" stroke-width="1.4" stroke-linecap="round"/><circle cx="10.2" cy="12.5" r="1.4" fill="#4338ca"/><circle cx="17.8" cy="12.5" r="1.4" fill="#4338ca"/><path d="M10.5 18.2 L17.2 16.8" stroke="#4338ca" stroke-width="1.7" stroke-linecap="round"/></svg>`,
+    weigh_in: `<svg viewBox="0 0 28 28" width="28" height="28" role="img" aria-label="${title}"><title>${title}</title><circle cx="14" cy="14" r="11.5" fill="#fffbeb" stroke="#b45309" stroke-width="1.8"/><circle cx="10.6" cy="12" r="1.4" fill="#b45309"/><circle cx="18.2" cy="12" r="1.4" fill="#b45309"/><path d="M10.5 17.6 Q14 16.4 17.5 17.6" fill="none" stroke="#b45309" stroke-width="1.7" stroke-linecap="round"/></svg>`,
+    unaided: `<svg viewBox="0 0 28 28" width="28" height="28" role="img" aria-label="${title}"><title>${title}</title><circle cx="14" cy="14" r="11.5" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8"/><circle cx="10.2" cy="11.6" r="1.5" fill="#15803d"/><circle cx="17.8" cy="11.6" r="1.5" fill="#15803d"/><path d="M9.4 16.2 Q14 20.6 18.6 16.2" fill="none" stroke="#15803d" stroke-width="1.9" stroke-linecap="round"/></svg>`,
+    guided: `<svg viewBox="0 0 28 28" width="28" height="28" role="img" aria-label="${title}"><title>${title}</title><circle cx="14" cy="14" r="11.5" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/><circle cx="10.2" cy="11.8" r="1.4" fill="#0f766e"/><circle cx="17.8" cy="11.8" r="1.4" fill="#0f766e"/><path d="M10.2 16.6 Q14 19.2 17.8 16.6" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round"/></svg>`,
+    miss_caught: `<svg viewBox="0 0 28 28" width="28" height="28" role="img" aria-label="${title}"><title>${title}</title><circle cx="14" cy="14" r="11.5" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/><circle cx="10.2" cy="12" r="1.4" fill="#475569"/><circle cx="17.8" cy="12" r="1.4" fill="#475569"/><path d="M10.5 17.2 Q14 18.4 17.5 16.8" fill="none" stroke="#475569" stroke-width="1.7" stroke-linecap="round"/></svg>`,
+    miss: `<svg viewBox="0 0 28 28" width="28" height="28" role="img" aria-label="${title}"><title>${title}</title><circle cx="14" cy="14" r="11.5" fill="#fff7ed" stroke="#9a3412" stroke-width="1.8"/><path d="M8.5 9.2 L11.8 9.8" stroke="#9a3412" stroke-width="1.35" stroke-linecap="round"/><path d="M19.5 9.2 L16.2 9.8" stroke="#9a3412" stroke-width="1.35" stroke-linecap="round"/><circle cx="10.2" cy="12.4" r="1.4" fill="#9a3412"/><circle cx="17.8" cy="12.4" r="1.4" fill="#9a3412"/><path d="M9.6 18 Q11.8 16.4 14 18 Q16.2 19.6 18.4 18" fill="none" stroke="#9a3412" stroke-width="1.7" stroke-linecap="round"/></svg>`,
+  };
+  return svgs[status] || svgs.upcoming;
+}
+
+function scrollToQuestion(itemNumber) {
+  const card = document.getElementById(`question-card-${itemNumber}`);
+  if (!card) return;
+  const anchor = document.getElementById(`question-anchor-${itemNumber}`) || card;
+  const feedRect = feed.getBoundingClientRect();
+  const anchorRect = anchor.getBoundingClientRect();
+  const targetTop = feed.scrollTop + (anchorRect.top - feedRect.top) - 14;
+  feed.scrollTo({ top: Math.max(0, targetTop), behavior: "smooth" });
+  card.classList.remove("flash-focus");
+  void card.offsetWidth;
+  card.classList.add("flash-focus");
+}
+
+function renderQuestionRail(rail, progress) {
+  const container = document.getElementById("questionRail");
+  if (!container || !Array.isArray(rail)) return;
+  const done = progress ? progress.done : 0;
+  const total = progress ? progress.total_items : rail.length;
+  document.getElementById("railCount").textContent = `${done} / ${total}`;
+  container.innerHTML = "";
+  for (const item of rail) {
+    const unlocked = item.status !== "upcoming";
+    const row = document.createElement(unlocked ? "button" : "div");
+    if (unlocked) {
+      row.type = "button";
+      row.title = `Jump to ${item.label}`;
+      row.addEventListener("click", () => scrollToQuestion(item.number));
+    } else {
+      row.setAttribute("aria-disabled", "true");
+    }
+    row.className =
+      `rail-item status-${item.status}` +
+      (unlocked ? " rail-link" : "") +
+      (item.current ? " current" : "");
+
+    const textCol = document.createElement("div");
+    textCol.className = "rail-text";
+    const lbl = document.createElement("div");
+    lbl.className = "rail-label";
+    lbl.textContent = item.label;
+    textCol.appendChild(lbl);
+    if (item.note) {
+      const sub = document.createElement("div");
+      sub.className = "rail-note";
+      sub.textContent = item.note;
+      textCol.appendChild(sub);
+    }
+
+    const face = document.createElement("div");
+    face.className = "rail-face";
+    face.innerHTML = faceSvg(item.status, item.note);
+
+    row.appendChild(textCol);
+    row.appendChild(face);
+    container.appendChild(row);
+  }
+}
+
 function updateInspector(data) {
   const ins = data.inspector || {};
   document.getElementById("lessonTitle").textContent = `${data.lesson_meta.title} (${data.lesson_meta.band_label})`;
@@ -878,6 +1086,7 @@ function renderResponse(data, isInitial = false) {
   if (data.item_view) renderItemView(data.item_view);
   if (data.two_choices_view) renderTwoChoices(data.two_choices_view);
   if (data.summary || data.ticket) renderSummaryAndTicket(data.summary, data.ticket);
+  renderQuestionRail(data.question_rail, data.progress);
   updateInspector(data);
 
   const done = data.phase === "DONE" || data.phase === "STOPPED";
