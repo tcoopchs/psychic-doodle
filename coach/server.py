@@ -31,6 +31,7 @@ if not __package__:
 
 from coach.engine import LessonEngine, TokenSigner
 from coach.grader import SemanticGrader
+from coach.progression import DEFAULT_CARRY
 
 DEFAULT_LESSON = REPO_ROOT / "lessons" / "argument_evidence_band_10_1_demo.json"
 
@@ -566,7 +567,7 @@ HTML_PAGE = """<!DOCTYPE html>
         <div class="k">Turn Ceiling</div><div id="insTurn">0 / 3</div>
         <div class="k">Last Handler</div><div id="insHandler">—</div>
         <div class="k">Verdict / Note</div><div id="insReason">—</div>
-        <div class="k">Ledger</div><div id="insLedger">done=0 | u=0 g=0 x=0 wc=0 | an=0</div>
+        <div class="k">Ledger</div><div id="insLedger">done=0 | u=0 g=0 x=0 wc=0 yc=0 | an=-</div>
         <div class="k">LLM Payload</div><div id="insTokens">0 chars (not called)</div>
       </div>
       <div>
@@ -853,7 +854,7 @@ function updateInspector(data) {
   document.getElementById("insHandler").textContent = ins.handler || "—";
   document.getElementById("insReason").textContent =
     (ins.verdict ? `[${ins.verdict}] ` : "") + (ins.reason || "—");
-  const c = ins.counts || {done:0, u:0, g:0, x:0, wc:0, yc:0, anchor:0};
+  const c = ins.counts || {done:0, u:0, g:0, x:0, wc:0, yc:0, anchor:"-"};
   document.getElementById("insLedger").textContent =
     `done=${c.done} | u=${c.u} g=${c.g} x=${c.x} wc=${c.wc} yc=${c.yc || 0} | an=${c.anchor}`;
   document.getElementById("insTokens").textContent = ins.prompt_chars
@@ -978,7 +979,7 @@ def make_handler(engine: LessonEngine):
             body = json.loads(self.rfile.read(length).decode("utf-8")) if length else {}
             try:
                 if self.path == "/api/start":
-                    self._send_json(engine.start(carry=str(body.get("carry", "1.0..0"))))
+                    self._send_json(engine.start(carry=str(body.get("carry", DEFAULT_CARRY))))
                 elif self.path == "/api/step":
                     self._send_json(engine.step(body["state_token"], str(body.get("answer", ""))))
                 elif self.path == "/api/verify":

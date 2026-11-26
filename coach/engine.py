@@ -30,6 +30,24 @@ from pathlib import Path
 from typing import Any
 
 from .grader import GradeResult, SemanticGrader
+from .progression import DEFAULT_CARRY
+
+
+ANCHOR_CODES = {"unaided": "u", "guided": "g", "miss": "x"}
+
+
+def anchor_code(results: list[str]) -> str:
+    """Return unambiguous Q1 anchor outcome: 'u', 'g', 'x', or '-' if not yet answered."""
+    if not results:
+        return "-"
+    return ANCHOR_CODES[results[0]]
+
+
+def items_code(results: list[str]) -> str:
+    """Return per-question outcome sequence (e.g. 'uugxu'), or '-' if none completed."""
+    if not results:
+        return "-"
+    return "".join(ANCHOR_CODES[r] for r in results)
 
 
 SCRIPT = {
@@ -156,7 +174,7 @@ class SessionState:
     weigh_in_caught: int = 0
     shown_parts: list[str] = field(default_factory=list)
     prev_phase_before_stop: str = "ATTEMPT_1"
-    carry: str = "1.0..0"
+    carry: str = DEFAULT_CARRY
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -209,10 +227,11 @@ class TokenSigner:
         x = sum(1 for r in state.results if r == "miss")
         done = len(state.results)
         assert u + g + x == done  # Guaranteed by construction
-        anchor = 1 if (state.results and state.results[0] == "unaided") else 0
+        anchor = anchor_code(state.results)
+        item_seq = items_code(state.results)
         body = (
-            f"v4|from={state.lesson_id}|done={done}|u={u}|g={g}|x={x}"
-            f"|wc={state.weigh_in_caught}|yc={state.yellow_cards}|an={anchor}|carry={state.carry}"
+            f"v5|from={state.lesson_id}|done={done}|u={u}|g={g}|x={x}"
+            f"|wc={state.weigh_in_caught}|yc={state.yellow_cards}|an={anchor}|items={item_seq}|carry={state.carry}"
         )
         if stopped:
             body += "|stop=1"
@@ -226,8 +245,9 @@ class TokenSigner:
         expected = hmac.new(self._secret, body.encode("utf-8"), hashlib.sha256).hexdigest()[:16]
         if not hmac.compare_digest(sig, expected):
             raise ValueError("Ticket signature mismatch.")
-        fields: dict[str, str] = {}
-        for part in body.split("|")[1:]:
+        parts = body.split("|")
+        fields: dict[str, str] = {"version": parts[0]}
+        for part in parts[1:]:
             k, v = part.split("=", 1)
             fields[k] = v
         return fields
@@ -283,7 +303,7 @@ class LessonEngine:
     def _turn_number(self, phase: str) -> int:
         return {"ATTEMPT_1": 1, "ATTEMPT_2": 2, "TWO_CHOICE": 3}.get(phase, 0)
 
-    def start(self, carry: str = "1.0..0") -> dict[str, Any]:
+    def start(self, carry: str = DEFAULT_CARRY) -> dict[str, Any]:
         state = SessionState(lesson_id=self.lesson["lesson_id"], phase="READY", carry=carry)
         return self._response(
             state=state,
@@ -822,7 +842,7 @@ class LessonEngine:
                     "x": x,
                     "wc": state.weigh_in_caught,
                     "yc": state.yellow_cards,
-                    "anchor": 1 if (state.results and state.results[0] == "unaided") else 0,
+                    "anchor": anchor_code(state.results),
                 },
                 "grader_backend": self.grader.backend,
                 **(debug or {}),

@@ -152,7 +152,7 @@ class TestGuidedCoachFlows(unittest.TestCase):
             "They recommend spending $4 million to install permanent cameras across six corridors, citing a 42% drop in crashes from 12 to 7.",
         )
         self.assertEqual(r["inspector"]["counts"]["u"], 1)
-        self.assertEqual(r["inspector"]["counts"]["anchor"], 1)
+        self.assertEqual(r["inspector"]["counts"]["anchor"], "u")
 
         # Q2 (confounding variable application — replaces old cloze copy task)
         r = self.engine.step(
@@ -185,13 +185,15 @@ class TestGuidedCoachFlows(unittest.TestCase):
         self.assertEqual(r["summary"]["unaided"], 5)
 
         fields = self.signer.verify_ticket(r["ticket"])
+        self.assertEqual(fields["version"], "v5")
         self.assertEqual(fields["done"], "5")
         self.assertEqual(fields["u"], "5")
         self.assertEqual(fields["g"], "0")
         self.assertEqual(fields["x"], "0")
         self.assertEqual(fields["wc"], "0")
         self.assertEqual(fields["yc"], "0")
-        self.assertEqual(fields["an"], "1")
+        self.assertEqual(fields["an"], "u")
+        self.assertEqual(fields["items"], "uuuuu")
 
     def test_copy_paste_yellow_card_warning_and_second_offense_foul(self):
         r = self.engine.start()
@@ -255,7 +257,7 @@ class TestGuidedCoachFlows(unittest.TestCase):
         self.assertEqual(r["phase"], "ATTEMPT_1")  # moved to Q2
         self.assertEqual(r["progress"]["item_index"], 2)
         self.assertEqual(r["inspector"]["counts"]["g"], 1)
-        self.assertEqual(r["inspector"]["counts"]["anchor"], 0)
+        self.assertEqual(r["inspector"]["counts"]["anchor"], "g")
 
         # Q2 Try 1: partial (names lane closure, leaves out traffic drop) -> counts against 3-turn cap
         r = self.engine.step(r["state_token"], "Utility crews closed two lanes for a water main.")
@@ -323,10 +325,13 @@ class TestGuidedCoachFlows(unittest.TestCase):
         self.assertEqual(r["phase"], "STOPPED")
 
         fields = self.signer.verify_ticket(r["ticket"])
+        self.assertEqual(fields["version"], "v5")
         self.assertEqual(fields["stop"], "1")
         self.assertEqual(fields["done"], "1")
         self.assertEqual(fields["x"], "1")
         self.assertEqual(fields["u"], "0")
+        self.assertEqual(fields["an"], "x")
+        self.assertEqual(fields["items"], "x")
 
         # Ticket tamper detection
         forged = r["ticket"].replace("x=1", "x=0")
