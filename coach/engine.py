@@ -377,7 +377,7 @@ class LessonEngine:
             )
 
         item = self.items[state.item_index]
-        _, passage_excerpt = self._passage_for_item(item)
+        passage_excerpt = self._shown_passage_text(state, item)
 
         if state.phase == "ATTEMPT_1":
             return self._handle_attempt_1(state, item, passage_excerpt, text)
@@ -387,6 +387,20 @@ class LessonEngine:
             return self._handle_two_choice(state, item, text)
 
         raise ValueError(f"Unknown session phase: {state.phase}")
+
+    def _shown_passage_text(self, state: SessionState, item: dict[str, Any]) -> str:
+        """Return all passage chunks revealed so far (without spoiling later unread parts)."""
+        part_key = item["show_part"]
+        passage = self.lesson["passage"]
+        if part_key == "all":
+            return "\n\n".join(passage[k] for k in sorted(passage.keys()))
+        keys = list(state.shown_parts)
+        if part_key not in keys:
+            keys.append(part_key)
+        ordered = [k for k in sorted(passage.keys()) if k in keys]
+        if not ordered:
+            return passage[part_key]
+        return "\n\n".join(passage[k] for k in ordered)
 
     def _full_passage_text(self) -> str:
         passage = self.lesson["passage"]
@@ -558,6 +572,7 @@ class LessonEngine:
             coaching_guidance=item.get("coaching_guidance", ""),
             grading_rubric=item["grading"],
             student_answer=student_text,
+            target_grade=self.lesson["meta"].get("target_grade"),
         )
         debug = {
             "handler": f"coach_grader:{res.backend}",
@@ -660,6 +675,7 @@ class LessonEngine:
             grading_rubric=item["grading"],
             student_answer=student_text,
             previous_attempt=state.attempt_1_text,
+            target_grade=self.lesson["meta"].get("target_grade"),
         )
         debug = {
             "handler": f"coach_grader:{res.backend}",

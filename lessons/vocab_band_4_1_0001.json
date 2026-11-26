@@ -1,0 +1,318 @@
+{
+  "schema_version": 5,
+  "lesson_id": "vocab_band_4_1_0001",
+  "meta": {
+    "title": "The Printer's Apprentice",
+    "skill": "vocab",
+    "skill_name": "Word Meaning in Context",
+    "target_grade": 4,
+    "band_label": "Band 4.1",
+    "learning_goal": "Use surrounding sentences and actions in a passage to work out what an unfamiliar or trade-specific word means.",
+    "skill_frame": "Work out what a word means from the passage: use the sentence around it, not a dictionary guess.",
+    "attribution": "Original text drafted for vocab 4.1, Band 4.1, sequence 1. No external work.",
+    "reader": {
+      "who": "Students who read at about a fourth-grade level.",
+      "reading_level": 4,
+      "why_this_level": "Measured FK 6.4, 6.5, 5.1 (5.9 together) on the 3 parts. The load is a trade with four named objects and one reversed reading rule: the type sits backwards, so 'in reverse' has to be understood as a physical arrangement, not a direction.",
+      "tone": "Adult subject. Plain sentences. The lesson must not make the reader feel small."
+    },
+    "source": {
+      "basis": "Written for this lesson.",
+      "attribution": "Original text drafted for vocab 4.1, Band 4.1, sequence 1. No external work.",
+      "text_status": "Drafted for the band, accepted on spot check.",
+      "drafted_by": "TC",
+      "survey": "Hand-set printing explained through what the apprentice's hands do, so 'set', 'in reverse', and 'proof' are read from the work rather than from a dictionary.",
+      "avoided": "No named printing shop, city, or date. No invented wages or press counts beyond 'a hundred sheets an hour', which the passage marks as fast work."
+    }
+  },
+  "skill_guide": {
+    "heading": "How to Work Out Word Meaning from Context",
+    "summary": "Everyday words often take on a specific meaning inside a trade or subject. Instead of guessing from memory, look at what people do with the thing right before and right after the word appears.",
+    "checks": [
+      "1. Read the full sentence and the next sentence: Writers often explain a trade word right after using it.",
+      "2. Watch the hands and actions: What does someone actually do with the object or term?",
+      "3. Test your meaning back in the sentence: Does your plain-English definition fit everything the paragraph says?"
+    ],
+    "worked_example": {
+      "claim": "In a kitchen, a line cook 'plates' the salmon, sliding the fillet beside the greens and wiping the rim before calling the server.",
+      "flaw": "Even if you only know 'plate' as a noun, the actions right after it show that 'to plate' means arranging the cooked food neatly on a dish so it is ready to serve."
+    }
+  },
+  "passage": {
+    "part_1": "A hundred years before the electric light, every letter on a printed page was made by hand. The printer kept trays of metal type, with one small block for each letter, each one cut in reverse. An apprentice learned to pick the blocks out of the tray without looking, because his eyes stayed on the text he was copying. He set the letters in a wooden stick until the line was long enough, with even spaces between the words. One line held about ten words. Then he slid the finished line onto a flat tray and began the next one.",
+    "part_2": "Setting a page took hours, and a single mistake could ruin the whole run. The apprentice read the lines upside down and backwards, since that was how the type sat in the form. A reversed letter is hard to spot when the line reads correctly in the tray, which is why the shop kept a second person to check. That reader was called a proofreader, and his job was to catch what the setter had stopped seeing. Nothing went to the press until the proof came back clean. A proof was a single sheet, pulled slowly by hand, so a mistake cost one page instead of a hundred.",
+    "part_3": "Presswork was the reward. Ink came in small cakes that had to be ground with oil before use. The apprentice inked the raised faces with a leather pad, laid a sheet on top, and pulled the bar. A hundred sheets an hour was fast work. Paper was expensive, so a spoiled sheet was cut up for notes rather than thrown away. A shop counted its paper the way a kitchen counts flour, because running out stopped the work. Printing made books cheaper than copying by hand, but it did not make them easy. The type still had to be set one letter at a time, and then taken apart for the next job."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "upgraded_from_cloze": true,
+      "show_part": "part_1",
+      "prompt": "In Part 1, what does the word 'type' mean in a print shop, and what detail in that sentence tells you?",
+      "watch_for": "Notice that 'type' here is a physical object kept in trays, not typing on a keyboard—read the rest of the same sentence.",
+      "target_clue": "The printer kept trays of metal type, with one small block for each letter, each one cut in reverse.",
+      "coaching_guidance": "Upgraded from legacy cloze item ('type'). Accept any clear statement that 'type' means the small metal blocks—one block for each letter—kept in trays. Ignore spelling slips like 'typ'. If they only say 'letters' without mentioning the metal blocks, affirm that letters are on them and point them to the phrase right after 'metal type'.",
+      "grading": {
+        "core_idea": "In a print shop, 'type' means the small metal blocks—one block for each letter—that the printer kept in trays.",
+        "accept_ideas": [
+          "Type means the small metal blocks, one for each letter.",
+          "The metal letter blocks kept in trays for printing.",
+          "Small blocks of metal with one letter cut on each block."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the physical objects kept in trays",
+            "terms": ["metal", "block", "blocks", "piece", "pieces", "stamp", "stamps"]
+          },
+          {
+            "label": "what each object holds",
+            "terms": ["letter", "letters", "each letter", "character"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["wooden stick", "ten words", "without looking", "electric light"],
+            "note": "that really is in Part 1, but it describes how the apprentice worked rather than what the word 'type' itself names"
+          }
+        ],
+        "not_required": [
+          "how the blocks were cut in reverse",
+          "the wooden stick"
+        ],
+        "confirm": "Right. In a print shop, 'type' means the small metal blocks—one block for each letter.",
+        "miss_explanation": "Sentence 2 defines 'type' right on the page: it refers to the small metal blocks kept in trays, with one block for each letter."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does 'type' refer to in Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Small metal blocks kept in trays, with one block carved for each letter."
+          },
+          {
+            "key": "B",
+            "text": "The speed at which an apprentice copies ten words onto a wooden stick."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The sentence immediately explains 'metal type' as 'one small block for each letter.'",
+        "why_wrong": "Ten words was the length of one line in the stick—'metal type' is the physical set of metal letter blocks in the trays."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does it mean that each block was cut in reverse?",
+      "watch_for": "Picture pressing an inked letter block onto paper—which way does the letter have to face on the block?",
+      "target_clue": "The printer kept trays of metal type, with one small block for each letter, each one cut in reverse.",
+      "coaching_guidance": "Accept any clear explanation that the letter on the block was backwards / flipped / a mirror image (so it prints normally on paper). If they say the finished printed page was backwards, clarify that the printed page reads normally and ask how the metal block itself must be cut. If they say the apprentice set lines right-to-left, point them to each individual letter block.",
+      "grading": {
+        "core_idea": "The letter was cut backwards.",
+        "accept_ideas": [
+          "the letter was cut backwards",
+          "it was a mirror image",
+          "the block showed the letter flipped so the print came out normal"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "how each letter sat on the metal block",
+            "terms": ["backward", "backwards", "mirror", "flipped", "opposite", "reversed", "facing the other way"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["without looking", "wooden stick", "flat tray", "even spaces"],
+            "note": "that really happens in Part 1, but it doesn't explain what 'cut in reverse' means for each letter block"
+          }
+        ],
+        "not_required": [
+          "what metal was used",
+          "how big the blocks were"
+        ],
+        "confirm": "Yes. The block is a mirror image, so the sheet reads normally.",
+        "miss_explanation": "Cutting a block in reverse means the letter was carved backwards (like a mirror image) so that when inked and pressed, the printed page reads normally."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does 'cut in reverse' mean for each block?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The letter was carved backwards like a mirror image so it would stamp normally onto paper."
+          },
+          {
+            "key": "B",
+            "text": "The printer carved the last chapter of the book before the first chapter."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Because ink stamps from block to paper, each letter had to be carved backwards on the metal block to appear forward on the page.",
+        "why_wrong": "'Cut in reverse' describes the physical shape of each letter block, not the order of chapters."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "upgraded_from_cloze": true,
+      "show_part": "part_2",
+      "prompt": "Why was the second checker called a 'proofreader,' and what was a 'proof' used for before the full run?",
+      "watch_for": "Read the last three sentences of Part 2—the passage defines 'proof' right after introducing the proofreader.",
+      "target_clue": "That reader was called a proofreader, and his job was to catch what the setter had stopped seeing. Nothing went to the press until the proof came back clean. A proof was a single sheet, pulled slowly by hand, so a mistake cost one page instead of a hundred.",
+      "coaching_guidance": "Upgraded from legacy cloze item ('proofreader'). Accept 'proof reader' and minor misspellings. The student should connect the proofreader's job (checking for mistakes before printing) to what a 'proof' was (a single test sheet pulled first so errors wouldn't ruin a hundred sheets). If they only mention catching mistakes OR only mention the single test sheet, affirm what they caught and ask for the missing connection.",
+      "grading": {
+        "core_idea": "A proofreader checked the 'proof'—a single test sheet printed first by hand—to catch mistakes before the press ruined a hundred pages.",
+        "accept_ideas": [
+          "He read the proof, a single test page printed first, to catch mistakes before the full run.",
+          "A proof was one test sheet pulled by hand so the proofreader could spot errors before printing a hundred sheets.",
+          "The proofreader checked a single sample page for errors so a mistake only wasted one page instead of a hundred."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "catching errors before printing the full run",
+            "terms": ["catch", "mistake", "mistakes", "error", "errors", "check", "clean", "spot"]
+          },
+          {
+            "label": "what the proof itself was",
+            "terms": ["single sheet", "one page", "test", "sample", "first sheet", "one sheet", "hundred"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["upside down", "took hours", "backwards"],
+            "note": "that is true about setting the page in Part 2, but look at the last three sentences to see what a 'proof' was and why the proofreader checked it"
+          }
+        ],
+        "not_required": [
+          "the apprentice's speed",
+          "how ink was made"
+        ],
+        "confirm": "Right. The proofreader checked the proof—a single test sheet pulled first—so a mistake only cost one page instead of a hundred.",
+        "miss_explanation": "A 'proof' was a single test sheet pulled slowly by hand; the proofreader checked it to catch mistakes before the full press run ruined a hundred sheets."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what was the proofreader checking before the full print run?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The apprentice's math to prove the shop had bought enough metal trays."
+          },
+          {
+            "key": "B",
+            "text": "A single hand-pulled test sheet (the proof) to catch errors before printing a hundred pages."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Part 2 explicitly defines a proof as a single sheet pulled by hand so catching a mistake cost one page instead of a hundred.",
+        "why_wrong": "A proof wasn't an inventory count—it was a single sample page printed first so the proofreader could spot errors before the main run."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Why did the apprentice read the lines upside down and backwards?",
+      "watch_for": "Look for the signal word 'since' in the second sentence of Part 2—it points straight to the practical reason.",
+      "target_clue": "The apprentice read the lines upside down and backwards, since that was how the type sat in the form.",
+      "coaching_guidance": "Accept any clear phrasing that the metal type sat upside down and backwards in the form/tray, so he had to read the blocks as they were arranged. If they say it was a game/test or that he was still learning to read, steer them back to the practical arrangement of the type in the form.",
+      "grading": {
+        "core_idea": "That was the way the type was arranged.",
+        "accept_ideas": [
+          "that was the way the type was arranged",
+          "because the type was reversed in the tray",
+          "so he could check the blocks the way they sat"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "how the blocks sat in the form",
+            "terms": ["sat", "arranged", "form", "tray", "reversed", "blocks", "type", "position", "placed"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["took hours", "second person", "proofreader", "ruin the whole run"],
+            "note": "that detail is in Part 2, but look at the sentence with 'since' to see why the apprentice specifically read upside down and backwards"
+          }
+        ],
+        "not_required": [
+          "how many hours it took",
+          "who checked the work"
+        ],
+        "confirm": "Yes. He read the blocks in their own arrangement, not as a page reads.",
+        "miss_explanation": "Because the metal type sat upside down and backwards in the form, the apprentice had to read the lines that way to check them before printing."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — why did the apprentice read the lines upside down and backwards?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Because that was how the reversed metal type physically sat inside the form."
+          },
+          {
+            "key": "B",
+            "text": "Because the shop owner used it as a memory test before letting apprentices touch the press."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage states directly that he read them upside down and backwards 'since that was how the type sat in the form.'",
+        "why_wrong": "It wasn't a test or trick—it was a practical result of how the reversed metal letter blocks sat in the tray."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "What does setting a page mean in this passage?",
+      "watch_for": "Put Part 1 and Part 3 together: what does the apprentice do with the metal letters before anything reaches the press?",
+      "target_clue": "He set the letters in a wooden stick until the line was long enough, with even spaces between the words.",
+      "coaching_guidance": "The student should explain that 'setting a page' means arranging/putting the metal letter blocks into lines and trays before printing. If they say it means printing the page or writing the book, clarify that writing came earlier and presswork/printing came after—ask what happens with the metal blocks in between.",
+      "grading": {
+        "core_idea": "Arranging the metal letters into lines before the page is printed.",
+        "accept_ideas": [
+          "putting the letters in order for printing",
+          "building the page out of type",
+          "laying out the letters to be printed"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "arranging the metal letter blocks into lines before printing",
+            "terms": ["arrang", "putting", "placing", "building", "laying out", "picking", "order", "lines", "stick", "letter by letter", "one letter"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["ink", "leather pad", "pulled the bar", "hundred sheets", "flour"],
+            "note": "that describes presswork—the printing stage that comes *after* a page is already set"
+          }
+        ],
+        "not_required": [
+          "the cost of paper",
+          "how ink was mixed with oil"
+        ],
+        "confirm": "Right. Setting a page is arranging the type into lines.",
+        "miss_explanation": "In printing, 'setting a page' means picking out and arranging the metal letter blocks line by line into a tray before the page goes to the press."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does 'setting a page' mean in this passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Grinding ink with oil and pulling the press bar a hundred times an hour."
+          },
+          {
+            "key": "B",
+            "text": "Arranging the individual metal letter blocks into spaced lines and trays before printing."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Parts 1 and 3 show the apprentice picking blocks, setting them into lines in a stick, and building the whole page one letter at a time before presswork.",
+        "why_wrong": "Inking and pulling the bar is presswork, which happens after the page has already been set out of metal type."
+      }
+    }
+  ]
+}

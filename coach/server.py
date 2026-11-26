@@ -546,15 +546,39 @@ HTML_PAGE = """<!DOCTYPE html>
   }
   .stat-num { font-size: 1.2rem; font-weight: 700; color: var(--ink); }
   .stat-lbl { font-size: 0.74rem; color: var(--muted); }
+  .ticket-row {
+    display: flex;
+    gap: 8px;
+    align-items: stretch;
+    margin-top: 8px;
+  }
   .ticket-code {
+    flex: 1;
     font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
     word-break: break-all;
     background: var(--ok-soft);
     border: 1px solid var(--ok-border);
-    padding: 8px;
+    padding: 8px 10px;
     border-radius: 6px;
-    margin-top: 6px;
     font-size: 0.78rem;
+    user-select: all;
+  }
+  .copy-ticket-btn {
+    flex-shrink: 0;
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+    font-weight: 600;
+    padding: 8px 14px;
+    white-space: nowrap;
+  }
+  .copy-ticket-btn:hover:not(:disabled) {
+    background: #1e40af;
+    border-color: #1e40af;
+  }
+  .copy-ticket-btn.copied {
+    background: var(--ok);
+    border-color: var(--ok);
   }
 
   .composer {
@@ -947,10 +971,54 @@ function renderSummaryAndTicket(summary, ticket) {
   }
 
   if (ticket) {
+    const row = document.createElement("div");
+    row.className = "ticket-row";
+
     const code = document.createElement("div");
     code.className = "ticket-code";
     code.textContent = ticket;
-    box.appendChild(code);
+
+    const copyBtn = document.createElement("button");
+    copyBtn.type = "button";
+    copyBtn.className = "copy-ticket-btn";
+    copyBtn.textContent = "Copy";
+    copyBtn.setAttribute("aria-label", "Copy exit ticket to clipboard");
+    copyBtn.addEventListener("click", async () => {
+      let copied = false;
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(ticket);
+          copied = true;
+        }
+      } catch (_) {
+        copied = false;
+      }
+      if (!copied) {
+        const tmp = document.createElement("textarea");
+        tmp.value = ticket;
+        tmp.setAttribute("readonly", "");
+        tmp.style.position = "fixed";
+        tmp.style.left = "-9999px";
+        document.body.appendChild(tmp);
+        tmp.select();
+        tmp.setSelectionRange(0, ticket.length);
+        try {
+          copied = document.execCommand("copy");
+        } finally {
+          document.body.removeChild(tmp);
+        }
+      }
+      copyBtn.textContent = copied ? "Copied!" : "Select & Copy";
+      if (copied) copyBtn.classList.add("copied");
+      setTimeout(() => {
+        copyBtn.textContent = "Copy";
+        copyBtn.classList.remove("copied");
+      }, 2000);
+    });
+
+    row.appendChild(code);
+    row.appendChild(copyBtn);
+    box.appendChild(row);
   }
   feed.appendChild(box);
   feed.scrollTop = feed.scrollHeight;

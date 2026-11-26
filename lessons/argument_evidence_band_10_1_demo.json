@@ -9,7 +9,8 @@
     "band_label": "Band 10.1",
     "learning_goal": "Spot outside factors and shaky baselines that make a persuasive statistic prove less than officials claim.",
     "skill_frame": "Today's skill — Evaluating Evidence: check what a number actually proves before buying the conclusion.",
-    "attribution": "Original text written for this prototype demonstration. No external work."
+    "attribution": "Original text written for this prototype demonstration. No external work.",
+    "length_exception": "Pre-ladder v2 prototype demo (361w); future Band 10 lessons must meet the 600-800w target."
   },
   "skill_guide": {
     "heading": "How to Test a Number-Backed Claim",
@@ -163,7 +164,7 @@
           },
           {
             "label": "why that blocks proving cameras changed driver behavior",
-            "terms": ["safer", "behavior", "prove", "cause", "separate", "isolate", "tell", "rate", "raw", "mixes", "camera"]
+            "terms": ["safer", "behavior", "prove", "cause", "separate", "isolate", "tell", "rate", "raw", "mixes"]
           }
         ],
         "true_off_target_examples": [

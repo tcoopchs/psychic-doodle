@@ -10,15 +10,24 @@ Zero third-party dependencies for the core engine, progression engine, simulator
 psychic-doodle/
 ├── coach/
 │   ├── __init__.py
+│   ├── benchmark.py      # A/B LLM coach benchmark (gemini vs xai, plus offline local dry-run)
+│   ├── catalog_audit.py  # $0 pre-flight audit for legacy v3 source lessons
 │   ├── engine.py         # Deterministic 3-turn FSM, copy-paste Yellow Cards, HMAC v5 tokens
-│   ├── grader.py         # Stateless bounded LLM coach (xai, gemini, openai, deepseek, anthropic, local)
+│   ├── grader.py         # Stateless bounded LLM coach (LearnLM PARTS prompt + schema ordering)
 │   ├── progression.py    # Stateless v2 band progression engine & orthogonal teacher flags
+│   ├── schema.py         # Canonical 6-skill registry, band word-count targets, v5 validator
 │   ├── simulator.py      # $0 multi-persona ladder simulator
-│   └── server.py         # Dev web UI + Engine Inspector + --cli mode
+│   └── server.py         # Dev web UI + question progress rail + Engine Inspector + --cli mode
 ├── lessons/
-│   └── argument_evidence_band_10_1_demo.json
+│   ├── argument_evidence_band_10_1_demo.json
+│   ├── craft_and_perspective_band_12_1_0001.json
+│   ├── inference_band_5_1_0001.json
+│   ├── main_idea_band_4_1_0001.json
+│   ├── text_structure_band_10_1_0001.json
+│   └── vocab_band_4_1_0001.json
 └── tests/
     ├── test_engine.py
+    ├── test_grader_and_lessons.py
     └── test_progression.py
 ```
 
@@ -30,10 +39,13 @@ psychic-doodle/
 python3 -m unittest discover -s tests -v
 ```
 
-### 2. Run the `$0` progression simulator
+### 2. Run the `$0` progression simulator & coach benchmark
 
 ```bash
 python3 -m coach.simulator
+python3 -m coach.benchmark --backends local
+# Or live A/B comparison (requires GEMINI_API_KEY and XAI_KEY / XAI_API_KEY):
+# python3 -m coach.benchmark --backends gemini,xai
 ```
 
 ### 3. Run the dev web UI
@@ -42,6 +54,8 @@ Without any API key, the server runs in offline `local` heuristic mode:
 
 ```bash
 python3 -m coach.server
+# Or test the Band 5.1 inference lesson ("The Warm Cooler"):
+python3 -m coach.server --lesson lessons/inference_band_5_1_0001.json
 # Open http://127.0.0.1:8000
 ```
 
@@ -79,3 +93,21 @@ python3 -m coach.server --cli
   - **Frustration (`0`):** `x >= 3`, or `u + g == 3` (`x == 2`) with Q1 anchor miss (`an=x`) as the tie-breaker.
   - **Instructional (`m`):** Everything else (ZPD sweet spot).
   - **Window:** `2 of 3` Clears → **UP**; `2 of 3` Frustrations → **DOWN** (even a single `x=5, wc=0` bad day requires 2-of-3); max 1 move/day; orthogonal teacher holds/flags for 2 consecutive downs, 6-lesson rung exhaustion, copy-paste habits, and recognition-vs-writing gaps.
+
+## Canonical 6-Skill Taxonomy & Band Length Spec (`coach/schema.py`)
+
+All future lessons follow the 6 canonical skills (`vocab`, `main_idea`, `inference`, `text_structure` [absorbing `process`], `argument_evidence`, and `craft_and_perspective` [merging `literary_text` + `authors_craft`]) and must meet band-scaled word-count targets so middle- and high-school readers build real stamina:
+
+| Band | Word Target (Range) | Recommended Parts |
+| --- | --- | --- |
+| 3 | ~200 (`150–260`) | 2–3 |
+| 4 | ~290 (`220–360`) | 2–3 |
+| 5 | ~360 (`280–450`) | 3 |
+| 6 | ~420 (`340–500`) | 3 |
+| 7 | ~500 (`420–600`) | 3–4 |
+| 8 | ~560 (`480–650`) | 3–4 |
+| 9 | ~650 (`550–750`) | 3–4 |
+| 10 | ~700 (`600–800`) | 3–4 |
+| 11 | ~780 (`680–900`) | 4–5 |
+| 12 | ~800 (`650–950`) | 4–5 |
+

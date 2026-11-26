@@ -1,0 +1,325 @@
+{
+  "schema_version": 5,
+  "lesson_id": "inference_band_5_1_0001",
+  "meta": {
+    "title": "The Warm Cooler",
+    "skill": "inference",
+    "skill_name": "Making Inferences",
+    "target_grade": 5,
+    "band_label": "Band 5.1",
+    "learning_goal": "Use concrete facts from the passage to figure out what is happening when the text does not state it directly.",
+    "skill_frame": "Use facts from the passage to figure out something it does not say.",
+    "attribution": "Original text written for inference 5.1, Band 5.1, sequence 1. No external work.",
+    "length_exception": "Legacy v3 source (172w, original authoring_exception); future Band 5 lessons must meet the 280-450w target.",
+    "reader": {
+      "who": "High school students who read at about a 5th-grade level.",
+      "reading_level": 5,
+      "why_this_level": "One place, two times, people you can track one at a time. The words are common. Each inference is one step from facts on the page. There is no machine to build in your head. This is a grade-5 instructional lesson, stage 1.",
+      "tone": "Adult subject. Plain sentences. The lesson must not make the reader feel small."
+    },
+    "source": {
+      "basis": "Written for this lesson. The diner, the cooler, and the note are original.",
+      "attribution": "Original text written for inference 5.1, Band 5.1, sequence 1. No external work.",
+      "text_status": "Written for this lesson. Not a verbatim excerpt.",
+      "survey": "Selected for one kitchen, one time jump, and inferences a reader can point to. The passage avoids children's-story framing and a mechanical explanation of how a cooler works.",
+      "avoided": "No children's story. No outdated science. No diagram of how a cooler works. The passage never says the cooler is broken. That is the inference."
+    }
+  },
+  "skill_guide": {
+    "heading": "How to Make a Text-Backed Inference",
+    "summary": "Writers often leave key conclusions unstated and expect readers to connect the facts. A solid inference starts with exact details on the page and takes one clear, logical step—never a wild guess.",
+    "checks": [
+      "1. Spot the exact facts: What did a character actually see, feel, or do in the text?",
+      "2. Connect two facts together: Put what changed next to how someone reacts.",
+      "3. Test your conclusion: Can you point to a line in the passage that backs it up without inventing extra drama?"
+    ],
+    "worked_example": {
+      "claim": "A mechanic opens a car hood, checks the battery cables, and then tells the driver the car will not start until they replace the battery.",
+      "flaw": "The text never says the word 'dead,' but the facts (checking the cables and needing a replacement before the car can start) point straight to a dead or failed battery."
+    }
+  },
+  "passage": {
+    "part_1": "Mia closes the diner at night. The last customers are gone. She opens the big cooler in the kitchen. That cooler is where the diner keeps food cold.\n\nThe lettuce is soft and wet. She picks up a carton of milk. The milk is warm in her hand. She opens the ice cream. It is soft at the edges. Yesterday, all of that food was cold and firm.\n\nMia shuts the cooler. She does not throw the food away. She writes a note and leaves it on the desk in the office. Then she locks the kitchen and goes home.",
+    "part_2": "The next morning, the manager is at the diner. She reads Mia's note. She keeps the front door locked. She does not turn on the grill.\n\nA cook calls and asks if he should come in. The manager says no. Then she calls a repair shop.\n\nAt noon, a repair worker comes into the kitchen. He opens that same cooler. He kneels beside it and gets to work. The diner stays closed."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "Yesterday the food in the cooler was cold and firm. What is different about that food tonight?",
+      "watch_for": "Look at how the lettuce, milk, and ice cream feel in Mia's hand tonight compared with yesterday.",
+      "target_clue": "The milk is warm in her hand. She opens the ice cream. It is soft at the edges. Yesterday, all of that food was cold and firm.",
+      "coaching_guidance": "One clear detail is enough (warm milk, soft ice cream, soft/wet lettuce, or no longer cold). If they only name a food without how it changed, affirm the food and ask how it feels tonight. If they say old/expired/spoiled without saying warm or soft, point them back to how the food feels in the text. If they mention a true detail like customers leaving or locking the kitchen, validate it and redirect to the milk and ice cream.",
+      "grading": {
+        "core_idea": "The food that was cold and firm is now warm or soft.",
+        "accept_ideas": [
+          "The food is warm, soft, or no longer cold.",
+          "The milk is warm, or the ice cream is soft, or the lettuce is soft and wet.",
+          "It isn't cold anymore; it feels warm or soft."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "how the food changed tonight (warm, soft, wet, or no longer cold)",
+            "terms": ["warm", "soft", "melted", "melting", "not cold", "no longer cold", "isnt cold", "isn't cold", "defrost", "thaw"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["customers", "locks", "locked", "goes home", "writes a note", "office", "closes the diner"],
+            "note": "that really happens in paragraph 1 or 3, but it describes what Mia did closing up rather than how the food feels tonight"
+          },
+          {
+            "terms": ["spoiled", "rotten", "expired", "bad", "old"],
+            "note": "that's a reasonable guess about food, though the passage doesn't call it old or spoiled—it tells you how the food actually feels in Mia's hand"
+          }
+        ],
+        "not_required": [
+          "the lettuce",
+          "the ice cream"
+        ],
+        "confirm": "Right. Tonight the food is warm and soft. Yesterday it was cold.",
+        "miss_explanation": "The food is not cold anymore—tonight the milk is warm in her hand, and the lettuce and ice cream are soft."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — which one matches what the passage actually says about the food tonight?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The food is warm and soft instead of cold and firm."
+          },
+          {
+            "key": "B",
+            "text": "The food is missing because the last customers ate all of it."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The text directly states that the lettuce is soft and wet, the milk is warm, and the ice cream is soft at the edges.",
+        "why_wrong": "The food is still inside the cooler—Mia picks up the milk and opens the ice cream, finding them warm and soft instead of cold and firm."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "Mia does not throw the food away. She leaves a note on the office desk. What is that note for?",
+      "watch_for": "Connect what Mia just discovered in the cooler with why she leaves a note where the next person on shift will find it.",
+      "target_clue": "Mia shuts the cooler. She does not throw the food away. She writes a note and leaves it on the desk in the office.",
+      "coaching_guidance": "One clear idea is enough: warning or informing the next person/manager that the food in the cooler is warm/soft or that there is a problem in the cooler. If they only name who will read it ('the manager' or 'the office') without what the note is about, affirm the recipient and ask what that person needs to learn. If they say Mia is in trouble or writing a food order, steer them back to what Mia just found in the cooler.",
+      "grading": {
+        "core_idea": "The note tells the next person that the food in the cooler is not cold.",
+        "accept_ideas": [
+          "To tell the manager, or the next person, that the food is warm or soft.",
+          "To report the problem in the cooler so someone else will see it.",
+          "To let someone know the food isn't cold."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "who the note is meant to inform",
+            "terms": ["tell", "warn", "let", "report", "inform", "know", "alert", "explain", "show", "see"]
+          },
+          {
+            "label": "what Mia found in the kitchen that the next person needs to know",
+            "terms": ["warm", "soft", "not cold", "isnt cold", "isn't cold", "cooler", "freezer", "problem", "broken", "food", "melted"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["locks the kitchen", "goes home", "shuts the cooler", "last customers"],
+            "note": "that really happened in Part 1, but it doesn't explain what Mia wrote in the note for the office desk"
+          }
+        ],
+        "not_required": [
+          "who reads the note",
+          "Mia's reason for not throwing the food away"
+        ],
+        "confirm": "Right. The note tells the next person that the food in the cooler is not cold.",
+        "miss_explanation": "Mia leaves the note on the office desk so the next person knows the food in the cooler is warm and not cold anymore."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what is Mia's note on the office desk for?",
+        "options": [
+          {
+            "key": "A",
+            "text": "To list what groceries the diner needs to order next week."
+          },
+          {
+            "key": "B",
+            "text": "To let the next person know that the food in the cooler is warm and there is a problem."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Mia writes the note right after finding the warm milk and soft ice cream so the next person on shift sees the problem.",
+        "why_wrong": "Nothing in the passage mentions a grocery order—Mia just discovered warm food in the cooler and left the note to report that problem."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "The manager reads Mia's note. She keeps the front door locked and does not turn on the grill. Why doesn't she open the diner?",
+      "watch_for": "Put Part 1 and Part 2 together: what did Mia's note report about the food, and what does that mean for serving customers?",
+      "target_clue": "She reads Mia's note. She keeps the front door locked. She does not turn on the grill.",
+      "coaching_guidance": "Connect the manager's action directly to the warm/unsafe food in the cooler (she cannot serve food that isn't cold). If the student only says 'because she read the note' or 'Mia told her to' without mentioning the warm/unsafe food, affirm that the note triggered it and ask what was wrong with the food inside the cooler.",
+      "grading": {
+        "core_idea": "She keeps the diner closed because the food is warm and not safe to serve.",
+        "accept_ideas": [
+          "The food that should be cold is warm, so she cannot serve it.",
+          "The diner stays closed because of the warm food in the cooler.",
+          "She can't serve food that isn't cold."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the food in the cooler is warm/unsafe and cannot be served",
+            "terms": ["warm", "not cold", "isnt cold", "isn't cold", "unsafe", "safe", "can't serve", "cant serve", "cannot serve", "cooler", "spoiled", "bad", "soft"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["cook calls", "repair shop", "repair worker", "noon"],
+            "note": "those details happen next in Part 2, but they don't explain why the manager kept the door locked right after reading Mia's note"
+          }
+        ],
+        "not_required": [
+          "the grill",
+          "the front door"
+        ],
+        "confirm": "Right. She keeps the diner closed because that food is not cold enough to serve.",
+        "miss_explanation": "The food in the cooler went warm overnight, so it is not safe to serve—that is why the manager keeps the diner closed."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — why does the manager keep the diner closed?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The food in the cooler is warm and not cold enough to safely serve customers."
+          },
+          {
+            "key": "B",
+            "text": "The diner ran out of food and the cook took a day off."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Mia's note reported the warm food in the cooler, and the manager cannot cook or serve food that was not kept cold.",
+        "why_wrong": "The food is still in the cooler and the cook called asking to come in—the manager kept the door locked because the food went warm."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "A cook asks if he should come in. The manager says no. Then she calls a repair shop. Why does she call a repair shop?",
+      "watch_for": "Ask what piece of kitchen equipment stopped doing its job overnight and needs someone to fix it.",
+      "target_clue": "A cook calls and asks if he should come in. The manager says no. Then she calls a repair shop.",
+      "coaching_guidance": "Normalize spelling and everyday synonyms generously: treat 'freezer', 'freezere', 'frezer', 'fridge', or 'freeze' as equivalent to 'cooler' ('to fix the freezere' is a full correct answer; never force them to swap freezer for cooler). If they only say 'to fix it' or 'something is broken' without naming the cooler/freezer, ask which piece of equipment was supposed to keep the milk and ice cream cold.",
+      "grading": {
+        "core_idea": "The cooler is not keeping food cold, so it needs repair.",
+        "accept_ideas": [
+          "The cooler or freezer needs to be fixed or checked.",
+          "The food went warm, so the cooler is not doing its job.",
+          "Someone needs to work on the cooler before the diner can cook.",
+          "The cooler needs fixing."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the cooler/freezer is broken or not keeping food cold",
+            "terms": ["cooler", "freezer", "freezere", "frezer", "freeze", "fridge", "refrigerator"]
+          },
+          {
+            "label": "it needs to be fixed, checked, or repaired",
+            "terms": ["fix", "repair", "broken", "work on", "check", "not working", "stopped working", "not keeping", "cold"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["front door", "grill", "cook", "says no"],
+            "note": "that is true in Part 2, though it doesn't name what broke overnight and needs a repair shop"
+          }
+        ],
+        "not_required": [
+          "which repair shop",
+          "whether the cook comes in"
+        ],
+        "confirm": "Right. She calls a repair shop because the cooler is not keeping the food cold.",
+        "miss_explanation": "The cooler stopped keeping the food cold overnight, so the manager calls a repair shop to get the cooler fixed."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — why does the manager call a repair shop?",
+        "options": [
+          {
+            "key": "A",
+            "text": "To hire someone to cover the cook's shift and run the grill."
+          },
+          {
+            "key": "B",
+            "text": "Because the cooler stopped keeping food cold and needs to be fixed."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The warm milk and soft ice cream show the cooler failed to stay cold, so the manager needs a repair worker to fix it.",
+        "why_wrong": "A repair shop fixes broken equipment—here, the cooler that stopped keeping food cold—not kitchen staffing."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "The repair worker opens the same cooler. How do you know he is there about Mia's food, not something else?",
+      "watch_for": "Trace the single object that links Mia's night shift in Part 1 to the repair worker's arrival at noon in Part 2.",
+      "target_clue": "At noon, a repair worker comes into the kitchen. He opens that same cooler. He kneels beside it and gets to work.",
+      "coaching_guidance": "Normalize spelling and synonyms generously: accept 'freezer', 'freezere', 'frezer', or 'fridge' as 'cooler'. The student needs to connect the repair worker to the SAME cooler where Mia found the warm food (or note he works on that cooler rather than the grill/door). If they only say 'the manager called a repair shop' without mentioning the cooler/food link, affirm the call and ask what he opens in the kitchen that matches what Mia found.",
+      "grading": {
+        "core_idea": "The worker goes to the same cooler where Mia found the warm food.",
+        "accept_ideas": [
+          "He opens the same cooler Mia opened, the one with the warm food.",
+          "He works on the cooler or the freezer, not the grill or the front door.",
+          "Mia's note was about that cooler, and he goes straight to it.",
+          "He's working on the same cooler she checked."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the same cooler/freezer Mia checked",
+            "terms": ["same cooler", "same freezer", "cooler", "freezer", "freezere", "frezer", "fridge"]
+          },
+          {
+            "label": "connecting it to Mia's warm food or note",
+            "terms": ["mia", "warm", "food", "note", "same", "checked", "opened", "found", "not the grill"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["at noon", "noon", "diner stays closed", "kneels"],
+            "note": "that detail is really in the last paragraph, but it doesn't show the direct link back to Mia's warm food"
+          }
+        ],
+        "not_required": [
+          "the worker's name",
+          "how long the repair takes"
+        ],
+        "confirm": "Right. He goes to the same cooler where Mia found the warm food.",
+        "miss_explanation": "He goes straight to and opens the exact same cooler where Mia found the warm milk and soft ice cream."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what proves the repair worker is there about Mia's problem?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He opens and works on the exact same cooler where Mia found the warm food."
+          },
+          {
+            "key": "B",
+            "text": "He arrives at noon while the diner stays closed."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Going straight to that same cooler ties his repair visit directly back to the warm food Mia reported in Part 1.",
+        "why_wrong": "Arriving at noon while the diner is closed doesn't show what he's fixing—opening that same cooler is the clue that connects back to Mia's food."
+      }
+    }
+  ]
+}

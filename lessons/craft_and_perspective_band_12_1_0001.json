@@ -1,0 +1,317 @@
+{
+  "schema_version": 5,
+  "lesson_id": "craft_and_perspective_band_12_1_0001",
+  "meta": {
+    "title": "How a Poem Gets Its Echo",
+    "skill": "craft_and_perspective",
+    "skill_name": "Author's Craft, Character & Perspective",
+    "target_grade": 12,
+    "band_label": "Band 12.1",
+    "learning_goal": "Analyze how a writer deliberately chooses structure, sound, repetition, and speaker to engineer a specific effect on the reader.",
+    "skill_frame": "Author's craft: read how the writer explains the choices that built a poem.",
+    "attribution": "Poe, Edgar Allan. \"The Philosophy of Composition.\" 1846. Project Gutenberg eBook #55749, https://www.gutenberg.org/ebooks/55749, accessed 2026-11-11. Public domain in the United States.",
+    "legacy_skill": "authors_craft",
+    "reader": {
+      "who": "Students who read at about a twelfth-grade level.",
+      "reading_level": 12,
+      "why_this_level": "Verbatim, measured FK 14.8/13.1/25.6 over the three parts (247, 213, and 222 words). The load is an abstract first-person account of composition: long periodic sentences, a chain of choices, and assumed knowledge of poetry terms.",
+      "tone": "Adult subject. Plain sentences. The lesson must not make the reader feel small."
+    },
+    "source": {
+      "basis": "Verbatim from Edgar Allan Poe, \"The Philosophy of Composition\" (1846), public domain.",
+      "attribution": "Poe, Edgar Allan. \"The Philosophy of Composition.\" 1846. Project Gutenberg eBook #55749, https://www.gutenberg.org/ebooks/55749, accessed 2026-11-11. Public domain in the United States.",
+      "text_status": "Verbatim from a public-domain work.",
+      "survey": "A writer explains the choices that produced a poem, from length and tone to the refrain and its single word.",
+      "avoided": "No invented detail; the passage is Poe's text as published."
+    }
+  },
+  "skill_guide": {
+    "heading": "How to Analyze Author's Craft & Deliberate Choices",
+    "summary": "Writers rarely land on a memorable phrase, rhythm, or speaker by accident. Reading for craft means treating a text like a blueprint—asking what problem a choice solves and what effect it creates.",
+    "checks": [
+      "1. Spot the craft decision: What exact move (word choice, sound, repetition, speaker, or contrast) did the author make?",
+      "2. Ask what problem it solves: Why did the author reject the obvious or conventional alternative?",
+      "3. Connect choice to effect: How does that decision change what the reader hears, feels, or notices?"
+    ],
+    "worked_example": {
+      "claim": "A filmmaker scores a tense courtroom cross-examination with nothing but a quiet ticking clock instead of dramatic orchestral strings.",
+      "flaw": "The craft choice (minimal ticking sound) avoids melodrama and makes every pause in the witness's answer feel pressurized and exposed."
+    }
+  },
+  "passage": {
+    "part_1": "Melancholy is thus the most legitimate of all the poetical tones. The length, the province, and the tone, being thus determined, I betook myself to ordinary induction, with the view of obtaining some artistic piquancy which might serve me as a keynote in the construction of the poem—some pivot upon which the whole structure might turn. In carefully thinking over all the usual artistic effects—or more properly points, in the theatrical sense—I did not fail to perceive immediately that no one had been so universally employed as that of the refrain. The universality of its employment sufficed to assure me of its intrinsic value, and spared me the necessity of submitting it to analysis. I considered it, however, with regard to its susceptibility of improvement, and soon saw it to be in a primitive condition. As commonly used, the refrain, or burden, not only is limited to lyric verse, but depends for its impression upon the force of monotone—both in sound and thought. The pleasure is deduced solely from the sense of identity—of repetition. I resolved to diversify, and so heighten, the effect, by adhering, in general, to the monotone of sound, while I continually varied that of thought: that is to say, I determined to produce continuously novel effects, by the variation of the application of the refrain—the refrain itself remaining, for the most part, unvaried. These points being settled, I next bethought me of the nature of my refrain.",
+    "part_2": "Since its application was to be repeatedly varied, it was clear that the refrain itself must be brief, for there would have been an insurmountable difficulty in frequent variations of application in any sentence of length. In proportion to the brevity of the sentence, would, of course, be the facility of the variation. This led me at once to a single word as the best refrain. The question now arose as to the character of the word. Having made up my mind to a refrain, the division of the poem into stanzas was, of course, a corollary, the refrain forming the close of each stanza. That such a close, to have force, must be sonorous and susceptible of protracted emphasis, admitted no doubt; and these considerations inevitably led me to the long “o” as the most sonorous vowel, in connection with “r” as the most producible consonant. The sound of the refrain being thus determined, it became necessary to select a word embodying this sound, and at the same time in the fullest possible keeping with that melancholy which I had predetermined as the tone of the poem. In such a search it would have been absolutely impossible to overlook the word “Nevermore.” In fact, it was the very first which presented itself.",
+    "part_3": "The next desideratum was a pretext for the continuous use of the one word “Nevermore.” In observing the difficulty which I at once found in inventing a sufficiently plausible reason for its continuous repetition, I did not fail to perceive that this difficulty arose solely from the pre-assumption that the word was to be so continuously or monotonously spoken by a human being—I did not fail to perceive, in short, that the difficulty lay in the reconciliation of this monotony with the exercise of reason on the part of the creature repeating the word. Here, then, immediately arose the idea of a non-reasoning creature capable of speech; and, very naturally, a parrot, in the first instance, suggested itself, but was superseded forthwith by a Raven, as equally capable of speech, and infinitely more in keeping with the intended tone. I had now gone so far as the conception of a Raven—the bird of ill omen—monotonously repeating the one word, “Nevermore,” at the conclusion of each stanza, in a poem of melancholy tone, and in length about one hundred lines. Now, never losing sight of the object supremeness, or perfection, at all points, I asked myself—“Of all melancholy topics, what, according to the universal understanding of mankind, is the most melancholy?” Death—was the obvious reply."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What did the writer keep the same and what did he keep changing in the refrain?",
+      "watch_for": "Look near the end of Part 1 for the contrast between two halves of the refrain: what stays steady, and what shifts each time?",
+      "target_clue": "I resolved to diversify, and so heighten, the effect, by adhering, in general, to the monotone of sound, while I continually varied that of thought",
+      "coaching_guidance": "Both halves matter: he kept the sound (the monotone/wording) the same while continually changing the thought/meaning/application. If the student gives only one half, mark `partial`, affirm what they nailed, and point them back to the second half of that sentence. If they say he kept everything identical, note that was how refrains were *commonly* used before he improved it.",
+      "grading": {
+        "core_idea": "The refrain keeps a steady sound while its thought changes.",
+        "accept_ideas": [
+          "Keep the sound's monotone and change the thought.",
+          "Vary the thought while the refrain's sound stays steady.",
+          "The same sound with a new meaning each time."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "what stays the same (the sound or wording)",
+            "terms": ["sound", "monotone", "same word", "unvaried", "wording"]
+          },
+          {
+            "label": "what keeps changing (the thought, meaning, or application)",
+            "terms": ["thought", "meaning", "application", "context", "use", "idea"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["melancholy", "lyric verse", "theatrical", "primitive condition", "universally employed"],
+            "note": "that is genuinely in Part 1, but look at the sentence starting 'I resolved to diversify' to see the exact contrast between what stays constant and what changes"
+          }
+        ],
+        "not_required": [
+          "Naming the Raven",
+          "Explaining the poem's length",
+          "Listing every effect"
+        ],
+        "confirm": "The writer kept the sound's monotone and kept changing the thought.",
+        "miss_explanation": "Poe broke from conventional refrains by keeping the sound steady (monotone) while continually varying the thought or application each time it returns."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — how did the writer redesign the traditional refrain?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He kept the sound steady while continually changing the thought or application each time."
+          },
+          {
+            "key": "B",
+            "text": "He varied the melody of the sound in every stanza while repeating the exact same thought."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Poe explicitly says he adhered to 'the monotone of sound, while I continually varied that of thought.'",
+        "why_wrong": "Choice B reverses Poe's move: the sound stayed steady, and the thought/application changed."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "Why does the writer keep the refrain’s sound the same but change its thought?",
+      "watch_for": "Ask what artistic payoff Poe wants to get by breaking out of pure monotone repetition.",
+      "target_clue": "I determined to produce continuously novel effects, by the variation of the application of the refrain—the refrain itself remaining, for the most part, unvaried.",
+      "coaching_guidance": "Accept answers linking the contrast to diversifying/heightening the effect or producing continuously fresh/novel effects while preserving the familiar force of repetition. If they restate only what he did without *why* (stronger/fresh/novel effect), mark `partial` and ask what effect that twist achieves.",
+      "grading": {
+        "core_idea": "The writer repeats the refrain’s sound but varies its thought to create new effects.",
+        "accept_ideas": [
+          "Keeping the sound the same while changing the thought creates new effects.",
+          "The repeated sound stays, but the meaning changes.",
+          "Varying the thought makes the refrain stronger."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the artistic payoff of varying the refrain's application",
+            "terms": ["novel", "new effect", "new effects", "heighten", "diversify", "stronger", "fresh", "improve", "improvement", "more powerful"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["lyric verse", "identity", "theatrical", "melancholy"],
+            "note": "that is in Part 1, though look at the exact goal Poe states right after 'I resolved to' and 'I determined to'"
+          }
+        ],
+        "not_required": [
+          "The word “Nevermore”",
+          "The Raven",
+          "The poem’s length"
+        ],
+        "confirm": "To keep the repeated sound while making new effects by changing the thought.",
+        "miss_explanation": "Poe kept the sound constant while changing its application so he could heighten the refrain and produce continuously novel effects rather than flat repetition."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two reasons — why did Poe combine a steady sound with shifting meaning?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Because lyric poetry rules forbade repeating the same thought more than twice."
+          },
+          {
+            "key": "B",
+            "text": "To heighten the impact and produce continuously fresh effects while keeping the force of a repeated sound."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Poe explicitly aims to 'diversify, and so heighten, the effect' and 'produce continuously novel effects.'",
+        "why_wrong": "Traditional lyric verse actually *did* repeat both sound and thought—Poe deliberately altered it to heighten the effect."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Why did the writer decide that one word was the best refrain?",
+      "watch_for": "Look at the opening two sentences of Part 2: how does the length of a refrain affect how easily you can shift its meaning?",
+      "target_clue": "Since its application was to be repeatedly varied, it was clear that the refrain itself must be brief, for there would have been an insurmountable difficulty in frequent variations of application in any sentence of length.",
+      "coaching_guidance": "Accept answers explaining that a brief / single-word refrain is much easier to vary in meaning/application repeatedly (whereas a long sentence is too hard to shift). If the student cites the sonorous 'o' and 'r' sound, validate that as `true_off_target`—that explains *which* word he chose, not why he narrowed it down to *one* word.",
+      "grading": {
+        "core_idea": "A brief refrain fits frequent variation; a long one would be too hard to vary.",
+        "accept_ideas": [
+          "A long refrain would be too hard to vary often.",
+          "The writer wanted a short refrain so he could change how it was used."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "why brevity made a single word necessary",
+            "terms": ["vary", "varied", "variation", "easier", "easy", "brief", "short", "hard", "difficult", "difficulty", "change"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["sonorous", "vowel", "consonant", "stanzas", "long o"],
+            "note": "those details are really in Part 2, but they explain how he picked the *sound* of the word rather than why he needed a single brief word in the first place"
+          }
+        ],
+        "not_required": [
+          "That a raven was chosen",
+          "The sound of the vowel",
+          "The poem's length"
+        ],
+        "confirm": "The writer picked a one-word refrain because he planned to vary it often.",
+        "miss_explanation": "A long sentence would be nearly impossible to reinterpret in new ways every stanza, so Poe chose a brief, single-word refrain to make frequent variation easy."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two explanations — why did Poe settle on a single word for the refrain?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Because the shorter the refrain, the easier it is to vary its meaning again and again across stanzas."
+          },
+          {
+            "key": "B",
+            "text": "Because stanzas can only end on a vowel and consonant pair."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Poe links brevity directly to 'the facility of the variation'—a long sentence would block repeated shifts in meaning.",
+        "why_wrong": "The vowel-consonant sound came *after* he had already decided a single word was needed for easy variation."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "The writer chooses the word “Nevermore”—what does that choice do for the reader?",
+      "watch_for": "Notice the two criteria Poe sets right before landing on 'Nevermore': how it sounds aloud, and what mood it carries.",
+      "target_clue": "The sound of the refrain being thus determined, it became necessary to select a word embodying this sound, and at the same time in the fullest possible keeping with that melancholy which I had predetermined as the tone of the poem.",
+      "coaching_guidance": "Accept answers highlighting its resonant/sonorous sound (long 'o' + 'r' for lingering emphasis) and/or its melancholy/sad tone. If they only say 'it was the first word he thought of,' point them one sentence earlier to the two requirements the word had to satisfy.",
+      "grading": {
+        "core_idea": "The writer chose “Nevermore” because its sound is sonorous and it keeps the melancholy tone.",
+        "accept_ideas": [
+          "It has the long o and r sound.",
+          "It fits the melancholy tone.",
+          "It is sonorous and sad.",
+          "It keeps the poem’s tone."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the sound and emotional tone 'Nevermore' delivers",
+            "terms": ["sonorous", "sound", "long o", "emphasis", "melancholy", "sad", "tone", "gloomy", "mood", "echo", "protracted"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["first which presented", "first word", "stanzas", "corollary"],
+            "note": "it really was the first word that came to mind, though the sentence right before explains *what* 'Nevermore' actually does for sound and tone"
+          }
+        ],
+        "not_required": [
+          "Naming the Raven",
+          "Explaining the whole poem",
+          "Saying it was the first word"
+        ],
+        "confirm": "It has a sonorous sound and fits the poem’s melancholy tone.",
+        "miss_explanation": "Poe chose 'Nevermore' because its resonant long-'o' and 'r' sounds allow drawn-out emphasis while perfectly reinforcing the poem's melancholy tone."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does choosing 'Nevermore' accomplish for the poem?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It breaks the gloomy mood with an unexpected, humorous surprise."
+          },
+          {
+            "key": "B",
+            "text": "It delivers a resonant, drawn-out sound ('o' and 'r') while reinforcing the poem's melancholy tone."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Poe required a word that combined the sonorous 'o' + 'r' sound with full alignment to a melancholy tone.",
+        "why_wrong": "'Nevermore' wasn't chosen to lighten the mood—it locks in both the lingering sound and the predetermined melancholy tone."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "After planning the refrain, what new problem does the writer work on next?",
+      "watch_for": "Read the opening sentence of Part 3—what does Poe mean by needing a 'pretext' for repeating 'Nevermore'?",
+      "target_clue": "The next desideratum was a pretext for the continuous use of the one word “Nevermore.”",
+      "coaching_guidance": "Accept any clear explanation that he needs a believable reason / pretext / speaker to justify repeating the single word 'Nevermore' over and over (leading him to a non-reasoning bird like a Raven rather than a human). If they jump straight to 'replacing a parrot with a Raven' without naming the underlying problem (justifying the monotonous repetition), affirm the Raven detail and ask what problem the bird was invented to solve.",
+      "grading": {
+        "core_idea": "The writer shifts from planning how the refrain varies to finding a reason for its repeated word.",
+        "accept_ideas": [
+          "He needs a reason for repeating 'Nevermore.'",
+          "He moves from planning the refrain to justifying the repeated word.",
+          "The plan changes to making the repetition believable."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the plausibility problem Poe solves in Part 3",
+            "terms": ["reason", "pretext", "excuse", "justify", "justifying", "believable", "plausible", "repeat", "repeating", "repetition", "continuous", "speaker", "non-reasoning", "who would say"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["death", "hundred lines", "parrot", "ill omen"],
+            "note": "those details appear later in Part 3, though look at the first sentence of Part 3 for the specific problem Poe had to solve right after picking 'Nevermore'"
+          }
+        ],
+        "not_required": [
+          "Naming the Raven",
+          "The poem's length",
+          "The vowel and consonant sounds"
+        ],
+        "confirm": "He needs a reason to keep using the word 'Nevermore.'",
+        "miss_explanation": "Once Poe chose 'Nevermore,' his next problem was inventing a plausible pretext—a believable speaker/reason—for why that single word would be repeated monotonically at the end of every stanza."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what craft problem does Poe tackle right after choosing 'Nevermore'?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Finding a believable pretext for why one word would be repeated continuously without sounding unnatural."
+          },
+          {
+            "key": "B",
+            "text": "Shortening the poem from a hundred lines down to a single stanza."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Part 3 opens directly with the need for 'a pretext for the continuous use of the one word Nevermore,' which leads to a non-reasoning Raven.",
+        "why_wrong": "Poe keeps the poem at about a hundred lines—the new problem in Part 3 is justifying the monotonous repetition of one word."
+      }
+    }
+  ]
+}

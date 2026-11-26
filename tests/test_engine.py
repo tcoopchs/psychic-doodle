@@ -392,6 +392,8 @@ class TestServerDefaults(unittest.TestCase):
         self.assertIn("function renderQuestionRail", coach_server.HTML_PAGE)
         self.assertIn("function scrollToQuestion", coach_server.HTML_PAGE)
         self.assertIn('item.status !== "upcoming"', coach_server.HTML_PAGE)
+        self.assertIn("copy-ticket-btn", coach_server.HTML_PAGE)
+        self.assertIn("navigator.clipboard.writeText", coach_server.HTML_PAGE)
         server_src = Path(coach_server.__file__).read_text(encoding="utf-8")
         self.assertIn("Reading Tip:", server_src)
         self.assertNotIn("Coach's lens", server_src)

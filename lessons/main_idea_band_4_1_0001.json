@@ -1,0 +1,314 @@
+{
+  "schema_version": 5,
+  "lesson_id": "main_idea_band_4_1_0001",
+  "meta": {
+    "title": "The Shed That Lends",
+    "skill": "main_idea",
+    "skill_name": "Central Idea & Summarizing",
+    "target_grade": 4,
+    "band_label": "Band 4.1",
+    "learning_goal": "Identify what an entire section or passage is mostly about instead of mistaking one memorable detail for the big picture.",
+    "skill_frame": "Find the main idea: decide what a whole passage is mostly about, not one true detail.",
+    "attribution": "Original text drafted for main_idea 4.1, sequence 1. No external work.",
+    "reader": {
+      "who": "Older students who read at about a fourth-grade level.",
+      "reading_level": 4,
+      "why_this_level": "The load is a stated point at the start of every part. Measured FK 6.0-6.3 on the three parts (Flesch-Kincaid, approximate syllable count). The load sits inside the grade 4-5 band and climbs one knob at a time across the rung: clue distance, then competing details, then how far the idea sits from words the passage uses.",
+      "tone": "Adult subject. Plain sentences. The lesson must not make the reader feel small."
+    },
+    "source": {
+      "basis": "Written for this lesson.",
+      "attribution": "Original text drafted for main_idea 4.1, sequence 1. No external work.",
+      "text_status": "Drafted for the band, accepted on spot check.",
+      "drafted_by": "TC",
+      "survey": "Written to the stage: each part states its point in the first sentence, so clue distance is short and the work is deciding what covers all three parts.",
+      "avoided": "No named real places or people. No prices that could go stale."
+    }
+  },
+  "skill_guide": {
+    "heading": "How to Find the Central Idea (Not Just One Detail)",
+    "summary": "A single striking detail—like a tile cutter or a drill—is easy to remember, but the main idea has to be wide enough to cover the whole section or passage.",
+    "checks": [
+      "1. Check the opening and closing lines: Writers often state the point up front and reinforce why it matters at the end.",
+      "2. Run the umbrella test: Does your idea cover most of the sentences in the paragraph, or just one example?",
+      "3. Combine across sections: For a whole-passage question, make sure every part fits under your summary."
+    ],
+    "worked_example": {
+      "claim": "An article describes a community bike kitchen that lends wrenches, salvages donated frames, and teaches riders to patch their own tires.",
+      "flaw": "Saying it is 'about patching tires' grabs one detail; the central idea covers all three parts—a community shop that gives people tools and skills to repair bikes themselves."
+    }
+  },
+  "passage": {
+    "part_1": "The town library lends more than books. Last spring it opened a tool shed behind the reading room, where drills, saws, ladders, and a tile cutter sit on shelves. A card holder can borrow a tool for three weeks, on the same rules as a book. Staff keep a paper list of what leaves and what comes back. A volunteer crew built the shed in four weekends, using lumber from the town and space from the library. On the first Saturday, eleven people carried tools out the back door, and most of them had walked there. The nearest hardware store is a thirty-minute drive, and that drive is the reason the shed exists.",
+    "part_2": "The shed changes what a repair costs. A drill costs about the same as a week of groceries, and most people need one for an afternoon. Borrowing turns that price into a walk to the library. The shed buys very little. Most of what hangs on its wall came from garages and basements in town. A volunteer repairs the donated tools on Tuesdays, and a saw with a new handle cuts as well as a new one. Since the shed opened, the library counts more weekday visits, and many of those visits are for the shed rather than the shelves.",
+    "part_3": "The shed needs one thing the library cannot lend, and that is someone who knows how. On the first Tuesday of each month, two retired tradespeople sit at a table and show borrowers how to use a tool safely. A borrower can bring in a broken item and ask what is wrong with it. The table is not a repair shop. The volunteers show the borrower how to do the work, and the borrower does it. That rule keeps the shed cheap, because the library never pays for repairs. The volunteers are not paid either."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What is the first part mostly about?",
+      "watch_for": "Look past the list of individual tools—what big new thing did the library open, and why?",
+      "target_clue": "The town library lends more than books. Last spring it opened a tool shed behind the reading room, where drills, saws, ladders, and a tile cutter sit on shelves.",
+      "coaching_guidance": "Accept any concise summary that the library opened a tool shed so people can borrow tools (bonus if they mention the 30-minute drive to a hardware store). If they fixate on one detail like a tile cutter, eleven people, or the paper list, validate that it's in Part 1 as `true_off_target` and ask what the whole first part is about.",
+      "grading": {
+        "core_idea": "The library opened a tool shed so people can borrow tools instead of driving to a hardware store.",
+        "accept_ideas": [
+          "the library lends tools",
+          "a tool shed opened at the library",
+          "people can borrow tools from the library",
+          "the library has tools to lend"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the main service the library added",
+            "terms": ["tool", "tools", "shed", "borrow", "lends", "lend", "library"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["tile cutter", "paper list", "eleven people", "four weekends", "lumber"],
+            "note": "that is a real detail in Part 1, but it's just one small example rather than what the entire paragraph is mostly about"
+          }
+        ],
+        "not_required": [
+          "the kinds of tools on the shelf"
+        ],
+        "confirm": "Right. The library opened a shed so people can borrow tools close to home.",
+        "miss_explanation": "Part 1 is mostly about a town library that opened a tool shed so residents can borrow tools instead of driving thirty minutes to a hardware store."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two summaries — which one captures what all of Part 1 is mostly about?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The town library opened a tool shed so residents can borrow tools close to home."
+          },
+          {
+            "key": "B",
+            "text": "Library staff prefer tracking tile cutters on paper lists instead of computers."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Every detail in Part 1—the shelves, three-week rules, volunteers, and thirty-minute drive—supports the main idea that the library now lends tools.",
+        "why_wrong": "The paper list and tile cutter are small supporting details, not the main point of Part 1."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What is the second part mostly about?",
+      "watch_for": "Check the first sentence of Part 2 and notice how both borrowers and the shed itself keep costs low.",
+      "target_clue": "The shed changes what a repair costs. A drill costs about the same as a week of groceries, and most people need one for an afternoon. Borrowing turns that price into a walk to the library. The shed buys very little.",
+      "coaching_guidance": "Accept answers focused on saving money / making repairs cheaper by borrowing and keeping the shed stocked with donated tools. If they only mention a volunteer fixing a saw handle or weekday visits, validate that detail as `true_off_target` and ask what the whole paragraph shows about cost.",
+      "grading": {
+        "core_idea": "Borrowing a tool saves the cost of buying one, and donated tools keep the shed stocked.",
+        "accept_ideas": [
+          "borrowing is cheaper than buying",
+          "people save money by borrowing tools",
+          "donated tools fill the shed",
+          "it saves people money"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "how the shed lowers cost for borrowers and the library",
+            "terms": ["cost", "costs", "money", "cheap", "cheaper", "save", "saves", "price", "donated", "free", "buying", "buy"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["new handle", "saw", "tuesdays", "weekday visits", "garages", "basements"],
+            "note": "that is a real detail in Part 2, but it's one example supporting the bigger point about what repairs and tools cost"
+          }
+        ],
+        "not_required": [
+          "the price of a saw",
+          "how many visits the library counts"
+        ],
+        "confirm": "Yes. Borrowing saves the cost of buying, and donated tools keep the shelf full.",
+        "miss_explanation": "Part 2 is mostly about cost: borrowing tools saves residents from buying expensive gear for one afternoon, and donated tools keep the shed cheap to stock."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two summaries — which one covers what Part 2 is mostly about?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Most people in town keep broken saws in their basements."
+          },
+          {
+            "key": "B",
+            "text": "The tool shed cuts repair costs for borrowers and stays stocked mainly through donated tools."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The opening sentence ('The shed changes what a repair costs') and the rest of Part 2 center on saving money for borrowers and keeping the shed stocked through donations.",
+        "why_wrong": "Garages, basements, and a fixed saw handle are supporting examples—not the overall topic of Part 2."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What is the third part mostly about?",
+      "watch_for": "Notice the strict rule at the Tuesday table: who teaches, and who actually does the repair?",
+      "target_clue": "The table is not a repair shop. The volunteers show the borrower how to do the work, and the borrower does it. That rule keeps the shed cheap, because the library never pays for repairs.",
+      "coaching_guidance": "Accept answers stating that volunteers teach/show borrowers how to use tools and do their own work (keeping the shed cheap). If the student says the volunteers fix broken items for borrowers, correct that misconception gently by pointing to 'The table is not a repair shop.'",
+      "grading": {
+        "core_idea": "Volunteers teach borrowers to do the work themselves, which keeps the shed cheap.",
+        "accept_ideas": [
+          "volunteers show people how to use tools",
+          "people learn to do their own repairs",
+          "the volunteers teach, they do not repair",
+          "the shed teaches instead of repairing"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "what happens at the volunteer table",
+            "terms": ["teach", "teaches", "show", "shows", "learn", "safely", "themselves", "own", "do the work", "tradespeople", "volunteers"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["first tuesday", "not paid", "two retired"],
+            "note": "that detail really appears in Part 3, but zoom out to what the volunteers actually do with borrowers at the table"
+          }
+        ],
+        "not_required": [
+          "which tools the volunteers own",
+          "how many borrowers come on a Tuesday"
+        ],
+        "confirm": "Right. The volunteers teach the work, and the borrower does it.",
+        "miss_explanation": "Part 3 is mostly about unpaid volunteers teaching borrowers how to use tools and handle their own repairs, which keeps costs down."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two summaries — which one accurately captures Part 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Retired volunteers teach borrowers how to use tools and make their own repairs so the shed stays free to run."
+          },
+          {
+            "key": "B",
+            "text": "The library hired two retired tradespeople to run a full-service repair shop on Tuesdays."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Part 3 emphasizes that the table is not a repair shop—unpaid volunteers teach borrowers how to do the work themselves.",
+        "why_wrong": "The passage explicitly says the volunteers are unpaid and the table is not a repair shop; borrowers do the work themselves."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "What is this passage mostly about?",
+      "watch_for": "Build one umbrella sentence that covers all three parts—not just one detail from Part 1, 2, or 3.",
+      "target_clue": "The town library lends more than books. ... The volunteers show the borrower how to do the work, and the borrower does it.",
+      "coaching_guidance": "Look for the whole-passage umbrella: a town library that lends tools (saving people money) and teaches people how to use them. If they mention only weekday visits or only one volunteer repairing a saw, validate that true detail as `true_off_target` and ask what ties all three parts together.",
+      "grading": {
+        "core_idea": "A library that lends tools and teaches people to use them.",
+        "accept_ideas": [
+          "a library that lends tools and teaches people to use them",
+          "a tool shed that saves people money and shows them how",
+          "the library lends tools and helps people learn to use them"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the library's tool-lending shed",
+            "terms": ["tool", "tools", "shed", "lends", "lend", "borrow"]
+          },
+          {
+            "label": "helping residents save money or learn how to use them",
+            "terms": ["teach", "teaches", "show", "learn", "use", "money", "save", "cheap", "repair", "repairs"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["weekday visits", "groceries", "eleven people", "new handle"],
+            "note": "that is a real detail from one part, but a whole-passage main idea needs to cover all three parts together"
+          }
+        ],
+        "not_required": [
+          "the price of a drill",
+          "the library's weekday visits"
+        ],
+        "confirm": "Yes. A library lends tools and teaches people to use them, because buying a tool for one job costs too much.",
+        "miss_explanation": "Taken together, all three parts are about a town library's tool shed that lends tools to save residents money and uses volunteers to teach borrowers how to use them."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two whole-passage summaries — which one fits all three parts?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A town library runs a low-cost tool shed that lends tools and teaches residents how to use them."
+          },
+          {
+            "key": "B",
+            "text": "A town library increased weekday book checkouts by hiring tradespeople on Tuesdays."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A pulls together Part 1 (lending tools), Part 2 (low cost), and Part 3 (volunteers teaching borrowers).",
+        "why_wrong": "The extra weekday visits were mostly for the shed rather than books, and the volunteers are unpaid."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "One reader says the passage is mostly about a library that lends books. What is missing from that idea?",
+      "watch_for": "Check how much of the passage is actually about books versus what sits behind the reading room.",
+      "target_clue": "The town library lends more than books. Last spring it opened a tool shed behind the reading room, where drills, saws, ladders, and a tile cutter sit on shelves.",
+      "coaching_guidance": "Accept any clear statement that the summary leaves out the tool shed / lending tools (and teaching people to use them)—books are only mentioned briefly as the starting point. If they say 'nothing is missing,' ask them to check Parts 2 and 3 to see how often books appear.",
+      "grading": {
+        "core_idea": "It leaves out the tools.",
+        "accept_ideas": [
+          "it leaves out the tools",
+          "the passage is about tools, not books",
+          "it misses the shed",
+          "books are only the setting"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the central subject missing from that summary",
+            "terms": ["tool", "tools", "shed", "not books", "more than books"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["card holder", "three weeks", "reading room"],
+            "note": "those details are in Part 1, though the biggest thing missing from 'lends books' is the main subject of all three parts"
+          }
+        ],
+        "not_required": [
+          "the library's opening hours"
+        ],
+        "confirm": "Right. It leaves out the shed, and all three parts are about tools.",
+        "miss_explanation": "Saying the passage is about lending books leaves out the entire subject of all three parts: the tool shed that lends tools and teaches people to use them."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two critiques — what is missing from saying the passage is 'mostly about a library that lends books'?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It leaves out the library's opening hours and how many books sit on its shelves."
+          },
+          {
+            "key": "B",
+            "text": "It leaves out the tool shed entirely, even though all three parts focus on lending and teaching tools."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Books are only mentioned as a starting contrast in sentence 1; every part is really about the tool shed.",
+        "why_wrong": "Opening hours and book counts aren't even in the passage—the missing core idea is the tool shed."
+      }
+    }
+  ]
+}

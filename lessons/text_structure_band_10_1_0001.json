@@ -1,0 +1,317 @@
+{
+  "schema_version": 5,
+  "lesson_id": "text_structure_band_10_1_0001",
+  "meta": {
+    "title": "What the Plant Removes",
+    "skill": "text_structure",
+    "skill_name": "Text Structure, Sequence & Cause-Effect",
+    "target_grade": 10,
+    "band_label": "Band 10.1",
+    "learning_goal": "Track a multi-stage sequence and trace how each stage depends on the one before it when something goes wrong.",
+    "skill_frame": "Follow a multi-stage process: track the stage order and what a failure changes.",
+    "attribution": "Original text written for process 10.1, Band 10.1, sequence 1. No external work.",
+    "length_exception": "Legacy v3 process source (372w) mapped to text_structure; future Band 10 lessons must meet the 600-800w target.",
+    "legacy_skill": "process",
+    "reader": {
+      "who": "High school students who read at about a 10th-grade level.",
+      "reading_level": 10,
+      "why_this_level": "Four stages and a dependency chain: the screen protects the pumps, air feeds the bacteria, the bacteria make sludge, chlorine kills the remaining germs. The reader tracks the order of four stages and one failure path. A Flesch-Kincaid check puts the passage near grade 10. This is the entry lesson for Band 10.1. The band is not a grade; the grade target is 10.",
+      "tone": "Adult subject. Plain sentences. The lesson must not make the reader feel small."
+    },
+    "source": {
+      "basis": "The stages follow the standard municipal wastewater treatment sequence taught in public-domain engineering texts and described by current utility agencies. Written fresh for this lesson.",
+      "attribution": "Original text written for process 10.1, Band 10.1, sequence 1. No external work.",
+      "text_status": "Written for this lesson at a controlled reading length. Not a verbatim excerpt.",
+      "avoided": "No chemistry formulas, no bacteria species names, no local regulations. No claim that treated water is drinkable."
+    }
+  },
+  "skill_guide": {
+    "heading": "How to Read a Multi-Stage Sequence & Cause-Effect Chain",
+    "summary": "In technical and scientific writing, order is rarely accidental. Each stage solves one specific problem so the next stage can work—and breaking an early link ripples downstream.",
+    "checks": [
+      "1. Map the stages in order: Watch sequence signals like 'First,' 'Next,' 'Then,' and 'The last stage.'",
+      "2. Pin down what each stage removes or changes: Don't mix up what Stage 1 does with what Stage 4 does.",
+      "3. Trace failure paths: Ask 'If this step fails or moves too fast, what breaks downstream?'"
+    ],
+    "worked_example": {
+      "claim": "In a coffee roaster, a destoner pulls pebbles out of raw beans before they enter the grinder; if the destoner clogs, rocks reach the steel burrs and chip them.",
+      "flaw": "The sequence is a dependency chain: Stage 1 (destoner) doesn't flavor the coffee—it protects Stage 2 (grinder) from damage."
+    }
+  },
+  "passage": {
+    "part_1": "Wastewater leaves a city through large pipes. It does not go straight to a river. It goes to a treatment plant, and the plant cleans it in stages.\n\nFirst, the water passes through a screen. The screen is a row of metal bars. Rags, wipes, and sticks catch on the bars and are pulled off. Nothing living is involved yet.\n\nNext, the water sits in a grit tank. Sand and small stones sink to the bottom. The water moves slowly, so the heavy material has time to fall.\n\nThen the water enters a large open tank. Pumps blow air into it. The air feeds bacteria that already live in the water. The bacteria eat the waste and multiply. This stage takes hours, not minutes. Without the air, those bacteria would die or stop working. The pumps run day and night.",
+    "part_2": "When the bacteria have done their work, the water moves to a clarifier. The tank is wide and still. Clumps of bacteria and waste settle to the bottom as sludge. A scraper pushes the sludge to a drain, and it is taken away.\n\nThe water at the top is now mostly clear, but it is not safe. It carries germs that are too small to see.\n\nThe last stage adds chlorine, or passes the water under ultraviolet light. Both kill most of the remaining germs. The water is tested before it leaves. Only then does it flow into a river or back into the ground. The plant keeps the sludge and treats it separately.",
+    "part_3": "Every stage depends on the one before it. If the screen is torn, wipes reach the pumps and jam them. If the air stops, the bacteria fail, and the clarifier cannot settle what they did not break down.\n\nA plant runs on measurements, not on looks. Workers test the water at several points. They check how much oxygen is in the aeration tank and how much waste is left.\n\nA plant also needs time. A sudden flood of water can push waste through before the bacteria can eat it. When that happens, the plant holds some water back and releases it more slowly.\n\nThe river gets the same water either way. What changes is how clean it is."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "Why does the plant screen the water before anything else?",
+      "watch_for": "Check what the metal bars catch first—and think about why getting those objects out early matters for later equipment.",
+      "target_clue": "First, the water passes through a screen. The screen is a row of metal bars. Rags, wipes, and sticks catch on the bars and are pulled off.",
+      "coaching_guidance": "Accept answers about pulling out large objects (rags, wipes, sticks) first or keeping them from reaching/jamming machinery. If they say it removes germs, note Part 1 says 'Nothing living is involved yet.' If they say sand and stones, note that's Stage 2 (the grit tank) and redirect to the metal screen.",
+      "grading": {
+        "core_idea": "The screen catches large objects before they reach the machinery.",
+        "accept_ideas": [
+          "To catch rags, wipes, and sticks before they reach the machinery.",
+          "So the wipes and sticks do not jam the pumps.",
+          "To pull out the large objects first.",
+          "To pull out the big stuff before it jams the machines."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "what the screen removes first",
+            "terms": ["rags", "wipes", "sticks", "large", "big", "debris", "trash", "objects", "jam", "pumps", "machinery"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["sand", "small stones", "grit tank"],
+            "note": "sand and small stones really are removed in Part 1, but that happens in the next stage (the grit tank), not at the metal screen"
+          }
+        ],
+        "not_required": [
+          "the words rags and wipes",
+          "the name of the next tank"
+        ],
+        "confirm": "Right. The screen catches wipes and sticks before they can reach the pumps.",
+        "miss_explanation": "Screening comes first to catch large items like rags, wipes, and sticks so they don't move downstream and jam the plant's pumps."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two reasons — why does screening come first in the sequence?",
+        "options": [
+          {
+            "key": "A",
+            "text": "To pull out large items like rags, wipes, and sticks before they can reach and jam the machinery."
+          },
+          {
+            "key": "B",
+            "text": "To let sand and small stones sink slowly to the bottom while bacteria multiply."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The metal bars catch large debris first so downstream pumps aren't jammed.",
+        "why_wrong": "Settling sand happens in the grit tank (Stage 2) and bacteria work in the open tank (Stage 3)—the screen catches large debris first."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "upgraded_from_cloze": true,
+      "show_part": "part_1",
+      "prompt": "In the large open tank, what living things do the cleaning work, and what do the pumps have to supply so they can do it?",
+      "watch_for": "Look at the last paragraph of Part 1 for the cause-effect pair: what the pumps blow in, and what living organisms depend on it.",
+      "target_clue": "Pumps blow air into it. The air feeds bacteria that already live in the water. The bacteria eat the waste and multiply.",
+      "coaching_guidance": "Upgraded from legacy cloze item ('bacteria'). Normalize misspellings generously (accept 'bacteria', 'bacterium', 'bactiera', 'germs/microbes that eat waste' only if clearly naming bacteria; do not require perfect spelling). Reject 'oxygen/air' or 'sludge' alone as the living thing. If they name only bacteria OR only air, affirm the half they got and ask for the missing half.",
+      "grading": {
+        "core_idea": "Pumps blow air into the tank to feed bacteria, which eat the waste and multiply.",
+        "accept_ideas": [
+          "The pumps supply air to feed the bacteria that eat the waste.",
+          "Bacteria do the cleaning by eating the waste, and the pumps blow in air to keep them working.",
+          "Air from the pumps feeds the bacteria so they can break down the waste."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the living organisms doing the cleaning in the open tank",
+            "terms": ["bacteria", "bacterium", "bactiera", "bactiria"]
+          },
+          {
+            "label": "what the pumps supply to keep them going",
+            "terms": ["air", "oxygen"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["hours", "not minutes", "day and night", "large pipes"],
+            "note": "that is true in Part 1, but name both the living organisms cleaning the waste and what the pumps blow into the tank"
+          }
+        ],
+        "not_required": [
+          "the word aeration",
+          "the exact number of hours"
+        ],
+        "confirm": "Right. The pumps blow in air to feed the bacteria that eat the waste.",
+        "miss_explanation": "In the large open tank, bacteria eat the waste and multiply, and the pumps have to blow in air to feed them."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two descriptions of the open tank — which one gets the cause-and-effect right?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Pumps blow air into the tank to feed bacteria, which eat the waste and multiply."
+          },
+          {
+            "key": "B",
+            "text": "Pumps blow in sludge so sand and stones float up to the surface."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The text states directly that pumps blow air into the tank to feed bacteria that eat the waste.",
+        "why_wrong": "Sand settles earlier in the grit tank, and sludge forms later—in the open tank, air feeds bacteria that consume waste."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "Why does the plant keep blowing air into the tank day and night?",
+      "watch_for": "Look at what happens to the bacteria if the air supply ever shuts off.",
+      "target_clue": "Without the air, those bacteria would die or stop working. The pumps run day and night.",
+      "coaching_guidance": "Accept answers explaining that without constant air the bacteria would die or stop eating/breaking down the waste. If they say the air pushes the water forward or makes water clear, clarify that the air feeds the bacteria and redirect to the sentence beginning 'Without the air.'",
+      "grading": {
+        "core_idea": "The bacteria need the air to eat the waste.",
+        "accept_ideas": [
+          "The bacteria need the air to eat the waste.",
+          "Without air the bacteria would die or stop working.",
+          "The air keeps the bacteria alive so they can break down the waste.",
+          "The bacteria need air to break down the waste."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "what happens to the bacteria without constant air",
+            "terms": ["die", "stop working", "alive", "feed", "feeds", "eat", "break down", "need air", "need the air"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["takes hours", "not minutes", "already live"],
+            "note": "that is true about this stage in Part 1, though look at the second-to-last sentence to see what happens if the air stops"
+          }
+        ],
+        "not_required": [
+          "the word aeration",
+          "how often the air runs"
+        ],
+        "confirm": "Right. The bacteria need the air to keep eating the waste.",
+        "miss_explanation": "Without steady air from the pumps, the bacteria would die or stop working, leaving the waste unbroken."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two reasons — why must the air pumps run day and night?",
+        "options": [
+          {
+            "key": "A",
+            "text": "To keep pushing heavy sand and stones forward toward the screen."
+          },
+          {
+            "key": "B",
+            "text": "Because without continuous air, the waste-eating bacteria would die or stop working."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage notes directly that without air, the bacteria die or stop working.",
+        "why_wrong": "The pumps aren't moving sand—they supply air to keep the waste-eating bacteria alive and active."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "The water at the top of the clarifier is clear. Why is it still not safe?",
+      "watch_for": "Notice the contrast word 'but' in the middle of Part 2—what remains even after visible clumps settle out?",
+      "target_clue": "The water at the top is now mostly clear, but it is not safe. It carries germs that are too small to see.",
+      "coaching_guidance": "Accept answers noting the clear water still carries germs (too small to see) until the final chlorine/UV stage kills them. If they say only 'it hasn't been tested yet,' treat as `partial` and ask what is still inside the clear water. If they say sludge is still in it, clarify sludge settled to the bottom.",
+      "grading": {
+        "core_idea": "The water is clear but still carries germs that are too small to see.",
+        "accept_ideas": [
+          "It still carries germs that are too small to see.",
+          "Clearing removes solids, not germs.",
+          "The germs are still in it until the last stage.",
+          "It's clear, but germs are still in it."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "what microscopic hazard remains in clear water",
+            "terms": ["germ", "germs", "microscopic", "too small to see", "invisible", "pathogen", "disinfect"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["scraper", "sludge", "drain", "separately", "tested"],
+            "note": "those details really happen in Part 2, but look right after 'mostly clear, but it is not safe' to see what is still in the water"
+          }
+        ],
+        "not_required": [
+          "the word clarifier",
+          "the name chlorine"
+        ],
+        "confirm": "Right. Clear water can still carry germs too small to see.",
+        "miss_explanation": "Settling removes visible clumps as sludge, but the clear water still carries germs too small to see—which is why disinfection comes last."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two explanations — why isn't the clear water leaving the clarifier safe yet?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Even though visible clumps settled out, the water still carries germs too small to see."
+          },
+          {
+            "key": "B",
+            "text": "The scraper mixes the sludge back into the top layer of water before testing."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The clarifier removes visible solids, leaving invisible germs that require chlorine or UV light in the last stage.",
+        "why_wrong": "The scraper pushes sludge out to a separate drain—the remaining danger in the clear water is germs too small to see."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "A storm sends a flood of water to the plant. Why does the plant hold some water back?",
+      "watch_for": "Connect the flood speed in Part 3 back to the time requirement in Part 1 ('This stage takes hours, not minutes').",
+      "target_clue": "A sudden flood of water can push waste through before the bacteria can eat it. When that happens, the plant holds some water back and releases it more slowly.",
+      "coaching_guidance": "Accept answers explaining that a flood moves water through too fast for the bacteria to eat/break down the waste, so holding water back slows the flow to give the bacteria enough time. If they say the plant just ran out of space, point them to what a sudden flood does to the bacteria's job.",
+      "grading": {
+        "core_idea": "The plant holds water back so the bacteria have time to eat the waste.",
+        "accept_ideas": [
+          "So the bacteria have time to eat the waste before the water leaves.",
+          "A flood would push waste through too fast for the bacteria.",
+          "To slow the water down so the stages can still work.",
+          "So the bacteria have time to break down the waste."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "why slowing down floodwater protects the treatment process",
+            "terms": ["time", "too fast", "before the bacteria", "eat", "break down", "slow", "slower", "slowly", "push waste"]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": ["measurements", "oxygen", "screen is torn", "jam"],
+            "note": "that is true in Part 3, though look at the third paragraph to see what a sudden flood specifically disrupts"
+          }
+        ],
+        "not_required": [
+          "the word flood",
+          "the exact flow rate"
+        ],
+        "confirm": "Right. Holding water back gives the bacteria time to eat the waste.",
+        "miss_explanation": "A flood can rush waste through the plant faster than bacteria can consume it, so holding water back and releasing it slowly gives the bacteria enough time to clean it."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two causes — why does the plant hold back storm floodwater and release it slowly?",
+        "options": [
+          {
+            "key": "A",
+            "text": "To add extra clean river water to dilute the aeration tank."
+          },
+          {
+            "key": "B",
+            "text": "So the surge doesn't push waste through before the bacteria have enough time to eat it."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explains that a sudden flood pushes waste through too quickly for the bacteria, so slowing release protects the biological stage.",
+        "why_wrong": "The river gets the same water either way—holding water back buys time for the bacteria to eat the waste."
+      }
+    }
+  ]
+}
