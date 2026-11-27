@@ -1,0 +1,334 @@
+{
+  "schema_version": 5,
+  "lesson_id": "text_structure_band_5_1_0106",
+  "meta": {
+    "title": "What are El Niño and La Niña?",
+    "skill": "text_structure",
+    "skill_name": "Text Structure, Sequence & Cause-Effect",
+    "target_grade": 5,
+    "band_label": "Band 5.1",
+    "learning_goal": "Identify and compare the cause-and-effect chains that link trade winds, ocean temperature, upwelling, and weather/marine impacts in El Niño and La Niña.",
+    "skill_frame": "Trace sequential cause-and-effect relationships in a climate-science passage.",
+    "attribution": "National Ocean Service (NOAA). \"What are El Niño and La Niña?.\" National Oceanic and Atmospheric Administration. U.S. Government work (public domain).",
+    "source_url": "https://oceanservice.noaa.gov/facts/ninonina.html",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video\n\nDuring El Niño, trade winds weaken. Warm water is pushed back east, toward the west coast of the Americas.\n\nEl Niño means Little Boy in Spanish. South American fishermen first noticed periods of unusually warm water in the Pacific Ocean in the 1600s. The full name they used was El Niño de Navidad, because El Niño typically peaks around December.\n\nEl Niño can affect our weather significantly. The warmer waters cause the Pacific jet stream to move south of its neutral position. With this shift, areas in the northern U.S. and Canada are dryer and warmer than usual. But in the U.S. Gulf Coast and Southeast, these periods are wetter than usual and have increased flooding.",
+    "part_2": "El Niño also has a strong effect on marine life off the Pacific coast. During normal conditions, upwelling brings water from the depths to the surface; this water is cold and nutrient rich. During El Niño, upwelling weakens or stops altogether. Without the nutrients from the deep, there are fewer phytoplankton off the coast. This affects fish that eat phytoplankton and, in turn, affects everything that eats fish. The warmer waters can also bring tropical species, like yellowtail and albacore tuna, into areas that are normally too cold.\n\nLa Niña means Little Girl in Spanish. La Niña is also sometimes called El Viejo, anti-El Niño, or simply \"a cold event.\" La Niña has the opposite effect of El Niño. During La Niña events, trade winds are even stronger than usual, pushing more warm water toward Asia. Off the west coast of the Americas, upwelling increases, bringing cold, nutrient-rich water to the surface.",
+    "part_3": "These cold waters in the Pacific push the jet stream northward. This tends to lead to drought in the southern U.S. and heavy rains and flooding in the Pacific Northwest and Canada. During a La Niña year, winter temperatures are warmer than normal in the South and cooler than normal in the North. La Niña can also lead to a more severe hurricane season.\n\nDuring La Niña, waters off the Pacific coast are colder and contain more nutrients than usual. This environment supports more marine life and attracts more cold-water species, like squid and salmon, to places like the California coast."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What change occurs to the trade winds when an El Niño develops?",
+      "watch_for": "Notice the description of the winds themselves—not the downstream effects on water or weather.",
+      "target_clue": "During El Niño, trade winds weaken.",
+      "coaching_guidance": "Accept answers that state the trade winds become weaker or lessen in strength. If a student mentions the winds strengthening, point them back to the passage’s explicit wording.",
+      "grading": {
+        "core_idea": "The trade winds weaken during an El Niño event.",
+        "accept_ideas": [
+          "Trade winds become weaker.",
+          "The winds lose strength.",
+          "El Niño causes the trade winds to weaken."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "direction of change for trade winds",
+            "terms": [
+              "weaken",
+              "weaker",
+              "weakening"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Warm water is pushed back east",
+              "west coast of the Americas"
+            ],
+            "note": "These details are true in Part 1 but answer a different question about water movement."
+          }
+        ],
+        "not_required": [
+          "the phrase \"During El Niño\"",
+          "the word \"trade\""
+        ],
+        "confirm": "Correct. The passage says the trade winds weaken during El Niño.",
+        "miss_explanation": "The trade winds do not get stronger; they weaken, which sets off the rest of the chain."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two statements — which one matches the passage’s description of trade winds during El Niño?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The trade winds weaken."
+          },
+          {
+            "key": "B",
+            "text": "The trade winds become stronger than usual."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly states that trade winds weaken during El Niño.",
+        "why_wrong": "The passage never says the winds get stronger; that would contradict the text."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the weakening of the trade winds influence the movement of ocean water in an El Niño?",
+      "watch_for": "Connect the wind change to the direction the water is described as moving.",
+      "target_clue": "Warm water is pushed back east, toward the west coast of the Americas.",
+      "coaching_guidance": "Accept answers that say the warm surface water moves eastward toward the Americas. If a student talks about cooling or about weather, redirect to the water-movement sentence.",
+      "grading": {
+        "core_idea": "The weakened trade winds cause warm water to be pushed east toward the west coast of the Americas.",
+        "accept_ideas": [
+          "Warm water moves eastward toward the Americas.",
+          "The water is pushed back east because the winds are weaker.",
+          "El Niño pushes warm Pacific water toward the west coast of the Americas."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "direction of warm water movement",
+            "terms": [
+              "warm water",
+              "pushed back east",
+              "west coast",
+              "Americas",
+              "eastward"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "The warmer waters cause the Pacific jet stream to move south",
+              "weather"
+            ],
+            "note": "These are true later in Part 1 but do not answer the water-movement question."
+          }
+        ],
+        "not_required": [
+          "the phrase \"During El Niño\"",
+          "the word \"warm\""
+        ],
+        "confirm": "Exactly. The passage says warm water is pushed east toward the Americas.",
+        "miss_explanation": "Because the trade winds weaken, the warm surface water is no longer held westward and instead drifts east toward the Americas."
+      },
+      "two_choices": {
+        "prompt": "Which description matches the passage’s explanation of water movement during El Niño?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Cold water from the deep rises along the South American coast."
+          },
+          {
+            "key": "B",
+            "text": "Warm water is pushed back east toward the west coast of the Americas."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage directly states that warm water is pushed east toward the Americas.",
+        "why_wrong": "The passage does not describe cold water rising in this part; that belongs to upwelling, not the wind-driven shift."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What effect does El Niño have on upwelling and the amount of phytoplankton off the Pacific coast?",
+      "watch_for": "Look for the description of upwelling strength and the resulting phytoplankton levels.",
+      "target_clue": "During El Niño, upwelling weakens or stops altogether. Without the nutrients from the deep, there are fewer phytoplankton off the coast.",
+      "coaching_guidance": "Accept answers that note upwelling weakens or ceases and that phytoplankton become less abundant. If a student mentions only one of those ideas, prompt them to include the other part.",
+      "grading": {
+        "core_idea": "El Niño weakens or halts upwelling, leading to fewer phytoplankton off the coast.",
+        "accept_ideas": [
+          "Upwelling weakens, so there are fewer phytoplankton.",
+          "El Niño stops upwelling and reduces phytoplankton numbers.",
+          "Because upwelling stops, the phytoplankton count drops."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "change to upwelling and phytoplankton",
+            "terms": [
+              "upwelling weakens",
+              "upwelling stops",
+              "fewer phytoplankton"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "The warmer waters can also bring tropical species",
+              "yellowtail",
+              "albacore tuna"
+            ],
+            "note": "These species may appear, but they are not part of the upwelling-phytoplankton cause-effect chain."
+          }
+        ],
+        "not_required": [
+          "the phrase \"During El Niño\"",
+          "the word \"normal\""
+        ],
+        "confirm": "Right. The passage says upwelling weakens or stops, which reduces phytoplankton.",
+        "miss_explanation": "El Niño weakens upwelling, so the deep-water nutrients are not brought to the surface, resulting in fewer phytoplankton."
+      },
+      "two_choices": {
+        "prompt": "Which pair of statements correctly reflects the passage’s description of El Niño’s impact on upwelling and phytoplankton?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Upwelling weakens or stops, and there are fewer phytoplankton off the coast."
+          },
+          {
+            "key": "B",
+            "text": "Upwelling intensifies, bringing more nutrients and increasing phytoplankton."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly says upwelling weakens or stops and phytoplankton become fewer.",
+        "why_wrong": "The passage describes the opposite for La Niña, not for El Niño."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Describe how trade winds and upwelling behave during a La Niña event.",
+      "watch_for": "Identify the two cause-effect statements about wind strength and upwelling in the La Niña paragraph.",
+      "target_clue": "During La Niña events, trade winds are even stronger than usual, pushing more warm water toward Asia. Off the west coast of the Americas, upwelling increases, bringing cold, nutrient-rich water to the surface.",
+      "coaching_guidance": "Accept answers that mention stronger trade winds and increased upwelling that brings cold, nutrient-rich water. If a student only mentions one of the two, ask for the missing piece.",
+      "grading": {
+        "core_idea": "During La Niña, trade winds become stronger and upwelling increases, bringing cold, nutrient-rich water to the surface.",
+        "accept_ideas": [
+          "Trade winds are stronger, and upwelling increases, delivering cold nutrient-rich water.",
+          "Stronger winds push warm water toward Asia while upwelling brings cold, nutrient-rich water up off the Americas.",
+          "La Niña features stronger trade winds and more upwelling of cold, nutrient-rich water."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "strength of trade winds and upwelling change",
+            "terms": [
+              "stronger",
+              "upwelling increases"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "La Niña is also sometimes called El Viejo",
+              "anti-El Niño"
+            ],
+            "note": "These are true names but do not answer the cause-effect question."
+          }
+        ],
+        "not_required": [
+          "the phrase \"During La Niña events\"",
+          "the word \"Asia\""
+        ],
+        "confirm": "Correct. The passage says La Niña brings stronger trade winds and increased upwelling of cold, nutrient-rich water.",
+        "miss_explanation": "Stronger trade winds push more warm water eastward, while the intensified upwelling lifts cold, nutrient-rich water to the surface."
+      },
+      "two_choices": {
+        "prompt": "Which description matches the passage’s account of La Niña’s wind and upwelling behavior?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Trade winds weaken and upwelling stops, leaving warm, nutrient-poor water at the surface."
+          },
+          {
+            "key": "B",
+            "text": "Trade winds are stronger than usual, and upwelling increases, bringing cold, nutrient-rich water to the surface."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly states that La Niña features stronger trade winds and increased upwelling of cold, nutrient-rich water.",
+        "why_wrong": "The passage describes those conditions for El Niño, not La Niña."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Compare how El Niño and La Niña each shift the Pacific jet stream and the resulting weather patterns across the United States.",
+      "watch_for": "Connect the jet-stream direction described for each event to the specific regional weather outcomes that follow.",
+      "target_clue": "The warmer waters cause the Pacific jet stream to move south of its neutral position. With this shift, areas in the northern U.S. and Canada are dryer and warmer than usual. But in the U.S. Gulf Coast and Southeast, these periods are wetter than usual and have increased flooding. ... These cold waters in the Pacific push the jet stream northward. This tends to lead to drought in the southern U.S. and heavy rains and flooding in the Pacific Northwest and Canada. During a La Niña year, winter temperatures are warmer than normal in the South and cooler than normal in the North.",
+      "coaching_guidance": "Accept answers that note El Niño pushes the jet stream south, causing a warmer/drier north and wetter Gulf/Southeast, while La Niña pushes it north, causing drought in the South, heavy rain/flooding in the Northwest, and a warm South/cool North temperature pattern.",
+      "grading": {
+        "core_idea": "El Niño moves the Pacific jet stream south, leading to warmer, drier conditions in the northern U.S. and wetter, flood-prone conditions in the Gulf Coast and Southeast; La Niña moves the jet stream north, producing drought in the southern U.S., heavy rain and flooding in the Pacific Northwest and Canada, and a temperature contrast of a warmer South and cooler North.",
+        "accept_ideas": [
+          "El Niño shifts the jet stream south, making the north drier and warmer and the Gulf Coast/Southeast wetter; La Niña shifts it north, causing southern drought, Northwest flooding, and a warm South/cool North.",
+          "When the jet stream moves south during El Niño, the northern U.S. gets dry and warm while the Gulf and Southeast get more rain; La Niña pushes the jet stream north, bringing drought to the South, heavy rain to the Northwest, and opposite temperature trends.",
+          "The southward jet stream in El Niño creates dry, warm northern weather and wet Gulf/Southeast weather; the northward jet stream in La Niña creates southern drought, northern flooding, and a warm-south/cool-north temperature split."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "direction of jet-stream shift",
+            "terms": [
+              "jet stream south",
+              "move south",
+              "pushes the jet stream north",
+              "jet stream north",
+              "move north"
+            ]
+          },
+          {
+            "label": "regional weather outcomes",
+            "terms": [
+              "drier",
+              "warmer",
+              "wetter",
+              "flooding",
+              "drought",
+              "heavy rains",
+              "warmer than normal in the South",
+              "cooler than normal in the North"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "El Niño can affect our weather significantly"
+            ],
+            "note": "True statement but does not specify jet-stream direction or specific regional impacts."
+          }
+        ],
+        "not_required": [
+          "the phrase \"El Niño means Little Boy\"",
+          "the term \"La Niña means Little Girl\""
+        ],
+        "confirm": "Exactly. The passage outlines opposite jet-stream shifts and contrasting weather patterns for the two events.",
+        "miss_explanation": "El Niño pushes the jet stream south, causing dry, warm conditions in the north and wet, flood-prone conditions in the Gulf Coast and Southeast; La Niña pushes it north, leading to drought in the south, heavy rain and flooding in the Northwest, and a warm-south/cool-north temperature pattern."
+      },
+      "two_choices": {
+        "prompt": "Which pairing accurately reflects the passage’s description of jet-stream shifts and their weather effects for El Niño and La Niña?",
+        "options": [
+          {
+            "key": "A",
+            "text": "El Niño moves the jet stream south, making the northern U.S. drier and warmer and the Gulf Coast/Southeast wetter; La Niña moves the jet stream north, causing drought in the southern U.S., heavy rain and flooding in the Pacific Northwest and Canada, with a warmer South and cooler North."
+          },
+          {
+            "key": "B",
+            "text": "El Niño moves the jet stream north, bringing drought to the southern U.S. and flooding to the Pacific Northwest; La Niña moves the jet stream south, making the northern U.S. wetter and the Gulf Coast drier."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A matches the passage’s explicit description of opposite jet-stream shifts and their regional weather impacts.",
+        "why_wrong": "Option B reverses the directions and outcomes, contradicting the passage."
+      }
+    }
+  ]
+}

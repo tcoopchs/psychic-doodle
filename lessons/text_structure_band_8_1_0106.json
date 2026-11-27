@@ -1,0 +1,341 @@
+{
+  "schema_version": 5,
+  "lesson_id": "text_structure_band_8_1_0106",
+  "meta": {
+    "title": "Cerebral Visual Impairment: When the Eyes Can See but the Brain Does Not Find",
+    "skill": "text_structure",
+    "skill_name": "Text Structure, Sequence & Cause-Effect",
+    "target_grade": 8,
+    "band_label": "Band 8.1",
+    "learning_goal": "Identify each stage of normal visual search, recognize how CVI disrupts those stages, and explain why a target-distractor task helps clinicians assess those disruptions.",
+    "skill_frame": "Track a multi-step visual-search process and diagnose where it breaks down.",
+    "attribution": "Marinke J. Hokken, Corinna M. Bauer. \"CEREBRAL VISUAL IMPAIRMENT: WHEN THE EYES CAN SEE BUT THE BRAIN DOES NOT FIND.\" Frontiers for Young Minds (2025).",
+    "source_url": "https://doi.org/10.3389/frym.2025.1561390",
+    "license": "CC BY 4.0 (Frontiers for Young Minds)"
+  },
+  "passage": {
+    "part_1": "Did you know that the most common visual disorder in children has little to do with damage to the eyes? It is called cerebral visual impairment (CVI). CVI happens when the brain struggles to understand visual information that it receives from the eyes, even though the eyes work perfectly fine. CVI can occur in children who were born very early, have genetic conditions, or have suffered a brain injury, such as a stroke or a traumatic head injury.\n\nYour brain and eyes are a team. Your eyes help you see objects clearly, but your brain does a lot of the hard work to figure out what you are looking at. For example, your brain helps you to name an object (identification skills), remember it (memory skills), or even grab it with your hands (visuomotor skills). In children with CVI, some of these skills do not work the way they should. But CVI is different for every child because there are so many visual skills! One of the biggest challenges children with CVI face is searching for and finding things.",
+    "part_2": "Why is searching for things so hard for children with CVI? To explain, let us first think about how children without CVI find things. Have you ever looked for your friend in a big crowd or searched for your favorite shirt in a pile of clothes? That is called visual search, and we do it all the time without even thinking about it. When you try to find your friend in a crowded room, your eyes quickly scan the scene, sending a series of sharp, colorful images to your brain. But with so many faces around, it is too much to focus on all at once! That is where your brain steps in—it filters out the faces and details that are not important right now. This skill is called visual selective attention. Once the non-important information is filtered out, your brain uses your visual identification skills (which help you recognize your friend’s face) and your visual memory skills (which help you remember what your friend looks like) to find the person you are looking for. Although this may sound like a lot, most children can do this within a second! However, some children with CVI see too much information at once. This is overwhelming, like trying to find a friend in a photo where every face looks similar. Other children with CVI might see only small pieces of the scene, making it difficult to understand the whole picture. Either way, searching for things is often tiring for children with CVI, and they need more time or help to find what they are looking for.",
+    "part_3": "In this article, we explain how clinicians and researchers work together to better understand children with CVI.\n\nWhen parents or teachers think that a child might have CVI, they meet with a special team of clinicians that includes an eye specialist, who investigates eye functions, and a neuropsychologist, who investigates how brain damage might change the way a child learns, remembers, or sees the world. To figure out how children search for things, neuropsychologists may use visual search tasks (see for two examples). The child receives a paper filled with images of objects or shapes and is instructed to find a specific item, like a red circle. This item is called the target. The other shapes are called distractors—like the blue circles and the red squares. The child must either say as quickly as possible whether the target is present (verbal response) or must cross out the targets with a pencil (motor response). Afterwards, the neuropsychologist checks how many targets the child found and how quickly the child found them."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "According to Part 1, what condition is described when the eyes work fine but the brain cannot make sense of what they see?",
+      "watch_for": "Notice which phrase links the eyes’ performance to the brain’s difficulty.",
+      "target_clue": "CVI happens when the brain struggles to understand visual information that it receives from the eyes, even though the eyes work perfectly fine.",
+      "coaching_guidance": "Accept answers that name cerebral visual impairment and explain that the brain’s difficulty interpreting visual input occurs despite normal eye function. If a student mentions eye damage, point them back to the sentence about the eyes working perfectly fine.",
+      "grading": {
+        "core_idea": "Cerebral visual impairment is a disorder where the brain cannot properly interpret visual information even though the eyes are functioning normally.",
+        "accept_ideas": [
+          "CVI is when the brain has trouble understanding visual input while the eyes are fine.",
+          "It’s a condition where the brain struggles with visual information despite normal eyes.",
+          "The disorder is called cerebral visual impairment because the eyes work but the brain doesn’t interpret the images."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "definition of CVI",
+            "terms": [
+              "CVI",
+              "brain struggles",
+              "visual information",
+              "eyes work perfectly fine"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "genetic conditions",
+              "early birth",
+              "stroke"
+            ],
+            "note": "These are causes of CVI mentioned in Part 1 but they do not define the condition itself."
+          }
+        ],
+        "not_required": [
+          "most common visual disorder",
+          "brain injury"
+        ],
+        "confirm": "Right. CVI is a brain-based visual disorder that occurs even when the eyes work perfectly.",
+        "miss_explanation": "The passage says CVI happens when the brain struggles to understand visual information from the eyes, even though the eyes work perfectly fine."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two explanations—why is the condition called CVI?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Because the brain has trouble interpreting visual input even though the eyes work normally."
+          },
+          {
+            "key": "B",
+            "text": "Because the eyes are damaged and cannot focus light properly."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly states the brain struggles to understand visual information while the eyes are fine.",
+        "why_wrong": "Eye damage is not mentioned; the disorder is defined by a brain-based processing problem."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "In Part 2, after the eyes have scanned a scene, what two mental processes does the brain apply before identification?",
+      "watch_for": "Look for the terms that describe filtering and the name given to that ability.",
+      "target_clue": "That is where your brain steps in—it filters out the faces and details that are not important right now. This skill is called visual selective attention. Once the non-important information is filtered out, your brain uses your visual identification skills (which help you recognize your friend’s face) and your visual memory skills (which help you remember what your friend looks like) to find the person you are looking for.",
+      "coaching_guidance": "Accept answers that mention the brain first filters out irrelevant details (visual selective attention) and then applies visual identification (and memory) to recognize the target. If a student talks only about scanning, redirect them to the filtering and identification steps.",
+      "grading": {
+        "core_idea": "The brain first filters out unimportant information using visual selective attention, then applies visual identification (and memory) to recognize the target.",
+        "accept_ideas": [
+          "First the brain filters out irrelevant faces and details, then it uses visual identification to find the friend.",
+          "It applies visual selective attention to discard unimportant info and then uses identification skills to recognize the target.",
+          "The process is filtering via selective attention followed by visual identification (and memory) of the person."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "mental steps after scanning",
+            "terms": [
+              "visual selective attention",
+              "filters out",
+              "visual identification",
+              "visual memory"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "sharp",
+              "colorful",
+              "images"
+            ],
+            "note": "The passage mentions sharp, colorful images being sent to the brain, but that describes the scanning stage, not the filtering/identification steps."
+          }
+        ],
+        "not_required": [
+          "crowded room",
+          "quickly scan"
+        ],
+        "confirm": "Right. After scanning, the brain filters out unimportant details and then uses identification (and memory) to locate the target.",
+        "miss_explanation": "The passage explains that the brain first filters out faces and details that aren’t important (visual selective attention) and then uses visual identification (and memory) to recognize the friend."
+      },
+      "two_choices": {
+        "prompt": "Which pair of processes correctly describes what the brain does after scanning?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The brain first memorizes every detail and then guesses which one looks brightest."
+          },
+          {
+            "key": "B",
+            "text": "The brain first filters out unimportant details (visual selective attention) and then uses visual identification to recognize the target."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage states that the brain filters out irrelevant information (visual selective attention) and then applies visual identification.",
+        "why_wrong": "Memorizing every detail and guessing brightness is not mentioned; the passage describes filtering and identification."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does visual search become more difficult for children with CVI, as explained in Part 2?",
+      "watch_for": "Identify the two ways the passage says CVI changes what children see.",
+      "target_clue": "some children with CVI see too much information at once. This is overwhelming, like trying to find a friend in a photo where every face looks similar. Other children with CVI might see only small pieces of the scene, making it difficult to understand the whole picture.",
+      "coaching_guidance": "Accept answers that note either an overload of visual detail or a fragmented view that hampers searching. If a student mentions only one of the two, prompt them to consider the other possibility.",
+      "grading": {
+        "core_idea": "CVI can cause either an overload of visual information or a fragmented view, both of which hinder searching.",
+        "accept_ideas": [
+          "Some children are overwhelmed by too much detail, while others only see tiny fragments, making it hard to locate items.",
+          "The disorder either floods the child with excessive visual input or gives them only small pieces of the scene, both of which disrupt search.",
+          "Children with CVI may see everything at once or see only bits, and either situation makes searching difficult."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "CVI visual difficulties",
+            "terms": [
+              "too much information",
+              "overwhelming",
+              "small pieces",
+              "fragmented",
+              "whole picture"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "need more time",
+              "help"
+            ],
+            "note": "The passage says searching can be tiring and children may need more time or help, but that does not explain the visual cause."
+          }
+        ],
+        "not_required": [
+          "tiring",
+          "more time"
+        ],
+        "confirm": "Right. CVI either overwhelms children with too much visual input or gives them only fragmented pieces, both of which make searching hard.",
+        "miss_explanation": "The passage explains that some children with CVI see too much information at once, while others see only small pieces of the scene, and either situation makes visual search difficult."
+      },
+      "two_choices": {
+        "prompt": "Which statement best captures why visual search is harder for children with CVI?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They may be flooded with too much detail or see only tiny fragments, making it hard to locate items."
+          },
+          {
+            "key": "B",
+            "text": "They cannot move their eyes quickly enough to scan the room."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage directly describes an overload of information or a fragmented view as the cause of difficulty.",
+        "why_wrong": "Eye-movement speed is not mentioned; the difficulty is described in terms of visual input quantity and completeness."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What purpose do the ‘target’ and ‘distractor’ objects serve in the visual search task described in Part 3?",
+      "watch_for": "Find the sentence that names each and explains the child’s job.",
+      "target_clue": "The child receives a paper filled with images of objects or shapes and is instructed to find a specific item, like a red circle. This item is called the target. The other shapes are called distractors—like the blue circles and the red squares.",
+      "coaching_guidance": "Accept answers that state the target is the item the child must locate and distractors are non-target items that must be ignored. If a student says the target is what to avoid, correct them.",
+      "grading": {
+        "core_idea": "The target is the item the child must locate, while distractors are non-target items that must be ignored.",
+        "accept_ideas": [
+          "The target is the specific shape to find; distractors are the other shapes that should be ignored.",
+          "Children look for the target and ignore the distractors.",
+          "The task asks the child to locate the target among distractor items."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "role of target vs distractor",
+            "terms": [
+              "specific item",
+              "find",
+              "ignore"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "cross out",
+              "pencil",
+              "verbal response"
+            ],
+            "note": "These describe how the child responds, not the purpose of target and distractor."
+          }
+        ],
+        "not_required": [
+          "red circle",
+          "blue circles"
+        ],
+        "confirm": "Right. The target is what the child must find, and distractors are the other shapes that must be ignored.",
+        "miss_explanation": "The passage says the child is instructed to find a specific item called the target, while the other shapes are called distractors."
+      },
+      "two_choices": {
+        "prompt": "Which description correctly explains the function of targets and distractors?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Targets are the shapes the child must avoid, while distractors are the ones they should mark."
+          },
+          {
+            "key": "B",
+            "text": "The target is the item to be found; distractors are other shapes that must be ignored."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage defines the target as the specific item to find and distractors as the other shapes.",
+        "why_wrong": "Option A reverses the roles; the passage does not say targets are to be avoided."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the whole passage, explain how the normal visual-search sequence described in Part 2 is disrupted in CVI (Part 1-2) and why clinicians use the target-distractor task (Part 3) to assess those disruptions.",
+      "watch_for": "Connect the steps of scanning, filtering, identification, memory with the CVI problems, then link the task’s focus on finding a target among distractors.",
+      "target_clue": "One of the biggest challenges children with CVI face is searching for and finding things. ... That is where your brain steps in—it filters out the faces and details that are not important right now. This skill is called visual selective attention. Once the non-important information is filtered out, your brain uses your visual identification skills (which help you recognize your friend’s face) and your visual memory skills ... . ... some children with CVI see too much information at once. ... Other children with CVI might see only small pieces of the scene, making it difficult to understand the whole picture. ... The child receives a paper filled with images of objects or shapes and is instructed to find a specific item, like a red circle. This item is called the target. The other shapes are called distractors—like the blue circles and the red squares.",
+      "coaching_guidance": "Accept answers that (1) describe the normal sequence (scan → selective attention → identification/memory) and (2) note that CVI either overloads or fragments the visual input, breaking that sequence, and (3) explain that the target-distractor task isolates the child’s ability to locate a target among irrelevant items, giving clinicians a measurable way to see where the breakdown occurs.",
+      "grading": {
+        "core_idea": "Normal visual search proceeds from scanning to selective attention, then identification and memory; CVI interferes by overwhelming or fragmenting the visual input, breaking that sequence, so clinicians use a target-distractor task to isolate the child’s ability to locate a target amid irrelevant items.",
+        "accept_ideas": [
+          "The brain normally scans, filters out unimportant details, and then uses identification and memory to find an object; CVI either floods the child with too much detail or gives only tiny pieces, so the filtering-identification steps fail, and the target-distractor task lets clinicians see how well the child can pick out a target among distractors.",
+          "In typical search the eyes scan, the brain applies visual selective attention, then identification and memory; CVI disrupts this by either overwhelming the system or providing only fragmented views, and the clinician’s target-distractor test measures the child’s ability to find a specific item despite those disruptions."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "how CVI breaks the normal sequence",
+            "terms": [
+              "overwhelming",
+              "too much information",
+              "small pieces",
+              "fragmented",
+              "filter",
+              "selective attention",
+              "identification",
+              "memory",
+              "searching difficulty"
+            ]
+          },
+          {
+            "label": "why the target-distractor task is used",
+            "terms": [
+              "target",
+              "distractor",
+              "find specific item",
+              "assess visual search",
+              "clinicians",
+              "measure response"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "need more time",
+              "help"
+            ],
+            "note": "The passage notes that searching can be tiring and children may need more time, but that does not explain the diagnostic purpose of the task."
+          }
+        ],
+        "not_required": [
+          "paper filled with images",
+          "red circle"
+        ],
+        "confirm": "Right. The normal sequence of scanning → selective attention → identification/memory is disrupted by either overload or fragmentation in CVI, and the target-distractor task lets clinicians see how well a child can locate a target among irrelevant items.",
+        "miss_explanation": "The passage shows that typical visual search moves from scanning to filtering (visual selective attention) then to identification and memory; CVI either overwhelms the child with too much detail or gives only small pieces, breaking that chain, so clinicians use a task with a target among distractors to measure the child’s ability to perform that core step."
+      },
+      "two_choices": {
+        "prompt": "Which explanation best connects the normal visual-search steps, the CVI disruption, and the purpose of the target-distractor task?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Because the task measures how quickly a child can draw pictures of the objects they see."
+          },
+          {
+            "key": "B",
+            "text": "Because CVI disrupts the filtering-identification-memory steps, the task lets clinicians see how well a child can locate a target among distractors."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explains that CVI interferes with the normal sequence and that clinicians use a target-distractor task to assess the child’s ability to find a specific item.",
+        "why_wrong": "Option A describes an unrelated skill; the passage focuses on locating a target, not drawing pictures."
+      }
+    }
+  ]
+}

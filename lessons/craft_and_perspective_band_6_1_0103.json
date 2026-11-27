@@ -1,0 +1,342 @@
+{
+  "schema_version": 5,
+  "lesson_id": "craft_and_perspective_band_6_1_0103",
+  "meta": {
+    "title": "From \"The Ransom of Red Chief\"",
+    "skill": "craft_and_perspective",
+    "skill_name": "Author's Craft, Character & Perspective",
+    "target_grade": 6,
+    "band_label": "Band 6.1",
+    "learning_goal": "Identify how the narrator’s ironic tone, exaggerated diction, and repeated foreshadowing phrase shape the reader’s perception of the kidnapping plot.",
+    "skill_frame": "Author's craft: analyze tone, diction, and foreshadowing in a first-person narrative.",
+    "attribution": "O. Henry (William Sydney Porter). \"The Ransom of Red Chief\" (1910). Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/The_ransom_of_Red_Chief_and_other_O._Henry_stories_for_boys/The_Ransom_Of_Red_Chief",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "It looked like a good thing: but wait till I tell you. We were down South, in Alabama—Bill Driscoll and myself—when this kidnapping idea struck us. It was, as Bill afterward expressed it, \"during a moment of temporary mental apparition\"; but we didn't find that out till later.\n\nThere was a town down there, as flat as a flannel-cake, and called Summit, of course. It contained inhabitants of as undeleterious and self-satisfied a class of peasantry as ever clustered around a Maypole.\n\nBill and me had a joint capital of about six hundred dollars, and we needed just two thousand dollars more to pull off a fraudulent town-lot scheme in Western Illinois with. We talked it over on the front steps of the hotel. Philoprogenitiveness, says we, is strong in semirural communities; therefore, and for other reasons, a kidnapping project ought to do better there than in the radius of newspapers that send reporters out in plain clothes to stir up talk about such things. We knew that Summit couldn't get after us with anything stronger than constables and, maybe, some lackadaisical bloodhounds and a diatribe or two in the Weekly Farmers' Budget. So, it looked good.",
+    "part_2": "We selected for our victim the only child of a prominent citizen named Ebenezer Dorset. The father was respectable and tight, a mortgage fancier and a stern, upright collection-plate passer and forecloser. The kid was a boy of ten, with bas-relief freckles, and hair the colour of the cover of the magazine you buy at the news-stand when you want to catch a train. Bill and me figured that Ebenezer would melt down for a ransom of two thousand dollars to a cent. But wait till I tell you.\n\nAbout two miles from Summit was a little mountain, covered with a dense cedar brake. On the rear elevation of this mountain was a cave. There we stored provisions.\n\nOne evening after sundown we drove in a buggy past old Dorset's house. The kid was in the street, throwing rocks at a kitten on the opposite fence.\n\n\"Hey, little boy!\" says Bill, \"would you like to have a bag of candy and a nice ride?\""
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the narrator’s repeated clause “but wait till I tell you” affect the tone of the opening sentence?",
+      "watch_for": "Notice the placement of the phrase after the claim that something “looked like a good thing.”",
+      "target_clue": "It looked like a good thing: but wait till I tell you.",
+      "coaching_guidance": "If a student mentions teasing, irony, or a promise of a surprising detail, affirm and ask them to link the phrase to the narrator’s voice. If they only note the phrase’s literal meaning, prompt them to consider how the narrator sounds to the reader.",
+      "grading": {
+        "core_idea": "The phrase adds a teasing, ironic voice that signals the narrator will reveal a humorous twist.",
+        "accept_ideas": [
+          "It creates a sarcastic, teasing tone that hints at a later surprise.",
+          "The clause signals the narrator’s playful irony and builds anticipation.",
+          "It makes the opening sound witty and self-aware, preparing the reader for humor."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "tone signaled by the repeated phrase",
+            "terms": [
+              "irony",
+              "sarcastic",
+              "teasing",
+              "playful",
+              "witty"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "good thing",
+              "kidnapping idea",
+              "Alabama"
+            ],
+            "note": "These details appear in the same sentence but do not explain the tonal effect of the phrase."
+          }
+        ],
+        "not_required": [
+          "Identifying the narrator’s name",
+          "Describing the setting of Alabama"
+        ],
+        "confirm": "The phrase adds a teasing, ironic voice that hints at a humorous twist.",
+        "miss_explanation": "The narrator’s “but wait till I tell you” is a sarcastic cue that the story will turn out comically, not a straightforward warning."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what tonal effect does the repeated clause create?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It adds a teasing, ironic voice that hints the story will be humorous."
+          },
+          {
+            "key": "B",
+            "text": "It signals a serious, solemn warning about danger."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage uses the clause to tease the reader, creating a playful, ironic tone.",
+        "why_wrong": "The clause does not convey solemn danger; it prepares a comic reveal."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does the comparison “as flat as a flannel-cake” accomplish in the narrator’s portrait of Summit?",
+      "watch_for": "Look at the sentence that describes the town’s shape.",
+      "target_clue": "There was a town down there, as flat as a flannel-cake, and called Summit, of course.",
+      "coaching_guidance": "Encourage students to discuss exaggeration or humor. If they only note that the town is flat, ask how the unusual simile changes the reader’s impression.",
+      "grading": {
+        "core_idea": "The simile creates a humorous, exaggerated picture that emphasizes the town’s plainness.",
+        "accept_ideas": [
+          "It uses hyperbole to make the town seem comically ordinary.",
+          "The comparison adds a playful exaggeration that highlights how unremarkable Summit is.",
+          "It gives a vivid, over-the-top image that underscores the narrator’s mocking tone."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "effect of exaggerated comparison",
+            "terms": [
+              "humorous",
+              "exaggerated",
+              "plain",
+              "picture",
+              "simile"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Summit",
+              "town",
+              "called Summit"
+            ],
+            "note": "These are factual details but do not explain the purpose of the simile."
+          }
+        ],
+        "not_required": [
+          "The exact location of Summit",
+          "The narrator’s capital amount"
+        ],
+        "confirm": "The simile creates a humorous, exaggerated picture that emphasizes the town’s plainness.",
+        "miss_explanation": "The comparison is not meant to give a precise geographic description; it is a playful exaggeration that colors the narrator’s view of Summit."
+      },
+      "two_choices": {
+        "prompt": "Choose the best description of the simile’s purpose.",
+        "options": [
+          {
+            "key": "A",
+            "text": "It provides a precise geological measurement of the town’s altitude."
+          },
+          {
+            "key": "B",
+            "text": "It creates a humorous, exaggerated picture that emphasizes the town’s plainness."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The phrase “as flat as a flannel-cake” is a vivid exaggeration meant to be funny, not scientific.",
+        "why_wrong": "Option A misreads the simile as a literal measurement, which it is not."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Why does the narrator repeat “but wait till I tell you” after describing Ebenezer Dorset’s expected ransom reaction?",
+      "watch_for": "Find the sentence that follows the ransom estimate.",
+      "target_clue": "Bill and me figured that Ebenezer would melt down for a ransom of two thousand dollars to a cent. But wait till I tell you.",
+      "coaching_guidance": "Guide students to see the phrase as a signal of forthcoming surprise or comic detail. If they only state that the narrator expects a large ransom, ask what the phrase promises beyond that expectation.",
+      "grading": {
+        "core_idea": "The repeated phrase signals that a surprising or comic detail about Ebenezer’s reaction is about to follow, building anticipation.",
+        "accept_ideas": [
+          "It hints that an unexpected twist regarding the ransom will be revealed.",
+          "The clause creates anticipation for a humorous or ironic detail.",
+          "It prepares the reader for a surprising follow-up to the ransom expectation."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "foreshadowing created by the repeated phrase",
+            "terms": [
+              "foreshadow",
+              "anticipation",
+              "hint",
+              "promise",
+              "surprise",
+              "comic"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "two thousand dollars",
+              "melt down",
+              "ransom"
+            ],
+            "note": "These are the factual details of the ransom, not the purpose of the phrase."
+          }
+        ],
+        "not_required": [
+          "The kid’s freckles",
+          "The description of the mountain"
+        ],
+        "confirm": "The phrase signals that a surprising or comic detail about Ebenezer’s reaction is about to follow.",
+        "miss_explanation": "The clause does not warn of failure; it builds anticipation for a humorous twist."
+      },
+      "two_choices": {
+        "prompt": "What does the repeated clause indicate at this point in the narrative?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It warns the reader that the kidnapping will fail."
+          },
+          {
+            "key": "B",
+            "text": "It signals that a surprising or comic detail about the ransom situation is about to follow."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The narrator uses “but wait till I tell you” to tease a forthcoming humorous twist regarding Ebenezer’s reaction.",
+        "why_wrong": "Option A misinterprets the phrase as a warning of failure rather than a tease."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does the description of the boy throwing rocks at a kitten contribute to the narrator’s ironic voice?",
+      "watch_for": "Locate the line about the kid’s actions on the street.",
+      "target_clue": "The kid was in the street, throwing rocks at a kitten on the opposite fence.",
+      "coaching_guidance": "Encourage students to discuss the contrast between a child’s expected innocence and the petty cruelty, and how that contrast is presented with a dry, amused tone.",
+      "grading": {
+        "core_idea": "The petty cruelty is presented humorously, reinforcing the narrator’s playful, ironic perspective on the situation.",
+        "accept_ideas": [
+          "It uses a small, mischievous act to highlight the boy’s mischievous nature in a tongue-in-cheek way.",
+          "The detail adds a darkly comic contrast that underlines the narrator’s sarcastic tone.",
+          "By describing the cruelty lightly, the narrator keeps the overall voice ironic and amused."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "ironic effect of the cruel act",
+            "terms": [
+              "irony",
+              "contrast",
+              "humor",
+              "sarcastic",
+              "playful"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "ten years old",
+              "bas-relief freckles"
+            ],
+            "note": "These are factual details about the boy, not about the tonal effect of his action."
+          }
+        ],
+        "not_required": [
+          "The exact location of the mountain",
+          "The description of the cedar brake"
+        ],
+        "confirm": "The petty cruelty is presented humorously, reinforcing the narrator’s playful, ironic perspective.",
+        "miss_explanation": "The narrator does not condemn the act seriously; instead, the description is delivered with a dry, amused tone that adds irony."
+      },
+      "two_choices": {
+        "prompt": "What role does the boy’s rock-throwing play in shaping the narrator’s voice?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It shows the boy’s gentle concern for animals, suggesting kindness."
+          },
+          {
+            "key": "B",
+            "text": "It uses a petty, cruel act to humorously highlight the boy’s mischievous nature, reinforcing the narrator’s playful sarcasm."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The detail is presented with a tongue-in-cheek tone that adds irony and humor.",
+        "why_wrong": "Option A misreads the action as compassionate, which contradicts the text."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Across the whole excerpt, how do the narrator’s exaggerated descriptions and the recurring “but wait till I tell you” together shape the perspective on the kidnapping scheme?",
+      "watch_for": "Consider both the vivid similes in Part 1 and the repeated teasing clause in Part 2.",
+      "target_clue": "It looked like a good thing: but wait till I tell you ... Bill and me figured that Ebenezer would melt down for a ransom of two thousand dollars to a cent. But wait till I tell you.",
+      "coaching_guidance": "Ask students to connect the over-the-top diction (e.g., “flannel-cake,” “temporary mental apparition”) with the teasing refrain, and to explain how that pairing frames the scheme as a comic, self-aware caper rather than a serious crime.",
+      "grading": {
+        "core_idea": "The flamboyant exaggeration combined with the teasing refrain presents the kidnapping as a farcical, self-conscious adventure, not a solemn crime.",
+        "accept_ideas": [
+          "The exaggerated language makes the plan sound ridiculous, while the repeated phrase adds a playful tease that signals the narrator’s ironic stance.",
+          "Together they turn a criminal scheme into a comic, over-the-top story that the narrator treats with mock seriousness.",
+          "The hyperbolic descriptions and the “but wait till I tell you” refrain work hand-in-hand to frame the plot as a humorous caper."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "exaggerated diction that creates a comic tone",
+            "terms": [
+              "exaggeration",
+              "hyperbole",
+              "over-the-top",
+              "flamboyant",
+              "playful"
+            ]
+          },
+          {
+            "label": "repeated phrase that signals irony and foreshadowing",
+            "terms": [
+              "irony",
+              "foreshadowing",
+              "repetition",
+              "teasing",
+              "anticipation"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "mortgage fancier",
+              "forecloser",
+              "cedar brake"
+            ],
+            "note": "These details are factual but do not explain how language and repetition shape the overall perspective."
+          }
+        ],
+        "not_required": [
+          "The exact distance of the mountain from Summit",
+          "The kid’s hair colour"
+        ],
+        "confirm": "The flamboyant exaggeration and the teasing refrain together present the kidnapping as a farcical, self-conscious adventure.",
+        "miss_explanation": "The narrator is not offering a sober business plan; the exaggerated diction and repeated tease turn the scheme into a comic caper."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best captures the combined effect of the narrator’s language choices?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They combine flamboyant exaggeration with a teasing refrain to present the scheme as a farcical, self-conscious adventure."
+          },
+          {
+            "key": "B",
+            "text": "They provide a sober, detailed business plan that emphasizes the seriousness of the crime."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage uses over-the-top similes and the repeated “but wait till I tell you” to mock the kidnapping plan, not to present it seriously.",
+        "why_wrong": "Option B misreads the tone; the language is humorous, not sober."
+      }
+    }
+  ]
+}

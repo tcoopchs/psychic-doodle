@@ -1,0 +1,359 @@
+{
+  "schema_version": 5,
+  "lesson_id": "craft_and_perspective_band_10_1_0103",
+  "meta": {
+    "title": "From \"The Piece of String\"",
+    "skill": "craft_and_perspective",
+    "skill_name": "Author's Craft, Character & Perspective",
+    "target_grade": 10,
+    "band_label": "Band 10.1",
+    "learning_goal": "Identify how the author’s vivid sensory details and the protagonist’s inner shame combine to create a tone of social observation and underlying tension.",
+    "skill_frame": "Author's craft: analyze how description and character perspective shape tone.",
+    "attribution": "Maupassant, Guy de. \"The Piece of String,\" in The Odd Number (1889). Translated by Jonathan Sturges. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/The_Odd_Number/The_Piece_of_String",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "It was market-day, and over all the roads round Goderville the peasants and their wives were coming towards the town. The men walked easily, lurching the whole body forward at every step. Their long legs were twisted and deformed by the slow, painful labors of the coutnry:—by bending over to plough, which is what also makes their left shoulders too high and their figures crooked; and by reaping corn, which obliges them for steadingess' sake to spread their knees too wide. Their starched blue blouses, shining as though varnished, ornamented at collar and cuffs with a little patterns of white stitch-work, and blown up big around their bony bodies, seemed exactly like balloons about to soar, but putting forth a head, two arms, and two feet.\n\nSome of these fellows dragged a cow or a calf at the end of a rope. And just behind the animal. beating it over the back with a leaf-covered branch to hasten its pace, went their wives, carrying large baskets from which came forth the heads of chickens or the heads of ducks. These women walked with steps far shorter and quicker than the men; their figures, withered and upright, were adorned with scanty little shawls pinned over their flat bosoms; and they enveloped their heads each in a white cloth, close fastened round the hair and surmounted by a cap.",
+    "part_2": "Now a char-à-banc passed by, drawn by a jerky-paced nag. It shook up strangely the two men on the seat. And the woman at the bottom of the cart held fast to its sides to lessen the hard joltings.\n\nIn the market-place at Goderville was a great crowd, a mingled multitude of men and beasts. The horns of cattle, the high and long-napped hats of wealthy peasants, the head-dresses of the women, came to the surface of that sea. And voices clamorous, sharp, shrill, made a continuous and savage din. Above it a huge burst of laughter from the sturdy lungs of a merry yokel would sometimes sound, and sometimes a long bellow from a cow tied fast to the wall of a house.\n\nIt all smelled of the stable, of milk, of hay, and of perspiration, giving off that half-human, half-animal odor which is peculiar to the men of the fields.",
+    "part_3": "Maître Hauchecorne, of Bréauté, had just arrived at Goderville, and was taking his way towards the square, when he perceived on the ground a little piece of string. Maître Hauchecorne, economical, like all true Normans, reflected that everything was worth picking up which could be of any use; and he stooped down—but painfully, because he suffered from rheumatism. He took the bit of thin cord from the ground, and was carefully preparing to roll it up when he saw Maître Malandain, the harness-maker, on his door-step, looking at him. They had once had a quarrel about a halter, and they had remained angry, bearing malice on both sides. Maître Hauchecorne was overcome with a sort of shame at being seen by his enemy a bit of string in the road. He quickly hid it beneath his blouse and then slipped it into his breeches pocket, then pretended to be still looking for something on the ground which he did not discover and finally went off toward the market-place, his head bent forward and his body almost doubled in two by rheumatic pains."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the author’s description of the peasants’ clothing contribute to the overall tone of the scene?",
+      "watch_for": "Notice the comparison of the blouses to balloons and the specific visual details.",
+      "target_clue": "Their starched blue blouses, shining as though varnished, ornamented at collar and cuffs with a little patterns of white stitch-work, and blown up big around their bony bodies, seemed exactly like balloons about to soar, but putting forth a head, two arms, and two feet.",
+      "coaching_guidance": "Guide the student to see how the exaggerated, almost comic visual metaphor frames the peasants as both fragile and slightly ridiculous, which colors the narrator’s tone.",
+      "grading": {
+        "core_idea": "The inflated, balloon-like description makes the peasants appear fragile and comic, setting a tone of gentle mockery.",
+        "accept_ideas": [
+          "It humorously exaggerates their appearance, creating a light, slightly mocking tone.",
+          "The vivid metaphor makes the peasants look fragile and absurd, giving the passage a satirical edge.",
+          "By likening the blouses to balloons, the author injects humor and a subtly critical tone."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "visual metaphor that shapes tone",
+            "terms": [
+              "balloon",
+              "inflated",
+              "blue",
+              "blouses",
+              "mockery",
+              "humor",
+              "satire"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "long legs",
+              "twisted",
+              "deformed",
+              "slow",
+              "painful"
+            ],
+            "note": "These physical details are in Part 1 but they do not explain the tonal effect of the clothing description."
+          }
+        ],
+        "not_required": [
+          "The exact shape of the peasants’ heads",
+          "The mention of cows or calves"
+        ],
+        "confirm": "The balloon-like description creates a mocking, light tone.",
+        "miss_explanation": "The author’s exaggerated visual metaphor makes the peasants seem fragile and comic, which colors the overall tone with gentle satire."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures the effect of the clothing description?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It humorously exaggerates their appearance, creating a light, slightly mocking tone."
+          },
+          {
+            "key": "B",
+            "text": "It emphasizes their wealth and status, highlighting social hierarchy."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage likens the blouses to balloons, a comic image that produces a mocking tone.",
+        "why_wrong": "Option B misreads the description; the focus is on visual exaggeration, not on wealth."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What sensory details does the author use in Part 2 to immerse the reader in the market atmosphere?",
+      "watch_for": "Focus on the sounds and smells listed in the passage.",
+      "target_clue": "voices clamorous, sharp, shrill, made a continuous and savage din ... It all smelled of the stable, of milk, of hay, and of perspiration, giving off that half-human, half-animal odor which is peculiar to the men of the fields.",
+      "coaching_guidance": "Encourage the student to point out both the auditory and olfactory images and explain how they work together to create a vivid setting.",
+      "grading": {
+        "core_idea": "The author layers loud, sharp voices with a mixture of stable, milk, hay, and sweat smells, producing a vivid, chaotic market scene.",
+        "accept_ideas": [
+          "He combines noisy, shrill sounds with animal-human odors to convey the bustling market.",
+          "The passage mixes a savage din and mixed smells of the stable, milk, hay, and perspiration to create an immersive atmosphere.",
+          "Auditory clamor together with a half-human, half-animal odor builds a vivid, hectic setting."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "auditory and olfactory details that build atmosphere",
+            "terms": [
+              "voices",
+              "din",
+              "shrill",
+              "smell",
+              "stable",
+              "milk",
+              "hay",
+              "perspiration",
+              "odor"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "white shawls",
+              "scanty",
+              "baskets",
+              "heads of chickens"
+            ],
+            "note": "These visual details appear in Part 1, not in the sensory description asked for in Part 2."
+          }
+        ],
+        "not_required": [
+          "The exact number of market-goers",
+          "The description of the cart’s jerky pace"
+        ],
+        "confirm": "The passage mixes loud, sharp sounds with mixed animal and human smells to create a vivid market atmosphere.",
+        "miss_explanation": "By pairing a savage din with a half-human, half-animal odor, the author immerses the reader in a noisy, earthy market setting."
+      },
+      "two_choices": {
+        "prompt": "Which option accurately reflects the sensory strategy used in Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The passage focuses mainly on visual descriptions of stalls and colors."
+          },
+          {
+            "key": "B",
+            "text": "It combines loud, sharp noises with mixed animal and human smells to convey the bustling market."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The excerpt explicitly lists clamorous voices and a blend of stable, milk, hay, and perspiration odors.",
+        "why_wrong": "Option A ignores the auditory and olfactory details that dominate the passage."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How does the passage reveal Hauchecorne’s inner conflict when he spots the piece of string?",
+      "watch_for": "Look for the emotions described and the reminder of the earlier quarrel.",
+      "target_clue": "they had remained angry, bearing malice on both sides. Maître Hauchecorne was overcome with a sort of shame at being seen by his enemy a bit of string in the road.",
+      "coaching_guidance": "Prompt the student to connect the lingering malice from the past quarrel with the sudden feeling of shame, showing why the string matters to Hauchecorne.",
+      "grading": {
+        "core_idea": "Hauchecorne feels ashamed because his rival might think he is stealing, exposing the lingering malice between them.",
+        "accept_ideas": [
+          "He experiences shame, fearing his enemy will view him as dishonest.",
+          "His shame stems from the risk of being judged by a rival with whom he still harbors malice.",
+          "The lingering anger makes the sight of the string a source of embarrassment."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "shame and lingering malice",
+            "terms": [
+              "shame",
+              "malice",
+              "enemy",
+              "rival",
+              "angry",
+              "embarrassment"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "rheumatism",
+              "painful",
+              "bent forward"
+            ],
+            "note": "Physical pain is mentioned later in Part 3 but does not explain the emotional conflict about the string."
+          }
+        ],
+        "not_required": [
+          "The exact length of the piece of string",
+          "Details about the harness-maker’s trade"
+        ],
+        "confirm": "He feels ashamed because his rival might think he is stealing.",
+        "miss_explanation": "The passage shows Hauchecorne’s shame as a direct result of the lingering malice from a past quarrel, making the string a source of embarrassment."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best captures Hauchecorne’s reaction to the string?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He feels ashamed, fearing his rival will see him as dishonest."
+          },
+          {
+            "key": "B",
+            "text": "He feels triumphant, pleased to find something useful."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The text says he is \"overcome with a sort of shame\" when his enemy might see him with the string.",
+        "why_wrong": "Option B contradicts the explicit statement of shame."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "In what way does Hauchecorne’s physical pain influence his actions after picking up the string?",
+      "watch_for": "Notice the description of his rheumatism and how he moves afterward.",
+      "target_clue": "he stooped down—but painfully, because he suffered from rheumatism. ... his head bent forward and his body almost doubled in two by rheumatic pains.",
+      "coaching_guidance": "Ask the student to link the painful stoop and the cautious, concealed movement to the effect of his rheumatism.",
+      "grading": {
+        "core_idea": "His rheumatism forces him to move slowly and hide the string, making his actions furtive and awkward.",
+        "accept_ideas": [
+          "Because of his painful rheumatism, he conceals the string and proceeds cautiously.",
+          "The physical pain makes him bend and double over, prompting a secretive handling of the string.",
+          "His ailment limits his movement, leading him to hide the cord while appearing to search."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "physical pain shaping behavior",
+            "terms": [
+              "rheumatism",
+              "painful",
+              "bent",
+              "doubled",
+              "hurts",
+              "cautious",
+              "concealed"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "economic",
+              "Norman",
+              "useful"
+            ],
+            "note": "His economical mindset is mentioned earlier but does not explain how pain affects his actions."
+          }
+        ],
+        "not_required": [
+          "The exact location of the harness-maker’s doorstep",
+          "The color of the string"
+        ],
+        "confirm": "His rheumatism makes him bend, double over, and hide the string while moving cautiously.",
+        "miss_explanation": "The passage shows that because Hauchecorne suffers from rheumatism, he must stoop painfully and keep his body bent, which leads him to conceal the string and act furtively."
+      },
+      "two_choices": {
+        "prompt": "Which statement correctly describes the impact of Hauchecorne’s rheumatism on his behavior?",
+        "options": [
+          {
+            "key": "A",
+            "text": "His pain makes him drop the string immediately."
+          },
+          {
+            "key": "B",
+            "text": "His pain causes him to conceal the string and move cautiously, hiding his embarrassment."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The text links his painful stoop and doubled posture to a secretive handling of the string.",
+        "why_wrong": "Option A contradicts the passage, which shows he hides, not drops, the string."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the whole excerpt, how do the author’s sensory descriptions and Hauchecorne’s personal shame work together to shape the story’s tone?",
+      "watch_for": "Connect the market atmosphere with the character’s inner feelings.",
+      "target_clue": "voices clamorous, sharp, shrill, made a continuous and savage din ... It all smelled of the stable, of milk, of hay, and of perspiration, giving off that half-human, half-animal odor which is peculiar to the men of the fields ... Maître Hauchecorne was overcome with a sort of shame at being seen by his enemy a bit of string in the road.",
+      "coaching_guidance": "Guide the student to explain how the vivid, noisy, odorous market creates a lively backdrop while Hauchecorne’s concealed shame adds an undercurrent of tension, producing a tone that is both observational and uneasy.",
+      "grading": {
+        "core_idea": "The bustling, noisy, and odorous market creates a vivid backdrop, while Hauchecorne’s hidden shame adds a subtle tension, giving the passage a tone that is lively yet uneasy.",
+        "accept_ideas": [
+          "The vivid market sounds and smells set an energetic scene, and Hauchecorne’s shame introduces a quiet strain, resulting in a tone that mixes observation with discomfort.",
+          "Sensory details of clamor and animal-human odor build a lively atmosphere, and the protagonist’s embarrassed concealment injects an undercurrent of tension, shaping a tone that is both vivid and uneasy."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "sensory atmosphere (sound and smell)",
+            "terms": [
+              "voices",
+              "din",
+              "shrill",
+              "smell",
+              "stable",
+              "milk",
+              "hay",
+              "perspiration",
+              "odor"
+            ]
+          },
+          {
+            "label": "character’s shame and lingering malice",
+            "terms": [
+              "shame",
+              "malice",
+              "enemy",
+              "rival",
+              "angry",
+              "embarrassment"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "blue blouses",
+              "balloon",
+              "inflated"
+            ],
+            "note": "These visual details are vivid but do not directly address the combined effect of sound/odor and personal shame on tone."
+          }
+        ],
+        "not_required": [
+          "The exact number of peasants present",
+          "The type of cart that passes by"
+        ],
+        "confirm": "The lively market sounds and smells create a vivid backdrop, while Hauchecorne’s concealed shame adds tension, producing a tone that is both energetic and uneasy.",
+        "miss_explanation": "By pairing the chaotic, sensory market scene with the protagonist’s hidden shame, the author crafts a tone that is simultaneously vivid, observational, and subtly tense."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures how sensory detail and personal shame combine to set the passage’s tone?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The bustling, noisy, and odorous market creates a vivid backdrop, while Hauchecorne’s hidden shame adds an undercurrent of tension, giving the passage a tone that is both lively and uneasy."
+          },
+          {
+            "key": "B",
+            "text": "The passage focuses solely on the physical description of the market, with no attention to any character’s feelings."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A directly links the sensory atmosphere and Hauchecorne’s shame to the overall tone, as the excerpt demonstrates.",
+        "why_wrong": "Option B ignores the explicit mention of shame and the tonal effect of the sensory details."
+      }
+    }
+  ]
+}

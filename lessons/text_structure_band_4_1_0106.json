@@ -1,0 +1,332 @@
+{
+  "schema_version": 5,
+  "lesson_id": "text_structure_band_4_1_0106",
+  "meta": {
+    "title": "What Is a Light-Year?",
+    "skill": "text_structure",
+    "skill_name": "Text Structure, Sequence & Cause-Effect",
+    "target_grade": 4,
+    "band_label": "Band 4.1",
+    "learning_goal": "Identify how the passage defines a light-year and explains the cause-effect link between distance (in light-years) and looking back in time.",
+    "skill_frame": "Track sequential scaling and cause-effect relationships in a scientific explanation.",
+    "attribution": "NASA Space Place. \"What Is a Light-Year?.\" NASA Jet Propulsion Laboratory / NASA Science. U.S. Government work (public domain).",
+    "source_url": "https://spaceplace.nasa.gov/light-year/en/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "For most space objects, we use light-years to describe their distance. A light-year is the distance light travels in one Earth year. One light-year is about 6 trillion miles (9 trillion km). That is a 6 with 12 zeros behind it!\n\nWhen we use powerful telescopes to look at distant objects in space, we are actually looking back in time. How can this be?\n\nLight travels at a speed of 186,000 miles (or 300,000 km) per second. This seems really fast, but objects in space are so far away that it takes a lot of time for their light to reach us. The farther an object is, the farther in the past we see it.\n\nOur Sun is the closest star to us. It is about 93 million miles away. So, the Sun's light takes about 8.3 minutes to reach us. This means that we always see the Sun as it was about 8.3 minutes ago.",
+    "part_2": "The next closest star to us is about 4.3 light-years away. So, when we see this star today, we’re actually seeing it as it was 4.3 years ago. All of the other stars we can see with our eyes are farther, some even thousands of light-years away.\n\nStars are found in large groups called galaxies. A galaxy can have millions or billions of stars. The nearest large galaxy to us, Andromeda, is 2.5 million light-years away. So, we see Andromeda as it was 2.5 million years in the past. The universe is filled with billions of galaxies, all farther away than this. Some of these galaxies are much farther away.\n\nIn 2016, NASA's Hubble Space Telescope looked at the farthest galaxy ever seen, called GN-z11. It is 13.4 billion light-years away, so today we can see it as it was 13.4 billion years ago. That is only 400 million years after the big bang. It is one of the first galaxies ever formed in the universe.\n\nLearning about the very first galaxies that formed after the big bang, like this one, helps us understand what the early universe was like."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the passage define a light-year?",
+      "watch_for": "Find the sentence that tells what a light-year measures.",
+      "target_clue": "A light-year is the distance light travels in one Earth year.",
+      "coaching_guidance": "Accept answers that state the definition as a distance covered by light in a year. If a student says it is a time measurement, point them to the exact wording in Part 1.",
+      "grading": {
+        "core_idea": "A light-year measures the distance that light travels in one Earth year.",
+        "accept_ideas": [
+          "It is the distance light moves in a year.",
+          "A light-year is how far light goes in a year.",
+          "The passage says a light-year equals the distance light travels in one Earth year."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "definition of light-year",
+            "terms": [
+              "distance",
+              "light-year"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "6",
+              "trillion",
+              "miles"
+            ],
+            "note": "The passage gives the numeric size of a light-year, but that alone does not define it."
+          }
+        ],
+        "not_required": [
+          "the exact number of miles",
+          "the phrase \"one Earth year\""
+        ],
+        "confirm": "Correct. The passage defines a light-year as the distance light travels in one Earth year.",
+        "miss_explanation": "A light-year is not a measure of time; it is the distance covered by light in a year."
+      },
+      "two_choices": {
+        "prompt": "Which statement matches the passage’s definition of a light-year?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It is the distance light travels in one Earth year."
+          },
+          {
+            "key": "B",
+            "text": "It is the time it takes light to travel one Earth year."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly says a light-year is a distance, not a time.",
+        "why_wrong": "The passage does not describe a light-year as a time measurement."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "Why does the passage say we always see the Sun as it was about 8.3 minutes ago?",
+      "watch_for": "Look for the link between the Sun’s distance, the travel time of its light, and what we observe.",
+      "target_clue": "the Sun's light takes about 8.3 minutes to reach us. This means that we always see the Sun as it was about 8.3 minutes ago.",
+      "coaching_guidance": "Accept answers that connect the 8.3-minute travel time of Sunlight to the fact that we view the Sun as it was that many minutes in the past. If a student mentions brightness changes, redirect to the travel-time explanation.",
+      "grading": {
+        "core_idea": "Because Sunlight needs 8.3 minutes to travel from the Sun to Earth, we see the Sun as it was 8.3 minutes in the past.",
+        "accept_ideas": [
+          "The light takes 8.3 minutes to get here, so we see the Sun as it was 8.3 minutes ago.",
+          "We view the Sun as it was 8.3 minutes ago because its light needs that long to reach Earth.",
+          "The 8.3-minute travel time means we are looking at the Sun’s past state."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "light-travel time causes past view",
+            "terms": [
+              "reach",
+              "Earth"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "93",
+              "million",
+              "miles"
+            ],
+            "note": "The distance is given, but the question asks for the reason we see the Sun in the past."
+          }
+        ],
+        "not_required": [
+          "the exact distance of 93 million miles",
+          "the phrase \"about 8.3 minutes\""
+        ],
+        "confirm": "Right. The Sun’s light takes 8.3 minutes to reach us, so we see it as it was 8.3 minutes ago.",
+        "miss_explanation": "The passage links the Sun’s distance to a travel time of 8.3 minutes, which creates the past-view effect."
+      },
+      "two_choices": {
+        "prompt": "Which explanation matches the passage’s reason for seeing the Sun as it was 8.3 minutes ago?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Because the Sun’s brightness changes every 8.3 minutes."
+          },
+          {
+            "key": "B",
+            "text": "Because the light needs 8.3 minutes to travel from the Sun to Earth."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage states that the Sun’s light takes 8.3 minutes to reach us, causing the past view.",
+        "why_wrong": "The passage never mentions periodic brightness changes."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What relationship between distance (in light-years) and the time we see an object is described in the passage?",
+      "watch_for": "Find the sentences that connect a star’s or galaxy’s light-year distance to how far back in time we observe it.",
+      "target_clue": "So, when we see this star today, we’re actually seeing it as it was 4.3 years ago. ... So, we see Andromeda as it was 2.5 million years in the past.",
+      "coaching_guidance": "Accept answers that state the farther an object’s light-year distance, the farther back in time we are looking. If a student mentions brightness or size, point back to the cause-effect sentences.",
+      "grading": {
+        "core_idea": "The farther an object is in light-years, the further back in time we see it.",
+        "accept_ideas": [
+          "Greater distance means we view the object as it was longer ago.",
+          "The farther away something is, the farther back in time we are looking.",
+          "Distance in light-years corresponds to look-back time."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "distance-time relationship",
+            "terms": [
+              "light-years",
+              "past",
+              "years"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "nearest",
+              "large",
+              "galaxy",
+              "Andromeda"
+            ],
+            "note": "The passage gives Andromeda’s distance, but the question asks for the general relationship."
+          }
+        ],
+        "not_required": [
+          "the exact figure 4.3 light-years",
+          "the phrase \"2.5 million years in the past\""
+        ],
+        "confirm": "Exactly. The passage explains that larger light-year distances mean we see objects as they were further back in time.",
+        "miss_explanation": "The cause-effect link is that distance (in light-years) determines how far back in time we are looking."
+      },
+      "two_choices": {
+        "prompt": "Which statement reflects the passage’s description of how distance affects what we see?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The farther an object is, the further back in time we see it."
+          },
+          {
+            "key": "B",
+            "text": "Objects farther away appear brighter because they are older."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage directly ties greater distance to seeing the object further in the past.",
+        "why_wrong": "Brightness is not discussed as a function of distance in the passage."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "According to the passage, what does observing the galaxy GN-z11 allow scientists to learn about the early universe?",
+      "watch_for": "Connect the galaxy’s distance and look-back time to the statement about the big bang.",
+      "target_clue": "It is 13.4 billion light-years away, so today we can see it as it was 13.4 billion years ago. That is only 400 million years after the big bang.",
+      "coaching_guidance": "Accept answers that say GN-z11 lets us view the universe when it was only a few hundred million years old, giving insight into the first galaxies. If a student talks about expansion speed, redirect to the passage’s focus on age.",
+      "grading": {
+        "core_idea": "Seeing GN-z11 lets us look at the universe only about 400 million years after the big bang, revealing information about the first galaxies.",
+        "accept_ideas": [
+          "It shows us one of the first galaxies formed shortly after the big bang.",
+          "Observing it lets us study the universe when it was only a few hundred million years old.",
+          "GN-z11 provides a view of the early universe just 400 million years after the big bang."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "early-universe insight",
+            "terms": [
+              "400",
+              "million",
+              "years",
+              "big",
+              "bang"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "NASA's",
+              "Hubble",
+              "Space",
+              "Telescope"
+            ],
+            "note": "The telescope’s involvement is true but not the reason GN-z11 informs us about the early universe."
+          }
+        ],
+        "not_required": [
+          "the exact distance of 13.4 billion light-years",
+          "the phrase \"only 400 million years after the big bang\""
+        ],
+        "confirm": "Correct. The passage says GN-z11 lets us see the universe just 400 million years after the big bang.",
+        "miss_explanation": "Because GN-z11 is so distant, its light shows us the universe at a very early stage."
+      },
+      "two_choices": {
+        "prompt": "Which option correctly states what GN-z11 reveals about the early universe?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It proves that the universe is expanding faster now than in the past."
+          },
+          {
+            "key": "B",
+            "text": "It lets us see the universe as it was only a few hundred million years after the big bang."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage links GN-z11’s distance to seeing the universe 400 million years after the big bang.",
+        "why_wrong": "The passage does not discuss current expansion rates."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize how the passage uses distance measurements to define a light-year and to explain why looking at farther objects lets us see further back in time.",
+      "watch_for": "Combine the definition from Part 1 with the cause-effect examples from later parts.",
+      "target_clue": "A light-year is the distance light travels in one Earth year ... The farther an object is, the farther in the past we see it ... So, we see Andromeda as it was 2.5 million years in the past ... It is 13.4 billion light-years away, so today we can see it as it was 13.4 billion years ago.",
+      "coaching_guidance": "Accept answers that (1) state that a light-year measures distance, and (2) explain that because light takes time to travel, greater distances correspond to looking further into the past. If a student only gives the definition or only mentions the look-back idea, prompt them to include both parts.",
+      "grading": {
+        "core_idea": "A light-year is the distance light travels in a year, and because light takes time to travel, the farther an object is (measured in light-years), the further back in time we see it.",
+        "accept_ideas": [
+          "A light-year measures how far light goes in a year, and the farther that distance, the older the light we see.",
+          "Because a light-year is a distance, objects farther away are seen as they were farther in the past.",
+          "The passage defines a light-year as a distance and shows that greater distances mean we look further back in time."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "definition of light-year",
+            "terms": [
+              "distance",
+              "light",
+              "year"
+            ]
+          },
+          {
+            "label": "distance-time cause-effect",
+            "terms": [
+              "farther",
+              "past",
+              "years"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Sun's",
+              "8.3",
+              "minutes"
+            ],
+            "note": "The Sun example shows a short-distance case but does not capture the full definition and scaling relationship."
+          }
+        ],
+        "not_required": [
+          "the exact number 6 trillion miles",
+          "the phrase \"only 400 million years after the big bang\""
+        ],
+        "confirm": "Exactly. The passage defines a light-year as a distance and shows that greater distances let us see further back in time.",
+        "miss_explanation": "Both the definition of a light-year and the cause-effect link between distance and look-back time are needed for a complete answer."
+      },
+      "two_choices": {
+        "prompt": "Which statement best captures the passage’s overall explanation of light-years and looking back in time?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A light-year is the distance light travels in a year, and because light takes time to travel, greater distances mean we see objects as they were farther in the past."
+          },
+          {
+            "key": "B",
+            "text": "A light-year measures the time it takes light to travel one year, and looking farther away shows us objects that are larger."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly states the definition and the cause-effect relationship described throughout the passage.",
+        "why_wrong": "Option B incorrectly describes a light-year as a time measurement and misstates the effect of distance."
+      }
+    }
+  ]
+}

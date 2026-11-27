@@ -1,0 +1,369 @@
+{
+  "schema_version": 5,
+  "lesson_id": "craft_and_perspective_band_4_1_0101",
+  "meta": {
+    "title": "From \"The Imp and the Crust\"",
+    "skill": "craft_and_perspective",
+    "skill_name": "Author's Craft, Character & Perspective",
+    "target_grade": 4,
+    "band_label": "Band 4.1",
+    "learning_goal": "Identify how characters’ reactions create an ironic reversal of expectations.",
+    "skill_frame": "Author's craft: trace perspective and motivation to see how irony is built.",
+    "attribution": "Tolstoy, Leo. \"The Imp and the Crust,\" in Twenty-three Tales (1906). Translated by Louise and Aylmer Maude. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/Twenty-three_Tales/The_Imp_and_the_Crust",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "A poor peasant set out early one morning to plough, taking with him for his breakfast a crust of bread. He got his plough ready, wrapped the bread in his coat, put it under a bush, and set to work. After a while, when his horse was tired and he was hungry, the peasant fixed the plough, let the horse loose to graze, and went to get his coat and his breakfast.\n\nHe lifted the coat, but the bread was gone! He looked and looked, turned the coat over, shook it out—but the bread was gone. The peasant could not make this out at all.\n\n'That's strange,' thought he; 'I saw no one, but all the same some one has been here and has taken the bread!'\n\nIt was an imp who had stolen the bread while the peasant was ploughing, and at that moment he was sitting behind the bush, waiting to hear the peasant swear and call on the Devil.",
+    "part_2": "The peasant was sorry to lose his breakfast, but 'It can't be helped,' said he. 'After all, I shan't die of hunger! No doubt whoever took the bread needed it. May it do him good!'\n\nAnd he went to the well, had a drink of water, and rested a bit. Then he caught his horse, harnessed it, and began ploughing again.\n\nThe imp was crestfallen at not having made the peasant sin, and he went to report what had happened to the Devil, his master.\n\nHe came to the Devil and told how he had taken the peasant's bread, and how the peasant instead of cursing had said, 'May it do him good!'\n\nThe Devil was angry, and replied: 'If the man got the better of you, it was your own fault—you don't understand your business! If the peasants, and their wives after them, take to that sort of thing, it will be all up with us. The matter can't be left like that! Go back at once,' said he, 'and put things right. If in three years you don't get the better of that peasant, I'll have you ducked in holy water!'"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the peasant first explain the missing crust of bread?",
+      "watch_for": "Notice the peasant’s inner thought right after he discovers the bread is gone.",
+      "target_clue": "'That's strange,' thought he; 'I saw no one, but all the same some one has been here and has taken the bread!'",
+      "coaching_guidance": "If the student mentions only the feeling of strangeness or only the suspicion of theft, prompt them to combine both ideas. The answer must capture that he feels something is odd and that he assumes an unseen person stole the bread.",
+      "grading": {
+        "core_idea": "The peasant thinks the disappearance is odd and assumes an unseen thief took the bread.",
+        "accept_ideas": [
+          "He finds it strange and suspects someone stole it.",
+          "He feels something is off and believes a hidden person took the crust.",
+          "He notes he saw no one yet assumes a thief is responsible."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the sense of oddness",
+            "terms": [
+              "strange",
+              "odd",
+              "weird",
+              "unusual"
+            ]
+          },
+          {
+            "label": "the suspicion of theft",
+            "terms": [
+              "thief",
+              "stole",
+              "taken",
+              "someone"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "horse was tired",
+              "plough ready",
+              "wrapped the bread in his coat"
+            ],
+            "note": "These details appear in Part 1 but do not answer the question about his interpretation of the loss."
+          }
+        ],
+        "not_required": [
+          "The exact wording of the peasant’s thought before the theft",
+          "The location of the crust under the bush"
+        ],
+        "confirm": "He thinks the loss is strange and assumes an unseen thief took the bread.",
+        "miss_explanation": "The peasant’s reaction mixes bewilderment with a quick judgment that someone stole the crust, even though he saw no one."
+      },
+      "two_choices": {
+        "prompt": "Which reading best matches the peasant’s immediate conclusion?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He feels something is odd and assumes an unseen person stole the bread."
+          },
+          {
+            "key": "B",
+            "text": "He blames the imp directly for the theft."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage shows the peasant’s thought as a vague suspicion, not a named imp.",
+        "why_wrong": "The imp is not mentioned until later; the peasant’s first reaction is a generic suspicion."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does the imp hope to hear from the peasant after stealing the bread?",
+      "watch_for": "Find the sentence that explains why the imp is waiting while the peasant works.",
+      "target_clue": "while the peasant was ploughing, and at that moment he was sitting behind the bush, waiting to hear the peasant swear and call on the Devil",
+      "coaching_guidance": "Students should note both the action (waiting) and the specific words the imp wants to hear (a swear and a call to the Devil). If they mention only one, ask what the imp’s purpose is.",
+      "grading": {
+        "core_idea": "The imp wants the peasant to curse and invoke the Devil so he can report a sin.",
+        "accept_ideas": [
+          "He hopes the peasant will swear and call on the Devil.",
+          "He is waiting for the peasant to utter a curse and summon the Devil.",
+          "His goal is to hear the peasant’s profanity and invocation of the Devil."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the imp’s expectation",
+            "terms": [
+              "waiting",
+              "expect",
+              "listen"
+            ]
+          },
+          {
+            "label": "the desired utterance",
+            "terms": [
+              "swear",
+              "curse",
+              "Devil",
+              "invoke"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "bread wrapped in his coat",
+              "plough ready"
+            ],
+            "note": "These are actions in Part 1 but unrelated to the imp’s motive."
+          }
+        ],
+        "not_required": [
+          "The exact location of the imp behind the bush",
+          "The time of day the peasant set out"
+        ],
+        "confirm": "The imp is waiting to hear the peasant swear and call on the Devil.",
+        "miss_explanation": "The imp’s plan hinges on the peasant uttering a curse and invoking the Devil, which would give the imp a sin to report."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation matches the imp’s purpose?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He wants the peasant to curse and summon the Devil so he can report a sin."
+          },
+          {
+            "key": "B",
+            "text": "He hopes the peasant will thank him for the stolen bread."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly says the imp is waiting to hear the peasant swear and call on the Devil.",
+        "why_wrong": "The imp’s goal is not gratitude; it is to provoke a sinful utterance."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Describe the peasant’s response once he discovers his bread is gone.",
+      "watch_for": "Look at the dialogue that follows the peasant’s realization of the loss.",
+      "target_clue": "'It can't be helped,' said he. 'After all, I shan't die of hunger! No doubt whoever took the bread needed it. May it do him good!'",
+      "coaching_guidance": "The answer should include both the peasant’s acceptance of the loss and his generous wish toward the unknown taker. If a student mentions only one of those ideas, ask what else the peasant says about the thief.",
+      "grading": {
+        "core_idea": "The peasant accepts the loss, says he won’t starve, and wishes the thief well.",
+        "accept_ideas": [
+          "He says it can’t be helped, won’t die of hunger, and hopes the thief benefits.",
+          "He accepts the situation, notes he won’t starve, and wishes good to whoever took the bread.",
+          "He acknowledges the loss, reassures himself, and expresses goodwill toward the taker."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "acceptance of loss",
+            "terms": [
+              "accept",
+              "loss",
+              "can't",
+              "starve"
+            ]
+          },
+          {
+            "label": "generous wish",
+            "terms": [
+              "wish",
+              "good",
+              "kind",
+              "benefit"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "horse was tired",
+              "he went to the well",
+              "had a drink of water"
+            ],
+            "note": "These actions occur after the dialogue but do not answer how the peasant reacts verbally."
+          }
+        ],
+        "not_required": [
+          "The exact wording of the peasant’s thought before the theft",
+          "The location of the crust under the bush"
+        ],
+        "confirm": "He says it can’t be helped, he won’t starve, and wishes the thief good.",
+        "miss_explanation": "The peasant’s calm acceptance and generous blessing toward the unknown thief contrast sharply with the imp’s expectation of anger."
+      },
+      "two_choices": {
+        "prompt": "Which statement best captures the peasant’s attitude after the theft?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He curses the thief and vows revenge."
+          },
+          {
+            "key": "B",
+            "text": "He accepts the loss, reassures himself, and wishes the thief well."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage shows the peasant saying ‘It can’t be helped… May it do him good!’",
+        "why_wrong": "He never curses or threatens the thief; instead he expresses generosity."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What does the Devil say about the imp’s failure to make the peasant sin?",
+      "watch_for": "Read the Devil’s reply after the imp reports the peasant’s reaction.",
+      "target_clue": "Go back at once,' said he, 'and put things right.",
+      "coaching_guidance": "Students should note the Devil’s blame toward the imp and the threat to return and fix the situation. If they mention only the anger or only the threat, ask what the Devil attributes the failure to.",
+      "grading": {
+        "core_idea": "The Devil blames the imp for the peasant’s escape from sin and orders him to correct it, threatening punishment.",
+        "accept_ideas": [
+          "He says it’s the imp’s fault for not causing a sin and orders him to fix it.",
+          "He scolds the imp, says the peasant got the better of him, and threatens holy water if the imp fails.",
+          "He holds the imp responsible and warns of punishment if he doesn’t succeed in three years."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Devil's blame of imp",
+            "terms": [
+              "blames",
+              "fault",
+              "imp's failure",
+              "imp's fault"
+            ]
+          },
+          {
+            "label": "Devil's threat",
+            "terms": [
+              "holy water",
+              "three years",
+              "punishment",
+              "ducked"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "the imp went to the well",
+              "the peasant rested a bit"
+            ],
+            "note": "These actions are in Part 2 but unrelated to the Devil’s reprimand."
+          }
+        ],
+        "not_required": [
+          "The exact wording of the Devil’s full speech",
+          "The imp’s report verbatim"
+        ],
+        "confirm": "The Devil blames the imp and threatens punishment if he doesn’t get the peasant to sin.",
+        "miss_explanation": "The Devil’s anger is directed at the imp’s inability to make the peasant sin, and he orders the imp to fix the situation under threat of holy water."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation reflects the Devil’s reaction?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He scolds the imp for failing to make the peasant sin and threatens punishment."
+          },
+          {
+            "key": "B",
+            "text": "He praises the imp for trying and offers him a reward."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage shows the Devil angry, blaming the imp, and threatening holy water.",
+        "why_wrong": "The Devil never praises the imp; he is angry and punitive."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "What larger irony emerges from the peasant’s generosity and the imp’s disappointment?",
+      "watch_for": "Combine the peasant’s benevolent wish with the Devil’s angry rebuke of the imp.",
+      "target_clue": "'May it do him good!' ... 'If the man got the better of you, it was your own fault—you",
+      "coaching_guidance": "The answer should explain how the expected roles (peasant angry, imp successful) are reversed, showing that kindness thwarts the imp’s evil plan and even angers the Devil. If a student mentions only one side, ask how the two sides interact to create the irony.",
+      "grading": {
+        "core_idea": "The story irony is that the peasant’s kindness defeats the imp’s scheme, leaving the Devil angry at the imp for failing.",
+        "accept_ideas": [
+          "Kindness undercuts the imp’s attempt to cause a sin, so the Devil is frustrated.",
+          "The peasant’s generous wish flips the expected outcome, making the imp’s failure the source of the Devil’s anger.",
+          "The reversal shows that good behavior can foil evil plans, leading to the Devil’s displeasure."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "peasant’s generous response",
+            "terms": [
+              "generous",
+              "wish",
+              "good",
+              "kindness"
+            ]
+          },
+          {
+            "label": "imp’s failure and Devil’s anger",
+            "terms": [
+              "failure",
+              "angry",
+              "Devil",
+              "fault",
+              "punish"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "the horse was let loose to graze",
+              "the peasant went to the well"
+            ],
+            "note": "These details are factual actions in the story but do not explain the ironic reversal."
+          }
+        ],
+        "not_required": [
+          "The exact wording of the Devil’s full speech",
+          "The imp’s description of waiting behind the bush"
+        ],
+        "confirm": "The peasant’s kindness thwarts the imp’s plan, causing the Devil to be angry at the imp’s failure.",
+        "miss_explanation": "The irony lies in the peasant’s calm generosity preventing the imp from making him sin, which frustrates the Devil and flips the expected good-evil dynamic."
+      },
+      "two_choices": {
+        "prompt": "Which reading captures the story’s ironic reversal?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The peasant’s kindness defeats the imp’s scheme, leaving the Devil angry at the imp’s failure."
+          },
+          {
+            "key": "B",
+            "text": "Evil inevitably triumphs over kindness, as shown by the Devil’s satisfaction."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage shows the peasant wishing good to the thief and the Devil blaming the imp for not causing a sin.",
+        "why_wrong": "The story does not depict evil winning; it highlights the opposite."
+      }
+    }
+  ]
+}

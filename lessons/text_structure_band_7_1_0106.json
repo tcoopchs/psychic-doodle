@@ -1,0 +1,331 @@
+{
+  "schema_version": 5,
+  "lesson_id": "text_structure_band_7_1_0106",
+  "meta": {
+    "title": "Lunar Eclipses and Solar Eclipses",
+    "skill": "text_structure",
+    "skill_name": "Text Structure, Sequence & Cause-Effect",
+    "target_grade": 7,
+    "band_label": "Band 7.1",
+    "learning_goal": "Identify cause-effect relationships and compare the mechanisms of solar and lunar eclipses as described in the passage.",
+    "skill_frame": "Analyze sequential cause-effect and contrast structures in a scientific explanation.",
+    "attribution": "NASA Space Place. \"Lunar Eclipses and Solar Eclipses.\" NASA Jet Propulsion Laboratory / NASA Science. U.S. Government work (public domain).",
+    "source_url": "https://spaceplace.nasa.gov/eclipses/en/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "Below, check out a visualization of the April 8, 2024, total solar eclipse!\n\nWhat’s the difference between a lunar eclipse and a solar eclipse?\n\nA solar eclipse happens when the Moon gets in the way of the Sun’s light and casts its shadow on Earth. That means during the day, the Moon moves over the Sun and it gets dark. Isn’t it strange that it gets dark in the middle of the day?\n\nThis total eclipse happens about every year and a half somewhere on Earth. A partial eclipse, when the Moon doesn’t completely cover the Sun, happens at least twice a year somewhere on Earth.",
+    "part_2": "But not everyone experiences every solar eclipse. Getting a chance to see a total solar eclipse is rare. The Moon’s shadow on Earth isn’t very big, so only a small portion of places on Earth will see it. You have to be on the sunny side of the planet when it happens. You also have to be in the path of the Moon’s shadow.\n\nOn average, the same spot on Earth only gets to see a solar eclipse for a few minutes about every 375 years!\n\nExcept during the brief total phase of a total solar eclipse, when the Moon completely blocks the Sun’s bright face, it is not safe to look directly at the Sun without specialized eye protection for solar viewing.\n\nDuring a lunar eclipse, Earth gets in the way of the Sun’s light hitting the Moon. That means that during the night, a full moon fades away as Earth’s shadow covers it up.",
+    "part_3": "The Moon can also look reddish because Earth’s atmosphere absorbs the other colors while it bends some sunlight toward the Moon. Sunlight bending through the atmosphere and absorbing other colors is also why sunsets are orange and red.\n\nDuring a total lunar eclipse, the Moon is shining from all the sunrises and sunsets occurring on Earth!\n\nYou might be wondering why we don’t have a lunar eclipse every month as the Moon orbits Earth. It’s true that the Moon goes around Earth every month, but it doesn’t always get in Earth’s shadow. The Moon’s path around Earth is tilted compared to Earth’s orbit around the Sun. The Moon can be behind Earth but still get hit by light from the Sun."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "According to the passage, what specific alignment creates a solar eclipse?",
+      "watch_for": "Notice which celestial bodies are mentioned together and what role each plays in the event.",
+      "target_clue": "A solar eclipse happens when the Moon gets in the way of the Sun’s light and casts its shadow on Earth.",
+      "coaching_guidance": "Accept answers that state the Moon blocks the Sun’s light and that this casts a shadow on Earth. If a student mentions the Sun moving or Earth blocking the Moon, point them back to the sentence that names the Moon as the intervening body.",
+      "grading": {
+        "core_idea": "A solar eclipse occurs when the Moon blocks the Sun’s light, casting a shadow on Earth.",
+        "accept_ideas": [
+          "The Moon moves between the Sun and Earth, blocking sunlight.",
+          "When the Moon gets in the way of the Sun’s light, its shadow falls on Earth.",
+          "A solar eclipse is caused by the Moon covering the Sun for observers on Earth."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "cause of a solar eclipse",
+            "terms": [
+              "blocks",
+              "shadow"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "partial",
+              "twice a year",
+              "total eclipse"
+            ],
+            "note": "These details describe frequency, not the cause of the eclipse."
+          }
+        ],
+        "not_required": [
+          "the phrase \"gets in the way\"",
+          "the word \"total\""
+        ],
+        "confirm": "Exactly. The Moon blocks the Sun’s light and its shadow falls on Earth, producing a solar eclipse.",
+        "miss_explanation": "A solar eclipse happens because the Moon interposes itself between the Sun and Earth, casting a shadow on the planet."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two statements — which one correctly explains why a solar eclipse occurs?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The Moon blocks the Sun’s light, casting a shadow on Earth."
+          },
+          {
+            "key": "B",
+            "text": "The Earth moves between the Sun and Moon, creating darkness."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly says the Moon gets in the way of the Sun’s light and casts its shadow on Earth.",
+        "why_wrong": "The passage never describes the Earth moving between Sun and Moon; that would describe a lunar eclipse, not a solar one."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Why does the passage say that only a few places on Earth experience a total solar eclipse?",
+      "watch_for": "Look for language describing the size or shape of the Moon’s shadow and any geographic constraints.",
+      "target_clue": "The Moon’s shadow on Earth isn’t very big, so only a small portion of places on Earth will see it.",
+      "coaching_guidance": "Accept answers that mention the limited size of the Moon’s shadow and the need to be within its narrow path. If a student talks about time of day, redirect them to the sentence about the shadow’s size.",
+      "grading": {
+        "core_idea": "Only locations that lie within the narrow Moon-shadow path can see a total solar eclipse.",
+        "accept_ideas": [
+          "Because the Moon’s shadow is small, only a limited area experiences totality.",
+          "Only places under the narrow path of the Moon’s shadow see a total eclipse.",
+          "The shadow’s limited size means few spots on Earth get total darkness."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "limited shadow coverage",
+            "terms": [
+              "shadow",
+              "small",
+              "narrow",
+              "path",
+              "portion",
+              "places"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "sunny side",
+              "daytime",
+              "total phase"
+            ],
+            "note": "These details are true about viewing conditions but do not explain why only a few places see totality."
+          }
+        ],
+        "not_required": [
+          "the phrase \"on Earth\"",
+          "the word \"total\""
+        ],
+        "confirm": "Right. The Moon’s shadow is narrow, so only a small portion of Earth falls under it during a total eclipse.",
+        "miss_explanation": "Because the Moon’s shadow on Earth isn’t very big, only a small portion of places on Earth will see a total solar eclipse."
+      },
+      "two_choices": {
+        "prompt": "Choose the statement that best captures why total solar eclipses are rare for any given location:",
+        "options": [
+          {
+            "key": "A",
+            "text": "Only places that lie in the narrow path of the Moon’s shadow experience totality."
+          },
+          {
+            "key": "B",
+            "text": "Everyone on the daylight side of Earth sees a total solar eclipse."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explains that the Moon’s shadow is not very big, limiting totality to a small area.",
+        "why_wrong": "The passage states the opposite—that only a small portion sees it, not everyone on the sunny side."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What safety precaution does the passage advise for most of a solar eclipse, and why?",
+      "watch_for": "Identify the condition under which looking at the Sun is unsafe and the recommended protective measure.",
+      "target_clue": "Except during the brief total phase of a total solar eclipse, when the Moon completely blocks the Sun’s bright face, it is not safe to look directly at the Sun without specialized eye protection for solar viewing.",
+      "coaching_guidance": "Accept answers that mention using specialized eye protection because the Sun’s bright face is still visible. If a student says the Moon makes it safe, point them to the exception clause about the brief total phase.",
+      "grading": {
+        "core_idea": "Outside the brief total phase, looking directly at the Sun is unsafe and requires specialized eye protection.",
+        "accept_ideas": [
+          "You need special eye protection because the Sun’s bright face is still visible.",
+          "It is unsafe to look at the Sun without protection except during the brief total phase.",
+          "Specialized solar-viewing glasses are required for most of the eclipse."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "need for eye protection",
+            "terms": [
+              "unsafe",
+              "specialized",
+              "eye"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "sunny side",
+              "path of shadow",
+              "total phase"
+            ],
+            "note": "These are true viewing details but do not address the safety recommendation."
+          }
+        ],
+        "not_required": [
+          "the phrase \"brief total phase\"",
+          "the word \"solar\""
+        ],
+        "confirm": "Correct. Except during the brief total phase, you must use specialized eye protection because the Sun’s bright face remains dangerous to look at.",
+        "miss_explanation": "The passage says it is not safe to look directly at the Sun without specialized eye protection except during the brief total phase."
+      },
+      "two_choices": {
+        "prompt": "Select the accurate safety rule for most of a solar eclipse:",
+        "options": [
+          {
+            "key": "A",
+            "text": "The Moon’s shadow makes the Sun completely safe to view without any protection."
+          },
+          {
+            "key": "B",
+            "text": "Looking at the Sun without specialized eye protection can damage your eyes because the Sun’s bright face remains visible."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly warns that it is unsafe to look at the Sun without specialized eye protection except during the brief total phase.",
+        "why_wrong": "The passage states the opposite; the Moon’s shadow does not make the Sun safe to view without protection."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "Explain why the Moon often appears reddish during a total lunar eclipse.",
+      "watch_for": "Focus on the role of Earth’s atmosphere and how it treats different colors of sunlight.",
+      "target_clue": "The Moon can also look reddish because Earth’s atmosphere absorbs the other colors while it bends some sunlight toward the Moon.",
+      "coaching_guidance": "Accept answers that mention Earth’s atmosphere filtering out other colors and bending red light toward the Moon. If a student says the Moon itself glows red, redirect them to the atmospheric explanation.",
+      "grading": {
+        "core_idea": "Earth’s atmosphere absorbs other colors and bends red sunlight toward the Moon, giving it a reddish appearance.",
+        "accept_ideas": [
+          "The atmosphere filters out blue and green light and bends red light to the Moon.",
+          "Because Earth’s atmosphere absorbs most colors and refracts red light, the Moon looks reddish.",
+          "Red light is bent through Earth’s atmosphere toward the Moon, while other colors are absorbed."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "atmospheric filtering and bending",
+            "terms": [
+              "absorbs",
+              "bends",
+              "atmosphere"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "sunsets",
+              "orange",
+              "red"
+            ],
+            "note": "The passage mentions sunsets are orange and red, but that detail is not the direct cause of the Moon’s color."
+          }
+        ],
+        "not_required": [
+          "the phrase \"other colors\"",
+          "the word \"total\""
+        ],
+        "confirm": "Exactly. Earth’s atmosphere absorbs the other colors and bends red sunlight toward the Moon, making it look reddish.",
+        "miss_explanation": "The Moon looks reddish because Earth’s atmosphere absorbs the other colors while it bends some sunlight toward the Moon."
+      },
+      "two_choices": {
+        "prompt": "Which explanation matches the passage’s reason for the Moon’s reddish hue?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The Moon itself emits red light during an eclipse."
+          },
+          {
+            "key": "B",
+            "text": "Earth’s atmosphere absorbs other colors and bends red sunlight toward the Moon, giving it a reddish hue."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage directly states that Earth’s atmosphere absorbs other colors while bending some sunlight toward the Moon, causing the reddish appearance.",
+        "why_wrong": "The passage never says the Moon emits its own red light; the color comes from Earth’s atmospheric effects."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize how the passage explains the cause-effect relationship for both solar and lunar eclipses and why lunar eclipses do not occur every month.",
+      "watch_for": "Connect the cause described for each eclipse type with the later explanation about the Moon’s tilted orbit.",
+      "target_clue": "A solar eclipse happens when the Moon gets in the way of the Sun’s light and casts its shadow on Earth. ... During a lunar eclipse, Earth gets in the way of the Sun’s light hitting the Moon. ... The Moon’s path around Earth is tilted compared to Earth’s orbit around the Sun.",
+      "coaching_guidance": "Accept answers that (1) state the Sun-Moon-Earth alignment for a solar eclipse, (2) state the Sun-Earth-Moon alignment for a lunar eclipse, and (3) note that the Moon’s orbital tilt prevents monthly lunar eclipses. If a student omits any of those three pieces, prompt them to consider the passage’s final sentence about the tilted path.",
+      "grading": {
+        "core_idea": "A solar eclipse occurs when the Moon blocks the Sun’s light for Earth, a lunar eclipse occurs when Earth blocks the Sun’s light for the Moon, and lunar eclipses are not monthly because the Moon’s orbital plane is tilted relative to Earth’s orbit.",
+        "accept_ideas": [
+          "Solar eclipses happen when the Moon gets between the Sun and Earth; lunar eclipses happen when Earth gets between the Sun and Moon, and the tilt of the Moon’s orbit means the alignment is infrequent.",
+          "The Moon blocks sunlight for a solar eclipse, Earth blocks sunlight for a lunar eclipse, and because the Moon’s path is tilted, it doesn’t line up every month.",
+          "A solar eclipse is caused by the Moon’s shadow on Earth, a lunar eclipse by Earth’s shadow on the Moon, and the tilted orbital plane prevents a monthly lunar eclipse."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "cause of each eclipse type",
+            "terms": [
+              "blocks",
+              "shadow"
+            ]
+          },
+          {
+            "label": "tilted orbital reason",
+            "terms": [
+              "plane",
+              "path"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "total phase",
+              "eye protection",
+              "reddish"
+            ],
+            "note": "These details are true about eclipses but do not address the cause-effect relationship and the tilt explanation."
+          }
+        ],
+        "not_required": [
+          "the phrase \"brief total phase\"",
+          "the word \"reddish\""
+        ],
+        "confirm": "Correct. The passage links the Moon blocking the Sun for a solar eclipse and Earth blocking the Sun for a lunar eclipse, and explains that the Moon’s tilted orbit makes lunar eclipses infrequent.",
+        "miss_explanation": "A solar eclipse happens when the Moon blocks the Sun’s light for Earth, a lunar eclipse when Earth blocks the Sun’s light for the Moon, and lunar eclipses are not monthly because the Moon’s orbital path is tilted relative to Earth’s orbit."
+      },
+      "two_choices": {
+        "prompt": "Which combined statement accurately reflects the passage’s explanation of both eclipse types and the monthly rarity of lunar eclipses?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A solar eclipse occurs when the Moon blocks the Sun’s light for Earth, a lunar eclipse occurs when Earth blocks the Sun’s light for the Moon, and lunar eclipses are not monthly because the Moon’s orbital plane is tilted relative to Earth’s orbit."
+          },
+          {
+            "key": "B",
+            "text": "Both eclipses happen every month because the Moon always lines up perfectly with the Sun and Earth, and the Moon’s orbit is not tilted, so lunar eclipses occur regularly each month."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly describes the two different alignments and notes the Moon’s tilted path as the reason lunar eclipses are not monthly.",
+        "why_wrong": "The passage states the opposite; eclipses do not occur every month due to the tilt of the Moon’s orbit."
+      }
+    }
+  ]
+}

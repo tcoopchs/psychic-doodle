@@ -1,0 +1,371 @@
+{
+  "schema_version": 5,
+  "lesson_id": "argument_evidence_band_10_1_0102",
+  "meta": {
+    "title": "NASA Data Reveals Role of Green Spaces in Cooling Cities",
+    "skill": "argument_evidence",
+    "skill_name": "Evaluating Claims & Evidence",
+    "target_grade": 10,
+    "band_label": "Band 10.1",
+    "learning_goal": "Students will explain how urban green-space strategies and population density affect city cooling, using evidence from the passage.",
+    "skill_frame": "Synthesizing Evidence: connect multiple details to articulate a complete claim.",
+    "attribution": "Gregory, Madeleine. \"NASA Data Reveals Role of Green Spaces in Cooling Cities.\" NASA Goddard Space Flight Center / NASA Science. U.S. Government work (public domain).",
+    "source_url": "https://science.nasa.gov/earth/climate-change/nasa-data-reveals-role-of-green-spaces-in-cooling-cities/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "As any urban dweller who has lived through a heat wave knows, a shady tree can make all the difference. But what happens when there’s no shade available?\n\nA recent study in Nature Communications used NASA satellite data to identify a major gap in global resilience to climate change: cities in the Global South have far less green space — and therefore less cooling capacity — than cities in the Global North. The terms Global North and Global South were used in the study to distinguish developed countries (mostly in the Northern Hemisphere) from developing nations (mostly in the Southern Hemisphere).\n\nCities tend to be hotter than nearby rural areas because of the urban heat island effect. Heat-trapping dark surfaces such as sidewalks, buildings, and roads absorb heat from the Sun’s rays, which raises the temperature of the city. Extreme heat poses serious health threats for urban residents, including dehydration, heat stroke, and even death. Though not a cure-all, greenery provides shade and releases moisture into the air, cooling the surroundings.\n\n“Cities can strategically prioritize developing new green spaces in areas that have less green space,” said Christian Braneon, a climate scientist at NASA’s Goddard Institute for Space Studies in New York who was not affiliated with this study. “Satellite data can be really helpful for this.”",
+    "part_2": "An international team of researchers led by Yuxiang Li, a doctoral student at Nanjing University, analyzed the 500 largest cities in the world to compare their cooling capacities. They used data from the Landsat 8 satellite, jointly managed by NASA and the U.S. Geological Survey, to determine how effective green space was at cooling each city.\n\nFirst, they calculated the average land surface temperature for the hottest month of 2018 for each city, as well as the average of the hottest months from 2017 to 2019. Next, the researchers used a metric called the Normalized Difference Vegetation Index (NDVI) to map how much green space each city had. The NDVI relies on the fact that healthy vegetation absorbs red light and reflects infrared light: the ratio of these wavelengths can show the density of healthy vegetation in a given satellite image.\n\nResearchers found that cities in the Global South have just 70% of the greenery-related cooling capacity of cities in the Global North. The green spaces in an average Global South city cool the temperature by about 4.5 F (2.5 C). In an average Global North city, that cooling capacity is 6.5 F (3.6 C). This compounds an existing problem: cities in the South tend to be at lower latitudes (that is, nearer to the Equator), which are predicted to see more heat extremes in the coming years.\n\n“It’s already clear that Global South countries will be impacted by heat waves, rising temperatures, and climatic extremes more than their Global North counterparts,” said Chi Xu, a professor of ecology at Nanjing University and a co-author of the study. The Global South has less capacity to adapt to heat because air conditioning is less common and power outages are more frequent.",
+    "part_3": "Why do cities in the Global South struggle to stay cool? Cities in the Global South tend to have less green space than cities in the Global North. This mirrors studies of the disparities within cities, sometimes referred to as the “luxury effect”: wealthier neighborhoods tend to have more green space than poorer neighborhoods. \"Wealthier cities also have more urban green spaces than the poorest cities,” Chi said.\n\nIt’s unlikely that urban planners can close the gap between the study’s worst-performing city (Mogadishu, Somalia) and the best-performing one (Charlotte, North Carolina).\n\nMogadishu is a dense city with a dry climate that limits vegetation growth. Still, there’s a lot that each city can learn from its neighbors. Within a given region, the researchers identified the city with the greatest cooling capacity and used that as a goal. They calculated the difference between the best-performing city in the region and every city nearby to get the potential additional cooling capacity. They found that cities’ average cooling capacity could be increased substantially — to as much as 18 F (10 C) — by systematically increasing green space quantity and quality.",
+    "part_4": "“How you utilize green space is really going to vary depending on the climate and the urban environment you’re focused on,” said Braneon, whose research at NASA focuses on climate change and urban planning.\n\nGreener cities in the U.S. and Canada have lower population densities. However, fewer people per square mile isn’t necessarily good for the environment: residents in low-density cities rely more on cars, and their houses tend to be bigger and less efficient. Braneon noted that there’s a suite of solutions beyond just planting trees or designating parks: Cities can increase cooling capacity by creating water bodies, seeding green roofs, and painting roofs or pavement lighter colors to reflect more light.\n\nWith a global study like this, urban planners can compare strategies for cities within the same region or with similar densities. “For newly urbanized areas that aren’t completely built out, there’s a lot of room to still change the design,” Braneon said."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What health threats does the passage say extreme heat poses to city residents, and how does greenery help mitigate those threats?",
+      "watch_for": "Look for two pieces in this paragraph: the list of health problems linked to heat, and the specific ways green space counters them.",
+      "target_clue": "Extreme heat poses serious health threats for urban residents, including dehydration, heat stroke, and even death. ... Though not a cure-all, greenery provides shade and releases moisture into the air, cooling the surroundings.",
+      "coaching_guidance": "If a student mentions only the threats or only the greenery benefit, acknowledge the part they captured and prompt them to locate the missing half in the same paragraph.",
+      "grading": {
+        "core_idea": "Extreme heat threatens residents with dehydration, heat stroke, and death; greenery reduces those risks by offering shade and adding moisture that cools the air.",
+        "accept_ideas": [
+          "Heat can cause dehydration, heat stroke, or even death, and trees or other green cover lower temperature by shading and adding moisture.",
+          "The passage says heat leads to dehydration, heat stroke and death, while green spaces help by providing shade and releasing moisture to cool surroundings."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the health threats caused by extreme heat",
+            "terms": [
+              "dehydration",
+              "stroke",
+              "death"
+            ]
+          },
+          {
+            "label": "the mitigating role of greenery",
+            "terms": [
+              "shade",
+              "moisture",
+              "cooling"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "urban heat island",
+              "dark surfaces",
+              "sidewalks",
+              "buildings",
+              "roads"
+            ],
+            "note": "These details appear in part_1 but they describe why cities are hotter, not the health threats or greenery benefits asked for."
+          }
+        ],
+        "not_required": [
+          "The opening line about a shady tree making all the difference",
+          "The quote from Christian Braneon"
+        ],
+        "confirm": "You identified both the health dangers—dehydration, heat stroke, death—and the way green space counters them with shade and moisture that cool the air.",
+        "miss_explanation": "Extreme heat threatens residents with dehydration, heat stroke, and death; greenery mitigates those threats by providing shade and releasing moisture that cools the surroundings."
+      },
+      "two_choices": {
+        "prompt": "Which of these statements captures both the health risks and the green-space benefit?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Heat makes cities hotter because of dark surfaces, and planting trees is the only way to lower temperatures."
+          },
+          {
+            "key": "B",
+            "text": "Extreme heat can cause dehydration, heat stroke, or death, and greenery helps by giving shade and adding moisture that cools the air."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B names the specific health threats and the two ways green space mitigates them—shade and moisture.",
+        "why_wrong": "Choice A mentions the urban heat island and trees but does not list the health threats or the moisture-cooling effect."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Describe how the researchers measured each city’s cooling capacity and name the satellite metric they used to map green space.",
+      "watch_for": "Find the sentence that explains the temperature calculation and the one that introduces the NDVI metric.",
+      "target_clue": "First, they calculated the average land surface temperature for the hottest month of 2018 for each city, as well as the average of the hottest months from 2017 to 2019. ... Next, the researchers used a metric called the Normalized Difference Vegetation Index (NDVI) to map how much green space each city had.",
+      "coaching_guidance": "If a response includes only the temperature part or only the NDVI part, confirm the correct half and ask the student to locate the other half in the same paragraph.",
+      "grading": {
+        "core_idea": "They computed each city’s average land-surface temperature for the hottest month(s) and then used the Normalized Difference Vegetation Index (NDVI) to map green-space extent.",
+        "accept_ideas": [
+          "The team averaged land-surface temperature for the hottest month (and the 2017-2019 average) and applied the NDVI metric to quantify vegetation.",
+          "Researchers measured average hottest-month temperature and used the Normalized Difference Vegetation Index to map how much green space each city had."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "temperature calculation method",
+            "terms": [
+              "average",
+              "temperature",
+              "hottest",
+              "2018",
+              "2017-2019"
+            ]
+          },
+          {
+            "label": "NDVI metric for green space",
+            "terms": [
+              "NDVI",
+              "vegetation",
+              "map"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Landsat 8",
+              "NASA",
+              "U.S. Geological Survey",
+              "500 largest cities"
+            ],
+            "note": "These details appear in part_2 but they describe data sources and sample size, not the specific measurement steps asked for."
+          }
+        ],
+        "not_required": [
+          "The fact that the study was published in Nature Communications",
+          "Quotes from Christian Braneon"
+        ],
+        "confirm": "You captured both steps: averaging the hottest-month land-surface temperature and using NDVI to map vegetation.",
+        "miss_explanation": "The researchers first calculated the average land surface temperature for the hottest month (and the 2017-2019 average) and then used the Normalized Difference Vegetation Index (NDVI) to map each city’s green-space extent."
+      },
+      "two_choices": {
+        "prompt": "Which option correctly states both the temperature method and the vegetation metric?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They counted the number of trees in each city and compared those counts to satellite images of cloud cover."
+          },
+          {
+            "key": "B",
+            "text": "They measured average land-surface temperature for the hottest month and used the NDVI to map green-space density."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B mentions the exact temperature averaging and the NDVI metric, matching the passage.",
+        "why_wrong": "Choice A invents a tree-count method and brings in cloud cover, which the passage never describes."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What explanation does the passage give for why Global South cities struggle to stay cool, and what socioeconomic pattern does it compare to?",
+      "watch_for": "Locate the sentence that links lower green space to cooling difficulty and the one that introduces the “luxury effect.”",
+      "target_clue": "Why do cities in the Global South struggle to stay cool? Cities in the Global South tend to have less green space than cities in the Global North. This mirrors studies of the disparities within cities, sometimes referred to as the “luxury effect”: wealthier neighborhoods tend to have more green space than poorer neighborhoods. \"Wealthier cities also have more urban green spaces than the poorest cities,” Chi said.",
+      "coaching_guidance": "If a student mentions only the green-space gap or only the luxury-effect comparison, acknowledge that part and prompt them to find the other sentence in the same passage.",
+      "grading": {
+        "core_idea": "Global South cities have less green space than Global North cities, and this mirrors the “luxury effect” where wealthier neighborhoods—or cities—have more green space than poorer ones.",
+        "accept_ideas": [
+          "The passage says the cooling problem stems from lower green-space coverage in the South, a pattern similar to the luxury effect where richer areas have more vegetation.",
+          "Less green space in Global South cities explains their cooling difficulty, and the same disparity appears in wealthier versus poorer neighborhoods (the luxury effect)."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "green-space disparity between Global South and North",
+            "terms": [
+              "less",
+              "green",
+              "South",
+              "North"
+            ]
+          },
+          {
+            "label": "the luxury-effect socioeconomic pattern",
+            "terms": [
+              "luxury",
+              "wealthier",
+              "poorer",
+              "green"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Mogadishu",
+              "Somalia",
+              "Charlotte",
+              "North Carolina",
+              "dry climate"
+            ],
+            "note": "These city examples appear later in part_3 but they do not explain the overall cooling disparity or the luxury-effect comparison."
+          }
+        ],
+        "not_required": [
+          "The statement that Mogadishu is a dense city with a dry climate",
+          "The quote from Chi Xu about heat-wave impacts"
+        ],
+        "confirm": "You identified both the lower green-space level in Global South cities and the luxury-effect analogy that links wealth to more vegetation.",
+        "miss_explanation": "The passage explains that Global South cities have less green space than Global North cities, and this mirrors the “luxury effect,” where wealthier neighborhoods (or cities) enjoy more green space than poorer ones."
+      },
+      "two_choices": {
+        "prompt": "Which reading captures both the green-space gap and the socioeconomic comparison?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Global South cities have less green space than Global North cities, a pattern that reflects the “luxury effect” where wealthier areas have more vegetation than poorer ones."
+          },
+          {
+            "key": "B",
+            "text": "The cooling problem in the Global South is due only to higher latitudes, and wealth does not affect green-space distribution."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A includes both the green-space disparity and the luxury-effect comparison exactly as the passage states.",
+        "why_wrong": "Choice B misstates the cause (latitude) and denies the socioeconomic link, contradicting the passage."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_4",
+      "prompt": "Beyond planting trees, what other strategies does Braneon suggest for boosting urban cooling, and how does population density influence the environmental trade-offs of greener cities?",
+      "watch_for": "Find the list of alternative solutions and the sentence that discusses lower population density and its downsides.",
+      "target_clue": "Greener cities in the U.S. and Canada have lower population densities. However, fewer people per square mile isn’t necessarily good for the environment: residents in low-density cities rely more on cars, and their houses tend to be bigger and less efficient. Braneon noted that there’s a suite of solutions beyond just planting trees or designating parks: Cities can increase cooling capacity by creating water bodies, seeding green roofs, and painting roofs or pavement lighter colors to reflect more light.",
+      "coaching_guidance": "If a response mentions only the alternative solutions or only the density discussion, confirm that part and ask the student to locate the missing piece in the same paragraph.",
+      "grading": {
+        "core_idea": "Braneon proposes water bodies, green roofs, and lighter-colored roofs or pavement as cooling measures, and notes that greener U.S./Canada cities have lower density, which can increase car use and larger, less efficient homes.",
+        "accept_ideas": [
+          "He suggests adding water features, green roofs, and reflective surfaces, while pointing out that lower density can lead to more driving and bigger, less efficient houses.",
+          "Beyond trees, Braneon mentions water bodies, green roofs, and light-colored roofs or pavement, and warns that low-density greener cities may rely more on cars and have larger, inefficient homes."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "alternative cooling strategies",
+            "terms": [
+              "water",
+              "green roofs",
+              "light roofs",
+              "pavement"
+            ]
+          },
+          {
+            "label": "density-related trade-offs",
+            "terms": [
+              "density",
+              "cars",
+              "homes"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "painting roofs",
+              "painting pavement",
+              "seeding green roofs"
+            ],
+            "note": "These are part of the alternative strategies but alone do not address the density trade-offs asked for."
+          }
+        ],
+        "not_required": [
+          "The quote about how utilization varies by climate",
+          "The mention of newly urbanized areas having design flexibility"
+        ],
+        "confirm": "You covered both the extra measures—water bodies, green roofs, lighter surfaces—and the nuance that lower density can increase car use and larger, less efficient homes.",
+        "miss_explanation": "Braneon suggests creating water bodies, seeding green roofs, and painting roofs or pavement lighter to reflect more light, and notes that greener U.S./Canada cities have lower population densities, which can lead to more car reliance and larger, less efficient houses."
+      },
+      "two_choices": {
+        "prompt": "Which option correctly includes both the extra cooling measures and the density trade-off?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He says planting more trees is the only needed solution, and that higher density always improves environmental outcomes."
+          },
+          {
+            "key": "B",
+            "text": "He recommends water bodies, green roofs, and lighter-colored roofs or pavement, and points out that lower density can increase car use and larger, inefficient homes."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B lists the three alternative strategies and the density-related consequences exactly as described.",
+        "why_wrong": "Choice A ignores the alternative measures and misstates the relationship between density and environmental impact."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "According to the passage, how much could a city’s cooling capacity increase by systematically adding green space, and what data-driven method did researchers use to estimate that potential?",
+      "watch_for": "Locate the sentence about the possible 18 °F increase and the earlier description of the satellite-based NDVI analysis.",
+      "target_clue": "They found that cities’ average cooling capacity could be increased substantially — to as much as 18 F (10 C) — by systematically increasing green space quantity and quality. ... They used data from the Landsat 8 satellite, jointly managed by NASA and the U.S. Geological Survey, to determine how effective green space was at cooling each city.",
+      "coaching_guidance": "If a student mentions only the temperature increase or only the satellite method, validate that part and ask them to retrieve the missing detail from the same passage.",
+      "grading": {
+        "core_idea": "The study estimates that systematic green-space expansion could raise cooling capacity by up to 18 °F (10 °C), and this estimate comes from analysis of Landsat 8 satellite data using the NDVI metric.",
+        "accept_ideas": [
+          "Researchers say adding green space could boost cooling by as much as 18 °F, based on Landsat 8 satellite and NDVI analysis.",
+          "The potential increase is up to 18 °F (10 °C), derived from satellite-derived NDVI measurements of green-space effectiveness."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "potential temperature increase",
+            "terms": [
+              "18",
+              "increase",
+              "cooling"
+            ]
+          },
+          {
+            "label": "satellite-based estimation method",
+            "terms": [
+              "Landsat",
+              "NDVI",
+              "NASA",
+              "USGS"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Mogadishu",
+              "Charlotte",
+              "regional best-performing city",
+              "potential additional cooling capacity"
+            ],
+            "note": "These details discuss regional comparisons, not the overall 18 °F potential or the satellite method."
+          }
+        ],
+        "not_required": [
+          "The fact that the study examined the 500 largest cities",
+          "Quotes from Chi Xu about heat-wave impacts"
+        ],
+        "confirm": "You identified both the 18 °F (10 °C) possible boost and the Landsat 8/NDVI satellite analysis that produced that estimate.",
+        "miss_explanation": "The passage states that systematic green-space addition could raise cooling capacity by up to 18 °F (10 °C), and this figure comes from analysis of Landsat 8 satellite data using the NDVI metric."
+      },
+      "two_choices": {
+        "prompt": "Which reading accurately reflects both the magnitude of the possible cooling gain and the way researchers arrived at that figure?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Systematic green-space addition could increase cooling capacity by as much as 18 °F (10 °C), a figure derived from Landsat 8 satellite data and NDVI analysis."
+          },
+          {
+            "key": "B",
+            "text": "Adding more trees might lower city temperatures by a few degrees, based on ground-level temperature sensors in a handful of neighborhoods."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A mentions the 18 °F potential and the Landsat 8/NDVI satellite approach, matching the passage.",
+        "why_wrong": "Choice B invents a different method (ground sensors) and downplays the temperature gain, which the passage does not state."
+      }
+    }
+  ]
+}

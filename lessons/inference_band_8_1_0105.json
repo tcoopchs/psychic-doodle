@@ -1,0 +1,367 @@
+{
+  "schema_version": 5,
+  "lesson_id": "inference_band_8_1_0105",
+  "meta": {
+    "title": "Little Memory Editors Living Inside Your Brain",
+    "skill": "inference",
+    "skill_name": "Making Inferences",
+    "target_grade": 8,
+    "band_label": "Band 8.1",
+    "learning_goal": "Use explicit details from the passage to infer how the brain handles memory gaps and event boundaries.",
+    "skill_frame": "Make inferences by linking concrete textual evidence to unstated ideas.",
+    "attribution": "Jie Zheng, Gordon Chen, Gabriel Kreiman et al.. \"LITTLE MEMORY EDITORS LIVING INSIDE YOUR BRAIN.\" Frontiers for Young Minds (2023).",
+    "source_url": "https://doi.org/10.3389/frym.2023.968856",
+    "license": "CC BY 4.0 (Frontiers for Young Minds)"
+  },
+  "passage": {
+    "part_1": "Imagine a typical school day. You attend classes in math, science, and language. Can you remember every sentence each teacher said? Probably not. But you will almost certainly remember something from each class. Maybe a mathematical equation, a puzzling scientific observation, a new grammar rule, or even a joke that a classmate told you in the middle of class. When you get home and your mom or dad asks about your day at school, how will you describe it? Will you tell them all the details of your day in the specific order that you experienced them? Probably not. In fact, you might have a hard time remembering whether the new joke happened before science class or after. This is because we extract only the important moments or events from what we experience and store them in memory [].",
+    "part_2": "It is harder to retrieve memory events across different situations or contexts, such as things that happened in math class vs. things that occurred in science class. This is related to the well-known “doorway” effect [], in which a person’s memory of what happened in one room declines when they pass through a doorway into another room. This transition from one situation or context to another is called a context shift. Have you ever gone into a room with some purpose in mind, but forget what that reason was once you got there? If so, you experienced the “doorway” effect. So, context shifts mark the beginning and the end of an event, or in other words, the event boundaries. How do our brains detect event boundaries?",
+    "part_3": "The brain is made up of cells called neurons that transmit and process information from the outside world (For more information on how the brain communicates with the body, see this Frontiers for Young Minds article). Think of neurons as existing in one of two states: activate or inactive. Neurons can switch between these two states at any moment. Twenty patients with a brain disorder called drug-resistant epilepsy volunteered to participate in our study (For more information on epilepsy, see this Frontiers for Young Minds article). These patients had measuring devices called electrodes implanted inside various brain regions, to diagnose which parts of the brain their seizures were coming from. For our study, we could also use these electrodes to “listen in” on the brain to understand how our brains detect event boundaries. When neurons near the electrode are active, we see small upticks (triangles in ) in the signals we record from the brain’s neurons.\n\nWhile we monitored their neural signals, the participants did a memory experiment (). They watched ninety silent video clips containing different kinds of boundaries. Clips with no boundaries contained continuous footage, without any editing. Clips with soft and hard boundaries both contained scene transitions, like you have probably seen between scenes in the movies. Soft boundaries cut to a related scene, but hard boundaries cut to a completely unrelated scene. For example, a scene of a person barbecuing that switches from a side view to a back view is a soft boundary, while a scene that changes from making coffee to folding an umbrella is a hard boundary ()."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "Why might you struggle to recall whether the joke came before or after science class?",
+      "watch_for": "Notice the sentence that explains what the brain does with the flood of classroom details.",
+      "target_clue": "This is because we extract only the important moments or events from what we experience and store them in memory []",
+      "coaching_guidance": "Encourage the student to point to the reason given for forgetting order, not to list the examples of things remembered.",
+      "grading": {
+        "core_idea": "We forget exact order because we keep only the important moments and discard less-important details.",
+        "accept_ideas": [
+          "The brain stores only key events, so the precise sequence gets lost.",
+          "We extract important moments and discard the rest, which makes the order fuzzy.",
+          "Memory keeps the gist, not the exact timing of each detail."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the brain’s selective storage of important moments",
+            "terms": [
+              "important moments",
+              "key events",
+              "extract",
+              "store",
+              "memory",
+              "selective",
+              "gist",
+              "discard"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "joke",
+              "math",
+              "science",
+              "grammar rule"
+            ],
+            "note": "These are examples of things remembered, but they do not explain why order is lost."
+          }
+        ],
+        "not_required": [
+          "the specific joke",
+          "the math equation"
+        ],
+        "confirm": "Exactly. The passage says we keep only the important moments, so the precise order can slip away.",
+        "miss_explanation": "The difficulty isn’t about the joke itself; it’s because the brain extracts only the important events and stores those."
+      },
+      "two_choices": {
+        "prompt": "Which reading matches what the passage says about why the order of events is hard to remember?",
+        "options": [
+          {
+            "key": "A",
+            "text": "We keep only the important moments, so the exact sequence can be lost."
+          },
+          {
+            "key": "B",
+            "text": "We forget because the teachers never repeat the information."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly links forgetting order to extracting only important moments.",
+        "why_wrong": "The passage never mentions teachers repeating information as a cause."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Explain what the “doorway” effect is and how the passage labels the underlying process.",
+      "watch_for": "Find the definition of the doorway effect and the term the author uses for the shift between rooms.",
+      "target_clue": "This is related to the well-known “doorway” effect [], in which a person’s memory of what happened in one room declines when they pass through a doorway into another room. This transition from one situation or context to another is called a context shift.",
+      "coaching_guidance": "Accept any answer that mentions memory decline when moving through a doorway and names the transition as a context shift.",
+      "grading": {
+        "core_idea": "The doorway effect describes memory decline when moving through a doorway, and the transition is called a context shift.",
+        "accept_ideas": [
+          "Memory gets weaker after passing through a doorway, which the author calls a context shift.",
+          "When you go from one room to another, you forget what you intended, and that change is a context shift.",
+          "The passage says the doorway effect is a drop in memory that occurs during a context shift."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "memory decline when passing through a doorway",
+            "terms": [
+              "doorway effect",
+              "memory declines",
+              "forget",
+              "drops",
+              "passes through a doorway"
+            ]
+          },
+          {
+            "label": "the term for the transition",
+            "terms": [
+              "context shift",
+              "transition",
+              "situation change",
+              "context"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "joke",
+              "science class",
+              "math class"
+            ],
+            "note": "These are examples of everyday memories, not the definition of the doorway effect."
+          }
+        ],
+        "not_required": [
+          "the brackets []",
+          "the citation"
+        ],
+        "confirm": "Correct. The doorway effect is a memory drop when you cross a doorway, and the passage calls that transition a context shift.",
+        "miss_explanation": "The answer must mention both the memory decline and the label “context shift.”"
+      },
+      "two_choices": {
+        "prompt": "Which statement best captures the passage’s explanation of the doorway effect?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It is a feeling of fatigue that occurs when you walk through a doorway, and the shift is called a time lapse."
+          },
+          {
+            "key": "B",
+            "text": "It is a memory drop that happens when you move between rooms, and the shift is called a context shift."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage defines the doorway effect as a memory decline and names the transition a context shift.",
+        "why_wrong": "The passage does not describe fatigue or time passing; it links the effect to memory decline."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How do the researchers know when neurons near an electrode are active?",
+      "watch_for": "Locate the description of what the recorded brain signals look like when nearby neurons fire.",
+      "target_clue": "When neurons near the electrode are active, we see small upticks (triangles in ) in the signals we record from the brain’s neurons.",
+      "coaching_guidance": "Accept any answer that mentions the visual “small upticks” or “triangles” as the indicator of neuronal activity.",
+      "grading": {
+        "core_idea": "Active neurons produce small upticks (shown as triangles) in the recorded brain signals.",
+        "accept_ideas": [
+          "The recordings show tiny spikes, illustrated as triangles, when nearby neurons fire.",
+          "Small upticks in the signal, drawn as triangles, indicate neuronal activation.",
+          "Upticks (triangles) in the signal reveal that neurons near the electrode are active."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "visual indicator of neuronal firing",
+            "terms": [
+              "small upticks",
+              "triangles",
+              "spikes",
+              "signal increase",
+              "recorded signals"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "epilepsy",
+              "seizures",
+              "diagnose"
+            ],
+            "note": "These describe why the patients have electrodes, not how activity is detected."
+          }
+        ],
+        "not_required": [
+          "the number of patients",
+          "the purpose of the study"
+        ],
+        "confirm": "Right. The passage says active neurons cause small upticks (triangles) in the recorded signals.",
+        "miss_explanation": "The answer must point to the upticks/triangles as the sign of activity."
+      },
+      "two_choices": {
+        "prompt": "Which reading matches the passage’s description of how neuronal activity is identified?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Active neurons produce small upticks, shown as triangles, in the recorded brain signals."
+          },
+          {
+            "key": "B",
+            "text": "Researchers rely on patients reporting a feeling of change rather than looking at signal patterns."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly mentions small upticks (triangles) as the signal of activity.",
+        "why_wrong": "The passage specifies that activity is identified by signal upticks, not by patient reports."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "Differentiate a soft boundary from a hard boundary as used in the video clips.",
+      "watch_for": "Find the sentence that contrasts the two kinds of scene transitions.",
+      "target_clue": "Soft boundaries cut to a related scene, but hard boundaries cut to a completely unrelated scene.",
+      "coaching_guidance": "Accept answers that note the relatedness of the next scene for soft boundaries and the lack of relation for hard boundaries.",
+      "grading": {
+        "core_idea": "A soft boundary leads to a related next scene, while a hard boundary jumps to an unrelated scene.",
+        "accept_ideas": [
+          "Soft boundaries transition to a scene that is still connected, whereas hard boundaries jump to something unrelated.",
+          "When the cut is to a related scene it’s soft; when it’s to an unrelated scene it’s hard.",
+          "Related-scene cuts are soft; unrelated-scene cuts are hard."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "soft boundary = related scene transition",
+            "terms": [
+              "soft",
+              "related scene",
+              "cut to a related scene",
+              "soft boundary"
+            ]
+          },
+          {
+            "label": "hard boundary = unrelated scene transition",
+            "terms": [
+              "hard",
+              "unrelated scene",
+              "cut to a completely unrelated scene",
+              "hard boundary"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "barbecuing",
+              "coffee",
+              "umbrella"
+            ],
+            "note": "These are examples of specific scenes, not the definition of soft vs. hard."
+          }
+        ],
+        "not_required": [
+          "the length of the video clips",
+          "the silence of the clips"
+        ],
+        "confirm": "Correct. Soft boundaries stay on a related scene; hard boundaries jump to an unrelated one.",
+        "miss_explanation": "The answer must mention both the relatedness for soft and the lack of relatedness for hard."
+      },
+      "two_choices": {
+        "prompt": "Which option correctly describes the difference between soft and hard boundaries?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Soft boundaries cut to a related scene; hard boundaries cut to a completely unrelated scene."
+          },
+          {
+            "key": "B",
+            "text": "The cuts sometimes move to a scene with similar lighting, while other cuts jump to a scene with very different lighting."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage defines soft vs. hard in terms of relatedness, not lighting differences.",
+        "why_wrong": "The passage never mentions lighting as a criterion for boundary type."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "How does the passage connect everyday memory lapses like the doorway effect to the neural measurements taken during the video-clip experiment?",
+      "watch_for": "Trace the chain from the description of the doorway effect to the explanation of how electrodes record activity when participants view soft and hard boundaries.",
+      "target_clue": "This is related to the well-known “doorway” effect [], in which a person’s memory of what happened in one room declines when they pass through a doorway into another room. ... When neurons near the electrode are active, we see small upticks (triangles in ) in the signals we record from the brain’s neurons. ... Soft boundaries cut to a related scene, but hard boundaries cut to a completely unrelated scene.",
+      "coaching_guidance": "Require the student to mention both (1) the memory decline during context shifts and (2) the neural upticks recorded while participants watch clips with soft/hard boundaries.",
+      "grading": {
+        "core_idea": "The passage links the doorway-effect memory drop during context shifts to neural upticks recorded when participants view videos that contain soft and hard boundaries, showing how the brain detects event boundaries.",
+        "accept_ideas": [
+          "Memory gets weaker during a context shift (doorway effect), and researchers see neural upticks while subjects watch clips with soft/hard boundaries, indicating the brain marks those event boundaries.",
+          "The doorway effect shows forgetting across rooms; the study measures small signal spikes as participants view scenes that either smoothly continue (soft) or abruptly change (hard), revealing how the brain signals an event boundary.",
+          "By describing the doorway effect and then recording neuronal upticks during soft and hard video cuts, the text shows how context shifts are reflected in brain activity."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "memory decline during a context shift (doorway effect)",
+            "terms": [
+              "doorway effect",
+              "memory declines",
+              "context shift",
+              "forget",
+              "memory drop",
+              "room"
+            ]
+          },
+          {
+            "label": "neural upticks recorded while viewing soft/hard boundaries",
+            "terms": [
+              "neurons near the electrode",
+              "small upticks",
+              "triangles",
+              "soft boundary",
+              "hard boundary",
+              "video clips",
+              "event boundaries"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "twenty patients",
+              "epilepsy",
+              "electrodes implanted"
+            ],
+            "note": "These details describe the participants but do not explain the conceptual link between everyday memory lapses and the neural data."
+          }
+        ],
+        "not_required": [
+          "the exact number of video clips",
+          "the silence of the clips"
+        ],
+        "confirm": "Exactly. The passage ties the everyday doorway-effect forgetting to the neural upticks seen when people watch clips with soft and hard boundaries, showing how the brain detects event boundaries.",
+        "miss_explanation": "An answer must include both the memory-decline idea and the neural-measurement idea; mentioning only one part is incomplete."
+      },
+      "two_choices": {
+        "prompt": "Which synthesis best reflects the passage’s overall argument?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The doorway effect shows memory loss during context shifts, and the study records neural upticks while participants view soft and hard boundaries, linking everyday forgetting to brain activity that marks event boundaries."
+          },
+          {
+            "key": "B",
+            "text": "The doorway effect is a curiosity about doors, and the study simply measures brain waves during any video without relating them to memory."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A captures both the memory-decline description and the neural-measurement evidence, matching the passage.",
+        "why_wrong": "Option B misrepresents the purpose of the study and ignores the connection to the doorway effect."
+      }
+    }
+  ]
+}

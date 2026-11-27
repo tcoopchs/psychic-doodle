@@ -1,0 +1,379 @@
+{
+  "schema_version": 5,
+  "lesson_id": "argument_evidence_band_4_1_0104",
+  "meta": {
+    "title": "Ain't I a Woman? (1851 Speech)",
+    "skill": "argument_evidence",
+    "skill_name": "Evaluating Claims & Evidence",
+    "target_grade": 4,
+    "band_label": "Band 4.1",
+    "learning_goal": "Identify how Sojourner Truth builds her argument by pairing repeated rhetorical questions with personal evidence and logical rebuttals.",
+    "skill_frame": "Evaluating Claims & Evidence - spotting the move of questioning + lived-experience support.",
+    "attribution": "Truth, Sojourner. \"Ain't I a Woman?\" (Women's Convention, Akron, Ohio, 1851). Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/Ain%27t_I_a_Woman%3F",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "Well, children, where there is so much racket there must be something out of kilter. I think that 'twixt the negroes of the South and the women at the North, all talking about rights, the white men will be in a fix pretty soon. But what's all this here talking about?\n\nThat man over there says that women need to be helped into carriages, and lifted over ditches, and to have the best place everywhere. Nobody ever helps me into carriages, or over mud-puddles, or gives me any best place! And ain't I a woman? Look at me! Look at my arm! I have ploughed and planted, and gathered into barns, and no man could head me! And ain't I a woman? I could work as much and eat as much as a man—when I could get it—and bear the lash as well! And ain't I a woman? I have borne thirteen children, and seen most all sold off to slavery, and when I cried out with my mother's grief, none but Jesus heard me! And ain't I a woman?",
+    "part_2": "Then they talk about this thing in the head; what's this they call it? [member of audience whispers, \"intellect\"] That's it, honey. What's that got to do with women's rights or negroes' rights? If my cup won't hold but a pint, and yours holds a quart, wouldn't you be mean not to let me have my little half measure full?\n\nThen that little man in black there, he says women can't have as much rights as men, 'cause Christ wasn't a woman! Where did your Christ come from? From God and a woman! Man had nothing to do with Him.\n\nIf the first woman God ever made was strong enough to turn the world upside down all alone, these women together ought to be able to turn it back, and get it right side up again! And now they is asking to do it, the men better let them."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "Which rhetorical question does Sojourner repeat, and what personal labor experience does she cite just before that question?",
+      "watch_for": "Notice the repeated phrase and the line that describes her work in the fields and barns.",
+      "target_clue": "I have ploughed and planted, and gathered into barns, and no man could head me! And ain't I a woman?",
+      "coaching_guidance": "If the student mentions only the question or only the labor detail, acknowledge that part and prompt them to locate the other piece in the same sentence.",
+      "grading": {
+        "core_idea": "She repeats the question “And ain’t I a woman?” and supports it with the claim that she has ploughed, planted, and gathered into barns, work no man could lead.",
+        "accept_ideas": [
+          "The repeated phrase is “And ain’t I a woman?” and she backs it by saying she has ploughed, planted and gathered into barns, work no man could head.",
+          "She asks “And ain’t I a woman?” after describing her labor—ploughing, planting, and gathering into barns, which no man could direct."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the repeated rhetorical question",
+            "terms": [
+              "woman",
+              "ain’t",
+              "question",
+              "repeated"
+            ]
+          },
+          {
+            "label": "the personal labor experience",
+            "terms": [
+              "ploughed",
+              "planted",
+              "barns",
+              "work",
+              "no man"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "thirteen children",
+              "slavery",
+              "Jesus"
+            ],
+            "note": "These details appear later in part 1 but do not answer the question about the specific rhetorical question and labor evidence."
+          }
+        ],
+        "not_required": [
+          "the mention of mud-puddles",
+          "the reference to “best place”"
+        ],
+        "confirm": "You captured both halves: the repeated “And ain’t I a woman?” and the description of her field and barn work that no man could lead.",
+        "miss_explanation": "The answer needs the exact question “And ain’t I a woman?” together with the labor detail about ploughing, planting, and gathering into barns."
+      },
+      "two_choices": {
+        "prompt": "Which of these captures both the repeated question and the labor evidence?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She repeats “And ain’t I a woman?” after stating she has ploughed, planted, and gathered into barns, work no man could head."
+          },
+          {
+            "key": "B",
+            "text": "She repeats “And ain’t I a woman?” after mentioning she has borne thirteen children and sold them into slavery."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A includes the exact repeated question and the specific labor experience that precedes it.",
+        "why_wrong": "Choice B substitutes a later detail (children) that does not appear directly before the repeated question."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does Sojourner refute the claim that women need assistance into carriages and over ditches?",
+      "watch_for": "Look for the statement that describes what never happens to her and the rhetorical question that follows.",
+      "target_clue": "Nobody ever helps me into carriages, or over mud-puddles, or gives me any best place! And ain't I a woman?",
+      "coaching_guidance": "If a student only repeats the claim or only the personal denial, confirm that piece and ask them to combine both parts as the refutation.",
+      "grading": {
+        "core_idea": "She counters the claim by declaring that no one ever helps her into carriages, over mud-puddles, or gives her a “best place,” showing she manages without assistance.",
+        "accept_ideas": [
+          "She says nobody ever helps her into carriages, over mud-puddles, or gives her a best place, disproving the idea that women need such help.",
+          "By stating she never receives help into carriages or over ditches, she shows women can be self-sufficient."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the claim about women needing help",
+            "terms": [
+              "help",
+              "carriages",
+              "ditches",
+              "best place",
+              "need"
+            ]
+          },
+          {
+            "label": "her personal experience of never receiving help",
+            "terms": [
+              "nobody",
+              "never",
+              "helps",
+              "me",
+              "self",
+              "sufficient"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "ploughed",
+              "barns",
+              "thirteen children"
+            ],
+            "note": "These are true details from part 1 but do not address the specific claim about assistance."
+          }
+        ],
+        "not_required": [
+          "the phrase “look at my arm”",
+          "the reference to “the best place everywhere”"
+        ],
+        "confirm": "Exactly—you identified the claim that women need help and her counter-example that nobody ever assists her, which undermines that claim.",
+        "miss_explanation": "The answer must pair the claim about assistance with her statement that no one ever helps her."
+      },
+      "two_choices": {
+        "prompt": "Which reading correctly reflects her refutation of the assistance claim?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She admits that women always need help into carriages and over ditches, and she relies on men for that support."
+          },
+          {
+            "key": "B",
+            "text": "She says nobody ever helps her into carriages, over mud-puddles, or gives her a best place, proving women don’t need such assistance."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B accurately combines the denial of help with the rhetorical question, showing her argument against the assistance claim.",
+        "why_wrong": "Choice A misstates the passage; Sojourner does not claim women always need help."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What rhetorical question does Sojourner ask about intellect, and how does she illustrate the inequality with a cup metaphor?",
+      "watch_for": "Find the question that mentions “intellect” and the following sentence that compares cup sizes.",
+      "target_clue": "What's that got to do with women's rights or negroes' rights? ... If my cup won't hold but a pint, and yours holds a quart, wouldn't you be mean not to let me have my little half measure full?",
+      "coaching_guidance": "If a response mentions only the question or only the cup analogy, acknowledge it and prompt the student to include the missing piece.",
+      "grading": {
+        "core_idea": "She questions the relevance of intellect to rights and uses a cup-size analogy—her cup holds a pint while another holds a quart—to show the unfairness of giving women only a “half measure.”",
+        "accept_ideas": [
+          "She asks what intellect has to do with rights and then compares her pint-size cup to a quart-size cup, asking why she shouldn’t get the full measure.",
+          "By asking about intellect’s relevance, she follows with a cup metaphor that highlights the unequal “half measure” given to women."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the rhetorical question about intellect",
+            "terms": [
+              "intellect",
+              "what's that got to do",
+              "rights",
+              "question"
+            ]
+          },
+          {
+            "label": "the cup-size analogy",
+            "terms": [
+              "cup",
+              "pint",
+              "quart",
+              "half measure",
+              "mean"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "thirteen children",
+              "Jesus",
+              "slavery"
+            ],
+            "note": "These appear in part 1 but are unrelated to the intellect question and cup metaphor."
+          }
+        ],
+        "not_required": [
+          "the exact wording “honey” after the audience whisper",
+          "the reference to “member of audience whispers\""
+        ],
+        "confirm": "You captured both the intellect question and the cup analogy that illustrates the unequal “half measure” offered to women.",
+        "miss_explanation": "The answer must include the question about intellect and the cup-size comparison that follows."
+      },
+      "two_choices": {
+        "prompt": "Which option correctly combines the intellect question with the cup metaphor?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She asks what intellect has to do with rights and then says if her cup holds a pint while another holds a quart, it would be mean not to give her the full measure."
+          },
+          {
+            "key": "B",
+            "text": "She declares that intellect is irrelevant and then lists the number of children she has borne."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A includes both the rhetorical question about intellect and the cup-size illustration of unequal treatment.",
+        "why_wrong": "Choice B omits the cup analogy and adds unrelated detail."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does Sojourner counter the argument that “Christ wasn’t a woman”?",
+      "watch_for": "Locate the question about Christ’s origin and the answer that mentions a woman.",
+      "target_clue": "Where did your Christ come from? From God and a woman! Man had nothing to do with Him.",
+      "coaching_guidance": "If a student only repeats the question or only the answer, confirm that piece and ask them to provide both together as the rebuttal.",
+      "grading": {
+        "core_idea": "She asks where Christ came from and answers that He came from God and a woman, showing that a woman was essential to His existence and refuting the claim that Christ couldn’t be a woman.",
+        "accept_ideas": [
+          "By asking where Christ originated and stating He came from God and a woman, she shows women’s essential role and disproves the claim.",
+          "She counters by noting Christ’s mother was a woman, so the argument that Christ wasn’t a woman is invalid."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the claim that Christ wasn’t a woman",
+            "terms": [
+              "Christ",
+              "wasn't a woman",
+              "claim",
+              "argument"
+            ]
+          },
+          {
+            "label": "her counter-example of Christ’s mother",
+            "terms": [
+              "woman",
+              "God",
+              "mother",
+              "origin",
+              "came from"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "cup",
+              "pint",
+              "quart"
+            ],
+            "note": "These appear earlier in part 2 but do not address the Christ argument."
+          }
+        ],
+        "not_required": [
+          "the phrase “Man had nothing to do with Him”",
+          "the rhetorical “Where did your Christ come from?”"
+        ],
+        "confirm": "Correct—you identified the question about Christ’s origin and her answer that He came from a woman, which directly refutes the claim.",
+        "miss_explanation": "Both the question and the answer about Christ’s mother are required for a complete response."
+      },
+      "two_choices": {
+        "prompt": "Which reading accurately reflects her rebuttal to the “Christ wasn’t a woman” claim?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She agrees that Christ was not a woman and says men created Him without any female involvement."
+          },
+          {
+            "key": "B",
+            "text": "She asks where Christ came from and answers that He came from God and a woman, showing a woman’s essential role."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B correctly combines the question about Christ’s origin with the answer that He came from a woman, matching the passage.",
+        "why_wrong": "Choice A misrepresents the passage; Sojourner does not agree with the claim."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the overall argumentative strategy Sojourner uses across the speech.",
+      "watch_for": "Notice the pattern of repeated rhetorical questions paired with personal testimony or logical analogies that challenge prevailing claims.",
+      "target_clue": "And ain't I a woman? ... If my cup won't hold but a pint, and yours holds a quart, wouldn't you be mean not to let me have my little half measure full? ... Where did your Christ come from? From God and a woman!",
+      "coaching_guidance": "If a student mentions only the rhetorical questions or only the personal examples, confirm that part and ask them to explain how the two work together as a strategy.",
+      "grading": {
+        "core_idea": "She repeatedly poses rhetorical questions and follows each with personal experience or an analogy, using this pattern to undermine claims about women’s abilities, intellect, and religious status.",
+        "accept_ideas": [
+          "Her strategy is to ask a question, then give a lived-experience or logical illustration that disproves the claim, repeating this throughout the speech.",
+          "She uses a cycle of questioning and personal or analogical evidence to refute stereotypes about women and Black people."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the repeated rhetorical questions",
+            "terms": [
+              "question",
+              "rhetorical",
+              "ain’t",
+              "where",
+              "what's",
+              "wouldn't"
+            ]
+          },
+          {
+            "label": "the personal testimony or analogies that follow",
+            "terms": [
+              "ploughed",
+              "cup",
+              "pint",
+              "quart",
+              "Christ",
+              "woman",
+              "experience",
+              "labor"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "mud-puddles",
+              "carriages",
+              "best place"
+            ],
+            "note": "These details are true parts of the speech but do not capture the overall pattern of question + evidence."
+          }
+        ],
+        "not_required": [
+          "the exact number of children she bore",
+          "the specific mention of “Jesus”"
+        ],
+        "confirm": "Well done—you identified the core pattern: a rhetorical question followed by personal experience or analogies that directly refute the claims about women’s rights and intellect.",
+        "miss_explanation": "The answer must mention both the recurring questions and the supporting personal/analogical evidence that together form her argumentative move."
+      },
+      "two_choices": {
+        "prompt": "Which description best captures Sojourner’s overall argumentative move?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She repeatedly asks rhetorical questions and then supplies personal experience or analogies that directly refute the claims about women’s rights and intellect."
+          },
+          {
+            "key": "B",
+            "text": "She tells a single story about her life and relies on emotional appeal without using any questions."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A reflects the pattern of question + evidence that runs through the entire passage.",
+        "why_wrong": "Choice B ignores the many rhetorical questions and the systematic use of evidence."
+      }
+    }
+  ]
+}

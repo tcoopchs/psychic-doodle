@@ -1,0 +1,382 @@
+{
+  "schema_version": 5,
+  "lesson_id": "craft_and_perspective_band_11_1_0103",
+  "meta": {
+    "title": "Abraham Lincoln's Second Inaugural Address",
+    "skill": "craft_and_perspective",
+    "skill_name": "Author's Craft, Character & Perspective",
+    "target_grade": 11,
+    "band_label": "Band 11.1",
+    "learning_goal": "Analyze how Lincoln’s rhetorical choices balance moral responsibility with a call for national healing.",
+    "skill_frame": "Author's craft: trace how perspective and language shape a persuasive address.",
+    "attribution": "Lincoln, Abraham. Second Inaugural Address (March 4, 1865). Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/Abraham_Lincoln%27s_Second_Inaugural_Address",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "Fellow-countrymen: At this second appearing to take the oath of the presidential office, there is less occasion for an extended address than there was at the first. Then a statement, somewhat in detail, of a course to be pursued, seemed fitting and proper. Now, at the expiration of four years, during which public declarations have been constantly called forth on every point and phase of the great contest which still absorbs the attention and engrosses the energies of the nation, little that is new could be presented. The progress of our arms, upon which all else chiefly depends, is as well known to the public as to myself; and it is, I trust, reasonably satisfactory and encouraging to all. With high hope for the future, no prediction in regard to it is ventured.\n\nOn the occasion corresponding to this four years ago, all thoughts were anxiously directed to an impending civil war. All dreaded it—all sought to avert it. While the inaugural address was being delivered from this place, devoted altogether to saving the Union without war, insurgent agents were in the city seeking to destroy it without war—seeking to dissolve the Union, and divide effects, by negotiation. Both parties deprecated war; but one of them would make war rather than let the nation survive; and the other would accept war rather than let it perish. And the war came.",
+    "part_2": "One-eighth of the whole population were colored slaves, not distributed generally over the Union, but localized in the Southern part of it. These slaves constituted a peculiar and powerful interest. All knew that this interest was, somehow, the cause of the war. To strengthen, perpetuate, and extend this interest was the object for which the insurgents would rend the Union, even by war; while the government claimed no right to do more than to restrict the territorial enlargement of it.\n\nNeither party expected for the war the magnitude or the duration which it has already attained. Neither anticipated that the cause of the conflict might cease with, or even before, the conflict itself should cease. Each looked for an easier triumph, and a result less fundamental and astounding. Both read the same Bible, and pray to the same God; and each invokes his aid against the other. It may seem strange that any men should dare to ask a just God's assistance in wringing their bread from the sweat of other men's faces; but let us judge not, that we be not judged. The prayers of both could not be answered—that of neither has been answered fully.",
+    "part_3": "The Almighty has his own purposes. \"Woe unto the world because of offenses! for it must needs be that offenses come; but woe to that man by whom the offense cometh.\" If we shall suppose that American slavery is one of those offenses which, in the providence of God, must needs come, but which, having continued through his appointed time, he now wills to remove, and that he gives to both North and South this terrible war, as the woe due to those by whom the offense came, shall we discern therein any departure from those divine attributes which the believers in a living God always ascribe to him? Fondly do we hope—fervently do we pray—that this mighty scourge of war may speedily pass away. Yet, if God wills that it continue until all the wealth piled by the bondman's two hundred and fifty years of unrequited toil shall be sunk, and until every drop of blood drawn with the lash shall be paid by another drawn with the sword, as was said three thousand years ago, so still it must be said, \"The judgments of the Lord are true and righteous altogether.\"\n\nWith malice toward none; with charity for all; with firmness in the right, as God gives us to see the right, let us strive on to finish the work we are in; to bind up the nation's wounds; to care for him who shall have borne the battle, and for his widow, and his orphan—to do all which may achieve and cherish a just and lasting peace among ourselves, and with all nations.\n\nThis work is in the public domain in the United States because it is a work of the United States federal government (see 17 U.S.C. 105)."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does Lincoln describe the two sides’ public stance on war and their actual willingness to fight?",
+      "watch_for": "Locate the sentence that contrasts the parties’ declared opposition to war with what each would actually do.",
+      "target_clue": "Both parties deprecated war; but one of them would make war rather than let the nation survive; and the other would accept war rather than let it perish. And the war came.",
+      "coaching_guidance": "Students should mention both the claim of deprecating war and the willingness to make or accept war. If they give only one half, note the missing piece and ask them to return to the sentence for the other side.",
+      "grading": {
+        "core_idea": "Lincoln says both parties said they opposed war, yet each was prepared to wage it to preserve their own vision, and thus war occurred.",
+        "accept_ideas": [
+          "He notes that both sides said they hated war, but one would start it to save the nation and the other would fight to keep it from dying.",
+          "Lincoln points out the irony that each side claimed to reject war while being ready to make or accept it, leading to war.",
+          "Both parties deprecated war, yet each was willing to fight—one to protect the Union, the other to protect its cause."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the declared opposition to war",
+            "terms": [
+              "deprecated",
+              "opposed",
+              "reject",
+              "against war"
+            ]
+          },
+          {
+            "label": "the actual willingness to fight",
+            "terms": [
+              "make war",
+              "accept war",
+              "fight",
+              "preserve",
+              "survive",
+              "perish"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "progress of our arms",
+              "high hope for the future",
+              "public declarations"
+            ],
+            "note": "These details appear in Part 1 but do not answer the question about the parties’ stance on war."
+          }
+        ],
+        "not_required": [
+          "The exact number of years since the first inauguration",
+          "Lincoln’s personal confidence in the army’s progress"
+        ],
+        "confirm": "Lincoln notes that both sides claimed to reject war while each was ready to wage it, and that war resulted.",
+        "miss_explanation": "Lincoln highlights the paradox that both parties said they despised war, yet each was prepared to fight for its own cause, leading inevitably to conflict."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings—how does Lincoln portray the parties’ attitudes toward war?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Both sides said they opposed war, but each was ready to fight to preserve its own vision, and war resulted."
+          },
+          {
+            "key": "B",
+            "text": "Both parties uniformly sought peace and refused any action that might lead to conflict."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A reflects Lincoln’s contrast between declared opposition and actual willingness to wage war.",
+        "why_wrong": "Option B ignores Lincoln’s observation that each side was prepared to make or accept war."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What specific interest does Lincoln identify as the powerful factor that sparked the war?",
+      "watch_for": "Read the opening sentences of Part 2 for the description of a particular group and its role.",
+      "target_clue": "One-eighth of the whole population were colored slaves, not distributed generally over the Union, but localized in the Southern part of it. These slaves constituted a peculiar and powerful interest. All knew that this interest was, somehow, the cause of the war.",
+      "coaching_guidance": "Students should name the enslaved population and explain that Lincoln says this interest was recognized as the cause of the conflict. If they mention only the population or only the cause, prompt them to connect the two.",
+      "grading": {
+        "core_idea": "Lincoln points to the enslaved African-American population—a concentrated Southern interest—as the recognized cause of the war.",
+        "accept_ideas": [
+          "He says the slave population, a powerful Southern interest, was understood to be the cause of the war.",
+          "Lincoln identifies colored slaves as the peculiar interest that sparked the conflict.",
+          "The enslaved one-eighth of the people, concentrated in the South, was seen as the war’s cause."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the specific interest",
+            "terms": [
+              "slaves",
+              "colored slaves",
+              "population",
+              "interest"
+            ]
+          },
+          {
+            "label": "its role as cause of war",
+            "terms": [
+              "cause",
+              "spark",
+              "reason",
+              "origin"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Neither party expected for the war the magnitude",
+              "Both read the same Bible",
+              "prayer"
+            ],
+            "note": "These statements are in Part 2 but do not address the specific interest that Lincoln says caused the war."
+          }
+        ],
+        "not_required": [
+          "The exact fraction of the population that were slaves",
+          "Lincoln’s comment about the war’s magnitude"
+        ],
+        "confirm": "Lincoln identifies the enslaved population as the powerful Southern interest that caused the war.",
+        "miss_explanation": "He emphasizes that the concentration of slaves in the South formed a peculiar, powerful interest that was widely recognized as the war’s cause."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings—what does Lincoln claim sparked the conflict?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He argues that the concentrated slave population in the South was the powerful interest that caused the war."
+          },
+          {
+            "key": "B",
+            "text": "He attributes the war primarily to disputes over tariffs and trade policies."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly reflects Lincoln’s focus on slavery as the cause; the passage never mentions tariffs.",
+        "why_wrong": "Option B misrepresents the passage, which does not discuss tariffs at all."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does Lincoln advise the nation to handle moral judgment in light of both sides invoking the same God?",
+      "watch_for": "Find the sentence that follows the observation that both parties pray to the same God.",
+      "target_clue": "Both read the same Bible, and pray to the same God; and each invokes his aid against the other. ... but let us judge not, that we be not judged.",
+      "coaching_guidance": "Students must note both the fact that both sides call on the same deity and Lincoln’s injunction not to judge. If they mention only one element, ask them to consider the other part of the sentence.",
+      "grading": {
+        "core_idea": "Lincoln observes that both sides appeal to the same God and then urges the nation not to judge, lest we be judged ourselves.",
+        "accept_ideas": [
+          "He says both parties pray to the same God, so we should refrain from judging each other.",
+          "Lincoln notes the shared biblical appeal and advises that we do not judge, because we may be judged in return.",
+          "He points out the common prayer and then tells the nation to withhold judgment."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "shared invocation of God",
+            "terms": [
+              "same",
+              "Bible",
+              "pray",
+              "God",
+              "invokes",
+              "aid"
+            ]
+          },
+          {
+            "label": "advice not to judge",
+            "terms": [
+              "judge not",
+              "not judge",
+              "be not judged",
+              "judge",
+              "judgment"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "The Almighty has his own purposes",
+              "Woe unto the world",
+              "offenses"
+            ],
+            "note": "These biblical references appear later in Part 3 and do not address the moral injunction in Part 2."
+          }
+        ],
+        "not_required": [
+          "The exact wording of the biblical quote in Part 3",
+          "Lincoln’s later discussion of divine purpose"
+        ],
+        "confirm": "Lincoln notes that both sides pray to the same God and urges us not to judge, lest we be judged.",
+        "miss_explanation": "He stresses humility: because both parties invoke the same divine authority, we should refrain from casting judgment on each other."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings—what moral guidance does Lincoln give after noting the shared prayer?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He tells the nation to refrain from judging either side, because both invoke the same God."
+          },
+          {
+            "key": "B",
+            "text": "He urges the nation to assign blame to the South for invoking God to justify slavery."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A captures Lincoln’s call for restraint in judgment after observing the shared invocation of God.",
+        "why_wrong": "Option B invents a blame-assigning stance that is not present in the passage."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What biblical language does Lincoln use to describe the war, and what does it imply about God’s role?",
+      "watch_for": "Read the opening of Part 3 for the quoted biblical woe.",
+      "target_clue": "The Almighty has his own purposes. \"Woe unto the world because of offenses! for it must needs be that offenses come; but woe to that man by whom the offense cometh.\"",
+      "coaching_guidance": "Students should identify the quoted woe and explain that Lincoln is framing the war as a divine punishment for the offense of slavery. If they mention only the quote or only the implication, prompt them to connect the two.",
+      "grading": {
+        "core_idea": "Lincoln cites a biblical woe, suggesting the war is a divinely-ordained punishment for the offense of slavery.",
+        "accept_ideas": [
+          "He uses a woe from Scripture to show the war as a consequence of sin.",
+          "Lincoln quotes a biblical curse, implying that God is allowing the war as punishment for the offense of slavery.",
+          "The biblical language frames the conflict as a divine response to moral wrongdoing."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the biblical woe quotation",
+            "terms": [
+              "Woe",
+              "Almighty",
+              "offenses",
+              "must needs be",
+              "offense cometh"
+            ]
+          },
+          {
+            "label": "implication of divine punishment",
+            "terms": [
+              "punishment",
+              "divine purpose",
+              "God’s role",
+              "consequence",
+              "offense"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "With malice toward none",
+              "charity for all",
+              "bind up the nation's wounds"
+            ],
+            "note": "These lines appear later in Part 3 and do not address the biblical woe."
+          }
+        ],
+        "not_required": [
+          "The exact phrasing of the later promise of peace",
+          "Lincoln’s discussion of the war’s duration"
+        ],
+        "confirm": "Lincoln quotes a biblical woe, indicating the war is a divine punishment for the offense of slavery.",
+        "miss_explanation": "By invoking the scriptural curse, Lincoln frames the conflict as a providential response to the moral offense of slavery."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings—how does Lincoln’s biblical reference shape his view of the war?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He quotes a biblical woe to suggest the war is a divinely-ordained punishment for the offense of slavery."
+          },
+          {
+            "key": "B",
+            "text": "He uses the biblical quote to argue that the war is purely a political struggle with no moral dimension."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A accurately reflects Lincoln’s use of the woe to portray the war as a divine response to sin.",
+        "why_wrong": "Option B ignores the moral framing introduced by the biblical quotation."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Across the entire address, how does Lincoln blend an acknowledgment of shared culpability with a forward-looking plan for national healing?",
+      "watch_for": "Examine the final paragraph for language about malice, charity, and binding the nation’s wounds.",
+      "target_clue": "With malice toward none; with charity for all; with firmness in the right, as God gives us to see the right, let us strive on to finish the work we are in; to bind up the nation's wounds; to care for him who shall have borne the battle, and for his widow, and his orphan—to do all which may achieve and cherish a just and lasting peace among ourselves, and with all nations.",
+      "coaching_guidance": "Students must note both the statement of no malice (shared guilt) and the call to bind wounds and pursue lasting peace (reconciliation). If they mention only one element, ask them to add the other.",
+      "grading": {
+        "core_idea": "Lincoln declares no malice toward anyone while urging charity, firmness, and the binding of the nation’s wounds to secure a just, lasting peace.",
+        "accept_ideas": [
+          "He says we should have no malice, extend charity, and work to heal the nation’s wounds and achieve lasting peace.",
+          "Lincoln balances an admission that no side should be blamed with a hopeful plan to bind wounds and build a just peace.",
+          "He urges that with no malice and with charity we must bind the nation’s wounds and strive for a lasting peace."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "acknowledgment of shared guilt",
+            "terms": [
+              "malice",
+              "none",
+              "no malice",
+              "blame",
+              "culpability"
+            ]
+          },
+          {
+            "label": "vision for reconciliation and peace",
+            "terms": [
+              "charity",
+              "bind up the nation's wounds",
+              "lasting peace",
+              "reconciliation",
+              "heal"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "The work is in the public domain",
+              "progress of our arms",
+              "high hope for the future"
+            ],
+            "note": "These statements appear elsewhere in the address but do not address the combined theme of shared guilt and healing."
+          }
+        ],
+        "not_required": [
+          "The exact number of years since the first inauguration",
+          "Details about the war’s magnitude"
+        ],
+        "confirm": "Lincoln pairs a statement of no malice with a call to bind wounds and pursue lasting peace.",
+        "miss_explanation": "He balances humility—no malice toward any side—with a proactive plan to heal the nation’s wounds and secure a just, enduring peace."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings—how does Lincoln combine moral responsibility with a plan for the future?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He blames the South exclusively and calls for punitive measures against former Confederates."
+          },
+          {
+            "key": "B",
+            "text": "He declares no malice toward anyone, urges charity, and calls for binding the nation’s wounds to achieve lasting peace."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B captures Lincoln’s balanced language of no malice, charity, and a forward-looking peace.",
+        "why_wrong": "Option A misrepresents Lincoln’s inclusive, reconciliatory tone."
+      }
+    }
+  ]
+}

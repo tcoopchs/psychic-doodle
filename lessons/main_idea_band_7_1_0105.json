@@ -1,0 +1,343 @@
+{
+  "schema_version": 5,
+  "lesson_id": "main_idea_band_7_1_0105",
+  "meta": {
+    "title": "What is a watershed?",
+    "skill": "main_idea",
+    "skill_name": "Central Idea & Summarizing",
+    "target_grade": 7,
+    "band_label": "Band 7.1",
+    "learning_goal": "Students will identify the central definition of a watershed and trace how water moves through it, including challenges to flow.",
+    "skill_frame": "Extract the main idea: determine what the passage explains about watersheds as a whole.",
+    "attribution": "National Ocean Service (NOAA). \"What is a watershed?.\" National Oceanic and Atmospheric Administration. U.S. Government work (public domain).",
+    "source_url": "https://oceanservice.noaa.gov/facts/watershed.html",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "The size of a watershed (also called a drainage basin or catchment) is defined on several scales—referred to as its Hydrologic Unit Codes (HUC)—based on the geography that is most relevant to its specific area. A watershed can be small, such as a modest inland lake or a single county.\n\nThe Chesapeake Bay watershed is home to 18 million people and covers 64,000 square miles (165,759 square kilometers). Water from as far away as upstate New York eventually finds its way to the Chesapeake—the nation’s largest estuary.\n\nConversely, some watersheds encompass thousands of square miles and may contain streams, rivers, lakes, reservoirs, and underlying groundwater that are hundreds of miles inland. The largest watershed in the United States is the Mississippi River Watershed, which drains 1.15 million square miles (2,981,076 square kilometers) from all or parts of 31 U.S. states and two Canadian provinces stretching from the Rockies to the Appalachians!",
+    "part_2": "Water from hundreds, and often thousands, of creeks and streams flow from higher ground to rivers that eventually wind up in a larger waterbody. As the water flows, it often picks up pollutants, which may have sinister effects on the ecology of the watershed and, ultimately, on the reservoir, bay, or ocean where it ends up.\n\nNot all water flows directly to the sea, however. When rain falls on dry ground, it can soak into, or infiltrate, the ground. This groundwater remains in the soil, where it will eventually seep into the nearest stream. Some water infiltrates much deeper, into underground reservoirs called aquifers. In other areas, where the soil contains a lot of hard clay, very little water may infiltrate. Instead, it quickly runs off to lower ground.\n\nRain and snowmelt from watersheds travel via many routes to the sea. During periods of heavy rain and snowfall, water may run onto and off of impervious surfaces such as parking lots, roads, buildings, and other structures because it has nowhere else to go. These surfaces act as \"fast lanes\" that transport the water directly into storm drains. The excess water volume can quickly overwhelm streams and rivers, causing them to overflow and possibly result in floods."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How would you restate the primary point made in Part 1?",
+      "watch_for": "Focus on the opening description of how a watershed’s size is classified, not the later examples.",
+      "target_clue": "The size of a watershed (also called a drainage basin or catchment) is defined on several scales—referred to as its Hydrologic Unit Codes (HUC)—based on the geography that is most relevant to its specific area.",
+      "coaching_guidance": "Accept any concise answer that notes the paragraph defines a watershed’s size and naming system, optionally mentioning that watersheds can range from tiny to massive. Responses that only cite the Chesapeake or Mississippi examples should be marked off-target.",
+      "grading": {
+        "core_idea": "Part 1 defines a watershed as a drainage basin whose size is set by Hydrologic Unit Codes, ranging from small lakes or counties to vast regions.",
+        "accept_ideas": [
+          "a watershed is a drainage basin whose size is determined by HUC scales",
+          "the paragraph explains how watershed size is measured and classified",
+          "watersheds can be tiny or span millions of square miles"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "definition of watershed size",
+            "terms": [
+              "Hydrologic Unit Codes",
+              "HUC",
+              "scale",
+              "drainage basin",
+              "size"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "18 million people",
+              "64,000 square miles",
+              "upstate New York",
+              "Mississippi River Watershed"
+            ],
+            "note": "Specific statistics that illustrate the definition but do not capture the core idea."
+          }
+        ],
+        "not_required": [
+          "the exact number of states in the Mississippi watershed",
+          "the precise square-kilometer conversion"
+        ],
+        "confirm": "Correct. Part 1 centers on how a watershed’s size is defined and classified.",
+        "miss_explanation": "The main point is the definition and scaling system, not the individual examples."
+      },
+      "two_choices": {
+        "prompt": "Which of these two summaries best captures what Part 1 is mostly about?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It defines a watershed as a drainage basin whose size is set by Hydrologic Unit Codes, covering areas from small lakes to massive regions."
+          },
+          {
+            "key": "B",
+            "text": "It lists the population and area of the Chesapeake Bay watershed and the Mississippi River watershed."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A reflects the paragraph’s focus on the definition and scaling system for watersheds.",
+        "why_wrong": "Option B mentions only statistics, which are supporting details, not the central idea."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What central process does Part 2 highlight about water moving through a watershed?",
+      "watch_for": "Notice how many small streams join larger bodies and what the water carries with it.",
+      "target_clue": "Water from hundreds, and often thousands, of creeks and streams flow from higher ground to rivers that eventually wind up in a larger waterbody. As the water flows, it often picks up pollutants, which may have sinister effects on the ecology of the watershed and, ultimately, on the reservoir, bay, or ocean where it ends up.",
+      "coaching_guidance": "Accept any brief answer stating that water from many creeks converges into larger rivers and can transport pollutants that affect downstream ecosystems. If a response mentions only the number of creeks, mark it off-target and prompt for the pollutant aspect.",
+      "grading": {
+        "core_idea": "Part 2 explains that water from many small streams converges into larger rivers, picking up pollutants that can harm downstream ecosystems.",
+        "accept_ideas": [
+          "water flows from many creeks into larger bodies and carries pollutants",
+          "the paragraph describes the cumulative movement of water and its contaminant load",
+          "streams join rivers and transport pollutants downstream"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "flow and pollutant transport",
+            "terms": [
+              "creeks",
+              "streams",
+              "larger waterbody",
+              "pollutants",
+              "ecology"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "sinister effects",
+              "reservoir",
+              "bay",
+              "ocean"
+            ],
+            "note": "These are consequences mentioned, but the core idea is the movement and pollutant pickup."
+          }
+        ],
+        "not_required": [
+          "the exact count of creeks and streams"
+        ],
+        "confirm": "Right. The paragraph focuses on water’s journey through many streams and the pollutants it gathers.",
+        "miss_explanation": "The main point is the collective flow of water and its contaminant load, not just the number of creeks."
+      },
+      "two_choices": {
+        "prompt": "Which summary best reflects the main idea of Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Water from many small streams joins larger rivers, and as it moves it can pick up pollutants that affect downstream ecosystems."
+          },
+          {
+            "key": "B",
+            "text": "Rainfall always seeps directly into underground aquifers without affecting surface water."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A directly captures the paragraph’s emphasis on surface flow and pollutant transport.",
+        "why_wrong": "Option B describes infiltration, which is covered later, not the primary focus of Part 2."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does Part 2 explain the role of groundwater within a watershed?",
+      "watch_for": "Look for the description of rain soaking into the soil, becoming groundwater, and later re-entering streams.",
+      "target_clue": "Not all water flows directly to the sea, however. When rain falls on dry ground, it can soak into, or infiltrate, the ground. This groundwater remains in the soil, where it will eventually seep into the nearest stream.",
+      "coaching_guidance": "Accept any concise answer that groundwater forms when rain infiltrates soil, stays in the soil before eventually seeping into nearby streams. Responses that only mention surface runoff should be marked off-target.",
+      "grading": {
+        "core_idea": "Part 2 states that some rain infiltrates the ground, becoming groundwater that stays in the soil before eventually seeping into nearby streams.",
+        "accept_ideas": [
+          "rain can infiltrate soil to become groundwater that later joins streams",
+          "the paragraph describes groundwater formation and its eventual return to surface water",
+          "infiltrated water remains underground and later seeps into streams"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "groundwater formation process",
+            "terms": [
+              "infiltrate",
+              "groundwater",
+              "soil",
+              "seep",
+              "stream"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "hard clay",
+              "very little water may infiltrate",
+              "runs off to lower ground"
+            ],
+            "note": "These details discuss limited infiltration but do not capture the basic groundwater-to-stream cycle."
+          }
+        ],
+        "not_required": [
+          "the exact phrase \"dry ground\""
+        ],
+        "confirm": "Correct. The passage highlights groundwater as rain that infiltrates soil and later re-enters streams.",
+        "miss_explanation": "The key point is that some water becomes groundwater through infiltration and eventually seeps back into surface waterways."
+      },
+      "two_choices": {
+        "prompt": "Which of these statements best matches the passage’s explanation of groundwater?",
+        "options": [
+          {
+            "key": "A",
+            "text": "All rain instantly runs off into rivers without ever entering the ground."
+          },
+          {
+            "key": "B",
+            "text": "Groundwater forms when rain infiltrates dry soil and later seeps into the nearest stream."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B directly reflects the sentences about infiltration, soil storage, and seepage into streams.",
+        "why_wrong": "Option A contradicts the passage, which explicitly describes infiltration and groundwater."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What does Part 2 say about the impact of impervious surfaces on water flow?",
+      "watch_for": "Identify the description of “fast lanes” and how they affect streams during heavy rain or snow.",
+      "target_clue": "During periods of heavy rain and snowfall, water may run onto and off of impervious surfaces such as parking lots, roads, buildings, and other structures because it has nowhere else to go. These surfaces act as \"fast lanes\" that transport the water directly into storm drains. The excess water volume can quickly overwhelm streams and rivers, causing them to overflow and possibly result in floods.",
+      "coaching_guidance": "Accept any brief answer noting that impervious surfaces speed water onto storm drains, overwhelming streams and causing floods. If a response mentions only the term “fast lanes” without the flood consequence, treat it as off-target.",
+      "grading": {
+        "core_idea": "Part 2 explains that impervious surfaces create “fast lanes” that quickly move water into storm drains, which can overwhelm streams and cause flooding.",
+        "accept_ideas": [
+          "impervious surfaces speed runoff into storm drains, leading to floods",
+          "the paragraph describes how hard surfaces accelerate water flow and can overwhelm streams",
+          "fast-lane surfaces cause excess water to overwhelm rivers and cause flooding"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "effect of impervious surfaces on runoff",
+            "terms": [
+              "fast lanes",
+              "storm drains",
+              "overflow",
+              "floods"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "parking lots",
+              "roads",
+              "building",
+              "structures"
+            ],
+            "note": "These are examples of impervious surfaces but do not alone state the main consequence."
+          }
+        ],
+        "not_required": [
+          "the phrase \"heavy rain and snowfall\""
+        ],
+        "confirm": "Right. The passage’s main point here is that hard surfaces accelerate runoff, which can overwhelm waterways and cause floods.",
+        "miss_explanation": "The essential idea is the rapid transport of water via impervious surfaces leading to flooding, not just the listing of surface types."
+      },
+      "two_choices": {
+        "prompt": "Which summary captures the passage’s main claim about impervious surfaces?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Hard surfaces like parking lots act as fast lanes that quickly move water into storm drains, often overwhelming streams and causing floods."
+          },
+          {
+            "key": "B",
+            "text": "Impervious surfaces cause water to pool on the surface, leading to increased evaporation."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly reflects the passage’s description of fast-lane runoff and flooding.",
+        "why_wrong": "Option B misstates the passage; it never says water evaporates or merely pools."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the overall main idea of the entire passage.",
+      "watch_for": "Combine the definition of a watershed with the ways water moves and the challenges it faces.",
+      "target_clue": "The size of a watershed (also called a drainage basin or catchment) is defined on several scales—referred to as its Hydrologic Unit Codes (HUC)—based on the geography that is most relevant to its specific area ... Water from hundreds, and often thousands, of creeks and streams flow from higher ground to rivers that eventually wind up in a larger waterbody. As the water flows, it often picks up pollutants, which may have sinister effects on the ecology of the watershed and, ultimately, on the reservoir, bay, or ocean where it ends up.",
+      "coaching_guidance": "Accept any concise synthesis that mentions both the definition/scale of a watershed and the fact that water travels through many pathways, picking up pollutants that affect downstream environments. Responses that mention only size or only water flow should be marked off-target.",
+      "grading": {
+        "core_idea": "The passage defines a watershed as a drainage basin whose size is set by Hydrologic Unit Codes and explains that water moves through many streams, infiltrates ground, and can carry pollutants, highlighting the environmental importance of understanding its scale and flow.",
+        "accept_ideas": [
+          "a watershed is a size-defined drainage basin, and water moving through it can pick up pollutants that affect downstream ecosystems",
+          "the text explains what a watershed is and how water travels and contaminates downstream areas",
+          "watersheds are classified by scale, and water flows via streams, groundwater, and runoff, often bringing pollutants"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "definition and scaling of a watershed",
+            "terms": [
+              "watershed",
+              "drainage",
+              "basin",
+              "size",
+              "Hydrologic Unit Codes",
+              "scale"
+            ]
+          },
+          {
+            "label": "water movement and pollutant transport",
+            "terms": [
+              "water",
+              "flows",
+              "streams",
+              "pollutants",
+              "runoff",
+              "infiltrate"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Mississippi River Watershed",
+              "Chesapeake Bay watershed",
+              "18 million people",
+              "64,000 square miles"
+            ],
+            "note": "Specific examples that illustrate the definition but are not the central synthesis."
+          }
+        ],
+        "not_required": [
+          "the exact number of U.S. states and Canadian provinces involved"
+        ],
+        "confirm": "Exactly. The passage’s main idea ties together the definition of a watershed with how water moves through it and the potential for pollution.",
+        "miss_explanation": "A complete answer must mention both the scale-based definition of a watershed and the ways water travels and can carry pollutants."
+      },
+      "two_choices": {
+        "prompt": "Which of these two statements best captures the overall main idea of the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A watershed is a drainage basin whose size is set by Hydrologic Unit Codes, and water moving through it—via streams, groundwater, and runoff—can pick up pollutants that affect downstream ecosystems."
+          },
+          {
+            "key": "B",
+            "text": "The passage lists several famous watersheds and gives statistics about the number of people living in each."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A combines the definition of a watershed with the description of water movement and pollutant transport, which is the passage’s central idea.",
+        "why_wrong": "Option B focuses only on examples and statistics, missing the explanatory content."
+      }
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "schema_version": 5,
+  "lesson_id": "vocab_band_12_1_0101",
+  "meta": {
+    "title": "NASA’s Titan-Bound Dragonfly Rotorcraft Gets Its Eyes",
+    "skill": "vocab",
+    "skill_name": "Word Meaning in Context",
+    "target_grade": 12,
+    "band_label": "Band 12.1",
+    "learning_goal": "Use surrounding sentences to infer the precise meaning of discipline-specific words in a scientific passage.",
+    "skill_frame": "Derive word meanings from context clues within the text.",
+    "attribution": "NASA Science. \"NASA’s Titan-Bound Dragonfly Rotorcraft Gets Its Eyes\" (2026-11-24). U.S. Government work (public domain).",
+    "source_url": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "Science instruments for NASA’s Dragonfly are starting to arrive at the Johns Hopkins Applied Physics Laboratory (APL) in Laurel, Maryland, where the car-sized rotorcraft is coming together for its mission to explore Saturn’s largest moon, Titan.\n\nFirst to check in: DragonCam, which consists of seven cameras designed to characterize Titan’s surface at multiple scales during flight and while on the ground. By mid-November, all seven cameras developed and built by Malin Space Science Systems had been installed in their insulated housings, tested, and integrated into the rotorcraft. Each camera will look out at Titan through a window in a foam enclosure that insulates the cameras and Dragonfly’s interior from Titan’s cryogenic environment, where ambient temperatures reach minus 290 degrees Fahrenheit.\n\nA configurable LED array, built at APL and spanning the light spectrum from the infrared to the ultraviolet, provides information about the color of surface materials at the sampling site and helps scientists make inferences about their composition. During Titan’s long night, which spans nearly eight Earth days, these observations also may allow DragonCam to identify organic molecules that fluoresce under ultraviolet light. The LED illumination also allows us to see Titan as human eyes would.",
+    "part_2": "“One of the most exciting things about Dragonfly is that we’ll be able to see Titan from perspectives we’ve never had before,” said Elizabeth Turtle, Dragonfly principal investigator at APL. “With the capability to take images when Dragonfly is on the surface as well as while flying, DragonCam will give us both detailed views and sweeping panoramas of Titan’s landscape, as well as insight into the processes that shaped this extraordinary world. Seeing these cameras become part of the Dragonfly lander is an exciting milestone that brings us another step closer to this unprecedented exploration.”\n\nIn addition to these science cameras, Dragonfly has two navigation cameras, also built by Malin Space Science Systems, that were installed this summer.\n\n“We are extremely pleased to have delivered the DragonCam cameras,” said Michael Ravine, DragonCam development manager and a Dragonfly co-investigator from Malin Space Science Systems. “Now to have them on the Dragonfly spacecraft, taking images, it’s so much easier to picture how they will work on Titan. These will be our eyes to see and explore this whole new world.”",
+    "part_3": "Two forward-mounted cameras — a wide-angle camera (WAC) and medium-angle camera (MAC) — are designed to capture images of the terrain in front of Dragonfly. The forward WAC offers a 90-degree field of view, while the forward MAC overlaps with the WAC, capturing part of that field of view at a higher resolution. Combined, the images from these two cameras provide a stereoscopic perspective from the front of the lander. Together with two additional side-mounted WACs, the system is able to capture panoramic views of the Titan landscape.\n\nTwo downward-facing WACs provide views of the surface beneath Dragonfly, helping the mission team decide if a landing spot is safe for deploying Dragonfly’s sample-collecting tool, known as DrACO, or Drill for Acquisition of Complex Organics, and its seismometer. A high-resolution microscopic imager will aim at DrACO’s drill site to pick out the details in millimeter-sized sand grains around the sampling location.\n\n“DragonCam will give us critical context for the samples collected by DrACO,” said Carolyn Ernst, the DragonCam instrument scientist at APL. “We’ll be collecting materials at multiple sites across Titan, and the images from the cameras will help us relate the samples to Titan’s broader landscape and piece together the story of its geology.”\n\nComponents of Dragonfly’s other instrument packages, DraGNS (Gamma-ray and Neutron Spectrometer), DraGMet (Geophysics and Meteorology), DraMS (Mass Spectrometer) and DrACO, are set for delivery, integration and testing over the next several months. Dragonfly is scheduled to launch in July 2028 and reach Titan in late 2034.\n\nKaren Fox / Molly WasserHeadquarters, Washington240-285-5155 / 240-419-1732karen.c.fox@nasa.gov / molly.l.wasser@nasa.gov"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "In Part 1, what does the adjective “cryogenic” tell us about Titan’s environment, and which phrase points to that meaning?",
+      "watch_for": "Notice the temperature description that follows the word; it anchors the meaning.",
+      "target_clue": "cryogenic environment, where ambient temperatures reach minus 290 degrees Fahrenheit",
+      "coaching_guidance": "Accept any clear statement that “cryogenic” refers to an extremely cold setting—specifically the very low temperature mentioned. If a response only says “cold” without linking it to the temperature detail, prompt the student to point to the phrase after the word.",
+      "grading": {
+        "core_idea": "In this passage, “cryogenic” means extremely cold, describing Titan’s very low-temperature environment.",
+        "accept_ideas": [
+          "Cryogenic means very cold, as shown by the -290 °F temperature.",
+          "It describes an extremely low-temperature environment.",
+          "The word refers to the cold conditions on Titan."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "temperature description",
+            "terms": [
+              "minus",
+              "290",
+              "Fahrenheit",
+              "ambient"
+            ]
+          },
+          {
+            "label": "environment reference",
+            "terms": [
+              "environment",
+              "Titan",
+              "cryogenic"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "foam",
+              "enclosure",
+              "insulates"
+            ],
+            "note": "These words appear in the same sentence but describe the housing, not the meaning of “cryogenic.”"
+          }
+        ],
+        "not_required": [
+          "the exact temperature value of minus 290 °F",
+          "the fact that the enclosure is foam"
+        ],
+        "confirm": "Correct. Here “cryogenic” means extremely cold, as indicated by the -290 °F temperature.",
+        "miss_explanation": "The sentence defines “cryogenic” by linking it to the ambient temperature that reaches minus 290 °F."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does “cryogenic” refer to in Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "An extremely cold environment, with temperatures around minus 290 °F."
+          },
+          {
+            "key": "B",
+            "text": "A hot, furnace-like condition inside the spacecraft."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage directly ties “cryogenic” to the -290 °F temperature, indicating extreme cold.",
+        "why_wrong": "The passage never mentions heat; “cryogenic” is linked to very low temperatures."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the passage use the verb “fluoresce” in Part 1, and what clue signals its meaning?",
+      "watch_for": "Look at what type of light is mentioned alongside the verb.",
+      "target_clue": "organic molecules that fluoresce under ultraviolet light",
+      "coaching_guidance": "Accept any answer that says “fluoresce” means to emit visible light when hit by UV radiation. If a student only says “glow” without the UV link, ask them to reference the phrase after the verb.",
+      "grading": {
+        "core_idea": "In this context, “fluoresce” means to emit visible light when exposed to ultraviolet radiation.",
+        "accept_ideas": [
+          "Fluoresce means to glow under UV light.",
+          "It describes molecules that emit light when illuminated by ultraviolet radiation.",
+          "The verb indicates light emission triggered by UV exposure."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "light emission",
+            "terms": [
+              "emit",
+              "radiation"
+            ]
+          },
+          {
+            "label": "UV-triggered",
+            "terms": [
+              "exposed"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "LED",
+              "array",
+              "infrared",
+              "ultraviolet"
+            ],
+            "note": "These describe the illumination system, not the definition of “fluoresce.”"
+          }
+        ],
+        "not_required": [
+          "the specific colors of fluorescence",
+          "the duration of the night on Titan"
+        ],
+        "confirm": "Right. Here “fluoresce” means to emit visible light when illuminated by ultraviolet radiation.",
+        "miss_explanation": "The sentence links “fluoresce” directly to “under ultraviolet light,” showing it’s about light emission."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does “fluoresce” mean in Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "To absorb ultraviolet light without any visible effect."
+          },
+          {
+            "key": "B",
+            "text": "To emit visible light when exposed to ultraviolet radiation."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly says the molecules “fluoresce under ultraviolet light,” indicating they emit light.",
+        "why_wrong": "Absorption without emission is not what the text describes; it mentions visible light emission."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What does the adjective “stereoscopic” convey about the images from the forward cameras, and which clause reveals that idea?",
+      "watch_for": "Focus on the phrase that follows the word and the visual effect it describes.",
+      "target_clue": "provide a stereoscopic perspective from the front of the lander",
+      "coaching_guidance": "Accept any answer that links “stereoscopic” to a three-dimensional view or depth perception. If a response only mentions “perspective” without depth, ask the student to point to the word “stereoscopic.”",
+      "grading": {
+        "core_idea": "“Stereoscopic” indicates that the images give a three-dimensional perspective.",
+        "accept_ideas": [
+          "It means the cameras produce a 3D view.",
+          "The term refers to depth perception in the images.",
+          "Stereoscopic describes a three-dimensional perspective."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "3D view",
+            "terms": [
+              "3d",
+              "three-dimensional",
+              "stereoscopic"
+            ]
+          },
+          {
+            "label": "source location",
+            "terms": [
+              "front",
+              "lander"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "wide-angle",
+              "medium-angle",
+              "overlaps"
+            ],
+            "note": "These describe camera types, not the meaning of “stereoscopic.”"
+          }
+        ],
+        "not_required": [
+          "the exact field-of-view degrees",
+          "the overlap between WAC and MAC"
+        ],
+        "confirm": "Correct. “Stereoscopic” means the images provide a three-dimensional perspective.",
+        "miss_explanation": "The clause “provide a stereoscopic perspective” directly defines the term as a 3D view."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does “stereoscopic” refer to in Part 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A three-dimensional view that gives depth perception."
+          },
+          {
+            "key": "B",
+            "text": "A flat, two-dimensional image with no depth."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage says the cameras “provide a stereoscopic perspective,” which is a 3D view.",
+        "why_wrong": "The text explicitly mentions a stereoscopic perspective, not a flat image."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "Explain the meaning of “panoramic” as used in Part 3, and indicate the phrase that signals that meaning.",
+      "watch_for": "Identify the word that follows “panoramic” and the scope it describes.",
+      "target_clue": "capture panoramic views of the Titan landscape",
+      "coaching_guidance": "Accept any answer that says “panoramic” means a very wide or all-encompassing view. If a student mentions only “view” without the sense of breadth, ask them to refer back to the word “panoramic.”",
+      "grading": {
+        "core_idea": "“Panoramic” describes a wide-angle, all-encompassing view of the landscape.",
+        "accept_ideas": [
+          "It means a broad, wide-angle view.",
+          "Panoramic refers to an expansive scene captured by the cameras.",
+          "The term indicates a view that covers a large portion of the landscape."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "wide-angle",
+            "terms": [
+              "wide-angle",
+              "panoramic",
+              "sweeping"
+            ]
+          },
+          {
+            "label": "scene scope",
+            "terms": [
+              "landscape",
+              "scene",
+              "expansive"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "side-mounted",
+              "WACs",
+              "downward-facing"
+            ],
+            "note": "These describe camera placement, not the definition of “panoramic.”"
+          }
+        ],
+        "not_required": [
+          "the number of cameras involved",
+          "the specific angle in degrees"
+        ],
+        "confirm": "Right. “Panoramic” means a wide-angle, all-encompassing view of the landscape.",
+        "miss_explanation": "The phrase “capture panoramic views” tells us the cameras record a broad, sweeping view."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does “panoramic” mean in Part 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A close-up, narrow view of a small area."
+          },
+          {
+            "key": "B",
+            "text": "A wide-angle, all-encompassing view of the landscape."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage says the cameras “capture panoramic views,” indicating a broad, sweeping view.",
+        "why_wrong": "A close-up view contradicts the idea of “panoramic.”"
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Across the whole passage, what does the phrase “critical context” refer to, and how do the DragonCam cameras supply it?",
+      "watch_for": "Combine the statement about “critical context” with the description of the cameras being “our eyes.”",
+      "target_clue": "DragonCam will give us critical context for the samples collected by DrACO, ... These will be our eyes to see and explore this whole new world.",
+      "coaching_guidance": "Accept any answer that says “critical context” means essential background information—specifically visual information that helps interpret the samples. If a student only mentions “importance” without linking it to images, ask them to point to how the cameras provide visual background.",
+      "grading": {
+        "core_idea": "In the passage, “critical context” means essential visual background that helps scientists interpret the samples, and the cameras supply that by providing images of the sampling sites.",
+        "accept_ideas": [
+          "It refers to the vital visual information that frames the samples, supplied by the cameras’ images.",
+          "Critical context is the background imagery that lets researchers relate samples to their surroundings.",
+          "The phrase means essential visual context for interpreting the collected material, provided by DragonCam."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "essential visual background",
+            "terms": [
+              "critical",
+              "context",
+              "visual",
+              "background"
+            ]
+          },
+          {
+            "label": "provided by camera images",
+            "terms": [
+              "images",
+              "eyes",
+              "camera",
+              "photos"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "DrACO",
+              "Drill for Acquisition of Complex Organics",
+              "sample-collecting tool"
+            ],
+            "note": "These describe the sampling instrument, not the meaning of “critical context.”"
+          }
+        ],
+        "not_required": [
+          "the exact launch date of Dragonfly",
+          "the number of cameras installed"
+        ],
+        "confirm": "Correct. “Critical context” is the essential visual background that lets scientists relate the samples to Titan’s landscape, and the cameras provide that through their images.",
+        "miss_explanation": "The passage links “critical context” to the samples and then calls the cameras “our eyes,” indicating the images supply the needed background."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does “critical context” mean in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Essential visual background that helps interpret the samples, supplied by the cameras’ images."
+          },
+          {
+            "key": "B",
+            "text": "A description of the cameras’ hardware components that are vital for flight."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The text says the cameras will give “critical context for the samples,” and later calls the cameras “our eyes,” indicating visual background.",
+        "why_wrong": "The passage does not define “critical context” as hardware; it ties it to visual information for sample interpretation."
+      }
+    }
+  ]
+}

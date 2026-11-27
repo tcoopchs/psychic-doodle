@@ -1,0 +1,340 @@
+{
+  "schema_version": 5,
+  "lesson_id": "main_idea_band_10_1_0104",
+  "meta": {
+    "title": "Learning to Read in Baltimore",
+    "skill": "main_idea",
+    "skill_name": "Central Idea & Summarizing",
+    "target_grade": 10,
+    "band_label": "Band 10.1",
+    "learning_goal": "Identify how slavery shapes both the enslaved person's experience and the enslaver's character using evidence from the passage.",
+    "skill_frame": "Main idea identification: determine the central claim of a text and support it with textual evidence.",
+    "attribution": "Douglass, Frederick. Narrative of the Life of Frederick Douglass, an American Slave (1845), Chapter VII. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/Narrative_of_the_Life_of_Frederick_Douglass,_an_American_Slave/Chapter_7",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "I lived in Master Hugh's family about seven years. During this time, I succeeded in learning to read and write. In accomplishing this, I was compelled to resort to various stratagems. I had no regular teacher. My mistress, who had kindly commenced to instruct me, had, in compliance with the advice and direction of her husband, not only ceased to instruct, but had set her face against my being instructed by any one else. It is due, however, to my mistress to say of her, that she did not adopt this course of treatment immediately. She at first lacked the depravity indispensable to shutting me up in mental darkness. It was at least necessary for her to have some training in the exercise of irresponsible power, to make her equal to the task of treating me as though I were a brute.",
+    "part_2": "My mistress was, as I have said, a kind and tender-hearted woman; and in the simplicity of her soul she commenced, when I first went to live with her, to treat me as she supposed one human being ought to treat another. In entering upon the duties of a slaveholder, she did not seem to perceive that I sustained to her the relation of a mere chattel, and that for her to treat me as a human being was not only wrong, but dangerously so. Slavery proved as injurious to her as it did to me. When I went there, she was a pious, warm, and tender-hearted woman. There was no sorrow or suffering for which she had not a tear. She had bread for the hungry, clothes for the naked, and comfort for every mourner that came within her reach. Slavery soon proved its ability to divest her of these heavenly qualities. Under its influence, the tender heart became stone, and the lamblike disposition gave way to one of tiger-like fierceness. The first step in her downward course was in her ceasing to instruct me. She now commenced to practise her husband's precepts. She finally became even more violent in her opposition than her husband himself. She was not satisfied with simply doing as well as he had commanded; she seemed anxious to do better. Nothing seemed to make her more angry than to see me with a newspaper. She seemed to think that here lay the danger. I have had her rush at me with a face made all up of fury, and snatch from me a newspaper, in a manner that fully revealed her apprehension. She was an apt woman; and a little experience soon demonstrated, to her satisfaction, that education and slavery were incompatible with each other.",
+    "part_3": "From this time I was most narrowly watched. If I was in a separate room any considerable length of time, I was sure to be suspected of having a book, and was at once called to give an account of myself. All this, however, was too late. The first step had been taken. Mistress, in teaching me the alphabet, had given me the inch, and no precaution could prevent me from taking the ell.\n\nThe plan which I adopted, and the one by which I was most successful, was that of making friends of all the little white boys whom I met in the street. As many of these as I could, I converted into teachers. With their kindly aid, obtained at different times and in different places, I finally succeeded in learning to read. When I was sent of errands, I always took my book with me, and by going one part of my errand quickly, I found time to get a lesson before my return. I used also to carry bread with me, enough of which was always in the house, and to which I was always welcome; for I was much better off in this regard than many of the poor white children in our neighborhood. This bread I used to bestow upon the hungry little urchins, who, in return, would give me that more valuable bread of knowledge. I am strongly tempted to give the names of two or three of those little boys, as a testimonial of the gratitude and affection I bear them; but prudence forbids;—not that it would injure me, but it might embarrass them; for it is almost an unpardonable offence to teach slaves to read in this Christian country. It is enough to say of the dear little fellows, that they lived on Philpot Street, very near Durgin and Bailey's ship-yard. I used to talk this matter of slavery over with them. I would sometimes say to them, I wished I could be as free as they would be when they got to be men. \"You will be free as soon as you are twenty-one, but I am a slave for life! Have not I as good a right to be free as you have?\" These words used to trouble them; they would express for me the liveliest sympathy, and console me with the hope that something would occur by which I might be free."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does Douglass describe the change in his mistress’s attitude toward his education in the first section?",
+      "watch_for": "Notice the shift from her early kindness to a deliberate blockage of instruction.",
+      "target_clue": "My mistress, who had kindly commenced to instruct me, had, in compliance with the advice and direction of her husband, not only ceased to instruct, but had set her face against my being instructed by any one else. ... She at first lacked the depravity indispensable to shutting me up in mental darkness. It was at least necessary for her to have some training in the exercise of irresponsible power, to make her equal to the task of treating me as though I were a brute.",
+      "coaching_guidance": "Accept any concise answer that says the mistress moves from teaching Douglass to deliberately preventing any further instruction, using her husband’s influence and a desire for power. If a student focuses only on the detail about “depravity” or the number of years lived, mark it as true_off_target and prompt them to address the overall shift.",
+      "grading": {
+        "core_idea": "She goes from initially teaching him to deliberately stopping his education, relying on her husband’s advice and a need for power.",
+        "accept_ideas": [
+          "mistress stops teaching",
+          "she ceases instruction",
+          "she blocks his learning"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "mistress’s cessation of instruction",
+            "terms": [
+              "stop",
+              "ceased",
+              "instruction",
+              "teach",
+              "mistress"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "depravity",
+              "mental darkness",
+              "irresponsible power"
+            ],
+            "note": "These are real details in Part 1 but they describe why she could act, not the main idea of her change."
+          }
+        ],
+        "not_required": [
+          "the exact seven-year period she lived with him"
+        ],
+        "confirm": "Right. The passage shows the mistress shifting from kindness to deliberately blocking Douglass’s education.",
+        "miss_explanation": "Part 1 is mostly about the mistress’s transition from kindly instruction to purposeful obstruction, driven by her husband’s influence and a desire for power."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures what all of Part 1 is mostly about?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She initially taught him but then, following her husband’s advice, deliberately prevented any further instruction."
+          },
+          {
+            "key": "B",
+            "text": "She never taught him at all and was always hostile from the start."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "All details in Part 1—her early kindness, her husband’s direction, and her later refusal—support the idea that she moves from teaching to blocking instruction.",
+        "why_wrong": "The passage clearly states she began by teaching; the claim that she was always hostile contradicts the text."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What effect does slavery have on the mistress according to Douglass’s account in the second part?",
+      "watch_for": "Look for how her character changes under the influence of slavery.",
+      "target_clue": "Slavery proved as injurious to her as it did to me. ... Under its influence, the tender heart became stone, and the lamblike disposition gave way to one of tiger-like fierceness.",
+      "coaching_guidance": "Accept any answer that notes slavery corrupts her, turning her former tenderness into cruelty and making her more violent toward Douglass. If a student only mentions her charitable acts, treat that as off-target.",
+      "grading": {
+        "core_idea": "Slavery corrupts the mistress, turning her tender heart to stone and making her increasingly violent and opposed to Douglass’s education.",
+        "accept_ideas": [
+          "slavery makes her cruel",
+          "her kindness turns to stone",
+          "she becomes more violent"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "mistress’s moral degradation",
+            "terms": [
+              "injurious",
+              "tender heart became stone",
+              "tiger-like fierceness",
+              "cruel",
+              "violent",
+              "mistress"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "bread for the hungry",
+              "clothes for the naked",
+              "comfort for every mourner"
+            ],
+            "note": "These charitable details appear earlier in Part 2 but do not explain the main effect of slavery on her."
+          }
+        ],
+        "not_required": [
+          "the description of her pious warmth"
+        ],
+        "confirm": "Right. The passage shows slavery turning the mistress’s kindness into cruelty.",
+        "miss_explanation": "Part 2 is mostly about how slavery injures the mistress, converting her tender heart into stone and increasing her hostility toward Douglass."
+      },
+      "two_choices": {
+        "prompt": "Which of the following best summarizes the impact of slavery on the mistress in Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She becomes more compassionate and continues to support his learning."
+          },
+          {
+            "key": "B",
+            "text": "She grows harsher, her kindness turns to cruelty, and she opposes his education."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "All the language about her heart becoming stone and tiger-like fierceness points to a hardening and increased opposition to Douglass’s learning.",
+        "why_wrong": "The passage never describes her becoming more compassionate; it describes the opposite."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "Describe the strategy Douglass uses to continue learning to read despite the restrictions described in the third section.",
+      "watch_for": "Focus on his friendships with white boys and the exchange of bread for lessons.",
+      "target_clue": "The plan which I adopted, and the one by which I was most successful, was that of making friends of all the little white boys whom I met in the street. ... With their kindly aid, obtained at different times and in different places, I finally succeeded in learning to read.",
+      "coaching_guidance": "Accept any answer that mentions he befriends white boys, trades bread or errands for their help, and fits lessons into his daily tasks. Details about being watched are true but not the central strategy.",
+      "grading": {
+        "core_idea": "He befriends white boys, trades bread for their help, and uses errands to obtain reading lessons.",
+        "accept_ideas": [
+          "friendship with white children",
+          "trading bread for lessons",
+          "using errands to learn"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "resourceful learning tactics",
+            "terms": [
+              "friend",
+              "white",
+              "boys",
+              "bread",
+              "lesson",
+              "errand",
+              "aid"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "most narrowly watched",
+              "suspected of having a book"
+            ],
+            "note": "These describe the surveillance he faces but do not explain his learning method."
+          }
+        ],
+        "not_required": [
+          "the specific street names mentioned later"
+        ],
+        "confirm": "Right. Douglass’s plan hinges on friendly exchanges with white boys that give him reading instruction.",
+        "miss_explanation": "Part 3 is mostly about Douglass’s clever strategy of making white-boy friends, offering bread, and fitting lessons into errands to learn to read."
+      },
+      "two_choices": {
+        "prompt": "Which summary best reflects Douglass’s method for learning to read in Part 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He cultivates friendships with white boys, exchanging bread for reading help, and fits lessons into errands."
+          },
+          {
+            "key": "B",
+            "text": "He hides books in his room and reads them secretly without anyone’s help."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly describes making friends with white boys, giving them bread, and using errands to obtain lessons.",
+        "why_wrong": "There is no mention of secret book-hiding; the text emphasizes external assistance."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How does Douglass’s description of his interactions with the white boys illustrate the broader theme of resourcefulness under oppression?",
+      "watch_for": "Connect his tactics to the larger idea of resisting slavery through ingenuity.",
+      "target_clue": "The plan which I adopted, and the one by which I was most successful, was that of making friends of all the little white boys whom I met in the street. ... With their kindly aid, obtained at different times and in different places, I finally succeeded in learning to read.",
+      "coaching_guidance": "Accept answers that explain his friendships as a deliberate, inventive way to bypass slaveholder restrictions and gain knowledge. If a student only notes he was “watched,” treat that as off-target.",
+      "grading": {
+        "core_idea": "His clever social exchanges show how enslaved people use ingenuity to acquire education despite oppressive limits.",
+        "accept_ideas": [
+          "resourceful tactics",
+          "inventive use of friendships",
+          "clever way to get education"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "resourceful resistance",
+            "terms": [
+              "resourceful",
+              "inventive",
+              "tactics",
+              "knowledge",
+              "education",
+              "friendship"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "most narrowly watched",
+              "suspected of having a book"
+            ],
+            "note": "These describe the surveillance context but not the theme of resourcefulness."
+          }
+        ],
+        "not_required": [
+          "the exact number of white boys he helped"
+        ],
+        "confirm": "Right. Douglass’s friendships demonstrate a purposeful, inventive effort to learn despite slavery’s constraints.",
+        "miss_explanation": "Part 3 emphasizes his resourceful strategy—making white-boy friends and trading bread—to overcome the oppression that limits his access to education."
+      },
+      "two_choices": {
+        "prompt": "Which statement best captures the theme shown by Douglass’s interactions with the white boys?",
+        "options": [
+          {
+            "key": "A",
+            "text": "His actions show that he simply waited for opportunities without planning."
+          },
+          {
+            "key": "B",
+            "text": "His tactics reveal a deliberate, inventive effort to acquire education despite slaveholder restrictions."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage details a purposeful plan—friendship, bread, errands—to secure reading lessons, illustrating resourceful resistance.",
+        "why_wrong": "The text does not describe passive waiting; it describes active, planned exchanges."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the central claim Douglass makes across the entire passage about the impact of slavery on both enslaved and enslaver.",
+      "watch_for": "Identify the dual harm described: the denial of education for the enslaved and the moral corruption of the enslaver.",
+      "target_clue": "My mistress, who had kindly commenced to instruct me, had, in compliance with the advice and direction of her husband, not only ceased to instruct, but had set her face against my being instructed by any one else. ... Slavery proved as injurious to her as it did to me. ... Under its influence, the tender heart became stone, and the lamblike disposition gave way to one of tiger-like fierceness. ... The plan which I adopted, and the one by which I was most successful, was that of making friends of all the little white boys whom I met in the street. ... With their kindly aid, obtained at different times and in different places, I finally succeeded in learning to read.",
+      "coaching_guidance": "Accept any concise answer that states slavery harms the enslaved by denying education and forcing them to be inventive, while also corrupting the enslaver, turning a kind mistress into a cruel oppressor. If a response mentions only one side, note the missing component.",
+      "grading": {
+        "core_idea": "Slavery injures the enslaved by blocking education and forcing resourceful resistance, and it corrupts the enslaver, turning kindness into cruelty.",
+        "accept_ideas": [
+          "slavery harms both slave and master",
+          "it deprives the enslaved of learning and degrades the enslaver’s morals",
+          "the institution destroys the slave’s freedom and the slaveholder’s humanity"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "effect on the enslaved",
+            "terms": [
+              "education denied",
+              "resourceful",
+              "learning",
+              "read",
+              "lesson",
+              "books"
+            ]
+          },
+          {
+            "label": "effect on the enslaver",
+            "terms": [
+              "injurious",
+              "tender heart became stone",
+              "cruel",
+              "violent",
+              "mistress",
+              "corrupt"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "lived in Master Hugh's family about seven years"
+            ],
+            "note": "A factual detail that appears in Part 1 but does not address the dual impact of slavery."
+          }
+        ],
+        "not_required": [
+          "the specific street names where the white boys lived"
+        ],
+        "confirm": "Right. The passage shows slavery both depriving Douglass of education and turning his once-kind mistress into a cruel oppressor.",
+        "miss_explanation": "Across all three parts, Douglass demonstrates that slavery harms the enslaved by denying learning and forces them to be inventive, while simultaneously corrupting the enslaver’s character."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the overall claim of the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Slavery deprives the enslaved of education while simultaneously corrupting the enslaver’s character, turning kindness into cruelty."
+          },
+          {
+            "key": "B",
+            "text": "Slavery only harms the enslaved by keeping them illiterate, with no effect on the enslaver."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The combined excerpts illustrate both the denial of learning for Douglass and the moral degradation of his mistress, matching the central claim.",
+        "why_wrong": "The passage provides clear evidence that the enslaver’s character is also damaged; the claim that only the enslaved are harmed ignores that evidence."
+      }
+    }
+  ]
+}

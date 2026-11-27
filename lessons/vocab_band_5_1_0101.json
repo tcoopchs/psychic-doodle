@@ -1,0 +1,380 @@
+{
+  "schema_version": 5,
+  "lesson_id": "vocab_band_5_1_0101",
+  "meta": {
+    "title": "What Is a Black Hole?",
+    "skill": "vocab",
+    "skill_name": "Word Meaning in Context",
+    "target_grade": 5,
+    "band_label": "Band 5.1",
+    "learning_goal": "Use surrounding sentences in a passage to infer the meaning of unfamiliar scientific terms.",
+    "skill_frame": "Derive word meanings from context clues within the text.",
+    "attribution": "NASA Space Place. \"What Is a Black Hole?.\" NASA Jet Propulsion Laboratory / NASA Science. U.S. Government work (public domain).",
+    "source_url": "https://spaceplace.nasa.gov/black-holes/en/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "Space is a pretty dark place. Even so, some areas are darker than others. Nothing is darker than a black hole.\n\nA black hole is an area of such immense gravity that nothing—not even light—can escape from it.\n\nBlack holes form at the end of some stars’ lives. The energy that held the star together disappears and it collapses in on itself producing a magnificent explosion.\n\nHere’s where things get crazy. All of that material left over from the explosion, many times the mass of our Sun, falls into an infinitely small point.\n\nBlack holes can form in many ways though, and large black holes can have tens to millions of times the mass of our sun trapped in a point smaller than the tip of a pin! Some black holes trap more and more material as their mass increases.\n\nThe point where all that mass is trapped is called a singularity. It may be infinitely small, but its influence is enormous.",
+    "part_2": "Imagine a circle with a singularity in the middle. The gravity on the inside of the circle is so strong that nothing can escape—it sucks in everything, even light. That's why it's black!\n\nThis circle is known as the event horizon. An event horizon is probably what you are thinking of when you think of a black hole.\n\nWhat would happen, you might wonder, if we took a spacecraft near a black hole’s event horizon? The answer—spaghettification! That’s the technical term, at least.\n\nAs our spacecraft approaches it, the gravity will be so much stronger on the side closer to the black hole than at the other side that it will get completely stretched out like a piece of spaghetti.\n\nTry as you may, you would be hard-pressed to find anything weirder or cooler than a black hole…\n\nHow Scientists Captured the First Image of a Black Hole Black Holes: By the Numbers"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "In Part 1, what does the word “singularity” refer to, and which phrase tells you its meaning?",
+      "watch_for": "Notice the sentence that names the point where all the mass is trapped.",
+      "target_clue": "The point where all that mass is trapped is called a singularity.",
+      "coaching_guidance": "Accept any clear statement that “singularity” is the tiny point that holds all the collapsed mass. If a response mentions “infinitely small point” or “mass trapped” without naming it, prompt the student to point to the exact phrase after “called”.",
+      "grading": {
+        "core_idea": "In the passage, “singularity” means the infinitely small point that contains all the mass of a black hole.",
+        "accept_ideas": [
+          "Singularity is the tiny point where the black-hole’s mass is concentrated.",
+          "It is the infinitely small point that holds all the collapsed material.",
+          "The term refers to the point that traps all the mass."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the trapped mass point",
+            "terms": [
+              "point",
+              "mass",
+              "trapped",
+              "singular",
+              "singularity"
+            ]
+          },
+          {
+            "label": "size description",
+            "terms": [
+              "infinit",
+              "small",
+              "tiny",
+              "minut"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "tens to millions of times the mass of our sun",
+              "explosion",
+              "gravity"
+            ],
+            "note": "These details appear in Part 1 but describe the black hole’s formation, not the definition of singularity."
+          }
+        ],
+        "not_required": [
+          "the phrase “infinitely small point”",
+          "the fact that some black holes have mass millions of times the Sun"
+        ],
+        "confirm": "Right. In the passage, “singularity” is the infinitely small point that contains all the black-hole’s mass.",
+        "miss_explanation": "The sentence that follows “The point where all that mass is trapped is called a singularity” gives the definition directly."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does “singularity” mean in Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The tiny point that holds all the collapsed mass of a black hole."
+          },
+          {
+            "key": "B",
+            "text": "A bright flash of light that appears when a star explodes."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly calls the trapped mass point a singularity.",
+        "why_wrong": "The passage never links “singularity” with a flash of light; that misreads the context."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does Part 2 define the term “event horizon,” and what sentence gives the clue?",
+      "watch_for": "Look for the description of the circle that surrounds the singularity.",
+      "target_clue": "Imagine a circle with a singularity in the middle. ... The gravity on the inside of the circle is so strong that nothing can escape—it sucks in everything, even light. ... That's why it's black! ... This circle is known as the event horizon.",
+      "coaching_guidance": "Accept any answer that says the event horizon is the boundary (the circle) around the singularity where gravity prevents anything from getting out. If a student mentions “the black color,” ask them to point to the sentence that names the circle.",
+      "grading": {
+        "core_idea": "The event horizon is the circular boundary around a singularity where gravity is so strong that nothing can escape.",
+        "accept_ideas": [
+          "It is the circle surrounding the singularity that traps light and matter.",
+          "The boundary where gravity prevents escape.",
+          "A surrounding circle that marks the point of no return."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "circular boundary",
+            "terms": [
+              "circle",
+              "boundary",
+              "point",
+              "no-return",
+              "event horizon"
+            ]
+          },
+          {
+            "label": "gravity prevents escape",
+            "terms": [
+              "gravity",
+              "escape",
+              "nothing-can-escape",
+              "traps",
+              "sucks-in"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "spaghettification",
+              "technical term",
+              "spacecraft"
+            ],
+            "note": "These appear later in Part 2 but do not define event horizon."
+          }
+        ],
+        "not_required": [
+          "the fact that the circle is black",
+          "the mention of a spacecraft"
+        ],
+        "confirm": "Exactly. The event horizon is the circular boundary around a singularity where gravity stops anything from escaping.",
+        "miss_explanation": "The passage names the circle “event horizon” right after describing it as the region where nothing can escape."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does “event horizon” refer to in Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The bright outer glow that surrounds a black hole."
+          },
+          {
+            "key": "B",
+            "text": "The circular boundary around a singularity where gravity prevents anything from escaping."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly calls the circle that traps light and matter the event horizon.",
+        "why_wrong": "The text never describes an outer glow; that choice misinterprets the description."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What does the technical term “spaghettification” describe, and which part of the passage clues you in?",
+      "watch_for": "Notice the comparison to a piece of spaghetti as the spacecraft gets closer.",
+      "target_clue": "The answer—spaghettification! ... That’s the technical term, at least. ... As our spacecraft approaches it, the gravity will be so much stronger on the side closer to the black hole than at the other side that it will get completely stretched out like a piece of spaghetti.",
+      "coaching_guidance": "Accept any answer that says spaghettification is the stretching of an object into a long thin shape because of the strong gravity gradient. If a student only mentions “technical term,” ask them to explain the stretching idea.",
+      "grading": {
+        "core_idea": "Spaghettification is the stretching of an object into a long, thin shape because gravity is much stronger on the side nearer the black hole.",
+        "accept_ideas": [
+          "It describes how objects get stretched like spaghetti by uneven gravity.",
+          "The term means an object is pulled into a long thin shape as it approaches a black hole.",
+          "A strong gravity gradient that elongates things."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "stretching due to gravity gradient",
+            "terms": [
+              "stretch",
+              "elongat",
+              "spaghetti",
+              "thin",
+              "long"
+            ]
+          },
+          {
+            "label": "technical term for the effect",
+            "terms": [
+              "technical",
+              "term",
+              "spaghettification"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "event horizon",
+              "singularity",
+              "circle"
+            ],
+            "note": "These are mentioned earlier in Part 2 but do not define spaghettification."
+          }
+        ],
+        "not_required": [
+          "the phrase “at least” after technical term",
+          "the mention of a spacecraft"
+        ],
+        "confirm": "Correct. Spaghettification is the extreme stretching of an object into a thin, spaghetti-like shape because of the uneven pull of gravity.",
+        "miss_explanation": "The passage explains the term right after describing the gravity being stronger on one side, leading to a stretched-out shape."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does “spaghettification” mean in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The process where an object is stretched into a long, thin shape because gravity is stronger on the side nearer the black hole."
+          },
+          {
+            "key": "B",
+            "text": "The moment when a black hole swallows a beam of light."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage directly links the term to the stretching-out analogy.",
+        "why_wrong": "Swallowing light is described earlier and is not the definition of spaghettification."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "In the final sentence of Part 2, what does the phrase “hard-pressed” convey, and which wording signals its meaning?",
+      "watch_for": "Focus on the expression that follows “you would be”.",
+      "target_clue": "Try as you may, you would be hard-pressed to find anything weirder or cooler than a black hole…",
+      "coaching_guidance": "Accept any answer that says “hard-pressed” means it would be difficult to find something weirder. If a student thinks it describes a physical pressure, ask them to look at the phrase “to find anything weirder,” which shows a figurative sense.",
+      "grading": {
+        "core_idea": "“Hard-pressed” means it would be difficult to find anything weirder or cooler than a black hole.",
+        "accept_ideas": [
+          "It indicates difficulty in finding something comparable.",
+          "The phrase means it would be hard to find anything weirder.",
+          "It expresses that finding something more unusual would be a challenge."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "sense of difficulty",
+            "terms": [
+              "hard",
+              "pressed",
+              "difficult",
+              "challenge",
+              "hard-pressed"
+            ]
+          },
+          {
+            "label": "comparative context",
+            "terms": [
+              "weirder",
+              "cooler",
+              "find",
+              "anything"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "spaghettification",
+              "event horizon",
+              "singularity"
+            ],
+            "note": "These are mentioned earlier but do not define the idiom “hard-pressed.”"
+          }
+        ],
+        "not_required": [
+          "the ellipsis at the end of the sentence",
+          "the word “try” at the start"
+        ],
+        "confirm": "Right. “Hard-pressed” here means it would be difficult to find anything weirder or cooler.",
+        "miss_explanation": "The phrase “hard-pressed to find anything weirder” signals a figurative sense of difficulty."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does “hard-pressed” mean in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Physically squeezed with great force."
+          },
+          {
+            "key": "B",
+            "text": "Finding something weirder would be difficult."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The surrounding clause “to find anything weirder” shows the idiomatic meaning of difficulty.",
+        "why_wrong": "The passage never describes a literal squeezing; the phrase is idiomatic."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Putting together Parts 1 and 2, describe the chain of events that leads from a dying star to the features called a singularity and an event horizon.",
+      "watch_for": "Combine the description of a star’s collapse with the later picture of a circle around the singularity.",
+      "target_clue": "Black holes form at the end of some stars’ lives. ... The point where all that mass is trapped is called a singularity. ... Imagine a circle with a singularity in the middle. ... This circle is known as the event horizon.",
+      "coaching_guidance": "Look for a response that mentions (1) a star runs out of energy, collapses, and creates a dense point (singularity), and (2) a surrounding boundary (event horizon) forms around that point. If a student only names one of the two features, prompt them to add the missing step.",
+      "grading": {
+        "core_idea": "When a star exhausts its energy it collapses, forming an infinitely small point called a singularity; the region around that point where gravity prevents escape is the event horizon.",
+        "accept_ideas": [
+          "A dying star collapses into a singularity, and a surrounding event horizon marks the point of no return.",
+          "The star’s collapse creates a dense singularity, and the event horizon is the circle that encloses it.",
+          "After the star’s explosion, the mass concentrates into a singularity and a boundary called the event horizon forms around it."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "cause - star’s collapse",
+            "terms": [
+              "collapse",
+              "dies",
+              "explosion",
+              "star",
+              "end-of-life",
+              "mass-disappears"
+            ]
+          },
+          {
+            "label": "effect - singularity and event horizon",
+            "terms": [
+              "singularit",
+              "event horizon",
+              "point",
+              "boundary",
+              "circle",
+              "trapped-mass"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "spaghettification",
+              "gravity stronger on one side",
+              "hard-pressed"
+            ],
+            "note": "These are true details from Part 2 but do not answer the cause-effect sequence."
+          }
+        ],
+        "not_required": [
+          "the exact number of times the Sun’s mass can be trapped",
+          "the phrase “infinitely small point”"
+        ],
+        "confirm": "Exactly. The passage shows that a star’s collapse creates a singularity, and the surrounding event horizon is the boundary where nothing can escape.",
+        "miss_explanation": "The two sections together explain the collapse into a singularity and then the formation of the event horizon around it."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — which description correctly captures the cause-effect chain from a dying star to a singularity and an event horizon?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A star runs out of fuel, collapses into a dense singularity, and a surrounding boundary called the event horizon forms where gravity stops anything from escaping."
+          },
+          {
+            "key": "B",
+            "text": "A black hole simply swallows light, creating a dark spot called an event horizon, while the singularity is the bright core that shines."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A follows the passage’s sequence: star collapse → singularity → event horizon.",
+        "why_wrong": "Option B misrepresents the passage; the event horizon is a boundary, not a bright core, and the singularity is not described as shining."
+      }
+    }
+  ]
+}

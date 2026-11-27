@@ -1,0 +1,389 @@
+{
+  "schema_version": 5,
+  "lesson_id": "craft_and_perspective_band_12_1_0102",
+  "meta": {
+    "title": "From \"The Odyssey,\" Book XII (The Sirens and Scylla)",
+    "skill": "craft_and_perspective",
+    "skill_name": "Author's Craft, Character & Perspective",
+    "target_grade": 12,
+    "band_label": "Band 12.1",
+    "learning_goal": "Identify how the epic narrator’s presentation of Circe’s speech shapes Ulysses’ decisions through framing, vivid imagery, and conditional instruction.",
+    "skill_frame": "Author's craft: analyze how direct speech, sensory detail, and conditional language guide a character’s agency.",
+    "attribution": "Homer. The Odyssey, Book XII. Translated by Samuel Butler (1900). Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/The_Odyssey_(Butler)/Book_XII",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "16\"While we were doing all this, Circe, who knew that we had got back from the house of Hades, dressed herself and came to us as fast as she could; and her maid servants came with her bringing us bread, meat, and wine. Then she stood in the midst of us and said, 'You have done a bold thing in going down alive to the house of Hades, and you will have died twice, to other people's once; now, then, stay here for the rest of the day, feast your fill, and go on with your voyage at daybreak to-morrow morning. In the meantime I will tell Ulysses about your course, and will explain everything to him so as to prevent your suffering from misadventure either by land or sea.'\n\n28\"We agreed to do as she had said, and feasted through the livelong day to the going down of the sun, but when the sun had set and it came on dark, the men laid themselves down to sleep by the stern cables of the ship. Then Circe took me by the hand and bade me be seated away from the others, while she reclined by my side and asked me all about our adventures.",
+    "part_2": "37\"'So far so good,' said she, when I had ended my story, 'and now pay attention to what I am about to tell you—heaven itself, indeed, will recall it to your recollection. First you will come to the Sirens who enchant all who come near them. If any one unwarily draws in too close and hears the singing of the Sirens, his wife and children will never welcome him home again, for they sit in a green field and warble him to death with the sweetness of their song. There is a great heap of dead men's bones lying all around, with the flesh still rotting off them. Therefore pass these Sirens by, and stop your men's ears with wax that none of them may hear; but if you like you can listen yourself, for you may get the men to bind you as you stand upright on a cross piece half way up the mast, and they must lash the rope's ends to the mast itself, that you may have the pleasure of listening. If you beg and pray the men to unloose you, then they must bind you faster.",
+    "part_3": "55\"'When your crew have taken you past these Sirens, I cannot give you coherent directions as to which of two courses you are to take; I will lay the two alternatives before you, and you must consider them for yourself. On the one hand there are some overhanging rocks against which the deep blue waves of Amphitrite beat with terrific fury; the blessed gods call these rocks the Wanderers. Here not even a bird may pass, no, not even the timid doves that bring ambrosia to Father Jove, but the sheer rock always carries off one of them, and Father Jove has to send another to make up their number; no ship that ever yet came to these rocks has got away again, but the waves and whirlwinds of fire are freighted with wreckage and with the bodies of dead men. The only vessel that ever sailed and got through, was the famous Argo on her way from the house of Æætes, and she too would have gone against these great rocks, only that Juno piloted her past them for the love she bore to Jason."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the narrator introduce Circe’s address to the crew?",
+      "watch_for": "Notice the moment the narrator shifts from describing Circe’s arrival to the exact words she speaks.",
+      "target_clue": "'You have done a bold thing in going down alive to the house of Hades, and you will have died twice, to other people's once; now, then, stay here for the rest of the day, feast your fill, and go on with your voyage at daybreak to-morrow morning. In the meantime I will tell Ulysses about your course, and will explain everything to him so as to prevent your suffering from misadventure either by land or sea.'",
+      "coaching_guidance": "Point out that the narrator moves from third-person description to a verbatim quotation, framing Circe’s words as a warning and a plan for the voyage. If a student mentions only the warning or only the plan, prompt them to note that both are presented together.",
+      "grading": {
+        "core_idea": "The narrator frames Circe’s speech by quoting her directly, presenting it as a warning and a plan for the crew.",
+        "accept_ideas": [
+          "He reports her exact words, giving a warning and a course of action.",
+          "The epic narrator inserts a direct quotation that both cautions and guides the travelers.",
+          "Circe’s address is presented verbatim to show her authority and to set up the next instructions."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "direct quotation",
+            "terms": [
+              "quotation",
+              "quoted",
+              "quotes",
+              "quoting",
+              "direct",
+              "verbatim",
+              "exact words"
+            ]
+          },
+          {
+            "label": "warning and plan",
+            "terms": [
+              "warning",
+              "plan",
+              "instruction",
+              "instructions",
+              "caution",
+              "course",
+              "guides",
+              "authority"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "bread",
+              "meat",
+              "wine",
+              "maid servants"
+            ],
+            "note": "These details describe the feast but do not explain how Circe’s speech is introduced."
+          }
+        ],
+        "not_required": [
+          "the exact time of day the feast ends",
+          "the fact that the men lay down to sleep"
+        ],
+        "confirm": "The narrator quotes Circe directly, giving a warning and a plan.",
+        "miss_explanation": "The narrator does not merely summarize; he inserts Circe’s exact words, framing them as both caution and instruction."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures how the narrator presents Circe’s words?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She is presented speaking directly, offering a warning and a plan for the voyage."
+          },
+          {
+            "key": "B",
+            "text": "The narrator briefly summarizes Circe's hospitality from afar while waiting until nightfall to mention her advice about the voyage."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage contains a verbatim quotation of Circe’s address, showing her speaking directly.",
+        "why_wrong": "Option B overlooks that Circe speaks directly in the midst of the crew during the day, immediately outlining both their rest and her plan to brief Ulysses."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What vivid details does Circe use to portray the Sirens and the scene around them?",
+      "watch_for": "Look for the sensory description that follows her warning about the Sirens.",
+      "target_clue": "the sweetness of their song. There is a great heap of dead men's bones lying all around, with the flesh still rotting off them.",
+      "coaching_guidance": "Guide the student to cite both the description of the Sirens’ alluring song and the graphic image of the rotting bones. If they mention only one, ask them which other detail reinforces the danger.",
+      "grading": {
+        "core_idea": "Circe combines the alluring sweetness of the Sirens’ song with the graphic image of rotting bones to emphasize lethal danger.",
+        "accept_ideas": [
+          "She mentions the sweet song that kills and a heap of rotting bones.",
+          "The passage pairs the seductive music with the gruesome sight of dead bodies.",
+          "Both the sensory allure and the gruesome remains are used to show the Sirens’ threat."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "sensory imagery",
+            "terms": [
+              "song",
+              "sweetness",
+              "bones",
+              "rotting",
+              "flesh"
+            ]
+          },
+          {
+            "label": "danger description",
+            "terms": [
+              "danger",
+              "kill",
+              "enchant",
+              "warble",
+              "death"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "wives",
+              "children",
+              "green field"
+            ],
+            "note": "These appear in the same paragraph but do not directly describe the vivid sensory image asked for."
+          }
+        ],
+        "not_required": [
+          "the mention that the Sirens sit in a green field",
+          "the reference to the house of Hades"
+        ],
+        "confirm": "She describes a sweet, lethal song and a heap of rotting bones.",
+        "miss_explanation": "Circe’s vivid picture pairs the seductive music with the gruesome remains to highlight the Sirens’ deadly allure."
+      },
+      "two_choices": {
+        "prompt": "Which pair of details best illustrates Circe’s vivid portrayal of the Sirens?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The sweetness of their song and the heap of dead men's bones rotting nearby."
+          },
+          {
+            "key": "B",
+            "text": "She emphasizes the peaceful green meadow where the Sirens sit and the wives and children waiting safely at home."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly mentions the sweet song and the rotting bones as vivid, dangerous imagery.",
+        "why_wrong": "While the green field and families appear in her warning, Circe highlights the deadly sweetness of the song and the rotting heap of bones to convey lethal peril."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What conditional options does Circe give Ulysses for hearing the Sirens?",
+      "watch_for": "Find the sentence that lists the two possible ways to deal with the Sirens’ song.",
+      "target_clue": "Therefore pass these Sirens by, and stop your men's ears with wax that none of them may hear; but if you like you can listen yourself, for you may get the men to bind you as you stand upright on a cross piece half way up the mast, and they must lash the rope's ends to the mast itself, that you may have the pleasure of listening. If you beg and pray the men to unloose you, then they must bind you faster.",
+      "coaching_guidance": "Encourage the student to mention both the collective use of wax and the personal option of being bound to the mast, as well as the warning about pleading for release.",
+      "grading": {
+        "core_idea": "Circe offers two alternatives: block all crew’s ears with wax, or let Ulysses listen while bound to the mast, with a warning that pleading will tighten the bonds.",
+        "accept_ideas": [
+          "She says the crew can use wax to mute everyone, or Ulysses can be tied to the mast to hear safely.",
+          "The options are ear-wax for the men or personal binding to the mast, and begging for release makes the binding stronger.",
+          "Circe proposes wax for the crew or a mast-bound listening for Ulysses, warning that pleading will increase the restraint."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the mast-binding and wax instructions",
+            "terms": [
+              "mast",
+              "bind",
+              "tied",
+              "bound",
+              "wax"
+            ]
+          },
+          {
+            "label": "the warning about pleading for release",
+            "terms": [
+              "beg",
+              "pray",
+              "unloose",
+              "faster",
+              "plead",
+              "pleading",
+              "tighten",
+              "restraint",
+              "stronger"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "stay here for the rest of the day",
+              "feast your fill"
+            ],
+            "note": "These describe the earlier feast, not the conditional instructions about the Sirens."
+          }
+        ],
+        "not_required": [
+          "the detail that Circe took the narrator by the hand",
+          "the mention of the ship’s stern cables"
+        ],
+        "confirm": "She gives the crew wax or lets Ulysses listen while tied to the mast, warning that pleading tightens the ropes.",
+        "miss_explanation": "Circe’s conditional plan includes both a collective wax solution and a personal mast-bound listening, with a caution about begging for release."
+      },
+      "two_choices": {
+        "prompt": "Which description matches the two alternatives Circe presents for dealing with the Sirens?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Block the crew’s ears with wax, or bind Ulysses to the mast while he listens, with a warning that pleading will tighten the ropes."
+          },
+          {
+            "key": "B",
+            "text": "Stop Ulysses's own ears with wax and let the crew listen freely to the Sirens' song while sailing past."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A restates the wax and mast-binding options exactly as the passage describes.",
+        "why_wrong": "Option B reverses Circe's instructions: the men's ears must be plugged with wax, while Ulysses alone may listen if bound upright to the mast."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What dangerous route does Circe describe as one of the two possible courses after the Sirens?",
+      "watch_for": "Locate the passage where she names the overhanging rocks and explains why they are perilous.",
+      "target_clue": "On the one hand there are some overhanging rocks against which the deep blue waves of Amphitrite beat with terrific fury; the blessed gods call these rocks the Wanderers. Here not even a bird may pass, no, not even the timid doves that bring ambrosia to Father Jove, but the sheer rock always carries off one of them, and Father Jove has to send another to make up their number; no ship that ever yet came to these rocks has got away again, but the waves and whirlwinds of fire are freighted with wreckage and with the bodies of dead men. The only vessel that ever sailed and got through, was the famous Argo on her way from the house of Æætes, and she too would have gone against these great rocks, only that Juno piloted her past them for the love she bore to Jason.",
+      "coaching_guidance": "Ask the student to name the rocks (the Wanderers) and note the description of waves, fire, and wrecked ships that makes this route hazardous.",
+      "grading": {
+        "core_idea": "Circe describes the overhanging rocks called the Wanderers, where waves, fire, and wrecked ships make passage deadly, noting the Argo’s exceptional escape.",
+        "accept_ideas": [
+          "She warns about the Wanderers—dangerous overhanging rocks that have wrecked every ship.",
+          "The passage details the fierce waves and whirlwinds of fire around the rocks, mentioning the Argo’s rare success.",
+          "Circe’s route description focuses on the perilous rocks named the Wanderers, with ships constantly destroyed."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "dangerous rocks",
+            "terms": [
+              "rocks",
+              "Wanderers",
+              "overhanging",
+              "waves",
+              "wreck"
+            ]
+          },
+          {
+            "label": "mythic reference",
+            "terms": [
+              "Argo",
+              "Juno",
+              "Jason",
+              "Æætes"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "cannot give you coherent directions",
+              "two courses"
+            ],
+            "note": "These sentences introduce the choice but do not describe the dangerous route itself."
+          }
+        ],
+        "not_required": [
+          "the statement that the narrator cannot give coherent directions",
+          "the mention of the two alternatives"
+        ],
+        "confirm": "She describes the overhanging rocks called the Wanderers, noting their lethal waves and the Argo’s rare passage.",
+        "miss_explanation": "Circe’s account focuses on the peril of the Wanderers, whose waves and fire have wrecked ships, with the Argo as the sole exception."
+      },
+      "two_choices": {
+        "prompt": "Which passage correctly summarizes the hazardous route Circe outlines?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She describes a narrow passage where swift birds easily slip through, though heavy merchant ships sometimes run aground."
+          },
+          {
+            "key": "B",
+            "text": "She details overhanging rocks called the Wanderers, battered by fierce waves and fire, where no ship has escaped except the Argo."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B matches the verbatim description of the dangerous rocks and their lethal conditions.",
+        "why_wrong": "Option A contradicts the passage: Circe says not even Father Jove's doves pass unharmed, and no ship except the Argo has ever escaped."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Across the whole excerpt, how does the narrator’s presentation of Circe’s speech influence Ulysses’ ability to choose his path?",
+      "watch_for": "Consider how the direct quotation, the vivid danger imagery, and the conditional instructions together shape Ulysses’ options.",
+      "target_clue": "'You have done a bold thing in going down alive to the house of Hades, and you will have died twice, to other people's once; now, then, stay here for the rest of the day, feast your fill, and go on with your voyage at daybreak to-morrow morning. In the meantime I will tell Ulysses about your course, and will explain everything to him so as to prevent your suffering from misadventure either by land or sea.' ... the sweetness of their song. There is a great heap of dead men's bones lying all around, with the flesh still rotting off them. ... Therefore pass these Sirens by, and stop your men's ears with wax that none of them may hear; but if you like you can listen yourself, for you may get the men to bind you as you stand upright on a cross piece half way up the mast, and they must lash the rope's ends to the mast itself, that you may have the pleasure of listening. If you beg and pray the men to unloose you, then they must bind you faster. ... On the one hand there are some overhanging rocks against which the deep blue waves of Amphitrite beat with terrific fury; the blessed gods call these rocks the Wanderers.",
+      "coaching_guidance": "Prompt the student to link the narrator’s use of direct speech, graphic imagery, and conditional options, explaining how each element both guides and limits Ulysses’ freedom to act.",
+      "grading": {
+        "core_idea": "By quoting Circe directly, describing deadly surroundings, and offering conditional choices, the narrator frames Ulysses as guided by warning yet constrained by the options presented.",
+        "accept_ideas": [
+          "The narrator’s framing of Circe’s speech gives Ulysses clear warnings while limiting his freedom to a few prescribed actions.",
+          "Through vivid imagery and conditional instructions, the narrator shows that Ulysses can choose, but only within the bounds set by Circe.",
+          "Circe’s direct address, the graphic danger, and the wax-or-mast options together shape Ulysses’ agency as guided and restricted."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "narrative framing",
+            "terms": [
+              "narrator",
+              "framing",
+              "direct",
+              "quotation"
+            ]
+          },
+          {
+            "label": "agency limitation",
+            "terms": [
+              "choice",
+              "constrained",
+              "guided",
+              "options",
+              "bind",
+              "wax"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "house of Hades",
+              "bread, meat, and wine"
+            ],
+            "note": "These details appear earlier but do not address how the presentation affects Ulysses’ agency."
+          }
+        ],
+        "not_required": [
+          "the exact time of day the feast ends",
+          "the mention that the men lay down to sleep by the stern cables"
+        ],
+        "confirm": "The narrator’s direct quotation, vivid danger, and conditional options guide Ulysses while limiting his freedom.",
+        "miss_explanation": "The passage’s framing of Circe’s speech provides warnings and choices that shape Ulysses’ path, giving him direction but restricting his options."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best captures the overall effect of the narrator’s presentation on Ulysses’ agency?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The narrator’s use of direct speech, graphic danger, and conditional instructions guides Ulysses but confines his freedom to a limited set of choices."
+          },
+          {
+            "key": "B",
+            "text": "The narrator presents Circe's speech as strict divine commands that leave Ulysses with no decisions of his own to weigh."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A reflects the combined impact of quotation, vivid imagery, and conditional options that shape but limit Ulysses’ decisions.",
+        "why_wrong": "Option B ignores that Circe explicitly gives Ulysses conditional choices—whether to listen bound to the mast, and later tells him he must consider two courses for himself."
+      }
+    }
+  ]
+}

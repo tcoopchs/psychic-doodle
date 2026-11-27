@@ -1,0 +1,341 @@
+{
+  "schema_version": 5,
+  "lesson_id": "main_idea_band_5_1_0105",
+  "meta": {
+    "title": "All About Venus",
+    "skill": "main_idea",
+    "skill_name": "Central Idea & Summarizing",
+    "target_grade": 5,
+    "band_label": "Band 5.1",
+    "learning_goal": "Identify the passage’s central explanation for Venus’s extreme heat and its unusual day length.",
+    "skill_frame": "Summarize the main idea: combine cause-effect and comparison details from the whole text.",
+    "attribution": "NASA Space Place. \"All About Venus.\" NASA Jet Propulsion Laboratory / NASA Science. U.S. Government work (public domain).",
+    "source_url": "https://spaceplace.nasa.gov/all-about-venus/en/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "Even though Venus isn't the closest planet to the Sun, it is still the hottest. It has a thick atmosphere full of the greenhouse gas carbon dioxide and clouds made of sulfuric acid. The gas traps heat and keeps Venus toasty warm. In fact, it's so hot on Venus, metals like lead would be puddles of melted liquid.\n\nVenus looks like a very active planet. It has mountains and volcanoes. Venus is similar in size to Earth. Earth is just a little bit bigger.\n\nVenus is unusual because it spins the opposite direction of Earth and most other planets. And its rotation is very slow. It takes about 243 Earth days to spin around just once. Because it's so close to the Sun, a year goes by fast. It takes 225 Earth days for Venus to go all the way around the Sun. That means that a day on Venus is a little longer than a year on Venus.",
+    "part_2": "Since the day and year lengths are similar, one day on Venus is not like a day on Earth. Here, the Sun rises and sets once each day. But on Venus, the Sun rises every 117 Earth days. That means the Sun rises two times during each year on Venus, even though it is still the same day on Venus! And because Venus rotates backwards, the Sun rises in the west and sets in the east.\n\nVenus is a terrestrial planet. It is small and rocky.\n\nVenus has a thick atmosphere. It traps heat and makes Venus very hot.\n\nVenus spins the opposite direction of Earth and most other planets.\n\nVenus is the second planet from the Sun. That means Mercury and Earth are Venus's neighboring planets.\n\nVenus has been known since ancient times because it can be seen easily without a telescope.\n\nVenus has been visited by several spacecraft: Mariner 2, Mariner 5, Mariner 10, Pioneer Venus 1, Pioneer Venus 2, and an orbiter called Magellan."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "According to Part 1, what causes Venus’s extreme heat?",
+      "watch_for": "Notice the description of the atmosphere rather than the planet’s distance from the Sun.",
+      "target_clue": "It has a thick atmosphere full of the greenhouse gas carbon dioxide and clouds made of sulfuric acid. The gas traps heat and keeps Venus toasty warm.",
+      "coaching_guidance": "Accept any concise answer that says a thick carbon-dioxide-rich atmosphere traps heat, making Venus the hottest planet.",
+      "grading": {
+        "core_idea": "Venus’s extreme heat is caused by its thick carbon-dioxide atmosphere that traps heat.",
+        "accept_ideas": [
+          "the greenhouse gas carbon dioxide traps heat",
+          "the thick atmosphere keeps Venus warm",
+          "CO₂ and sulfuric-acid clouds trap heat"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the atmospheric cause of heat",
+            "terms": [
+              "atmosphere",
+              "carbon",
+              "CO2",
+              "greenhouse",
+              "heat",
+              "traps"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "lead",
+              "melted",
+              "mountains",
+              "volcanoes",
+              "size"
+            ],
+            "note": "These details appear in Part 1 but do not answer the question about the cause of heat."
+          }
+        ],
+        "not_required": [
+          "Venus looks like a very active planet"
+        ],
+        "confirm": "Right. The thick CO₂-rich atmosphere traps heat, making Venus the hottest planet.",
+        "miss_explanation": "Part 1 explains that Venus’s extreme heat comes from its thick carbon-dioxide atmosphere that traps heat, not from its distance to the Sun."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the main cause of Venus’s heat in Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Venus’s thick carbon-dioxide atmosphere traps heat, making it the hottest planet."
+          },
+          {
+            "key": "B",
+            "text": "Venus’s slow rotation makes its day longer than its year, causing high temperatures."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A directly states the atmospheric greenhouse effect that the passage identifies as the heat source.",
+        "why_wrong": "Option B describes rotation, which the passage treats as a separate fact, not the cause of extreme heat."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the passage describe Venus’s rotation compared with Earth’s?",
+      "watch_for": "Look for the direction and length of a Venusian spin.",
+      "target_clue": "Venus is unusual because it spins the opposite direction of Earth and most other planets. And its rotation is very slow. It takes about 243 Earth days to spin around just once.",
+      "coaching_guidance": "Accept any answer that notes Venus rotates opposite Earth’s direction and does so very slowly, taking roughly 243 Earth days for one spin.",
+      "grading": {
+        "core_idea": "Venus rotates retrograde and very slowly, requiring about 243 Earth days for a single spin.",
+        "accept_ideas": [
+          "spins opposite direction and slowly",
+          "retrograde rotation, 243 Earth days per rotation"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the rotation characteristic",
+            "terms": [
+              "retrograde",
+              "opposite",
+              "243",
+              "days"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "heat",
+              "carbon",
+              "acid",
+              "lead",
+              "mountains"
+            ],
+            "note": "These are real details from Part 1 but do not answer the rotation question."
+          }
+        ],
+        "not_required": [
+          "Venus looks like a very active planet"
+        ],
+        "confirm": "Correct. Venus spins opposite Earth and does so very slowly—about 243 Earth days per rotation.",
+        "miss_explanation": "Part 1 tells us that Venus’s rotation is retrograde and takes roughly 243 Earth days, making it much slower than Earth’s spin."
+      },
+      "two_choices": {
+        "prompt": "Which statement accurately reflects Venus’s rotation as described in Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Venus spins in the same direction as Earth and completes a rotation in less than a day."
+          },
+          {
+            "key": "B",
+            "text": "Venus spins in the opposite direction of Earth and takes about 243 Earth days to complete one rotation."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B matches the passage’s description of retrograde, slow rotation.",
+        "why_wrong": "Option A contradicts the passage, which says Venus spins opposite Earth and very slowly."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What relationship between a Venusian day and year does Part 2 highlight?",
+      "watch_for": "Notice the numbers given for sunrise intervals and the comparison of day length to year length.",
+      "target_clue": "But on Venus, the Sun rises every 117 Earth days. That means the Sun rises two times during each year on Venus, even though it is still the same day on Venus! ... That means that a day on Venus is a little longer than a year on Venus.",
+      "coaching_guidance": "Accept any answer that says a Venusian day is longer than its year, so the Sun rises only every 117 Earth days, producing two sunrises per year.",
+      "grading": {
+        "core_idea": "A Venusian day is longer than its year, so the Sun rises only every 117 Earth days, giving two sunrises per year.",
+        "accept_ideas": [
+          "day longer than year, sun rises every 117 Earth days",
+          "two sunrises per Venus year because the day exceeds the year"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "day-year length relationship",
+            "terms": [
+              "117",
+              "two",
+              "sunrises",
+              "longer"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "rocky",
+              "terrestrial",
+              "atmosphere",
+              "spins",
+              "opposite"
+            ],
+            "note": "These details appear in Part 2 but do not answer the day-year relationship question."
+          }
+        ],
+        "not_required": [
+          "Venus is the second planet from the Sun"
+        ],
+        "confirm": "Exactly. Because a Venusian day exceeds its year, the Sun rises only every 117 Earth days, resulting in two sunrises each year.",
+        "miss_explanation": "Part 2 explains that a Venusian day is slightly longer than a Venus year, so the Sun rises only every 117 Earth days, producing two sunrises per year."
+      },
+      "two_choices": {
+        "prompt": "Which option correctly states the day-year relationship described in Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A Venusian day is shorter than its year, so the Sun rises daily as on Earth."
+          },
+          {
+            "key": "B",
+            "text": "A Venusian day is longer than its year, so the Sun rises only every 117 Earth days, giving two sunrises per year."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B reflects the passage’s description of the day being longer than the year and the 117-day sunrise interval.",
+        "why_wrong": "Option A reverses the relationship; the passage says the day is longer, not shorter."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does Venus’s retrograde spin affect where the Sun appears to rise?",
+      "watch_for": "Find the sentence that links the backward rotation to sunrise direction.",
+      "target_clue": "And because Venus rotates backwards, the Sun rises in the west and sets in the east.",
+      "coaching_guidance": "Accept any answer that says the backward (retrograde) rotation makes the Sun rise in the west and set in the east.",
+      "grading": {
+        "core_idea": "Venus’s backward (retrograde) rotation makes the Sun rise in the west and set in the east.",
+        "accept_ideas": [
+          "sun rises in the west because Venus rotates backwards",
+          "retrograde spin causes sunrise in the west"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "effect of retrograde rotation on sunrise",
+            "terms": [
+              "retrograde",
+              "backwards"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "atmosphere",
+              "heat",
+              "carbon",
+              "acid",
+              "rocky"
+            ],
+            "note": "These are factual details from Part 2 but do not answer the sunrise-direction question."
+          }
+        ],
+        "not_required": [
+          "Venus is a terrestrial planet"
+        ],
+        "confirm": "Correct. Because Venus spins retrograde, the Sun rises in the west and sets in the east.",
+        "miss_explanation": "Part 2 notes that Venus’s backward rotation causes the Sun to rise in the west and set in the east."
+      },
+      "two_choices": {
+        "prompt": "Which summary captures the effect of Venus’s spin on sunrise direction?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Because Venus rotates backwards, the Sun rises in the west and sets in the east."
+          },
+          {
+            "key": "B",
+            "text": "Venus’s spin causes the Sun to rise in the east and set in the west, just like Earth."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A directly mirrors the passage’s statement about retrograde rotation and sunrise direction.",
+        "why_wrong": "Option B contradicts the passage; Venus’s retrograde spin reverses the usual sunrise direction."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the central explanation the passage gives for Venus’s extreme heat and its unusual day length.",
+      "watch_for": "Combine the atmospheric cause with the rotation/orbital timing details.",
+      "target_clue": "It has a thick atmosphere full of the greenhouse gas carbon dioxide and clouds made of sulfuric acid. The gas traps heat and keeps Venus toasty warm. ... That means that a day on Venus is a little longer than a year on Venus.",
+      "coaching_guidance": "Accept any concise synthesis that mentions (1) the thick CO₂-rich atmosphere trapping heat and (2) the very slow, retrograde rotation making a Venusian day slightly longer than its year.",
+      "grading": {
+        "core_idea": "Venus’s extreme heat is due to its thick carbon-dioxide atmosphere that traps heat, and its very slow, retrograde rotation makes a Venusian day slightly longer than its year.",
+        "accept_ideas": [
+          "heat from greenhouse atmosphere; day longer than year because of slow retrograde spin",
+          "thick CO₂ atmosphere traps heat, and slow opposite rotation means a day exceeds a year"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "atmospheric cause of heat",
+            "terms": [
+              "atmosphere",
+              "carbon",
+              "CO2",
+              "greenhouse",
+              "heat",
+              "traps"
+            ]
+          },
+          {
+            "label": "rotation/orbital timing",
+            "terms": [
+              "day",
+              "year",
+              "longer",
+              "slow",
+              "rotation",
+              "retrograde"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "rocky",
+              "terrestrial",
+              "spacecraft",
+              "Mariner",
+              "Magellan"
+            ],
+            "note": "These details appear later in the passage but are not part of the central explanation of heat and day length."
+          }
+        ],
+        "not_required": [
+          "Venus is the second planet from the Sun"
+        ],
+        "confirm": "Exactly. The passage says Venus’s thick CO₂ atmosphere traps heat, and its slow retrograde spin makes a day a bit longer than a year.",
+        "miss_explanation": "The overall main idea is that Venus’s extreme heat comes from its greenhouse-rich atmosphere, and its unusual day length results from a very slow, retrograde rotation that makes a day slightly longer than a year."
+      },
+      "two_choices": {
+        "prompt": "Which combined statement best reflects the passage’s overall explanation of Venus’s climate and day length?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Venus’s thick carbon-dioxide atmosphere traps heat, making it the hottest planet, and its slow, retrograde rotation means a Venusian day is slightly longer than its year."
+          },
+          {
+            "key": "B",
+            "text": "Venus’s proximity to the Sun alone explains its heat, and its rapid rotation gives it a short day."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A captures both the greenhouse-gas cause of heat and the slow retrograde spin that lengthens the day, matching the passage.",
+        "why_wrong": "Option B misattributes the heat to distance alone and incorrectly describes the rotation as rapid."
+      }
+    }
+  ]
+}

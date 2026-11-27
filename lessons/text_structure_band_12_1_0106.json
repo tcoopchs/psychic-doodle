@@ -1,0 +1,354 @@
+{
+  "schema_version": 5,
+  "lesson_id": "text_structure_band_12_1_0106",
+  "meta": {
+    "title": "NASA Eyes Crop Candidates for Future Menus",
+    "skill": "text_structure",
+    "skill_name": "Text Structure, Sequence & Cause-Effect",
+    "target_grade": 12,
+    "band_label": "Band 12.1",
+    "learning_goal": "Identify how NASA sequences evidence and uses cause-effect reasoning to argue for specific crops in space agriculture.",
+    "skill_frame": "Analyze sequence and cause-effect structure to trace how evidence builds a central claim.",
+    "attribution": "NASA Science. \"NASA Eyes Crop Candidates for Future Menus\" (2026-11-25). U.S. Government work (public domain).",
+    "source_url": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "As NASA prepares for future missions to the Moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition, and variety far from Earth. Such crop variety can help with menus in deep space, something top of mind this week as the nation celebrates Thanksgiving.\n\nRecent testing points to strawberries, cucumbers, and lemon basil as potential options for future explorers. Space crops can absorb carbon dioxide, produce oxygen, and recycle water. These capabilities will become increasingly important as crewed missions extend farther from our home planet.\n\nWhile space crop research advances on Earth, capabilities are also expanding in space. A new investigation from NASA’s Biological and Physical Sciences Division is set to launch to the International Space Station, where the first-of-its-kind prototype growth chamber will provide critical insights for developing crop production systems that could grow crops like these for future Moon Base habitats and Mars missions.\n\nStrawberries are among the few sweet fruits under consideration for spaceflight and are nutritious, aromatic, and self-pollinating.\n\nResearchers at NASA’s Kennedy Space Center in Florida are growing strawberries in flight-like growth chambers to evaluate the potential space crop, and NASA partners at The Australian Research Council Centre for Excellence in Plants for Space also are helping expand knowledge of space strawberries.",
+    "part_2": "Researchers at NASA Kennedy, the University of Melbourne, and the University of Western Australia recently tested a wild strawberry against NASA’s leading strawberry candidate, ‘Delizz,’ to see which thrived better under simulated space conditions.\n\nDelizz and the wild strawberry produced very different fruits, according to a study published in September in the journal Life Sciences in Space Research. Delizz grew large, red fruit, while the wild strawberry produced small, yellow fruit due to a recessive genetic mutation.\n\nBut looks are not everything. When grown from a seed, the wild strawberry produced twice as many buds, flowers, and fruit as Delizz. Ultimately, however, NASA’s pick kept its top spot, as the wild strawberry grew too many runners that would take up valuable room aboard a spacecraft.\n\nMany crops have been grown in space, but none so far have come from the gourd family. Cucumbers could be the first.\n\nBefore crops like cucumbers can be grown and eaten in space, they must undergo extensive testing. NASA-funded researchers recently evaluated cucumbers for their growth, yield, and nutrition under spaceflight conditions.\n\nThe researchers found that while the plants showed some signs of enlarged leaves, they produced a steady stream of edible fruit, according to a study published in August in the journal HortScience.",
+    "part_3": "Offering a variety of crops, such as cucumbers, not only benefits astronauts’ diets and mental well-being, but it also increases plant biodiversity, which can improve the likelihood of crop success on long-duration missions.\n\nHerbs can spice up life in space, turning a bland meal into a bold one.\n\nLemon basil, an edible herb with a citrus scent and taste, is making strides in testing at NASA Kennedy.\n\nResearchers report that lemon basil passed its preliminary round of space crop testing and successfully underwent seed sanitization, which is required before spaceflight to remove microorganisms from the seeds. Lemon basil’s next steps include assessing its growth in plant pillows, which can house plants aboard the space station.\n\nMenu fatigue can quickly become a problem for astronauts, but fresh herbs like lemon basil help transform packaged meals into something new and satisfying, supporting human health and performance in space.\n\nNASA’s Biological and Physical Sciences Division pioneers scientific discovery and enables exploration by using space environments to conduct investigations not possible on Earth. Studying biological and physical phenomena under extreme conditions allows researchers to advance the fundamental scientific knowledge required to go farther and stay longer in space, while also benefitting life on Earth."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What three functional benefits of space crops are listed in the first part?",
+      "watch_for": "Locate the sentence that enumerates what the crops can do for the spacecraft environment.",
+      "target_clue": "Space crops can absorb carbon dioxide, produce oxygen, and recycle water.",
+      "coaching_guidance": "Accept any answer that mentions the three processes—absorbing CO₂, producing O₂, and recycling water. If a student mentions nutrition or variety, note that those are true but not the specific functional trio asked for.",
+      "grading": {
+        "core_idea": "Space crops absorb carbon dioxide, produce oxygen, and recycle water.",
+        "accept_ideas": [
+          "They absorb CO₂, make O₂, and recycle water.",
+          "The crops take in carbon dioxide, release oxygen, and reuse water.",
+          "Absorbing carbon dioxide, producing oxygen, and recycling water are the three benefits."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "functional benefits listed",
+            "terms": [
+              "absorb",
+              "carbon dioxide",
+              "produce",
+              "oxygen",
+              "recycle",
+              "water"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "fresh food",
+              "nutrition",
+              "variety"
+            ],
+            "note": "These are mentioned earlier in Part 1 but do not answer the specific functional-benefit question."
+          }
+        ],
+        "not_required": [
+          "the phrase \"fresh food\"",
+          "the mention of Thanksgiving"
+        ],
+        "confirm": "Correct. The passage lists absorbing CO₂, producing O₂, and recycling water as the three functional benefits.",
+        "miss_explanation": "The three benefits are that space crops can absorb carbon dioxide, produce oxygen, and recycle water."
+      },
+      "two_choices": {
+        "prompt": "Which of the following captures the functional benefits described?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They absorb carbon dioxide, produce oxygen, and recycle water."
+          },
+          {
+            "key": "B",
+            "text": "They increase crop yields, lower mission costs, and grow faster."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly lists those three processes as the functional benefits of space crops.",
+        "why_wrong": "Yield, cost, and growth speed are not mentioned as the functional trio in Part 1."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Why did NASA ultimately keep its original strawberry candidate instead of the wild strawberry?",
+      "watch_for": "Find the reason tied to spacecraft constraints rather than fruit appearance or yield.",
+      "target_clue": "NASA’s pick kept its top spot, as the wild strawberry grew too many runners that would take up valuable room aboard a spacecraft.",
+      "coaching_guidance": "Accept answers that point to the excess runners and limited spacecraft space. If a student cites fruit size or color, redirect them to the sentence about runners occupying valuable room.",
+      "grading": {
+        "core_idea": "The wild strawberry was rejected because it produced too many runners that would occupy valuable spacecraft space.",
+        "accept_ideas": [
+          "It grew too many runners, which would take up limited room on the spacecraft.",
+          "The excess runners would consume valuable space aboard the vehicle.",
+          "Because the wild strawberry’s runners would fill up the spacecraft’s limited area."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "spacecraft-space constraint reason",
+            "terms": [
+              "runners",
+              "room",
+              "spacecraft",
+              "valuable",
+              "take up"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "produced twice as many buds",
+              "flowers",
+              "fruit"
+            ],
+            "note": "These details are true but they explain yield, not the reason for rejection."
+          }
+        ],
+        "not_required": [
+          "the color of the fruit",
+          "the term \"looks are not everything\""
+        ],
+        "confirm": "Exactly. NASA kept its original strawberry because the wild variety’s runners would consume valuable spacecraft space.",
+        "miss_explanation": "Although the wild strawberry produced more buds and fruit, it grew too many runners that would take up valuable room aboard a spacecraft, so NASA retained its original candidate."
+      },
+      "two_choices": {
+        "prompt": "Which explanation best matches the passage’s reason for not choosing the wild strawberry?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Its fruit were too small and yellow to be appealing for astronauts."
+          },
+          {
+            "key": "B",
+            "text": "It grew too many runners that would occupy limited spacecraft space."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage states the wild strawberry’s excess runners would take up valuable room aboard a spacecraft.",
+        "why_wrong": "Fruit size and color are mentioned, but they are not the decisive factor for NASA’s decision."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Outline the sequence of steps researchers used to evaluate cucumbers for spaceflight.",
+      "watch_for": "Identify the testing phase and the observations that followed.",
+      "target_clue": "Before crops like cucumbers can be grown and eaten in space, they must undergo extensive testing. ... NASA-funded researchers recently evaluated cucumbers for their growth, yield, and nutrition under spaceflight conditions. ... The researchers found that while the plants showed some signs of enlarged leaves, they produced a steady stream of edible fruit,",
+      "coaching_guidance": "Accept any answer that mentions (1) extensive testing of growth, yield, and nutrition under spaceflight conditions, followed by (2) observation of leaf enlargement and steady fruit production. If a student skips either component, prompt them to recall what was measured after testing.",
+      "grading": {
+        "core_idea": "Researchers first conducted extensive testing of cucumber growth, yield, and nutrition under spaceflight conditions, then observed leaf enlargement and a steady stream of edible fruit.",
+        "accept_ideas": [
+          "They first evaluated growth, yield, and nutrition in simulated space, then noted enlarged leaves and continuous fruit production.",
+          "The sequence was extensive testing of key traits, followed by findings of larger leaves and steady fruit.",
+          "Testing for growth, yield and nutrition came first; afterward researchers recorded leaf changes and fruit output."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "testing phase",
+            "terms": [
+              "extensive testing",
+              "growth",
+              "yield",
+              "nutrition",
+              "spaceflight conditions"
+            ]
+          },
+          {
+            "label": "observed outcomes",
+            "terms": [
+              "enlarged leaves",
+              "steady stream",
+              "edible fruit"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "gourd family",
+              "none so far"
+            ],
+            "note": "These statements are true in Part 2 but do not describe the cucumber testing sequence."
+          }
+        ],
+        "not_required": [
+          "the statement that many crops have been grown in space",
+          "the phrase \"cucumbers could be the first\""
+        ],
+        "confirm": "Right. The passage describes first extensive testing of growth, yield, and nutrition, then the observation of enlarged leaves and steady fruit production.",
+        "miss_explanation": "Researchers first tested cucumbers for growth, yield, and nutrition under space conditions, and then found enlarged leaves and a steady stream of edible fruit."
+      },
+      "two_choices": {
+        "prompt": "Which description correctly follows the order of cucumber evaluation in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They first evaluated growth, yield, and nutrition under spaceflight conditions, then observed enlarged leaves and steady fruit production."
+          },
+          {
+            "key": "B",
+            "text": "They sent cucumbers to the ISS without any prior testing and then measured leaf size."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage outlines extensive testing first, followed by observations of leaf size and fruit output.",
+        "why_wrong": "The passage does not describe sending cucumbers to the ISS without testing; testing precedes any observations."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "Beyond nutrition, what additional advantages does offering a variety of crops like cucumbers provide for long-duration missions?",
+      "watch_for": "Look for the sentence that links crop variety to biodiversity and crew mental health.",
+      "target_clue": "Offering a variety of crops, such as cucumbers, not only benefits astronauts’ diets and mental well-being, but it also increases plant biodiversity, which can improve the likelihood of crop success on long-duration missions.",
+      "coaching_guidance": "Accept answers that mention increased biodiversity, higher chances of crop success, and mental-well-being benefits. If a student only mentions diet, prompt them to consider the other effects listed.",
+      "grading": {
+        "core_idea": "Variety boosts plant biodiversity, raising the odds of successful crops on long missions and supports astronauts’ mental well-being.",
+        "accept_ideas": [
+          "It increases biodiversity, which improves crop success on long missions and helps crew mental health.",
+          "The variety enhances plant biodiversity and supports mental well-being, making crops more likely to succeed over long durations.",
+          "Beyond diet, diversity raises biodiversity and aids mental health, improving long-mission crop outcomes."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "additional benefits beyond diet",
+            "terms": [
+              "biodiversity",
+              "crop success",
+              "long-duration missions",
+              "mental well-being",
+              "astronauts"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "citrus scent",
+              "lemon basil"
+            ],
+            "note": "These details are true in Part 3 but refer to herbs, not the broader benefits of crop variety."
+          }
+        ],
+        "not_required": [
+          "the statement that herbs can spice up life",
+          "the mention of plant pillows"
+        ],
+        "confirm": "Exactly. The passage says variety improves biodiversity, which raises crop-success odds on long missions and benefits mental-well-being.",
+        "miss_explanation": "Offering a range of crops increases plant biodiversity, which can improve the likelihood of crop success on long-duration missions and supports astronauts’ mental well-being."
+      },
+      "two_choices": {
+        "prompt": "Which statement accurately reflects the extra advantages of crop variety mentioned?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It reduces the need for water recycling on the spacecraft."
+          },
+          {
+            "key": "B",
+            "text": "It boosts plant biodiversity, raising chances of successful crops on long missions and supports crew mental health."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage links variety to increased biodiversity, better crop success, and mental well-being.",
+        "why_wrong": "Water-recycling reduction is not discussed as a benefit of crop variety."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "How does NASA combine sequential testing with cause-effect reasoning to argue that certain crops are viable for space agriculture?",
+      "watch_for": "Connect the step-by-step testing described in Parts 1-3 with the later statements about life-support benefits and crew health.",
+      "target_clue": "Space crops can absorb carbon dioxide, produce oxygen, and recycle water. ... Before crops like cucumbers can be grown and eaten in space, they must undergo extensive testing. NASA-funded researchers recently evaluated cucumbers for their growth, yield, and nutrition under spaceflight conditions. ... Offering a variety of crops, such as cucumbers, not only benefits astronauts’ diets and mental well-being, but it also increases plant biodiversity, which can improve the likelihood of crop success on long-duration missions.",
+      "coaching_guidance": "Accept any answer that (1) notes NASA’s systematic testing of growth, yield, nutrition, etc., and (2) explains how the observed functional benefits (CO₂ absorption, oxygen production, water recycling, mental health, biodiversity) are presented as the cause for selecting those crops. If a student mentions only testing or only benefits, ask them to link the two.",
+      "grading": {
+        "core_idea": "NASA first conducts systematic testing of crops’ growth, yield, nutrition, and other traits, then links the resulting functional benefits—such as carbon-dioxide absorption, oxygen production, water recycling, mental-well-being, and increased biodiversity—to the mission’s life-support needs, thereby building a claim that those crops are viable for space agriculture.",
+        "accept_ideas": [
+          "They test each crop’s performance, then show how the successful traits support life-support systems and crew health, forming the viability argument.",
+          "NASA’s step-by-step testing reveals benefits like CO₂ removal and mental-well-being, which are used as cause-effect evidence for choosing those crops.",
+          "By evaluating growth, yield, and nutrition first and then demonstrating how the crops aid oxygen, water recycling, and crew morale, NASA constructs its claim of suitability."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "sequential testing evidence",
+            "terms": [
+              "extensive testing",
+              "growth",
+              "yield",
+              "nutrition",
+              "spaceflight conditions"
+            ]
+          },
+          {
+            "label": "cause-effect benefits",
+            "terms": [
+              "absorb",
+              "carbon dioxide",
+              "produce",
+              "oxygen",
+              "recycle",
+              "water",
+              "mental well-being",
+              "biodiversity",
+              "crop success",
+              "long-duration missions"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Strawberries are among the few sweet fruits",
+              "self-pollinating"
+            ],
+            "note": "These statements are true but do not illustrate the testing-to-benefit reasoning."
+          }
+        ],
+        "not_required": [
+          "the mention of Thanksgiving",
+          "the phrase \"first-of-its-kind prototype growth chamber\""
+        ],
+        "confirm": "Correct. NASA’s methodical testing reveals functional benefits that directly address mission needs, forming the cause-effect argument for crop viability.",
+        "miss_explanation": "NASA first tests crops for growth, yield, and nutrition, then shows how successful crops absorb CO₂, produce O₂, recycle water, improve mental-well-being, and increase biodiversity, using this cause-effect chain to argue they are viable for space agriculture."
+      },
+      "two_choices": {
+        "prompt": "Which explanation best captures NASA’s overall reasoning process for selecting space-crop candidates?",
+        "options": [
+          {
+            "key": "A",
+            "text": "By testing crops for growth, yield, and nutrition under space conditions, then showing how crops provide life-support benefits and crew well-being, NASA builds a claim of viability."
+          },
+          {
+            "key": "B",
+            "text": "By choosing crops solely based on their taste and visual appeal to astronauts."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage outlines a sequence of testing followed by cause-effect benefits, which is the basis of NASA’s claim.",
+        "why_wrong": "Taste and appearance are not presented as the primary basis for selection in the passage."
+      }
+    }
+  ]
+}

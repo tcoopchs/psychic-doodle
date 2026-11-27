@@ -1,0 +1,351 @@
+{
+  "schema_version": 5,
+  "lesson_id": "main_idea_band_8_1_0104",
+  "meta": {
+    "title": "From \"Ten Days in a Mad-House\": A Delicate Mission",
+    "skill": "main_idea",
+    "skill_name": "Central Idea & Summarizing",
+    "target_grade": 8,
+    "band_label": "Band 8.1",
+    "learning_goal": "Students will identify the overarching purpose of a passage by summarizing the narrator’s commitment, instructions, and planning for an undercover investigation.",
+    "skill_frame": "Extract the central idea: combine the narrator’s decision, directives, and preparation into a concise summary.",
+    "attribution": "Bly, Nellie (Elizabeth Cochrane Seaman). Ten Days in a Mad-House (1887), Chapter 1. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/Ten_Days_in_a_Mad-House/Chapter_1",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "On the 22d of September I was asked by the World if I could have myself committed to one of the asylums for the insane in New York, with a view to writing a plain and unvarnished narrative of the treatment of the patients therein and the methods of management, etc. Did I think I had the courage to go through such an ordeal as the mission would demand? Could I assume the characteristics of insanity to such a degree that I could pass the doctors, live for a week among the insane without the authorities there finding out that I was only a “chiel amang ’em takin’ notes?” I said I believed I could. I had some faith in my own ability as an actress and thought I could assume insanity long enough to accomplish any mission intrusted to me. Could I pass a week in the insane ward at Blackwell’s Island? I said I could and I would. And I did.",
+    "part_2": "My instructions were simply to go on with my work as soon as I felt that I was ready. I was to chronicle faithfully the experiences I underwent, and when once within the walls of the asylum to find out and describe its inside workings, which are always so effectually hidden by white-capped nurses, as well as by bolts and bars, from the knowledge of the public. “We do not ask you to go there for the purpose of making sensational revelations. Write up things as you find them, good or bad; give praise or blame as you think best, and the truth all the time. But I am afraid of that chronic smile of yours,” said the editor. “I will smile no more,” I said, and I went away to execute my delicate and, as I found out, difficult mission.\n\nIf I did get into the asylum, which I hardly hoped to do, I had no idea that my experiences would contain aught else than a simple tale of life in an asylum. That such an institution could be mismanaged, and that cruelties could exist ’neath its roof, I did not deem possible. I always had a desire to know asylum life more thoroughly—a desire to be convinced that the most helpless of God’s creatures, the insane, were cared for kindly and properly. The many stories I had read of abuses in such institutions I had regarded as wildly exaggerated or else romances, yet there was a latent desire to know positively.",
+    "part_3": "I shuddered to think how completely the insane were in the power of their keepers, and how one could weep and plead for release, and all of no avail, if the keepers were so minded. Eagerly I accepted the mission to learn the inside workings of the Blackwell Island Insane Asylum.\n\n“How will you get me out,” I asked my editor, “after I once get in?”\n\n“I do not know,” he replied, “but we will get you out if we have to tell who you are, and for what purpose you feigned insanity—only get in.”\n\nI had little belief in my ability to deceive the insanity experts, and I think my editor had less.\n\nAll the preliminary preparations for my ordeal were left to be planned by myself. Only one thing was decided upon, namely, that I should pass under the pseudonym of Nellie Brown, the initials of which would agree with my own name and my linen, so that there would be no difficulty in keeping track of my movements and assisting me out of any difficulties or dangers I might get into. There were ways of getting into the insane ward, but I did not know them. I might adopt one of two courses. Either I could feign insanity at the house of friends, and get myself committed on the decision of two competent physicians, or I could go to my goal by way of the police courts."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the narrator describe her decision about the proposed assignment in the opening section?",
+      "watch_for": "Notice the narrator’s language about courage and ability—what overall choice is being reported?",
+      "target_clue": "I had some faith in my own ability as an actress and thought I could assume insanity long enough to accomplish any mission intrusted to me. ... I said I could and I would. And I did.",
+      "coaching_guidance": "Accept any concise statement that she decides to accept the risky assignment of feigning insanity to be committed and report from inside the asylum.",
+      "grading": {
+        "core_idea": "She decides to accept the dangerous assignment of feigning insanity to enter the asylum and write a truthful account.",
+        "accept_ideas": [
+          "she agrees to be committed",
+          "she accepts the mission",
+          "she decides to go undercover"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "decision to undertake the undercover mission",
+            "terms": [
+              "accept",
+              "agree",
+              "mission",
+              "feign",
+              "insane",
+              "commit"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "World",
+              "22d of September",
+              "New York",
+              "Blackwell’s Island",
+              "actress"
+            ],
+            "note": "These details appear in Part 1 but do not answer the main-idea question."
+          }
+        ],
+        "not_required": [
+          "the exact date of the request"
+        ],
+        "confirm": "Right. She chooses to accept the risky assignment to go undercover in the asylum.",
+        "miss_explanation": "The opening part is mostly about her deciding to accept the assignment to be committed and report from inside, not about the specific date or location."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures what Part 1 is mainly about?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She decides to accept a dangerous assignment to pose as an inmate and report on the asylum."
+          },
+          {
+            "key": "B",
+            "text": "She describes the physical appearance of the asylum’s exterior."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "All the details in Part 1—her faith in acting, the question of courage, and the final statement “I did”—support the idea that she accepts the risky undercover assignment.",
+        "why_wrong": "The exterior description is not mentioned in the passage and does not reflect the main focus of Part 1."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What primary instruction does the editor give the narrator in the second section, and what does she anticipate about the asylum’s condition?",
+      "watch_for": "Focus on the editor’s directive and her expectations about the institution.",
+      "target_clue": "My instructions were simply to go on with my work as soon as I felt that I was ready. I was to chronicle faithfully the experiences I underwent, and when once within the walls of the asylum to find out and describe its inside workings, which are always so effectually hidden by white-capped nurses, as well as by bolts and bars, from the knowledge of the public. ... “We do not ask you to go there for the purpose of making sensational revelations. Write up things as you find them, good or bad; give praise or blame as you think best, and the truth all the time. ... That such an institution could be mismanaged, and that cruelties could exist ’neath its roof, I did not deem possible.",
+      "coaching_guidance": "Accept a summary that the editor wants a plain, truthful record of the asylum, and the narrator initially believes the institution will be well-run and not cruel.",
+      "grading": {
+        "core_idea": "The editor instructs her to write an honest, unbiased account of the asylum, while she initially doubts that any mismanagement or cruelty exists.",
+        "accept_ideas": [
+          "write truthfully",
+          "no sensationalism",
+          "she expects the asylum to be decent"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "editor’s directive for truthful reporting",
+            "terms": [
+              "write",
+              "truth",
+              "faithful",
+              "chronicle",
+              "no sensational",
+              "good or bad"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "white-capped nurses",
+              "bolts and bars",
+              "chronic smile",
+              "delicate mission"
+            ],
+            "note": "These are vivid details in Part 2 but do not answer the main-idea question."
+          }
+        ],
+        "not_required": [
+          "the exact phrasing of the editor’s smile comment"
+        ],
+        "confirm": "Right. The editor wants a plain, truthful record, and she initially thinks the asylum will not be mismanaged.",
+        "miss_explanation": "Part 2 focuses on the editor’s instruction to report honestly and her early belief that the asylum would be well-run."
+      },
+      "two_choices": {
+        "prompt": "Which of the following captures the main point of Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She is told to expose shocking abuses at any cost."
+          },
+          {
+            "key": "B",
+            "text": "She is told to record the asylum’s conditions honestly, and she initially believes it will be well-run."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly says the editor wants a faithful, non-sensational account, and the narrator expresses doubt that cruelty exists.",
+        "why_wrong": "Option A misrepresents the editor’s request, which is for truthfulness, not sensational exposure."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "Describe how the narrator plans to gain admission to the asylum, as detailed in the third portion.",
+      "watch_for": "Look for the pseudonym and the two possible routes she mentions.",
+      "target_clue": "All the preliminary preparations for my ordeal were left to be planned by myself. Only one thing was decided upon, namely, that I should pass under the pseudonym of Nellie Brown, the initials of which would agree with my own name and my linen, so that there would be no difficulty in keeping track of my movements and assisting me out of any difficulties or dangers I might get into. ... I might adopt one of two courses. Either I could feign insanity at the house of friends, and get myself committed on the decision of two competent physicians, or I could go to my goal by way of the police courts.",
+      "coaching_guidance": "Accept a concise statement that she will use the alias Nellie Brown and consider either feigning insanity before physicians or entering via the police courts.",
+      "grading": {
+        "core_idea": "She plans to enter the asylum using the alias Nellie Brown, either by feigning insanity before physicians or by going through the police courts.",
+        "accept_ideas": [
+          "use pseudonym Nellie Brown",
+          "two possible admission routes",
+          "feign insanity",
+          "police courts"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "planned admission strategies",
+            "terms": [
+              "pseudonym",
+              "Nellie Brown",
+              "feign",
+              "insanity",
+              "physicians",
+              "police courts",
+              "admission"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "little belief",
+              "editor had less",
+              "shuddered",
+              "keepers"
+            ],
+            "note": "These sentiments appear in Part 3 but do not answer the question about admission planning."
+          }
+        ],
+        "not_required": [
+          "the exact wording of the quote about getting out"
+        ],
+        "confirm": "Right. She decides on the name Nellie Brown and outlines two ways to get committed.",
+        "miss_explanation": "Part 3 is mainly about her logistical planning—choosing a pseudonym and deciding between two admission routes."
+      },
+      "two_choices": {
+        "prompt": "Which summary best reflects the narrator’s plan for getting into the asylum?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She decides to use the name Nellie Brown and considers either feigning insanity before doctors or entering via the police courts."
+          },
+          {
+            "key": "B",
+            "text": "She plans to use her real name and enter the asylum directly as a reporter."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly mentions the pseudonym Nellie Brown and the two possible courses of action.",
+        "why_wrong": "There is no mention of disguising as a nurse or a side-door entry in the text."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How does the narrator express her feelings about the difficulty of the mission in the third segment?",
+      "watch_for": "Notice words like “delicate” and “difficult” and her statements of resolve.",
+      "target_clue": "I went away to execute my delicate and, as I found out, difficult mission. ... I shuddered to think how completely the insane were in the power of their keepers, and how one could weep and plead for release, and all of no avail, if the keepers were so minded.",
+      "coaching_guidance": "Accept a brief answer that she acknowledges the mission is delicate and difficult yet remains determined to carry it out.",
+      "grading": {
+        "core_idea": "She acknowledges the mission is delicate and difficult but remains determined to see it through.",
+        "accept_ideas": [
+          "delicate mission",
+          "difficult mission",
+          "determined to execute"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "perception of mission difficulty",
+            "terms": [
+              "delicate",
+              "difficult",
+              "determined",
+              "shuddered"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "pseudonym",
+              "two courses",
+              "Nellie Brown",
+              "police courts"
+            ],
+            "note": "These logistical details appear in Part 3 but do not answer the question about her feelings on difficulty."
+          }
+        ],
+        "not_required": [
+          "the exact quote about getting out"
+        ],
+        "confirm": "Right. She calls the task delicate and difficult but is resolved to do it.",
+        "miss_explanation": "This part emphasizes her awareness of the mission’s delicacy and difficulty, not the logistical steps themselves."
+      },
+      "two_choices": {
+        "prompt": "Which statement accurately reflects her attitude toward the mission’s difficulty?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She says the mission is simple and poses no risk."
+          },
+          {
+            "key": "B",
+            "text": "She describes the mission as delicate and difficult, yet she is resolved to carry it out."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage uses the words “delicate” and “difficult” and shows her determination to proceed.",
+        "why_wrong": "Option A contradicts the explicit language describing the mission’s challenges."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the whole excerpt, what is the central purpose of the narrator’s undertaking?",
+      "watch_for": "Combine her acceptance, the editor’s directive, and her planning details.",
+      "target_clue": "I said I could and I would. And I did. ... My instructions were simply to go on with my work as soon as I felt that I was ready. I was to chronicle faithfully the experiences I underwent, and when once within the walls of the asylum to find out and describe its inside workings, which are always so effectually hidden by white-capped nurses, as well as by bolts and bars, from the knowledge of the public. ... I went away to execute my delicate and, as I found out, difficult mission. ... I should pass under the pseudonym of Nellie Brown, the initials of which would agree with my own name and my linen ... I might adopt one of two courses. Either I could feign insanity at the house of friends, and get myself committed on the decision of two competent physicians, or I could go to my goal by way of the police courts.",
+      "coaching_guidance": "Accept any clear statement that she is undertaking a covert investigation to produce an honest, unvarnished account of the asylum’s conditions.",
+      "grading": {
+        "core_idea": "She is undertaking a covert, undercover investigation of the asylum to produce an honest, unvarnished account of its conditions.",
+        "accept_ideas": [
+          "secret investigation",
+          "undercover mission",
+          "document truth about asylum",
+          "write honest report"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "undercover mission",
+            "terms": [
+              "undercover",
+              "feign",
+              "insanity",
+              "Nellie Brown",
+              "mission",
+              "infiltrate"
+            ]
+          },
+          {
+            "label": "truthful documentation",
+            "terms": [
+              "write",
+              "truth",
+              "chronicle",
+              "plain",
+              "unvarnished",
+              "report"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "World",
+              "22d of September",
+              "white-capped nurses",
+              "bolts and bars"
+            ],
+            "note": "These are factual details that appear in the passage but do not capture the central purpose."
+          }
+        ],
+        "not_required": [
+          "the exact date of the assignment"
+        ],
+        "confirm": "Right. The passage’s central purpose is her covert, truthful investigation of the asylum.",
+        "miss_explanation": "Overall, the excerpt is about her decision, preparation, and resolve to infiltrate the asylum and report its reality honestly."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the central purpose of the entire excerpt?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She is determined to infiltrate the asylum and write an honest account of its conditions."
+          },
+          {
+            "key": "B",
+            "text": "She aims to expose only the cruelties she already knows exist inside the asylum."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "All three parts together describe her acceptance, the editor’s call for truth, and her concrete plans to go undercover and report honestly.",
+        "why_wrong": "Option B misrepresents the goal; the passage stresses truthful reporting, not sensational exposure."
+      }
+    }
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "schema_version": 5,
+  "lesson_id": "text_structure_band_10_1_0106",
+  "meta": {
+    "title": "Seeking Refuge on Resolution Island",
+    "skill": "text_structure",
+    "skill_name": "Text Structure, Sequence & Cause-Effect",
+    "target_grade": 10,
+    "band_label": "Band 10.1",
+    "learning_goal": "Identify the sequential steps of conservation on Resolution Island and explain how each step led to the next.",
+    "skill_frame": "Track a chronological sequence of cause-and-effect actions in a historical conservation narrative",
+    "attribution": "NASA Science. \"Seeking Refuge on Resolution Island\" (2026-11-26). U.S. Government work (public domain).",
+    "source_url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "In the late 1800s, wildlife conservationists in New Zealand were recognizing how predators such as stoats, brought to the country to control other nonnative animal populations, were becoming a threat to native birds. Naturalists at the time surmised that some of the nation’s islands could serve as sanctuaries where endemic species could persist, free from the voracious newcomers.\n\nResolution Island, located in the Fiordland region along the rugged southwest edge of New Zealand’s South Island, was one of the first eyed for this purpose. Conservationist Thomas Henry Potts proposed in 1872 that the island could be a place where “wingless species, and birds of feeble powers of flight, might there find a refuge for some of their representatives.”\n\nSo began an early systematic effort to protect kiwi, kākāpō, and other native birds on Resolution Island, the largest of the approximately 90 islands in Fiordland National Park. This image, acquired with the OLI (Operational Land Imager) on Landsat 9 on December 12, 2025, shows the island’s setting amid a landscape of steep-sided valleys carved by glaciers and now inundated by the ocean.",
+    "part_2": "The uninhabited island rises from sea level to the summit of Mount Clerke at 1,069 meters (3,507 feet). Its diverse habitats and vegetation communities range from bogs and wetlands near the coast to widespread podocarp forests at middle elevations to tussock grasslands in the subalpine and alpine areas. Offshore, the Taumoana (Five Fingers Peninsula) Marine Reserve protects estuarine and wave-exposed rocky reef habitats at the entrance to Dusky Sound, east of Five Fingers Peninsula.\n\nFarther into the sound, Pigeon Island was the onetime home of Richard Henry, who was named caretaker of Resolution Island after it was designated a reserve in 1891. In what some have called a “landmark effort,” Henry spent years transporting more than 700 birds, mostly kiwi and kākāpō, by rowboat to Resolution and other would-be island sanctuaries nearby.",
+    "part_3": "In 1900, however, people began spotting mustelids on Resolution. It turns out the island is within swimming distance for animals such as stoats. Henry was intent on trapping the interlopers but eventually abandoned the project and moved on to caretaking work on another island. The spirit of his efforts lives on, though. A Department of Conservation program started in 2008 aims to control stoat populations and bolster native species on Resolution.\n\nNASA Earth Observatory image by Michala Garrison, using Landsat data from the U.S. Geological Survey. Story by Lindsey Doermann.\n\nStay up-to-date with the latest content from NASA as we explore the universe and discover more about our home planet.\n\nStewart Island/Rakiura, New Zealand’s third-largest island, is known for its vibrant birdlife, unique forests, wilderness beaches, and views of the…\n\nThe third-largest island in the Mediterranean Sea exposes an ancient piece of the ocean floor and hosts a clowder of…\n\nThe sight of an icy skull-like visage on the Antarctic island could make one’s blood run cold.\n\nNASA's Earth Observatory brings you the Earth, every day, with in-depth stories and stunning imagery."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What reason did 19th-century naturalists give for choosing islands as safe havens for native birds?",
+      "watch_for": "Look for the idea that islands could keep native species away from introduced predators.",
+      "target_clue": "Naturalists at the time surmised that some of the nation’s islands could serve as sanctuaries where endemic species could persist, free from the voracious newcomers.",
+      "coaching_guidance": "Accept answers that mention islands offering refuge from the newly-arrived predators. If a student talks about the island’s location or scenery, point them back to the passage’s statement about “sanctuaries” and “free from the voracious newcomers.”",
+      "grading": {
+        "core_idea": "Islands were seen as sanctuaries where native birds could survive without the threat of introduced predators.",
+        "accept_ideas": [
+          "Because islands could keep native species away from the invasive predators.",
+          "They thought islands would let endemic birds persist free of the new predators.",
+          "Islands offered a refuge from the voracious newcomers."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "reason islands were chosen",
+            "terms": [
+              "sanctuaries",
+              "refuge",
+              "free",
+              "predators",
+              "newcomers",
+              "threat"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "stoats",
+              "brought",
+              "control",
+              "nonnative",
+              "animal",
+              "populations"
+            ],
+            "note": "The passage notes stoats were introduced to control other animals, but that detail does not answer why islands were selected."
+          }
+        ],
+        "not_required": [
+          "the name Thomas Henry Potts",
+          "the exact year 1872"
+        ],
+        "confirm": "Right. The naturalists chose islands because they could protect native birds from the new predators.",
+        "miss_explanation": "The passage says islands could serve as sanctuaries where endemic species could persist, free from the voracious newcomers."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two explanations — why were islands proposed as bird refuges?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Because islands could keep native birds away from introduced predators."
+          },
+          {
+            "key": "B",
+            "text": "Because islands had more food for the birds than the mainland."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly says islands could serve as sanctuaries free from the voracious newcomers (predators).",
+        "why_wrong": "Food availability is not mentioned as a reason in the text."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What sequence of official steps turned Resolution Island from a proposed sanctuary into an actively staffed reserve in Part 2?",
+      "watch_for": "Notice the exact order of the 1891 reserve status and Richard Henry's appointment.",
+      "target_clue": "Pigeon Island was the onetime home of Richard Henry, who was named caretaker of Resolution Island after it was designated a reserve in 1891.",
+      "coaching_guidance": "Look for both steps in order: Resolution Island was designated a reserve in 1891 first, and Richard Henry was named caretaker after that designation.",
+      "grading": {
+        "core_idea": "Resolution Island was designated a reserve in 1891, and after that Richard Henry was named its caretaker.",
+        "accept_ideas": [
+          "First the island was officially made a reserve in 1891, then Richard Henry was appointed caretaker.",
+          "After Resolution Island became a reserve in 1891, Richard Henry was named caretaker."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the 1891 reserve designation step",
+            "terms": [
+              "1891",
+              "designated",
+              "reserve",
+              "became a reserve"
+            ]
+          },
+          {
+            "label": "Richard Henry's appointment afterward",
+            "terms": [
+              "caretaker",
+              "named",
+              "appointed",
+              "after"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Mount Clerke",
+              "1,069 meters",
+              "podocarp",
+              "Marine Reserve"
+            ],
+            "note": "Those details describe the island's geography and offshore area in Part 2 rather than the 1891 reserve-and-caretaker sequence."
+          }
+        ],
+        "not_required": [
+          "the height of Mount Clerke",
+          "the name Taumoana Marine Reserve"
+        ],
+        "confirm": "Right. First Resolution Island was designated a reserve in 1891, and then Richard Henry was named its caretaker.",
+        "miss_explanation": "Check the final paragraph of Part 2: Resolution Island was designated a reserve in 1891 first, and Richard Henry was named caretaker afterward."
+      },
+      "two_choices": {
+        "prompt": "Which sequence matches what Part 2 says happened around 1891?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Richard Henry first trapped stoats and relocated birds on his own, which later persuaded officials to create the reserve."
+          },
+          {
+            "key": "B",
+            "text": "Resolution Island was designated a reserve in 1891, and after that Richard Henry was named its caretaker."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B matches the text's exact order: Henry was named caretaker after the island was designated a reserve in 1891.",
+        "why_wrong": "Option A reverses the sequence; the reserve designation in 1891 came before Henry was named caretaker."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What specific action did Richard Henry take to help native birds after Resolution Island became a reserve?",
+      "watch_for": "Focus on the method and scale of his bird-moving effort.",
+      "target_clue": "Henry spent years transporting more than 700 birds, mostly kiwi and kākāpō, by rowboat to Resolution and other would-be island sanctuaries nearby.",
+      "coaching_guidance": "Accept answers that mention Henry’s multi-year effort to move over 700 kiwi and kākāpō by rowboat to the island (and other sanctuaries). If a student mentions his caretaking role without the transport detail, redirect to the sentence about “transporting more than 700 birds”.",
+      "grading": {
+        "core_idea": "Richard Henry spent years moving over 700 kiwi and kākāpō by rowboat to Resolution Island and nearby sanctuaries.",
+        "accept_ideas": [
+          "He rowed more than 700 kiwi and kākāpō to the island.",
+          "He spent years transporting over 700 native birds by boat to Resolution.",
+          "He moved hundreds of birds, mainly kiwi and kākāpō, by rowboat to the sanctuary."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "bird-transport action",
+            "terms": [
+              "transporting",
+              "rowboat",
+              "boat",
+              "rowed",
+              "700",
+              "kiwi",
+              "kākāpō",
+              "moved"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "caretaker",
+              "named",
+              "1891",
+              "reserve"
+            ],
+            "note": "He was named caretaker in 1891, but that fact does not describe the specific action asked about."
+          }
+        ],
+        "not_required": [
+          "the name Pigeon Island",
+          "the marine reserve description"
+        ],
+        "confirm": "Correct. Henry’s major contribution was rowing more than 700 kiwi and kākāpō to Resolution Island.",
+        "miss_explanation": "The passage states that Henry spent years transporting more than 700 birds, mostly kiwi and kākāpō, by rowboat to Resolution and other sanctuaries."
+      },
+      "two_choices": {
+        "prompt": "Which of the following best describes Henry’s contribution?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He spent years moving more than 700 kiwi and kākāpō by rowboat to Resolution Island."
+          },
+          {
+            "key": "B",
+            "text": "He remained on Pigeon Island overseeing the offshore marine reserve rather than crossing Dusky Sound."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A directly reflects the passage’s description of Henry’s transport effort.",
+        "why_wrong": "Option B overlooks that Henry spent years rowing more than 700 kiwi and kākāpō to Resolution and nearby sanctuaries."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How did the discovery of stoats on the island in 1900 alter the course of conservation work there?",
+      "watch_for": "Identify both Henry’s response and the later government program.",
+      "target_clue": "In 1900, however, people began spotting mustelids on Resolution. ... Henry was intent on trapping the interlopers but eventually abandoned the project and moved on to caretaking work on another island. ... A Department of Conservation program started in 2008 aims to control stoat populations and bolster native species on Resolution.",
+      "coaching_guidance": "Accept answers that note Henry stopped his trapping effort after stoats were seen, and that a 2008 Department of Conservation program was later launched to control stoats and support native species. If a student mentions only one of these points, prompt them to consider the later program.",
+      "grading": {
+        "core_idea": "The 1900 sighting of mustelids caused Henry to abandon his trapping work, and a 2008 Department of Conservation program was later created to control stoats and protect native species.",
+        "accept_ideas": [
+          "After mustelids were found, Henry gave up trapping and a 2008 program began to control them.",
+          "The presence of mustelids ended Henry’s trapping attempts, and the government later started a stoat-control project in 2008.",
+          "Stoat sightings led to the abandonment of Henry’s effort and a modern program to manage the predator."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "early reaction to mustelids",
+            "terms": [
+              "abandoned",
+              "abandonment",
+              "gave up",
+              "ended",
+              "stopped",
+              "halted",
+              "quit",
+              "abandon"
+            ]
+          },
+          {
+            "label": "later control program",
+            "terms": [
+              "2008",
+              "Department",
+              "Conservation",
+              "control",
+              "stoat",
+              "bolster",
+              "native"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "within swimming distance",
+              "swimming distance"
+            ],
+            "note": "The passage notes the island's proximity for swimming stoats, but that fact alone does not explain how conservation actions changed."
+          }
+        ],
+        "not_required": [
+          "the phrase “the spirit of his efforts lives on”",
+          "the NASA image credit"
+        ],
+        "confirm": "Exactly. The stoat discovery halted Henry’s trapping and later prompted a formal control program.",
+        "miss_explanation": "The passage explains that after mustelids were spotted, Henry abandoned his trapping work, and in 2008 a Department of Conservation program began to control stoat populations and bolster native species."
+      },
+      "two_choices": {
+        "prompt": "Which statement accurately reflects the impact of the 1900 sightings on conservation actions?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The sightings prompted Henry to expand his trapping campaign permanently across all nearby islands in Fiordland."
+          },
+          {
+            "key": "B",
+            "text": "Seeing mustelids led Henry to stop trapping and later a 2008 program was created to control them and help native birds."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B matches the passage’s description of Henry abandoning trapping and the later 2008 control program.",
+        "why_wrong": "Option A misstates Henry's outcome: although he tried trapping the stoats, he eventually abandoned the project and moved to another island."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize how the passage illustrates the evolution of conservation efforts on Resolution Island from the 19th century to the present.",
+      "watch_for": "Look for the early sanctuary idea, Henry’s bird-transport work, the later stoat problem, and the 2008 control program.",
+      "target_clue": "Naturalists at the time surmised that some of the nation’s islands could serve as sanctuaries where endemic species could persist, free from the voracious newcomers. ... Henry spent years transporting more than 700 birds, mostly kiwi and kākāpō, by rowboat to Resolution and other would-be island sanctuaries nearby. ... In 1900, however, people began spotting mustelids on Resolution. ... A Department of Conservation program started in 2008 aims to control stoat populations and bolster native species on Resolution.",
+      "coaching_guidance": "Accept answers that mention (1) the initial proposal to use the island as a predator-free refuge, (2) Henry’s multi-year effort to move hundreds of native birds there, (3) the discovery of mustelids that halted his work, and (4) the modern 2008 program to control stoats and support native species. If a student omits any one of these elements, prompt them to consider the next paragraph for the missing piece.",
+      "grading": {
+        "core_idea": "The passage traces a chronological sequence: early sanctuary proposals, Henry’s large-scale bird translocation, the later mustelid invasion that ended his trapping, and a 2008 Department of Conservation program to control stoats and protect native species.",
+        "accept_ideas": [
+          "It starts with the idea of an island refuge, then Henry moves over 700 birds, later mustelids appear and Henry stops trapping, and finally a 2008 program controls stoats and helps native birds.",
+          "The narrative moves from 19th-century sanctuary planning, through Henry’s bird-transport work, to the stoat problem and a modern predator-control effort.",
+          "Conservation began with sanctuary concepts, progressed with active bird relocation, faced a predator setback, and now includes a government program to manage stoats."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "initial conservation actions",
+            "terms": [
+              "sanctuaries",
+              "refuge",
+              "wingless",
+              "kiwi",
+              "kākāpō",
+              "transport",
+              "rowboat",
+              "birds",
+              "700",
+              "sanctuary",
+              "translocation",
+              "relocation",
+              "bird"
+            ]
+          },
+          {
+            "label": "later predator response",
+            "terms": [
+              "mustelids",
+              "stoats",
+              "abandoned",
+              "2008",
+              "Department",
+              "Conservation",
+              "control",
+              "bolster",
+              "native",
+              "species",
+              "program"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "largest",
+              "approximately",
+              "90",
+              "islands",
+              "Fiordland",
+              "National",
+              "Park"
+            ],
+            "note": "These details describe the island’s size but are not part of the conservation sequence."
+          }
+        ],
+        "not_required": [
+          "the Landsat image description",
+          "the marine reserve at Five Fingers Peninsula"
+        ],
+        "confirm": "Correct. The passage shows a clear progression from early sanctuary ideas to modern predator-control efforts.",
+        "miss_explanation": "The text moves from early sanctuary proposals, through Henry’s bird-transport work, to the mustelid invasion that halted his trapping, and finally to a 2008 program that controls stoats and supports native species."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the passage’s overall sequence of conservation actions?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It moves from early ideas of island refuges and bird translocation, through the stoat problem, to a 2008 program that controls predators and supports native birds."
+          },
+          {
+            "key": "B",
+            "text": "It traces a steady, unbroken expansion of bird-transport programs from 1872 through 2008 without any major setbacks."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A reflects the four stages outlined in the passage.",
+        "why_wrong": "Option B overlooks the 1900 setback when stoats swam to Resolution Island and forced Richard Henry to abandon his project."
+      }
+    }
+  ]
+}

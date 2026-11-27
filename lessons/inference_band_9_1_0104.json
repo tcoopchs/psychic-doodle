@@ -1,0 +1,353 @@
+{
+  "schema_version": 5,
+  "lesson_id": "inference_band_9_1_0104",
+  "meta": {
+    "title": "From \"The Red-Headed League\"",
+    "skill": "inference",
+    "skill_name": "Making Inferences",
+    "target_grade": 9,
+    "band_label": "Band 9.1",
+    "learning_goal": "Draw inferences from explicit details in the passage to understand characters’ attitudes and Holmes’s investigative focus.",
+    "skill_frame": "Infer unstated meaning by linking concrete textual evidence.",
+    "attribution": "Doyle, Arthur Conan. \"The Red-Headed League,\" The Strand Magazine (1891). Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/The_Strand_Magazine/Volume_2/Issue_8/The_Red-Headed_League",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "Adventures of Sherlock Holmes.Adventure II.—The Red-Headed League. By A. Conan Doyle.\n\nhad called upon my friend, Mr. Sherlock Holmes, one day in the autumn of last year, and found him in deep conversation with a very stout, florid-faced, elderly gentleman, with fiery red hair. With an apology for my intrusion, I was about to withdraw, when Holmes pulled me abruptly into the room, and closed the door behind me.\n\n\"You could not possibly have come at a better time, my dear Watson,\" he said cordially.\n\n\"Not at all. This gentleman, Mr. Wilson, has been my partner and helper in many of my most successful cases, and I have no doubt that he will be of the utmost use to me in yours also.\"\n\nThe stout gentleman half rose from his chair, and gave a bob of greeting, with a quick little questioning glance from his small, fat-encircled eyes.\n\n\"Try the settee,\" said Holmes, relapsing into his armchair, and putting his fingertips together, as was his custom when in judicial moods. \"I know, my dear Watson, that you share my love of all that is bizarre and outside the conventions and humdrum routine of every-day life. You have shown your relish for it by the enthusiasm which has prompted you to chronicle, and, if you will excuse my saying so, somewhat to embellish so many of my own little adventures.\"\n\n\"Your cases have indeed been of the greatest interest to me,\" I observed.\n\n\"You will remember that I remarked the other day, just before we went into the very simple problem presented by Miss Mary Sutherland, that for strange effects and extraordinary combinations we must go to life itself, which is always far more daring than any effort of the imagination.\"",
+    "part_2": "\"You did, Doctor, but none the less you must come round to my view, for otherwise I shall keep on piling fact upon fact on you, until your reason breaks down under them and acknowledges me to be right. Now, Mr. Jabez Wilson here has been good enough to call upon me this morning, and to begin a narrative which promises to be one of the most singular which I have listened to for some time. You have heard me remark that the strangest and most unique things are very often connected not with the larger but with the smaller crimes, and occasionally, indeed, where there is room for doubt whether any positive crime has been committed. As far as I have heard, it is impossible for me to say whether the present case is an instance of crime or not, but the course of events is certainly among the most singular that I have ever listened to. Perhaps, Mr. Wilson, you would have the great kindness to recommence your narrative. I ask you, not merely because my friend Dr. Watson has not heard the opening part, but also because the peculiar nature of the story makes me anxious to have every possible detail from your lips. As a rule, when I have heard some slight indication of the course of events I am able to guide myself by the thousands of other similar cases which occur to my memory. In the present instance I am forced to admit that the facts are, to the best of my belief, unique.”",
+    "part_3": "The portly client puffed out his chest with an appearance of some little pride, and pulled a dirty and wrinkled newspaper from the inside pocket of his greatcoat. As he glanced down the advertisement column, with his head thrust forward, and the paper flattened out upon his knee, I took a good look at the man, and endeavoured after the fashion of my companion to read the indications which might be presented by his dress or appearance.\n\nI did not gain very much, however, by my inspection. Our visitor bore every mark of being an average commonplace British tradesman, obese, pompous, and slow. He wore rather baggy grey shepherd’s check trousers, a not overclean black frockcoat, unbuttoned in the front, and a drab waistcoat with a heavy brassy Albert chain, and a square pierced bit of metal dangling down as an ornament. A frayed top hat and a faded brown overcoat with a wrinkled velvet collar lay upon a chair beside him. Altogether, look as I would, there was nothing remarkable about the man save his blazing red head, and the expression of extreme chagrin and discontent upon his features."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does Holmes suggest about where the most extraordinary events come from?",
+      "watch_for": "Notice the contrast Holmes draws between life and imagination.",
+      "target_clue": "life itself, which is always far more daring than any effort of the imagination.",
+      "coaching_guidance": "Encourage the student to point to the phrase that pits \"life\" against \"imagination\" and to explain what Holmes means by \"far more daring\".",
+      "grading": {
+        "core_idea": "Holmes says real life provides stranger, more daring events than imagined ones.",
+        "accept_ideas": [
+          "He claims actual life is more daring than imagination.",
+          "He argues that real events are stranger than anything we imagine.",
+          "He believes life itself supplies the most extraordinary facts."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "source of extraordinary events",
+            "terms": [
+              "life",
+              "real",
+              "actual",
+              "experience"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "bizarre",
+              "outside",
+              "conventions",
+              "humdrum"
+            ],
+            "note": "These words appear earlier but do not answer the question about the source of extraordinary events."
+          }
+        ],
+        "not_required": [
+          "the word \"daring\"",
+          "the phrase \"effort of the imagination\""
+        ],
+        "confirm": "Exactly - Holmes is saying that real life, not imagination, supplies the most daring facts.",
+        "miss_explanation": "It isn’t about Holmes’s personal taste for the bizarre; it’s about where the most daring events originate."
+      },
+      "two_choices": {
+        "prompt": "Which reading matches Holmes’s statement about extraordinary events?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Holmes says real life provides stranger events than imagination."
+          },
+          {
+            "key": "B",
+            "text": "Holmes says imagination creates the strangest events."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage directly contrasts life with imagination and calls life \"far more daring\".",
+        "why_wrong": "Holmes does not claim imagination is the source of the strangest events; he says the opposite."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "Based on Holmes’s comment, what can you infer about Watson’s attitude toward unusual cases?",
+      "watch_for": "Look at the description of Watson’s “relish” and “enthusiasm” for chronicling adventures.",
+      "target_clue": "You have shown your relish for it by the enthusiasm which has prompted you to chronicle, and, if you will excuse my saying so, somewhat to embellish so many of my own little adventures.",
+      "coaching_guidance": "Prompt the student to connect Watson’s enthusiasm with a love of the bizarre, rather than a preference for routine.",
+      "grading": {
+        "core_idea": "Watson enjoys and is eager for strange, adventurous cases.",
+        "accept_ideas": [
+          "He is enthusiastic about bizarre adventures.",
+          "He likes chronicling unusual events.",
+          "He shows relish for the extraordinary."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Watson’s attitude",
+            "terms": [
+              "enthusiastic",
+              "eager",
+              "adventurous",
+              "relish"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "stout",
+              "florid-faced",
+              "elderly"
+            ],
+            "note": "These describe Mr. Wilson, not Watson’s attitude."
+          }
+        ],
+        "not_required": [
+          "the word \"bizarre\"",
+          "the phrase \"outside the conventions\""
+        ],
+        "confirm": "Right - Watson’s enthusiasm shows he loves the unusual.",
+        "miss_explanation": "It isn’t about Watson being bored or preferring ordinary work; the passage highlights his relish for the extraordinary."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best reflects Watson’s stance toward the strange cases Holmes mentions?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Watson prefers routine, everyday investigations."
+          },
+          {
+            "key": "B",
+            "text": "Watson is eager for strange, adventurous cases."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Holmes explicitly notes Watson’s “relish” and “enthusiasm” for chronicling bizarre adventures.",
+        "why_wrong": "Option A contradicts the passage’s description of Watson’s enthusiasm for the bizarre."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What does Holmes admit about the nature of the case Wilson is about to describe?",
+      "watch_for": "Pay attention to Holmes’s uncertainty about crime and his comment on singularity.",
+      "target_clue": "it is impossible for me to say whether the present case is an instance of crime or not, but the course of events is certainly among the most singular that I have ever listened to.",
+      "coaching_guidance": "Guide the student to note Holmes’s hesitation about labeling it a crime while emphasizing the case’s unusual character.",
+      "grading": {
+        "core_idea": "Holmes is unsure if it’s a crime, but finds the case exceptionally singular.",
+        "accept_ideas": [
+          "He cannot decide if it’s a crime, yet calls it very unusual.",
+          "He says the case may not be a crime but is among the most singular he’s heard.",
+          "He notes uncertainty about crime status but stresses its uniqueness."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "uncertainty about crime",
+            "terms": [
+              "uncertain",
+              "impossible",
+              "not a crime",
+              "crime?"
+            ]
+          },
+          {
+            "label": "singular nature",
+            "terms": [
+              "unique",
+              "singular",
+              "unusual",
+              "extraordinary"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "thousands",
+              "similar cases",
+              "memory"
+            ],
+            "note": "Holmes mentions his memory of other cases, but that does not answer the question about this case’s nature."
+          }
+        ],
+        "not_required": [
+          "the phrase \"forced to admit\"",
+          "the word \"present\""
+        ],
+        "confirm": "Correct - Holmes is unsure about a crime but stresses how singular the case is.",
+        "miss_explanation": "It isn’t about Holmes being confident it’s a typical theft; he explicitly says he can’t tell if it’s a crime."
+      },
+      "two_choices": {
+        "prompt": "Which statement reflects Holmes’s view of Wilson’s upcoming narrative?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Holmes thinks the case might not be a crime but is extremely unusual."
+          },
+          {
+            "key": "B",
+            "text": "Holmes is certain it is a routine burglary."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Holmes says he cannot decide if it’s a crime yet calls it “among the most singular”.",
+        "why_wrong": "Option B contradicts Holmes’s expressed uncertainty and emphasis on singularity."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What emotion does Wilson’s facial expression reveal?",
+      "watch_for": "Focus on the description of his “expression of extreme chagrin and discontent”.",
+      "target_clue": "the expression of extreme chagrin and discontent upon his features.",
+      "coaching_guidance": "Ask the student to translate the words “chagrin” and “discontent” into everyday feelings.",
+      "grading": {
+        "core_idea": "Wilson looks deeply embarrassed, upset, and dissatisfied.",
+        "accept_ideas": [
+          "He appears embarrassed and unhappy.",
+          "His face shows extreme chagrin and discontent.",
+          "He looks ashamed and displeased."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "emotional tone",
+            "terms": [
+              "chagrin",
+              "embarrassed",
+              "ashamed",
+              "discontent",
+              "unhappy",
+              "upset"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "baggy",
+              "grey",
+              "shepherd’s",
+              "check"
+            ],
+            "note": "These describe his clothing, not his emotional state."
+          }
+        ],
+        "not_required": [
+          "the color of his hat",
+          "the brassy Albert chain"
+        ],
+        "confirm": "Exactly - the passage tells us Wilson’s face shows extreme chagrin and discontent.",
+        "miss_explanation": "It isn’t a description of his attire; the key clue is the emotional language about his expression."
+      },
+      "two_choices": {
+        "prompt": "Which reading matches Wilson’s facial expression as described?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Wilson looks deeply embarrassed and unhappy."
+          },
+          {
+            "key": "B",
+            "text": "Wilson appears cheerful and satisfied."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The text explicitly mentions “extreme chagrin and discontent”.",
+        "why_wrong": "Option B contradicts the passage’s description of his expression."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Why is Holmes so fascinated by Wilson’s case, considering his remarks about life, the case’s singularity, and Wilson’s demeanor?",
+      "watch_for": "Combine Holmes’s belief that real life supplies the most daring facts with his comment on the case’s uniqueness and Wilson’s evident distress.",
+      "target_clue": "life itself, which is always far more daring than any effort of the imagination ... among the most singular that I have ever listened to ... the expression of extreme chagrin and discontent upon his features.",
+      "coaching_guidance": "Encourage the student to link Holmes’s preference for real-world oddities, the case’s unusual character, and Wilson’s emotional state as evidence that the case exemplifies the kind of real, singular mystery Holmes values.",
+      "grading": {
+        "core_idea": "Holmes is drawn to the case because it provides a real-life, singular, bizarre situation that matches his belief that life offers the most daring facts.",
+        "accept_ideas": [
+          "He sees the case as a genuine, unusual example of the strange facts he values.",
+          "The case’s uniqueness and Wilson’s distress give Holmes a real-world oddity he loves.",
+          "Holmes is intrigued because the case is both singular and rooted in real life, fitting his view that life is more daring than imagination."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "Holmes’s belief about real life",
+            "terms": [
+              "life",
+              "real",
+              "bizarre",
+              "facts",
+              "daring"
+            ]
+          },
+          {
+            "label": "case’s singular, unusual nature",
+            "terms": [
+              "unique",
+              "singular",
+              "odd",
+              "unusual",
+              "chagrin",
+              "discontent"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "florid-faced",
+              "elderly",
+              "stout"
+            ],
+            "note": "These describe Wilson’s appearance but do not explain Holmes’s fascination."
+          }
+        ],
+        "not_required": [
+          "the exact wording of Holmes’s earlier remarks about imagination",
+          "the color of Wilson’s hat"
+        ],
+        "confirm": "Correct - Holmes is attracted to the case because it is a real, singular, bizarre situation that fits his view that life supplies the most daring facts.",
+        "miss_explanation": "It isn’t simply Wilson’s red hair or his clothing; Holmes’s interest stems from the case’s real-world oddity and singularity."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best explains Holmes’s interest in Wilson’s story?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Holmes is uninterested because the case appears ordinary, imagined, and lacking real intrigue."
+          },
+          {
+            "key": "B",
+            "text": "Holmes is intrigued because the case offers a real, singular, bizarre situation that aligns with his belief that life provides daring facts."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The combined excerpts show Holmes’s love of real daring facts, the case’s singularity, and Wilson’s evident distress, all pointing to genuine fascination.",
+        "why_wrong": "Option A contradicts Holmes’s expressed enthusiasm for singular, real-world oddities."
+      }
+    }
+  ]
+}

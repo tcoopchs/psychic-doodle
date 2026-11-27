@@ -1,0 +1,333 @@
+{
+  "schema_version": 5,
+  "lesson_id": "main_idea_band_4_1_0105",
+  "meta": {
+    "title": "What Is Dark Matter?",
+    "skill": "main_idea",
+    "skill_name": "Central Idea & Summarizing",
+    "target_grade": 4,
+    "band_label": "Band 4.1",
+    "learning_goal": "Students will trace how the author uses galaxy-rotation evidence and a carousel analogy to build the claim that unseen (dark) matter must exist.",
+    "skill_frame": "Identify the central claim and the supporting reasoning that connect evidence to the author’s main idea.",
+    "attribution": "NASA Space Place. \"What Is Dark Matter?.\" NASA Jet Propulsion Laboratory / NASA Science. U.S. Government work (public domain).",
+    "source_url": "https://spaceplace.nasa.gov/dark-matter/en/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "This might be a surprise, but we don’t know what most of the universe is made of. Seriously, we don’t. You might be thinking, “But of course we do! It’s made of galaxies, stars, planets, black holes, comets, asteroids, and all the other cool space stuff!”\n\nYes, there is a lot of amazing space stuff that we know, but if we add it all up, it’s just a very small part of the entire universe. There’s a lot more out there. And we don’t fully understand what it is.\n\nFor the first 150 million years after the Big Bang, there were no galaxies or stars or planets. The universe was just a soup of tiny, tiny things called particles. Gravity, the force that pulls you to the Earth and attracts all matter together, began to pull these particles toward each other.",
+    "part_2": "As time passed, the first stars formed. Stars collected into galaxies. Galaxies began to cluster together. Those clusters are made up of the galaxies and all the material between the galaxies. Clumps of regular matter smashed into each other, and the planets in our solar system began to form around the Sun.\n\nStars rotate around the center of a galaxy, a little like planets around a star. Astronomers first noticed in the 1930s that some clusters of galaxies were spinning faster than they should be – if they contained only the stars, gas, dust and other material that we can see. There must be something else, something we can’t see, that adds gravity and acts like a glue so that the galaxies can spin so fast without flying apart. That something is dark matter.\n\nHere’s another way you could think about it. Imagine you’re on a carousel, and you can balance just fine. If the carousel speeds up, you will have to grab onto a pole to pull yourself back in so you don’t fly off. That pole is like the dark matter, holding you in place in a rapidly spinning carousel."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What is the main point of Part 1?",
+      "watch_for": "Notice the opening statement about our knowledge of the universe—what big idea does it introduce?",
+      "target_clue": "This might be a surprise, but we don’t know what most of the universe is made of.",
+      "coaching_guidance": "Accept any concise summary that most of the universe’s composition is unknown and that we only know a tiny fraction. If a student focuses only on the list of galaxies, stars, etc., note that detail as off-target and ask them to step back to the overall claim.",
+      "grading": {
+        "core_idea": "Most of the universe’s composition is unknown; we only know a very small part of it.",
+        "accept_ideas": [
+          "we don’t know what most of the universe is made of",
+          "the majority of the universe is a mystery",
+          "only a tiny fraction of the universe’s material is understood"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "overall knowledge claim",
+            "terms": [
+              "unknown",
+              "most",
+              "universe",
+              "composition"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "galaxies",
+              "stars",
+              "planets",
+              "black holes",
+              "comets",
+              "asteroids"
+            ],
+            "note": "These are real details in Part 1 but they illustrate examples rather than the main idea."
+          }
+        ],
+        "not_required": [
+          "the exact 150-million-year time span after the Big Bang"
+        ],
+        "confirm": "Right. Part 1 tells us that we don’t know what most of the universe is made of.",
+        "miss_explanation": "Part 1 is mostly about the fact that the composition of the majority of the universe remains a mystery to scientists."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures what Part 1 is mostly about?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Most of the universe’s composition is unknown; we only understand a tiny fraction of it."
+          },
+          {
+            "key": "B",
+            "text": "Gravity began pulling particles together, forming the first stars and galaxies."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Every sentence in Part 1 supports the claim that the bulk of the universe’s material is still a mystery.",
+        "why_wrong": "The gravity sentence is a later detail; it does not express the overarching point of Part 1."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "Why does the author open by listing known space objects?",
+      "watch_for": "Look for the sentence that names galaxies, stars, planets, and other familiar items.",
+      "target_clue": "You might be thinking, “But of course we do! It’s made of galaxies, stars, planets, black holes, comets, asteroids, and all the other cool space stuff!”",
+      "coaching_guidance": "Accept an answer that says the list is meant to contrast what we know with the larger unknown portion of the universe. If a student says the list explains how the universe formed, note that this is not the purpose of the opening.",
+      "grading": {
+        "core_idea": "The author lists familiar objects to highlight the contrast between what we know and the fact that most of the universe’s composition remains unknown.",
+        "accept_ideas": [
+          "to show that even with many known objects, most of the universe is still a mystery",
+          "to contrast the list of known items with the claim that the majority of the universe’s makeup is unknown"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "contrast purpose",
+            "terms": [
+              "known",
+              "unknown",
+              "contrast",
+              "most"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "the first 150 million years after the Big Bang"
+            ],
+            "note": "A factual detail that does not explain the purpose of the list."
+          }
+        ],
+        "not_required": [
+          "the exact phrasing of the list"
+        ],
+        "confirm": "Right. The author lists known objects to highlight the contrast with the unknown majority.",
+        "miss_explanation": "The purpose of the list is to set up the claim that most of the universe’s composition is still a mystery."
+      },
+      "two_choices": {
+        "prompt": "Which answer best explains why the author begins with a list of galaxies, stars, and other space objects?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Because the list shows the order in which the universe formed, starting with galaxies and ending with comets."
+          },
+          {
+            "key": "B",
+            "text": "To contrast the many known objects with the claim that most of the universe’s composition remains unknown."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage uses the list to set up the contrast between known items and the larger mystery.",
+        "why_wrong": "The list is not presented as a chronological formation sequence."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does the 1930s observation support the claim that unseen matter exists?",
+      "watch_for": "Identify the description of galaxy clusters rotating faster than they should be.",
+      "target_clue": "Astronomers first noticed in the 1930s that some clusters of galaxies were spinning faster than they should be – if they contained only the stars, gas, dust and other material that we can see.",
+      "coaching_guidance": "Accept an answer that notes the fast spin could not be explained by visible stars, gas, and dust alone, implying extra unseen mass. If a student mentions the carousel analogy here, point out that it is a separate illustration.",
+      "grading": {
+        "core_idea": "The fast rotation of galaxy clusters could not be explained by the visible stars, gas, and dust, indicating the presence of unseen mass.",
+        "accept_ideas": [
+          "the observation shows visible matter isn’t enough, so something invisible must provide extra gravity",
+          "the unexpectedly rapid spin suggests hidden mass"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "evidence of unseen mass",
+            "terms": [
+              "spin",
+              "faster",
+              "visible",
+              "mass",
+              "unseen"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Stars rotate around the center of a galaxy, a little like planets around a star."
+            ],
+            "note": "Related fact but not the specific 1930s observation that drives the dark-matter claim."
+          }
+        ],
+        "not_required": [
+          "the exact decade (1930s) when the observation was made"
+        ],
+        "confirm": "Exactly. The passage says the unexpectedly fast spin of galaxy clusters implied something invisible was adding gravity.",
+        "miss_explanation": "The observation is used as evidence that something invisible must provide extra gravity."
+      },
+      "two_choices": {
+        "prompt": "Which summary correctly states how the 1930s observation supports the unseen-matter claim?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It shows that the observed fast spin cannot be explained by visible matter alone, implying unseen mass."
+          },
+          {
+            "key": "B",
+            "text": "It suggests that galaxies were formed earlier than previously thought."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The sentence about fast-spinning clusters is the direct evidence cited for unseen matter.",
+        "why_wrong": "The distractor does not relate to the evidence for dark matter."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does the carousel analogy help explain the role of dark matter?",
+      "watch_for": "Identify what the pole represents and why it’s needed when the carousel speeds up.",
+      "target_clue": "Imagine you’re on a carousel, and you can balance just fine. If the carousel speeds up, you will have to grab onto a pole to pull yourself back in so you don’t fly off. That pole is like the dark matter, holding you in place in a rapidly spinning carousel.",
+      "coaching_guidance": "Accept an answer that says dark matter is likened to a pole that provides extra grip (gravity) to keep a fast-spinning system from falling apart. If a student talks only about the early-universe particles, note that this analogy belongs to the later reasoning about dark matter.",
+      "grading": {
+        "core_idea": "Dark matter is compared to a pole that keeps a rapidly spinning carousel (galaxy) from flinging its parts outward.",
+        "accept_ideas": [
+          "dark matter acts like a pole that holds you in place",
+          "the pole represents extra gravity that prevents things from flying off",
+          "the analogy shows dark matter providing the grip needed for fast rotation"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "analogy function",
+            "terms": [
+              "carousel",
+              "pole",
+              "hold",
+              "dark matter",
+              "spinning"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Stars rotate around the center of a galaxy, a little like planets around a star."
+            ],
+            "note": "This is a factual comparison, not the specific carousel-pole illustration."
+          }
+        ],
+        "not_required": [
+          "the exact phrase \"rapidly spinning carousel\""
+        ],
+        "confirm": "Correct. The carousel picture shows dark matter acting like a pole that keeps a fast-spinning system together.",
+        "miss_explanation": "The analogy illustrates that dark matter provides the extra gravitational “grip” needed to prevent a rapidly rotating galaxy from breaking apart."
+      },
+      "two_choices": {
+        "prompt": "Which description captures the purpose of the carousel analogy in Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It explains how gravity began pulling early particles together."
+          },
+          {
+            "key": "B",
+            "text": "It shows dark matter as a pole that holds a fast-spinning system together, preventing it from flying apart."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly likens dark matter to a pole that keeps you from being thrown off a speeding carousel.",
+        "why_wrong": "The early-universe gravity description appears earlier and is unrelated to the carousel illustration."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize how the author builds the claim that unseen (dark) matter must exist, using both the galaxy-rotation evidence and the carousel analogy.",
+      "watch_for": "Combine the two pieces of reasoning presented in Part 2.",
+      "target_clue": "Astronomers first noticed in the 1930s that some clusters of galaxies were spinning faster than they should be – if they contained only the stars, gas, dust and other material that we can see. ... That pole is like the dark matter, holding you in place in a rapidly spinning carousel.",
+      "coaching_guidance": "Accept any concise synthesis that mentions (1) the fast-spinning galaxy clusters that cannot be explained by visible matter and (2) the carousel-pole analogy that illustrates why extra unseen mass (dark matter) is needed. If a response mentions only one of these pieces, note that the other piece is missing.",
+      "grading": {
+        "core_idea": "The author argues that because galaxy clusters rotate faster than visible matter allows, an unseen mass—dark matter—must provide extra gravity, a point illustrated by the carousel pole analogy.",
+        "accept_ideas": [
+          "fast rotation of clusters shows visible matter isn’t enough, so dark matter is required",
+          "the carousel pole picture demonstrates the extra grip dark matter supplies",
+          "both the observation and the analogy together support the claim of unseen matter"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "evidence of unseen mass",
+            "terms": [
+              "spin",
+              "faster",
+              "visible",
+              "mass",
+              "unseen"
+            ]
+          },
+          {
+            "label": "analogy illustration",
+            "terms": [
+              "carousel",
+              "pole",
+              "hold",
+              "dark matter"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Stars rotate around the center of a galaxy, a little like planets around a star."
+            ],
+            "note": "A true detail about rotation, but it does not directly support the claim about unseen matter."
+          },
+          {
+            "terms": [
+              "Gravity, the force that pulls you to the Earth and attracts all matter together"
+            ],
+            "note": "Relevant background, yet not part of the specific claim built in Part 2."
+          }
+        ],
+        "not_required": [
+          "the exact year (1930s) when the observation was first made"
+        ],
+        "confirm": "Exactly. The passage combines the fast-spinning cluster evidence with the carousel pole analogy to argue that dark matter must exist.",
+        "miss_explanation": "The author’s claim rests on two linked ideas: the observed rapid rotation that visible matter can’t explain, and the carousel-pole analogy that visualizes dark matter’s extra gravitational pull."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the author’s overall argument for dark matter in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Because galaxy clusters spin faster than visible matter permits, an unseen mass—dark matter—must provide extra gravity, a point illustrated by comparing it to a pole that keeps a fast-spinning carousel from flying apart."
+          },
+          {
+            "key": "B",
+            "text": "The carousel analogy shows that dark matter is like a pole, but the passage never gives any observational evidence for its existence."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A includes both the fast-rotation evidence and the carousel-pole illustration, matching the two-part reasoning required.",
+        "why_wrong": "Option B mentions only the analogy and incorrectly claims the passage lacks observational support."
+      }
+    }
+  ]
+}

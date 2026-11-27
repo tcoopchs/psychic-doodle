@@ -1,0 +1,341 @@
+{
+  "schema_version": 5,
+  "lesson_id": "text_structure_band_11_1_0106",
+  "meta": {
+    "title": "Who Can Use Your Cells or Tissues for Scientific Research?",
+    "skill": "text_structure",
+    "skill_name": "Text Structure, Sequence & Cause-Effect",
+    "target_grade": 11,
+    "band_label": "Band 11.1",
+    "learning_goal": "Identify how each procedural step and legal safeguard in tissue research protects donor rights.",
+    "skill_frame": "Track a multi-stage process and the ethical/legal mechanisms that support it.",
+    "attribution": "Jessica L. Beers, Raeanne M. Geffert, Bethany D. Latham et al.. \"WHO CAN USE YOUR CELLS OR TISSUES FOR SCIENTIFIC RESEARCH?.\" Frontiers for Young Minds (2024).",
+    "source_url": "https://doi.org/10.3389/frym.2024.1233752",
+    "license": "CC BY 4.0 (Frontiers for Young Minds)"
+  },
+  "passage": {
+    "part_1": "Scientists can study cells or tissues from the human body in a lab to learn more about how the body works. These tissues can be blood, parts of organs, or cells. Tissues can be collected from living or dead patients, depending on the organ that is being studied [].\n\nTissue research requires informed consent from the patient—basically the patient needs to understand what will be studied and say it is OK to use their tissues. Informed consent for tissue research must be obtained without coercion: coercion is a way of persuasion, usually with a threat or force []. Without informed consent from the patient, tissues cannot be used in any type of research. Tissue research has provided many advances in human medicine []. It is important to understand where tissues come from, how patients are involved, and the scientific advancements that have been made from human tissue research.\n\nAn in vitro experiment is one that is conducted with cells or tissues from the body, but the experiment is done outside of the body, such as in a test tube or culture dish. Scientists conduct in vitro research because research with cells and tissues allows them to perform experiments they could not perform on humans []. These experiments can use test drugs or toxic chemicals that might harm living participants, but because tissues are removed from the body, researchers can use them to learn more about how drugs or chemicals might affect a person.",
+    "part_2": "Scientists can collect donated tissues that are left over from medical procedures such as surgeries, or from people who agree to donate their tissues for research after their death. These samples would otherwise be discarded if they were not used for research. Once the sample is collected, it is quickly transported to a lab and preserved at very cold temperatures, or experiments are performed right away with fresh samples. It is important for researchers to preserve donated tissues quickly since cells and tissues can break down outside the human body, which may alter the results of experiments. Research companies may also collect and store donated tissues that scientists can then purchase for their own research.\n\nThere are several important ethical concerns in using human cells and tissues for research. These include obtaining permission from donors and protecting their privacy. Fortunately, there are laws and guidelines in place to ensure that the rights of donors are protected.\n\nIn the United States, the Health Insurance Portability and Accountability Act (HIPAA) is a law that protects the privacy of donors by requiring samples to be de-identified after they are donated []. This means that samples are labeled so that researchers do not know the identity or personal health information of the donors []. Instead, researchers may only know basic information such as the age, sex, and race of the donor [].",
+    "part_3": "In addition, samples are collected only with the permission of an Institutional Review Board (IRB) at the location where the samples are collected []. The IRB makes sure donors are adequately informed about how and why their samples will be collected. The IRB also ensures that donors give informed consent to researchers before their tissues are collected. During the informed consent process, participants speak directly with research study staff, and they are informed of any potential risks or benefits associated with the research. Participants are encouraged to ask questions about their role in the research before choosing whether to donate their tissues. Participation in the research is completely the participant’s choice. Throughout the study, participants may continue to ask questions and can choose to leave the study at any time without a penalty. Regardless of whether a patient decides to participate in a study or donate their tissues for research, the quality of their healthcare will not be affected. shows the process of how human tissues are collected and used for research."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "Why is informed consent essential before a patient’s tissues can be used in research?",
+      "watch_for": "Notice the statement that links patient permission to the ability to use the tissue.",
+      "target_clue": "Without informed consent from the patient, tissues cannot be used in any type of research.",
+      "coaching_guidance": "Accept answers that explain that the patient must agree before the tissue is usable. If a student mentions coercion or the purpose of the research, point back to the explicit rule about consent.",
+      "grading": {
+        "core_idea": "Tissues may only be used if the patient gives informed consent; without it, they cannot be used.",
+        "accept_ideas": [
+          "Because the patient must agree before their tissues can be used.",
+          "Without consent the tissues are off-limits for research.",
+          "Consent is required; otherwise the tissue cannot be used."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "requirement for consent",
+            "terms": [
+              "informed",
+              "consent"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "coercion",
+              "persuasion",
+              "threat"
+            ],
+            "note": "The passage defines coercion, but it is not the reason consent is required."
+          }
+        ],
+        "not_required": [
+          "the word coercion",
+          "the phrase 'any type of research'"
+        ],
+        "confirm": "Correct. The passage says tissues cannot be used without the patient’s informed consent.",
+        "miss_explanation": "The rule is that informed consent must be obtained; without it, the tissues are prohibited from research use."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two reasons—why must consent be obtained before using a patient’s tissue?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Because the patient must agree before their tissues can be used."
+          },
+          {
+            "key": "B",
+            "text": "Because researchers need to know the donor’s full medical history."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly ties the ability to use tissue to having informed consent.",
+        "why_wrong": "Knowing medical history is not presented as the reason consent is required."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What is the reason researchers must preserve donated tissues quickly after collection?",
+      "watch_for": "Look for the consequence described if preservation is delayed.",
+      "target_clue": "It is important for researchers to preserve donated tissues quickly since cells and tissues can break down outside the human body, which may alter the results of experiments.",
+      "coaching_guidance": "Accept answers that mention degradation of cells and the impact on experimental results. If a student talks about donor privacy, redirect to the preservation sentence.",
+      "grading": {
+        "core_idea": "Quick preservation prevents cells from breaking down, which could change experimental outcomes.",
+        "accept_ideas": [
+          "Because cells can break down outside the body, affecting results.",
+          "To stop degradation that would alter experiment findings.",
+          "Rapid preservation keeps the tissue usable for accurate research."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "need for rapid preservation",
+            "terms": [
+              "preserve",
+              "quickly",
+              "break down",
+              "outside",
+              "alter",
+              "results",
+              "experiments",
+              "cells",
+              "tissues"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "de-identified",
+              "privacy",
+              "HIPAA"
+            ],
+            "note": "HIPAA is discussed later; it does not explain why preservation speed matters."
+          }
+        ],
+        "not_required": [
+          "the phrase 'donated tissues'",
+          "the word 'important'"
+        ],
+        "confirm": "Exactly. The passage says rapid preservation is needed because breakdown can change experimental results.",
+        "miss_explanation": "If tissues are not kept cold right away, cells degrade, which may alter what the experiments show."
+      },
+      "two_choices": {
+        "prompt": "Choose the best explanation for why tissues are kept cold right after collection:",
+        "options": [
+          {
+            "key": "A",
+            "text": "Because degradation could change experimental outcomes."
+          },
+          {
+            "key": "B",
+            "text": "Because donors feel more comfortable when their samples are frozen."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage links quick preservation to preventing breakdown that would affect results.",
+        "why_wrong": "Donor comfort is not mentioned as a factor in the passage."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does HIPAA protect donors once their samples have been donated?",
+      "watch_for": "Identify the action taken to keep donor identity hidden.",
+      "target_clue": "HIPAA ... protects the privacy of donors by requiring samples to be de-identified after they are donated []. This means that samples are labeled so that researchers do not know the identity or personal health information of the donors [].",
+      "coaching_guidance": "Accept answers that mention de-identification and privacy protection. If a student talks about storage temperature, point back to the HIPAA clause.",
+      "grading": {
+        "core_idea": "HIPAA safeguards donor privacy by de-identifying samples so researchers cannot know personal information.",
+        "accept_ideas": [
+          "It requires samples to be de-identified, hiding donor identity.",
+          "HIPAA makes sure researchers don’t know personal health info.",
+          "The law protects privacy by removing identifying details."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "privacy safeguard",
+            "terms": [
+              "privacy",
+              "de-identified",
+              "identity",
+              "personal",
+              "health",
+              "information"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "preserve",
+              "cold",
+              "quickly"
+            ],
+            "note": "Preservation is discussed earlier and is unrelated to HIPAA’s privacy role."
+          }
+        ],
+        "not_required": [
+          "the acronym HIPAA",
+          "the phrase 'after they are donated'"
+        ],
+        "confirm": "Right. HIPAA protects donors by de-identifying their samples so researchers cannot link them to personal data.",
+        "miss_explanation": "HIPAA’s requirement to de-identify samples keeps donor identity and health details private."
+      },
+      "two_choices": {
+        "prompt": "Select the statement that best describes HIPAA’s function for donated samples:",
+        "options": [
+          {
+            "key": "A",
+            "text": "It records detailed medical histories for each donor."
+          },
+          {
+            "key": "B",
+            "text": "It hides donor identity to safeguard privacy."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage says HIPAA requires de-identification to protect privacy.",
+        "why_wrong": "Recording detailed histories is the opposite of de-identification."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What role does the Institutional Review Board (IRB) play in the tissue-collection process?",
+      "watch_for": "Find the description of how the IRB interacts with donors.",
+      "target_clue": "The IRB makes sure donors are adequately informed about how and why their samples will be collected. The IRB also ensures that donors give informed consent to researchers before their tissues are collected.",
+      "coaching_guidance": "Accept answers that note the IRB checks that donors are informed and that consent is obtained. If a student mentions privacy or storage, redirect to the IRB description.",
+      "grading": {
+        "core_idea": "The IRB verifies that donors are fully informed and voluntarily consent before tissue collection.",
+        "accept_ideas": [
+          "It ensures donors understand the study and agree to it.",
+          "The IRB checks that informed consent is obtained.",
+          "It makes sure donors are adequately informed and give permission."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "IRB oversight",
+            "terms": [
+              "IRB",
+              "informed",
+              "consent",
+              "ensures",
+              "donors",
+              "collected"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "participants may continue to ask questions",
+              "leave the study"
+            ],
+            "note": "These details describe participant rights during the study, not the IRB’s specific function."
+          }
+        ],
+        "not_required": [
+          "the phrase 'Institutional Review Board'",
+          "the word 'permission'"
+        ],
+        "confirm": "Correct. The passage states the IRB makes sure donors are informed and give consent before collection.",
+        "miss_explanation": "The IRB’s job is to confirm donors are adequately informed and that they voluntarily agree to donate."
+      },
+      "two_choices": {
+        "prompt": "Which of the following best captures the IRB’s purpose in this context?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It verifies donors understand and voluntarily agree to sample collection."
+          },
+          {
+            "key": "B",
+            "text": "It provides funding for the research project."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly says the IRB ensures donors are informed and give consent.",
+        "why_wrong": "Funding is not mentioned as a role of the IRB."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize how the passage shows that donor rights are protected throughout the tissue-research process.",
+      "watch_for": "Connect the consent requirement, rapid preservation, HIPAA de-identification, and IRB oversight.",
+      "target_clue": "Without informed consent from the patient, tissues cannot be used in any type of research ... HIPAA ... protects the privacy of donors by requiring samples to be de-identified after they are donated [] ... The IRB makes sure donors are adequately informed about how and why their samples will be collected. The IRB also ensures that donors give informed consent to researchers before their tissues are collected.",
+      "coaching_guidance": "Accept answers that mention at least two of the safeguards (consent, de-identification, IRB review, quick preservation) and explain how they together keep donor rights safe. If a response lists only one safeguard, prompt for another.",
+      "grading": {
+        "core_idea": "Multiple safeguards—required informed consent, rapid preservation to keep samples viable, HIPAA de-identification, and IRB oversight—work together to protect donor rights.",
+        "accept_ideas": [
+          "Consent, privacy rules, and IRB review all ensure donors are protected.",
+          "The need for consent, HIPAA de-identification, and IRB oversight together safeguard donor rights.",
+          "By requiring consent, keeping samples cold, de-identifying them, and having IRB approval, the process protects donors."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "consent requirement",
+            "terms": [
+              "consent",
+              "cannot",
+              "use",
+              "tissues"
+            ]
+          },
+          {
+            "label": "privacy protection",
+            "terms": [
+              "de-identified",
+              "privacy",
+              "identity",
+              "HIPAA"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "samples may be purchased by research companies"
+            ],
+            "note": "Commercial purchase is mentioned but does not directly address donor-rights protection."
+          }
+        ],
+        "not_required": [
+          "the phrase 'quickly preserved'",
+          "the word 'IRB'"
+        ],
+        "confirm": "Exactly. The passage links consent, privacy safeguards, and IRB oversight as a system that protects donors.",
+        "miss_explanation": "The combination of informed consent, HIPAA de-identification, and IRB review creates a layered protection of donor rights."
+      },
+      "two_choices": {
+        "prompt": "Which statement best captures why the passage emphasizes several safeguards for donors?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Because a series of legal and ethical steps—consent, de-identification, and IRB review—ensure donors’ rights are protected."
+          },
+          {
+            "key": "B",
+            "text": "Because researchers can use any tissue they find as long they store it cold."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage details consent, HIPAA de-identification, and IRB oversight as protections for donors.",
+        "why_wrong": "The idea that any tissue can be used ignores the consent and privacy requirements described."
+      }
+    }
+  ]
+}

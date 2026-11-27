@@ -1,0 +1,381 @@
+{
+  "schema_version": 5,
+  "lesson_id": "craft_and_perspective_band_7_1_0103",
+  "meta": {
+    "title": "From \"The Open Boat\"",
+    "skill": "craft_and_perspective",
+    "skill_name": "Author's Craft, Character & Perspective",
+    "target_grade": 7,
+    "band_label": "Band 7.1",
+    "learning_goal": "Analyze how specific narrative choices convey collective danger without explicit emotion.",
+    "skill_frame": "Author's craft: linking limited perspective, metaphor, and sparse dialogue",
+    "attribution": "Crane, Stephen. \"The Open Boat\" (1897). Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/The_Open_Boat",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "NONE of them knew the color of the sky. Their eyes glanced level, and were fastened upon the waves that swept toward them. These waves were of the hue of slate, save for the tops, which were of foaming white, and all of the men knew the colors of the sea. The horizon narrowed and widened, and dipped and rose, and at all times its edge was jagged with waves that seemed thrust up in points like rocks.\n\nMany a man ought to have a bath-tub larger than the boat which here rode upon the sea. These waves were most wrongfully and barbarously abrupt and tall, and each froth-top was a problem in small boat navigation.\n\nThe cook squatted in the bottom and looked with both eyes at the six inches of gunwale which separated him from the ocean. His sleeves were rolled over his fat forearms, and the two flaps of his unbuttoned vest dangled as he bent to bail out the boat. Often he said: \"Gawd! That was a narrow clip.\" As he remarked it he invariably gazed eastward over the broken sea.",
+    "part_2": "The oiler, steering with one of the two oars in the boat, sometimes raised himself suddenly to keep clear of water that swirled in over the stern. It was a thin little oar and it seemed often ready to snap.\n\nThe correspondent, pulling at the other oar, watched the waves and wondered why he was there.\n\nThe injured captain, lying in the bow, was at this time buried in that profound dejection and indifference which comes, temporarily at least, to even the bravest and most enduring when, willy nilly, the firm fails, the army loses, the ship goes down. The mind of the master of a vessel is rooted deep in the timbers of her, though he command for a day or a decade, and this captain had on him the stern impression of a scene in the grays of dawn of seven turned faces, and later a stump of a top-mast with a white ball on it that slashed to and fro at the waves, went low and lower, and down. Thereafter there was something strange in his voice. Although steady, it was deep with mourning, and of a quality beyond oration or tears.\n\n\"'A little more south,' sir,\" said the oiler in the stern.",
+    "part_3": "A seat in this boat was not unlike a seat upon a bucking broncho, and, by the same token, a broncho is not much smaller. The craft pranced and reared, and plunged like an animal. As each wave came, and she rose for it, she seemed like a horse making at a fence outrageously high. The manner of her scramble over these walls of water is a mystic thing, and, moreover, at the top of them were ordinarily these problems in white water, the foam racing down from the summit of each wave, requiring a new leap, and a leap from the air. Then, after scornfully bumping a crest, she would slide, and race, and splash down a long incline and arrive bobbing and nodding in front of the next menace.\n\nA singular disadvantage of the sea lies in the fact that after successfully surmounting one wave you discover that there is another behind it just as important and just as nervously anxious to do something effective in the way of swamping boats. In a ten-foot dingey one can get an idea of the resources of the sea in the line of waves that is not probable to the average experience, which is never at sea in a dingey. As each slaty wall of water approached, it shut all else from the view of the men in the boat, and it was not difficult to imagine that this particular wave was the final outburst of the ocean, the last effort of the grim water. There was a terrible grace in the move of the waves, and they came in silence, save for the snarling of the crests."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What effect does the opening sentence about the sky have on the reader’s sense of the men’s situation?",
+      "watch_for": "Notice the contrast between what the men can see and what remains unknown right at the start of Part 1.",
+      "target_clue": "NONE of them knew the color of the sky.",
+      "coaching_guidance": "Guide the student to notice that the line isolates the crew’s knowledge to the sea itself, leaving the larger world vague. If they only mention the sky or only mention the sea, prompt them to connect the two ideas.",
+      "grading": {
+        "core_idea": "The line highlights the crew’s uncertainty and isolation by showing they know the sea but not the sky.",
+        "accept_ideas": [
+          "It stresses that the men are focused on the immediate sea and remain unaware of the broader environment.",
+          "It creates a feeling of limited knowledge, underscoring their vulnerability.",
+          "It shows they are surrounded by danger they cannot fully comprehend."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "what the men do not know",
+            "terms": [
+              "unknown",
+              "color"
+            ]
+          },
+          {
+            "label": "what the men do know",
+            "terms": [
+              "sea",
+              "waves",
+              "hue",
+              "color"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "cook",
+              "squatted",
+              "gunwale"
+            ],
+            "note": "The cook’s action appears later in Part 1 but does not answer the question about the opening sentence."
+          }
+        ],
+        "not_required": [
+          "the exact number of men in the boat",
+          "the specific shade of the waves"
+        ],
+        "confirm": "The line shows the crew’s limited view, knowing only the sea while the sky stays unknown.",
+        "miss_explanation": "By stating they don’t know the sky’s color, Crane isolates their perception to the immediate ocean, heightening the sense of uncertainty."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does the opening sentence accomplish?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It emphasizes the crew’s focus on immediate danger and their ignorance of the larger surroundings."
+          },
+          {
+            "key": "B",
+            "text": "It indicates the men are indifferent to the sky because they are happy with their situation."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The sentence explicitly says they know the sea but not the sky, underscoring limited perception.",
+        "why_wrong": "Option B misreads the tone; the passage conveys uncertainty, not happiness."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does Crane portray the injured captain’s inner state in Part 2?",
+      "watch_for": "Look at the description of the captain’s mind and the language that follows his physical injury.",
+      "target_clue": "The injured captain, lying in the bow, was at this time buried in that profound dejection and indifference which comes, temporarily at least, to even the bravest and most enduring when, willy nilly, the firm fails, the army loses, the ship goes down.",
+      "coaching_guidance": "Encourage the student to capture both the depth of the captain’s sorrow and the temporary nature of it. If they mention only “dejection” or only “indifference,” ask them to include the other element.",
+      "grading": {
+        "core_idea": "The captain is engulfed in a deep, temporary dejection and indifference despite his usual bravery.",
+        "accept_ideas": [
+          "He feels a profound, fleeting sadness and detachment even though he is usually steadfast.",
+          "His mind is caught in a temporary mourning that dulls his usual resolve.",
+          "He experiences a brief, intense gloom that overrides his usual endurance."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the emotional quality described",
+            "terms": [
+              "dejection",
+              "indifference",
+              "mourning",
+              "sadness"
+            ]
+          },
+          {
+            "label": "the temporary nature of that feeling",
+            "terms": [
+              "temporary",
+              "brief",
+              "momentary",
+              "at least"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "\"A little more south,\"",
+              "oiler",
+              "stern"
+            ],
+            "note": "The oiler’s direction appears in the same part but does not describe the captain’s inner state."
+          }
+        ],
+        "not_required": [
+          "the exact position of the captain in the boat",
+          "the correspondent’s wonder"
+        ],
+        "confirm": "The captain is temporarily overwhelmed by deep dejection and indifference.",
+        "miss_explanation": "Crane uses the language of profound dejection and indifference to show that even the bravest can be briefly subdued by despair."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — how is the captain’s mindset described?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He is confident and issuing commands to the crew."
+          },
+          {
+            "key": "B",
+            "text": "He is in profound dejection and indifference, a deep mourning beyond tears."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly calls his state “profound dejection and indifference.”",
+        "why_wrong": "Option A contradicts the description of his internal gloom."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What does the comparison of the boat to a bucking broncho convey about its movement?",
+      "watch_for": "Find the metaphor that likens the seat in the boat to a seat on a bucking broncho.",
+      "target_clue": "A seat in this boat was not unlike a seat upon a bucking broncho, and, by the same token, a broncho is not much smaller.",
+      "coaching_guidance": "Prompt the student to link the image of a wild horse to the boat’s erratic, dangerous motion. If they mention only “broncho” without describing motion, ask them to explain the effect.",
+      "grading": {
+        "core_idea": "The metaphor shows the boat’s violent, animal-like motion, emphasizing its instability and danger.",
+        "accept_ideas": [
+          "It suggests the boat jerks and rears like a wild horse, making the ride unpredictable.",
+          "The comparison highlights the boat’s frantic, uncontrolled movement.",
+          "It portrays the vessel as being tossed like a bucking animal, underscoring peril."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the animal used in the metaphor",
+            "terms": [
+              "broncho",
+              "horse",
+              "bucking"
+            ]
+          },
+          {
+            "label": "the quality of motion implied",
+            "terms": [
+              "violent",
+              "unstable",
+              "jarring",
+              "dangerous"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "terrible grace",
+              "silence",
+              "snarling"
+            ],
+            "note": "These describe the waves later in Part 3 but do not address the broncho metaphor."
+          }
+        ],
+        "not_required": [
+          "the exact size of the boat",
+          "the color of the water"
+        ],
+        "confirm": "The broncho metaphor paints the boat as wildly unstable, like a bucking horse.",
+        "miss_explanation": "By likening the seat to a broncho, Crane conveys the boat’s jerky, dangerous motion without naming it directly."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does the broncho metaphor tell us about the boat?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The boat behaves like a wild horse, unpredictable and dangerous."
+          },
+          {
+            "key": "B",
+            "text": "The boat is calm and steady, like a grazing animal."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly calls the boat “not unlike a seat upon a bucking broncho,” implying wild, erratic motion.",
+        "why_wrong": "Option B reverses the metaphor’s intent."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "According to the passage, what is the “singular disadvantage of the sea” that the men experience?",
+      "watch_for": "Locate the sentence that names the sea’s disadvantage and explains its effect on the crew.",
+      "target_clue": "A singular disadvantage of the sea lies in the fact that after successfully surmounting one wave you discover that there is another behind it just as important and just as nervously anxious to do something effective in the way of swamping boats.",
+      "coaching_guidance": "Ask the student to state both the idea of one wave being conquered and the immediate arrival of another equally threatening wave. If they mention only “another wave,” prompt them to include the sense of equal importance and anxiety.",
+      "grading": {
+        "core_idea": "The sea’s disadvantage is that each conquered wave is immediately followed by another equally threatening wave.",
+        "accept_ideas": [
+          "After beating one wave, another of the same danger appears right behind it.",
+          "The crew cannot rest because each wave is quickly replaced by a similarly menacing one.",
+          "Success on one crest is undone by the next wave’s comparable threat."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the pattern of successive waves",
+            "terms": [
+              "immediately",
+              "behind",
+              "successive",
+              "next"
+            ]
+          },
+          {
+            "label": "the equal threat of each wave",
+            "terms": [
+              "equally",
+              "important",
+              "anxious",
+              "swamping"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "foam racing down",
+              "summit of each wave",
+              "long incline"
+            ],
+            "note": "These describe wave details but not the disadvantage concept."
+          }
+        ],
+        "not_required": [
+          "the exact height of the waves",
+          "the sound of the crests"
+        ],
+        "confirm": "The sea’s flaw is that a new, equally dangerous wave follows each one they overcome.",
+        "miss_explanation": "Crane points out that the sea offers no respite; every victory over a wave is instantly met with another of the same peril."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does the “singular disadvantage of the sea” refer to?",
+        "options": [
+          {
+            "key": "A",
+            "text": "After one wave is conquered, another equally threatening wave appears immediately behind it."
+          },
+          {
+            "key": "B",
+            "text": "After the first wave, the sea calms and subsequent waves become smaller."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The sentence explicitly says another wave “just as important and just as nervously anxious” follows each one.",
+        "why_wrong": "Option B contradicts the passage’s description of relentless, equally dangerous waves."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "How do Crane’s limited third-person perspective, wave-as-horse metaphors, and restrained dialogue together create a sense of collective peril without overt emotional language?",
+      "watch_for": "Consider how the narrator stays close to each man’s immediate actions, how the horse metaphor describes the boat’s motion, and how the characters speak only in brief, functional lines.",
+      "target_clue": "The cook squatted in the bottom and looked with both eyes at the six inches of gunwale which separated him from the ocean. ... A seat in this boat was not unlike a seat upon a bucking broncho, and, by the same token, a broncho is not much smaller.",
+      "coaching_guidance": "Guide the student to link (1) the tight, limited viewpoint that reports only what each man sees or says, (2) the vivid horse-like wave metaphor that conveys danger, and (3) the sparse dialogue that lets the peril emerge indirectly. If they mention only two of the three elements, ask them to add the missing one.",
+      "grading": {
+        "core_idea": "Crane keeps the narration narrowly focused on each man’s concrete experience, uses vivid horse-like wave imagery, and lets the characters speak only minimally, so the danger is felt through description rather than explicit feeling.",
+        "accept_ideas": [
+          "The close third-person view shows only what the men can see, the broncho metaphor makes the boat’s motion violent, and the brief dialogue lets the threat build without stating emotions.",
+          "By limiting perspective to immediate actions, describing waves as a bucking horse, and using understated speech, Crane lets the reader sense shared danger without overt sentiment.",
+          "The narrator’s narrow focus, the animal metaphor, and the sparse remarks together create a subtle but intense feeling of collective peril."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "limited perspective and vivid metaphor",
+            "terms": [
+              "limited",
+              "perspective",
+              "third-person",
+              "narration",
+              "focus",
+              "horse",
+              "broncho",
+              "wave",
+              "metaphor",
+              "view"
+            ]
+          },
+          {
+            "label": "understated dialogue revealing danger",
+            "terms": [
+              "dialogue",
+              "understated",
+              "brief",
+              "sparse",
+              "speech",
+              "minimal",
+              "peril",
+              "danger",
+              "collective"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "\"Gawd! That was a narrow clip.\"",
+              "cook",
+              "comment"
+            ],
+            "note": "The cook’s exclamation is a piece of dialogue but does not alone explain the overall craft strategy."
+          }
+        ],
+        "not_required": [
+          "the exact number of waves described",
+          "the color of the sky"
+        ],
+        "confirm": "Crane’s tight focus, horse-like wave images, and minimal speech together build a subtle sense of shared danger.",
+        "miss_explanation": "By staying close to each man’s view, likening waves to a bucking broncho, and letting characters speak only when necessary, Crane lets the peril emerge through action and image rather than overt emotional statements."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — how does Crane achieve the effect of collective peril?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Through a narrow third-person focus, vivid horse metaphors, and minimal dialogue that lets danger surface indirectly."
+          },
+          {
+            "key": "B",
+            "text": "By having each character loudly declare their fear, using explicit emotional language."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage never contains overt emotional declarations; the effect comes from perspective, metaphor, and restrained speech.",
+        "why_wrong": "Option B describes a strategy not used in the text."
+      }
+    }
+  ]
+}

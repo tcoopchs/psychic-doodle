@@ -1,0 +1,394 @@
+{
+  "schema_version": 5,
+  "lesson_id": "vocab_band_8_1_0102",
+  "meta": {
+    "title": "Tossing Fireworks from Cloud to Cloud",
+    "skill": "vocab",
+    "skill_name": "Word Meaning in Context",
+    "target_grade": 8,
+    "band_label": "Band 8.1",
+    "learning_goal": "Use surrounding sentences to infer the meaning of unfamiliar words in a scientific passage.",
+    "skill_frame": "Derive word meanings from context clues within the text.",
+    "attribution": "NASA Science. \"Tossing Fireworks from Cloud to Cloud\" (2026-11-17). U.S. Government work (public domain).",
+    "source_url": "https://science.nasa.gov/earth/earth-observatory/tossing-fireworks-from-cloud-to-cloud/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "For astronauts on the International Space Station, looking back to Earth at night can be as dazzling as looking outward toward the stars.\n\nIn an essay for Air & Space magazine, Donald Pettit, a NASA astronaut and dedicated photographer, described the “spectacular” view of Earth at night visible from the station. Cities and civilization, he wrote, looked “like tendrils outlined with the glimmer of a Broadway marquee.” Intense, colorful lights cast by clusters of fishing boats across darkened oceans reminded him of “a constellation of stars” forming “unfamiliar members of the Zodiac.”\n\nNASA astronaut Sally Ride—the first American woman to fly in space—also marveled at the “indescribable” sights of Earth from orbit. Lightning was among the most spectacular, she noted in an essay for the same magazine. “On Earth, people see lightning from below the clouds. In orbit, we see it from above,” she wrote. “Bolts of lightning are diffused by the clouds into bursting balls of light. Sometimes, when a storm extends hundreds of miles, it looks like a transcontinental brigade is tossing fireworks from cloud to cloud.”\n\nAll three phenomena—city lights, fishing fleets, and lightning—were on display when the space station passed over the South China Sea near Borneo at 14:20 UTC (9:20 p.m. Western Indonesian Time) on October 28, 2026. When an astronaut captured this scene with a Nikon Z9 camera, several overshooting tops bubbled up from thunderstorms, including two illuminated by lightning flashes. These tall, domelike protrusions rise above a thunderstorm’s anvil and sometimes into the stratosphere, indicating strong updrafts and intense storms.",
+    "part_2": "The lights of Singapore, a city-state of 6.2 million people, appear on the left side of the image, with the curving Singapore Strait separating the city from Batam and Bintan islands to the south. The cluster of blue lights west of Singapore, reminiscent of the Pleiades, or Seven Sisters, was likely produced by fishing boats using bright lights to attract squid or schooling fish such as sardines or anchovies. Offshore to the northwest, the scattered orange points are likely gas flares.\n\nFor many astronauts, it’s the sight of lightning that lingers. “Like fireflies in the night, lightning is my favorite sight from space,” said NASA astronaut Anil Menon in a video of Earth’s darkened limb that he posted on X, where pinpoints of lightning flicker almost constantly. Lightning is hard to capture and share, he added, but the video offers the best representation he’s seen. “It’s unchanged, at real speed, and shows the vast reach of storms and lightning across earth, plus the rapid flashes that dance across the horizon.”\n\nNASA scientists estimate that there are 2,000 thunderstorms occurring on Earth at any one moment, producing nearly 60 flashes per second—roughly 5 million flashes per day.",
+    "part_3": "Astronaut photograph ISS075-E-250951 was acquired on October 28, 2026, with a Nikon Z9 digital camera using a focal length of 14 millimeters. It is provided by the ISS Crew Earth Observations Facility and the Earth Science and Remote Sensing Unit at NASA Johnson Space Center. The image was taken by a member of the Expedition 75 crew. The image has been cropped and enhanced to improve contrast, and lens artifacts have been removed. The International Space Station Program supports the laboratory as part of the ISS National Lab to help astronauts take pictures of Earth that will be of the greatest value to scientists and the public, and to make those images freely available on the Internet. Additional images taken by astronauts and cosmonauts can be viewed at the NASA/JSC Gateway to Astronaut Photography of Earth. Story by Adam Voiland.\n\nStay up-to-date with the latest content from NASA as we explore the universe and discover more about our home planet.\n\nWith hardly a cloud in sight, astronauts had a sweeping view of nighttime lights in the U.S. Midwest.\n\nThe tilt in Earth’s axis of rotation makes the apparent position of continents shift with the seasons in imagery from…\n\nA bright lens of anorthosite, a rock type prevalent on the lunar surface, is cradled within sheared rocks in the…"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the passage use the word “tendrils” to describe the city lights, and what clue tells you its meaning?",
+      "watch_for": "Notice the comparison to a Broadway marquee and think about what “tendrils” usually look like in nature.",
+      "target_clue": "Cities and civilization, he wrote, looked “like tendrils outlined with the glimmer of a Broadway marquee.”",
+      "coaching_guidance": "Accept any clear statement that “tendrils” refers to thin, rope-like extensions that spread outward, like city lights stretching into the darkness. If a response mentions only “lights” without the shape idea, point the student to the phrase “like tendrils outlined…”.",
+      "grading": {
+        "core_idea": "In this passage, “tendrils” refers to thin, rope-like extensions that spread outward, describing how city lights stretch into the darkness.",
+        "accept_ideas": [
+          "Tendrils are thin, rope-like extensions that reach outward.",
+          "The word describes thin, branching lines that spread across the night sky.",
+          "It means slender, extending filaments that radiate from the city lights."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the physical shape suggested by the word",
+            "terms": [
+              "thin",
+              "rope",
+              "filament",
+              "branch",
+              "line",
+              "extension"
+            ]
+          },
+          {
+            "label": "the way the lights behave in the scene",
+            "terms": [
+              "spread",
+              "stretch",
+              "outward",
+              "radiate",
+              "extend",
+              "reach"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "astronaut",
+              "captured",
+              "Nikon",
+              "Z9",
+              "camera"
+            ],
+            "note": "The sentence about the Nikon Z9 camera is true but does not define “tendrils.”"
+          }
+        ],
+        "not_required": [
+          "the date and time of the observation",
+          "the name of the astronaut"
+        ],
+        "confirm": "Right. Here “tendrils” means thin, rope-like extensions that spread outward, like city lights stretching into the night.",
+        "miss_explanation": "The sentence says the lights looked “like tendrils outlined with the glimmer of a Broadway marquee,” which tells you they are thin, branching extensions."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does “tendrils” refer to in Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Thin, rope-like extensions that spread outward, describing how the city lights stretch into the darkness."
+          },
+          {
+            "key": "B",
+            "text": "The fishing boats that leave bright trails across the ocean."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The sentence directly compares the lights to tendrils, indicating thin, extending shapes.",
+        "why_wrong": "Fishing boats are mentioned later, but the word “tendrils” is used for the city lights, not the boats."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What picture does the author paint by calling the fishing-boat lights a “constellation of stars”?",
+      "watch_for": "Look at the comparison to stars and the Zodiac and consider what a constellation is.",
+      "target_clue": "Intense, colorful lights cast by clusters of fishing boats across darkened oceans reminded him of “a constellation of stars” forming “unfamiliar members of the Zodiac.”",
+      "coaching_guidance": "Accept any answer that explains “constellation” as a grouping of bright points that together form a recognizable pattern, like a group of stars in the sky. If a response only mentions “stars” without the idea of a group, guide the student back to the phrase “clusters of fishing boats” and “constellation of stars.”",
+      "grading": {
+        "core_idea": "In this passage, “constellation” means a grouping of bright points that together form a recognizable pattern, like a group of stars in the sky.",
+        "accept_ideas": [
+          "A cluster of lights that resembles a pattern of stars.",
+          "A collection of bright points forming a star-like arrangement.",
+          "It describes many lights together looking like a star pattern."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the collection of bright points",
+            "terms": [
+              "cluster",
+              "group",
+              "array",
+              "multiple",
+              "points"
+            ]
+          },
+          {
+            "label": "the pattern resembling stars",
+            "terms": [
+              "zodiac",
+              "celestial",
+              "pattern"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "astronaut",
+              "captured",
+              "Nikon",
+              "Z9",
+              "camera"
+            ],
+            "note": "The camera detail is factual but does not define “constellation.”"
+          }
+        ],
+        "not_required": [
+          "the exact number of boats",
+          "the name of the magazine"
+        ],
+        "confirm": "Right. Here “constellation” refers to a grouping of bright lights that together look like a pattern of stars.",
+        "miss_explanation": "The passage says the lights reminded him of “a constellation of stars,” which tells you they form a star-like cluster."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does “constellation” refer to in Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A single bright light that looks like a star."
+          },
+          {
+            "key": "B",
+            "text": "A grouping of bright lights that together form a pattern similar to a group of stars in the sky."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The sentence explicitly compares the boat lights to a “constellation of stars,” indicating a group.",
+        "why_wrong": "A single star does not capture the idea of many lights forming a pattern."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "When the astronaut says lightning looks “like fireflies in the night,” what does the word “fireflies” suggest about the lightning’s appearance?",
+      "watch_for": "Consider the usual image of fireflies—small, flickering lights that appear briefly.",
+      "target_clue": "“Like fireflies in the night, lightning is my favorite sight from space,” said NASA astronaut Anil Menon in a video of Earth’s darkened limb that he posted on X, where pinpoints of lightning flicker almost constantly.",
+      "coaching_guidance": "Accept any answer that links “fireflies” to small, intermittent, glowing points. If a student mentions only “night” or “space,” point them to the phrase “pinpoints of lightning flicker almost constantly.”",
+      "grading": {
+        "core_idea": "Here “fireflies” refers to small, intermittent, glowing points that appear briefly, indicating lightning flashes look like many tiny, flickering lights.",
+        "accept_ideas": [
+          "It suggests lightning appears as tiny, flickering lights.",
+          "The word conveys small, brief glows that pop up like fireflies.",
+          "It means lightning looks like many brief, glowing points."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "size and brightness characteristic",
+            "terms": [
+              "small",
+              "tiny",
+              "bright",
+              "glowing"
+            ]
+          },
+          {
+            "label": "behavior of appearing briefly",
+            "terms": [
+              "flicker",
+              "blink",
+              "flash",
+              "intermittent",
+              "momentary"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "2,000",
+              "thunderstorms",
+              "60",
+              "flashes",
+              "per",
+              "second"
+            ],
+            "note": "Statistics about thunderstorms are true but do not define “fireflies.”"
+          }
+        ],
+        "not_required": [
+          "the exact number of flashes per second",
+          "the platform X where the video was posted"
+        ],
+        "confirm": "Right. “Fireflies” here means small, flickering points of light that appear briefly, like lightning flashes.",
+        "miss_explanation": "The sentence compares lightning to fireflies, which are known for being tiny, brief glows that flicker."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does “fireflies” convey about lightning in Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Small, flickering points of light that appear briefly, like the brief glows of fireflies."
+          },
+          {
+            "key": "B",
+            "text": "Large, steady bolts that illuminate the whole sky like a streetlamp."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Fireflies are known for being tiny, intermittent lights, matching the description of lightning pinpoints.",
+        "why_wrong": "Lightning is described as flickering pinpoints, not as a steady, large illumination."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What does the phrase “lens artifacts have been removed” tell you about the image, and what does the word “artifacts” mean here?",
+      "watch_for": "Think about the idea of unwanted visual features that a camera lens can introduce.",
+      "target_clue": "The image has been cropped and enhanced to improve contrast, and lens artifacts have been removed.",
+      "coaching_guidance": "Accept any answer that explains “artifacts” as unwanted visual distortions caused by the lens that were eliminated. If a student says the image was simply decorated, steer them back to the word “lens” and “removed.”",
+      "grading": {
+        "core_idea": "In this context, “artifacts” are unwanted visual distortions or anomalies introduced by the camera lens that have been eliminated.",
+        "accept_ideas": [
+          "Unwanted visual glitches caused by the lens that were taken out.",
+          "Lens-induced distortions that were removed from the picture.",
+          "Imperfections from the camera optics that have been cleaned up."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "unwanted visual distortions",
+            "terms": [
+              "distortion",
+              "flaw",
+              "anomaly",
+              "imperfection",
+              "glitch"
+            ]
+          },
+          {
+            "label": "origin from the lens",
+            "terms": [
+              "lens",
+              "camera",
+              "optical",
+              "equipment"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Expedition",
+              "75",
+              "crew",
+              "member",
+              "took",
+              "image"
+            ],
+            "note": "The crew information is factual but does not define “artifacts.”"
+          }
+        ],
+        "not_required": [
+          "the focal length of 14 millimeters",
+          "the name of the ISS program"
+        ],
+        "confirm": "Right. “Artifacts” here means unwanted visual distortions from the lens that were removed.",
+        "miss_explanation": "The sentence says “lens artifacts have been removed,” indicating the removal of lens-related visual flaws."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does “artifacts” refer to in Part 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Decorative borders added to make the picture look artistic."
+          },
+          {
+            "key": "B",
+            "text": "Unwanted visual distortions caused by the camera lens that were eliminated."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The phrase explicitly mentions “lens artifacts,” which are known to be visual imperfections from optics.",
+        "why_wrong": "Artifacts are not decorative elements; they are flaws that the editors removed."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Explain how the astronauts use the words “tendrils” and “fireflies” to convey what they see, and cite the clues in the passage that support each meaning.",
+      "watch_for": "Combine the descriptions from Part 1 about city lights and from Part 2 about lightning.",
+      "target_clue": "Cities and civilization, he wrote, looked “like tendrils outlined with the glimmer of a Broadway marquee.” ... “Like fireflies in the night, lightning is my favorite sight from space,” said NASA astronaut Anil Menon in a video of Earth’s darkened limb that he posted on X, where pinpoints of lightning flicker almost constantly.",
+      "coaching_guidance": "Guide the student to state two separate meanings: one for “tendrils” (thin, outward-spreading extensions) and one for “fireflies” (small, flickering points). Remind them to point to the two quoted comparisons as evidence.",
+      "grading": {
+        "core_idea": "The word “tendrils” describes thin, rope-like extensions that spread outward, while “fireflies” describes small, flickering points of light; both metaphors help the reader picture the appearance of city lights and lightning from orbit.",
+        "accept_ideas": [
+          "“Tendrils” means thin, outward-spreading lines of city light; “fireflies” means tiny, flickering lightning points.",
+          "The astronauts liken city lights to slender extensions and lightning to brief glowing specks."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "meaning of “tendrils”",
+            "terms": [
+              "thin",
+              "rope",
+              "extension",
+              "branch",
+              "spread",
+              "outward"
+            ]
+          },
+          {
+            "label": "meaning of “fireflies”",
+            "terms": [
+              "small",
+              "flicker",
+              "glow",
+              "brief",
+              "point",
+              "light"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Nikon",
+              "Z9",
+              "camera",
+              "captured",
+              "scene"
+            ],
+            "note": "Camera details are factual but not part of the word-meaning explanation."
+          }
+        ],
+        "not_required": [
+          "the exact time of the observation",
+          "the number of thunderstorms estimated in Part 2"
+        ],
+        "confirm": "Right. “Tendrils” conveys thin, outward-spreading extensions of city lights, and “fireflies” conveys tiny, flickering lightning points.",
+        "miss_explanation": "The passage’s quoted comparisons—“like tendrils outlined…” and “like fireflies in the night”—provide the clues for each metaphor."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — which interpretation of the two metaphors matches the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "“Tendrils” means the fishing boats’ trails, and “fireflies” means the bright gas flares."
+          },
+          {
+            "key": "B",
+            "text": "“Tendrils” refers to thin, outward-spreading extensions of city lights, and “fireflies” refers to small, flickering lightning points."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Both quoted sentences describe city lights as “tendrils” and lightning as “fireflies,” matching the thin-extension and flickering-point meanings.",
+        "why_wrong": "The first option misattributes the metaphors to unrelated features not mentioned in the quoted comparisons."
+      }
+    }
+  ]
+}

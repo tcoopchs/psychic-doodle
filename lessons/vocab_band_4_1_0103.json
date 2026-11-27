@@ -1,0 +1,362 @@
+{
+  "schema_version": 5,
+  "lesson_id": "vocab_band_4_1_0103",
+  "meta": {
+    "title": "All About Mercury",
+    "skill": "vocab",
+    "skill_name": "Word Meaning in Context",
+    "target_grade": 4,
+    "band_label": "Band 4.1",
+    "learning_goal": "Determine the meaning of specific scientific words by using the surrounding sentences in the passage.",
+    "skill_frame": "Infer word meaning from context clues within the text.",
+    "attribution": "NASA Space Place. \"All About Mercury.\" NASA Jet Propulsion Laboratory / NASA Science. U.S. Government work (public domain).",
+    "source_url": "https://spaceplace.nasa.gov/all-about-mercury/en/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "Mercury is the smallest planet in our solar system. It’s just a little bigger than Earth’s Moon. Mercury itself, though, doesn’t have any moons. It is the closest planet to the Sun, but it’s actually not the hottest. Venus is hotter.\n\nAlong with Venus, Earth, and Mars, Mercury is one of the rocky planets. It has a solid surface that is covered with craters. Instead of an atmosphere, Mercury possesses a thin exosphere made up of atoms blasted off the surface by the solar wind and striking meteoroids. Mercury’s exosphere contains sodium, potassium, calcium, magnesium, hydrogen, helium, and other elements.",
+    "part_2": "Mercury spins much more slowly than Earth. It takes 59 Earth days for Mercury to spin around once. But because Mercury is the closest planet to the Sun, it doesn’t take long to go all the way around it. A year on Mercury is only 88 Earth days long. If you lived on Mercury, you’d have a birthday about every three months.\n\nWhat’s more, Mercury’s spin and orbit are in a special arrangement that means there are only three Mercury days every two Mercury years. On Earth we have a sunrise every 24 hours. On Mercury, you would only see one sunrise every 176 Earth days. Isn’t that wild?"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the passage define the word “exosphere,” and which detail tells you what it is made of?",
+      "watch_for": "Look at the clause that follows “thin exosphere” and notice what creates the particles described.",
+      "target_clue": "Instead of an atmosphere, Mercury possesses a thin exosphere made up of atoms blasted off the surface by the solar wind and striking meteoroids.",
+      "coaching_guidance": "Accept any answer that says the exosphere is a very thin outer layer of gases made of atoms knocked off Mercury’s surface by the solar wind or meteoroids. If a student mentions only “thin layer” without the source, prompt them to add the cause.",
+      "grading": {
+        "core_idea": "In the passage, “exosphere” means the extremely thin outer layer of gases around Mercury that consists of atoms blasted off the surface by the solar wind and meteoroids.",
+        "accept_ideas": [
+          "The exosphere is a very thin gas layer made of atoms knocked off by solar wind and meteoroids.",
+          "It is Mercury’s outermost, sparse atmosphere composed of blasted atoms.",
+          "A thin outer layer of atoms created by solar wind and meteoroid impacts."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the source of the particles",
+            "terms": [
+              "solar",
+              "wind",
+              "meteoroids",
+              "atoms",
+              "blasted"
+            ]
+          },
+          {
+            "label": "the thinness compared to a normal atmosphere",
+            "terms": [
+              "thin",
+              "layer",
+              "gas",
+              "sparse"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "smallest",
+              "planet",
+              "solar",
+              "system"
+            ],
+            "note": "That sentence is true but does not explain the meaning of “exosphere.”"
+          }
+        ],
+        "not_required": [
+          "Mercury is the closest planet to the Sun",
+          "Venus is hotter"
+        ],
+        "confirm": "Correct. The exosphere is the thin outer gas layer made of atoms blasted off by solar wind and meteoroids.",
+        "miss_explanation": "The sentence after “thin exosphere” tells you it’s made of atoms from the surface, driven by solar wind and meteoroids."
+      },
+      "two_choices": {
+        "prompt": "Which reading of “exosphere” matches the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A very thin outer layer of gases made of atoms blasted off the surface by solar wind and meteoroids."
+          },
+          {
+            "key": "B",
+            "text": "A solid crust of rock that covers Mercury’s entire surface."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly says the exosphere is thin and made of atoms from solar wind and meteoroids.",
+        "why_wrong": "The passage never describes a solid crust; it talks about a thin gas layer."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does the word “atmosphere” refer to in the sentence that contrasts it with Mercury’s exosphere?",
+      "watch_for": "Notice the phrase that comes right before “thin exosphere” and think about what planets normally have there.",
+      "target_clue": "Instead of an atmosphere, Mercury possesses a thin exosphere made up of atoms blasted off the surface by the solar wind and striking meteoroids.",
+      "coaching_guidance": "Accept any answer that identifies “atmosphere” as the usual layer of gases surrounding a planet. If a student mentions “air” or “gaseous envelope,” that’s fine. Gently steer them away from talking about rocks or size.",
+      "grading": {
+        "core_idea": "In the passage, “atmosphere” means the usual surrounding layer of gases that planets have, which Mercury lacks.",
+        "accept_ideas": [
+          "The gaseous envelope that normally surrounds a planet.",
+          "A layer of air or gases around a planet.",
+          "The typical surrounding gas layer that planets possess."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the usual gaseous envelope of a planet",
+            "terms": [
+              "gases",
+              "air"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "small",
+              "bigger",
+              "Earth’s",
+              "Moon"
+            ],
+            "note": "The size comparison is true but unrelated to the meaning of “atmosphere.”"
+          }
+        ],
+        "not_required": [
+          "Mercury is one of the rocky planets",
+          "Mercury has no moons"
+        ],
+        "confirm": "Exactly. “Atmosphere” refers to the normal layer of gases that surrounds a planet.",
+        "miss_explanation": "The sentence sets up a contrast: Mercury lacks an atmosphere, which is the usual gas layer around planets."
+      },
+      "two_choices": {
+        "prompt": "Choose the correct interpretation of “atmosphere” in this context:",
+        "options": [
+          {
+            "key": "A",
+            "text": "The solid rocky surface of the planet."
+          },
+          {
+            "key": "B",
+            "text": "The normal layer of gases that surrounds a planet."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage uses “atmosphere” to contrast with the thin exosphere, implying it’s the usual gaseous layer.",
+        "why_wrong": "A metal crust is never mentioned; the passage talks about gases."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Explain what the verb “spins” tells us about Mercury’s motion, and cite the sentence that gives the timing detail.",
+      "watch_for": "Focus on the clause that says how many Earth days it takes for Mercury to complete one spin.",
+      "target_clue": "Mercury spins much more slowly than Earth. It takes 59 Earth days for Mercury to spin around once.",
+      "coaching_guidance": "Accept any answer that says “spins” means Mercury rotates on its axis, and that it takes 59 Earth days for one rotation. If a student only mentions the speed, ask them to add the rotation idea.",
+      "grading": {
+        "core_idea": "In the passage, “spins” means Mercury rotates on its axis, and one full rotation takes 59 Earth days.",
+        "accept_ideas": [
+          "It means Mercury turns around its axis, taking 59 Earth days for one turn.",
+          "The word indicates Mercury’s rotation, which lasts 59 Earth days per spin.",
+          "Mercury’s spin is its slow rotation, completing a full turn in 59 days."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the rotation of Mercury on its axis",
+            "terms": [
+              "spin",
+              "rotate",
+              "axis"
+            ]
+          },
+          {
+            "label": "the full-turn description",
+            "terms": [
+              "full",
+              "turn"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "year",
+              "88",
+              "Earth",
+              "days"
+            ],
+            "note": "This describes Mercury’s orbital period, not its spin."
+          }
+        ],
+        "not_required": [
+          "If you lived on Mercury, you’d have a birthday about every three months",
+          "Mercury is the closest planet to the Sun"
+        ],
+        "confirm": "Right. “Spins” refers to Mercury’s rotation, which takes 59 Earth days for a full turn.",
+        "miss_explanation": "The first two sentences give the verb’s meaning (rotate) and the exact timing (59 Earth days)."
+      },
+      "two_choices": {
+        "prompt": "What does “spins” convey about Mercury?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It rotates on its axis, completing a full turn in 59 Earth days."
+          },
+          {
+            "key": "B",
+            "text": "It travels around the Sun once every 59 Earth days."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly says the spin takes 59 Earth days, indicating rotation.",
+        "why_wrong": "The 59-day figure refers to spin, not orbital travel."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What is meant by the phrase “special arrangement” of Mercury’s spin and orbit, and which sentence explains its effect on days and years?",
+      "watch_for": "Pay attention to the clause that links the arrangement to the number of Mercury days in two Mercury years.",
+      "target_clue": "Mercury’s spin and orbit are in a special arrangement that means there are only three Mercury days every two Mercury years.",
+      "coaching_guidance": "Accept any answer that says the “special arrangement” is the particular way Mercury’s rotation and orbital period line up, producing only three days in two years. If a student mentions only “special” without the relationship, ask them to describe the spin-orbit link.",
+      "grading": {
+        "core_idea": "In the passage, “special arrangement” refers to the particular relationship between Mercury’s spin and its orbit that results in only three Mercury days occurring over two Mercury years.",
+        "accept_ideas": [
+          "It is the unique spin-orbit alignment that yields three days in two years.",
+          "The phrase describes how Mercury’s rotation and orbital period line up to give a very low day count.",
+          "A specific spin-orbit configuration that produces only three Mercury days across two years."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the relationship between spin and orbit",
+            "terms": [
+              "spin-orbit",
+              "alignment"
+            ]
+          },
+          {
+            "label": "the resulting day count over two years",
+            "terms": [
+              "three",
+              "days",
+              "two",
+              "years"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "sunrise",
+              "every",
+              "24",
+              "hours"
+            ],
+            "note": "This describes Earth’s sunrise cycle, not Mercury’s arrangement."
+          }
+        ],
+        "not_required": [
+          "Isn’t that wild?",
+          "A year on Mercury is only 88 Earth days long."
+        ],
+        "confirm": "Correct. The “special arrangement” is the spin-orbit link that limits Mercury to three days in two years.",
+        "miss_explanation": "The sentence directly ties the arrangement to the three-day count over two years."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation of “special arrangement” fits the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A unique spin-orbit alignment that produces only three Mercury days in two Mercury years."
+          },
+          {
+            "key": "B",
+            "text": "A special way Mercury’s year is shorter than Earth’s year."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage links the phrase to the spin-orbit relationship, not to weather.",
+        "why_wrong": "The passage never mentions storms or weather; it discusses orbital mechanics."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "When the author says “Isn’t that wild?” what attitude is being expressed, and which details about sunrise timing support that feeling?",
+      "watch_for": "Combine the sentence about sunrise frequency with the rhetorical question at the end to see why the author finds it striking.",
+      "target_clue": "On Earth we have a sunrise every 24 hours. On Mercury, you would only see one sunrise every 176 Earth days. Isn’t that wild?",
+      "coaching_guidance": "Accept any answer that says “wild” is an informal way of saying remarkable, surprising, or astonishing, and that the extreme 176-day sunrise interval is the supporting detail. If a student mentions only the word’s meaning without the sunrise fact, prompt them to connect the two.",
+      "grading": {
+        "core_idea": "In the passage, “wild” is an informal exclamation meaning remarkable or surprising, prompted by the fact that a Mercury sunrise occurs only once every 176 Earth days.",
+        "accept_ideas": [
+          "It means astonishing, because a sunrise on Mercury is only every 176 Earth days.",
+          "The word signals that the author finds the 176-day sunrise interval surprising.",
+          "“Wild” expresses that the long gap between sunrises is remarkable."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the emotional tone of the exclamation",
+            "terms": [
+              "astonishing",
+              "surprising",
+              "remarkable",
+              "wild"
+            ]
+          },
+          {
+            "label": "the factual detail that makes the exclamation appropriate",
+            "terms": [
+              "sunrise",
+              "176",
+              "days"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "spins",
+              "much",
+              "more",
+              "slowly",
+              "Earth"
+            ],
+            "note": "The spin rate is true but does not explain why the author says “wild.”"
+          }
+        ],
+        "not_required": [
+          "Mercury’s exosphere contains sodium, potassium, calcium",
+          "Mercury is the smallest planet in our solar system"
+        ],
+        "confirm": "Exactly. “Wild” signals the author’s sense of surprise about the 176-day sunrise gap.",
+        "miss_explanation": "The rhetorical question follows the extreme sunrise interval, showing the author’s astonishment."
+      },
+      "two_choices": {
+        "prompt": "What does the word “wild” convey here?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A sense of amazement at the unusually long gap between Mercury sunrises."
+          },
+          {
+            "key": "B",
+            "text": "A description of how fast Mercury spins compared to Earth."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage pairs “wild” with the fact that a sunrise occurs only every 176 Earth days, indicating amazement.",
+        "why_wrong": "The passage never mentions speed; the word reflects the author’s reaction to the sunrise timing."
+      }
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "schema_version": 5,
+  "lesson_id": "inference_band_5_1_0104",
+  "meta": {
+    "title": "From \"After Twenty Years\"",
+    "skill": "inference",
+    "skill_name": "Making Inferences",
+    "target_grade": 5,
+    "band_label": "Band 5.1",
+    "learning_goal": "Use specific details from the passage to infer characters’ hidden motives and attitudes.",
+    "skill_frame": "Infer unstated motivations and character contrasts from textual evidence.",
+    "attribution": "O. Henry (William Sydney Porter). \"After Twenty Years,\" in The Four Million (1906). Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/The_Four_Million/After_Twenty_Years",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "THE policeman on the beat moved up the avenue impressively. The impressiveness was habitual and not for show, for spectators were few. The time was barely 10 o’clock at night, but chilly gusts of wind with a taste of rain in them had well nigh depeopled the streets.\n\nTrying doors as he went, twirling his club with many intricate and artful movements, turning now and then to cast his watchful eye adown the pacific thoroughfare, the officer, with his stalwart form and slight swagger, made a fine picture of a guardian of the peace. The vicinity was one that kept early hours. Now and then you might see the lights of a cigar store or of an all-night lunch counter; but the majority of the doors belonged to business places that had long since been closed.",
+    "part_2": "When about midway of a certain block the policeman suddenly slowed his walk. In the doorway of a darkened hardware store a man leaned, with an unlighted cigar in his mouth. As the policeman walked up to him the man spoke up quickly.\n\n“It’s all right, officer,” he said, reassuringly. “I’m just waiting for a friend. It’s an appointment made twenty years ago. Sounds a little funny to you, doesn’t it? Well, I’ll explain if you’d like to make certain it’s all straight. About that long ago there used to be a restaurant where this store stands—Big Joe’ Brady’s restaurant.”\n\n“Until five years ago,” said the policeman. “It was torn down then.”\n\nThe man in the doorway struck a match and lit his cigar. The light showed a pale, square-jawed face with keen eyes, and a little white scar near his right eyebrow. His scarfpin was a large diamond, oddly set.",
+    "part_3": "“Twenty years ago to-night,” said the man. “I dined here at ‘Big Joe’ Brady’s with Jimmy Wells, my best chum, and the finest chap in the world. He and I were raised here in New York, just like two brothers, together. I was eighteen and Jimmy was twenty. The next morning I was to start for the West to make my fortune. You couldn’t have dragged Jimmy out of New York; he thought it was the only place on earth. Well, we agreed that night that we would meet here again exactly twenty years from that date and time, no matter what our conditions might be or from what distance we might have to come. We figured that in twenty years each of us ought to have our destiny worked out and our fortunes made, whatever they were going to be.”"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What impression does the passage give of the policeman’s demeanor as he walks the avenue?",
+      "watch_for": "Notice the words that describe how the officer moves and how the narrator views his presence.",
+      "target_clue": "THE policeman on the beat moved up the avenue impressively. The impressiveness was habitual and not for show, for spectators were few. ... the officer, with his stalwart form and slight swagger, made a fine picture of a guardian of the peace.",
+      "coaching_guidance": "Guide the student to point to the adjectives and verbs that describe the officer’s movement and bearing. If they mention only that he is a policeman, ask which adjectives tell you how he carries himself.",
+      "grading": {
+        "core_idea": "The policeman is portrayed as confident, routine, and protective, suggesting he sees himself as a guardian of the peace.",
+        "accept_ideas": [
+          "He moves with a confident, habitual authority that makes him look like a guardian.",
+          "His stalwart form, slight swagger, and impressive stride show he is self-assured and duty-focused.",
+          "The description paints him as a steady, authoritative figure rather than nervous or uncertain."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "evidence of confident, routine authority",
+            "terms": [
+              "impressive",
+              "habitual",
+              "stalwart",
+              "swagger",
+              "guardian",
+              "protective"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "chilly gusts",
+              "rain",
+              "depeopled",
+              "cigar store",
+              "all-night lunch counter"
+            ],
+            "note": "These details describe the setting, not the policeman’s demeanor."
+          }
+        ],
+        "not_required": [
+          "the time was barely 10 o’clock at night",
+          "the avenue was empty"
+        ],
+        "confirm": "Right. The passage shows the policeman as confident and routine, like a guardian of the peace.",
+        "miss_explanation": "The text does not say he is nervous or shy; it emphasizes his impressive, habitual stride and guardian-like bearing."
+      },
+      "two_choices": {
+        "prompt": "Which reading matches what the passage actually says about the policeman’s demeanor?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He moves with a confident, routine authority that suggests he sees himself as a guardian."
+          },
+          {
+            "key": "B",
+            "text": "He appears nervous and uncertain, trying to hide his presence."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The adjectives “impressively,” “habitual,” “stalwart,” and “guardian” directly describe a confident, routine presence.",
+        "why_wrong": "The passage never mentions nervousness or attempts to hide; it emphasizes confidence."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What does the man’s physical description suggest about his background or personality?",
+      "watch_for": "Look at the details of his face, scar, and the unusual scarf-pin.",
+      "target_clue": "The light showed a pale, square-jawed face with keen eyes, and a little white scar near his right eyebrow. His scarfpin was a large diamond, oddly set.",
+      "coaching_guidance": "Encourage the student to connect the scar and the conspicuous diamond to possible toughness or a noteworthy past. If they only note the color of his face, ask what the scar or diamond might imply.",
+      "grading": {
+        "core_idea": "The scar and the conspicuous diamond hint that the man is hardened and possibly has a notable, perhaps dangerous, past.",
+        "accept_ideas": [
+          "The scar and diamond suggest he’s a seasoned, maybe rough individual.",
+          "His square-jawed, scarred face and flashy pin imply a tough or important background.",
+          "The description points to a hardened character rather than a timid one."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "evidence of a hardened or notable past",
+            "terms": [
+              "scar",
+              "diamond",
+              "hard",
+              "tough"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "pale",
+              "unlighted cigar",
+              "match",
+              "cigar"
+            ],
+            "note": "These describe his immediate appearance but do not indicate background or personality."
+          }
+        ],
+        "not_required": [
+          "the color of his face",
+          "the fact that he lit a cigar"
+        ],
+        "confirm": "Exactly. The scar and flashy diamond give the impression of a hardened, possibly dangerous man.",
+        "miss_explanation": "The passage does not say he is gentle or harmless; the scar and diamond suggest a tougher background."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best fits the description of the man in the doorway?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The description shows he is a timid, harmless clerk."
+          },
+          {
+            "key": "B",
+            "text": "The scar and diamond suggest he’s a seasoned, possibly dangerous man."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "A scar and an oddly set large diamond are details that commonly signal a rough or noteworthy past.",
+        "why_wrong": "The passage never describes him as timid or harmless; the physical clues point elsewhere."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What does the man's detailed recounting of the pact suggest about his feelings toward the past?",
+      "watch_for": "Focus on the language the man uses when describing the twenty-year promise and his friend Jimmy.",
+      "target_clue": "“Twenty years ago to-night,” said the man. “I dined here at ‘Big Joe’ Brady’s with Jimmy Wells, my best chum, and the finest chap in the world. ... we agreed that night that we would meet here again exactly twenty years from that date and time, no matter what our conditions might be or from what distance we might have to come.",
+      "coaching_guidance": "Prompt the student to consider why the man repeats the details of the pact and how that reflects his emotional stance toward the earlier time.",
+      "grading": {
+        "core_idea": "The man's elaborate retelling shows he feels nostalgic and emotionally attached to the past, indicating a sentimental longing for his old friendship.",
+        "accept_ideas": [
+          "His vivid description reveals a nostalgic, sentimental attachment to the memory of Jimmy.",
+          "The careful recounting of the promise indicates he is emotionally invested in the past.",
+          "He appears wistful and devoted, holding onto the memory of the pact."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "evidence of nostalgia and sentiment",
+            "terms": [
+              "nostalgic",
+              "sentimental",
+              "longing",
+              "pact",
+              "promise"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "he was eighteen",
+              "Jimmy was twenty",
+              "he planned to go West"
+            ],
+            "note": "These are factual details from the story but do not address the man's attitude toward the past."
+          }
+        ],
+        "not_required": [
+          "the exact time of night",
+          "the name of the former restaurant"
+        ],
+        "confirm": "Right. His detailed story shows he feels nostalgic and emotionally attached to the past.",
+        "miss_explanation": "The passage does not say he is waiting because he thinks the policeman is Jimmy; it emphasizes his sentimental recollection of the pact."
+      },
+      "two_choices": {
+        "prompt": "Which reading best fits the man's attitude as shown by his story?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He is waiting because he hopes the policeman is Jimmy Wells."
+          },
+          {
+            "key": "B",
+            "text": "His detailed recounting shows he feels nostalgic and emotionally attached to the past."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The man's elaborate description of the twenty-year promise reveals a sentimental, nostalgic feeling toward his past friendship.",
+        "why_wrong": "There is no indication that he expects the policeman to be Jimmy; the text focuses on his memory, not on mistaken identity."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How does the policeman answer the man’s story, and what does that reveal about his attitude?",
+      "watch_for": "Notice the policeman’s brief factual reply about the building’s demolition.",
+      "target_clue": "“Until five years ago,” said the policeman. “It was torn down then.”",
+      "coaching_guidance": "Ask the student to describe the length and content of the officer’s reply. If they focus on the man’s story, redirect to the policeman’s concise correction.",
+      "grading": {
+        "core_idea": "The policeman gives a short, factual correction, showing he is pragmatic and uninterested in the man’s nostalgic tale.",
+        "accept_ideas": [
+          "He offers a brief factual answer, indicating a practical, no-nonsense attitude.",
+          "His reply is concise and focuses on present facts, not the man’s memories.",
+          "The officer’s short correction shows he’s more concerned with reality than sentiment."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "concise factual correction",
+            "terms": [
+              "brief",
+              "factual",
+              "pragmatic"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "the man’s scar",
+              "the diamond scarfpin",
+              "the cigar"
+            ],
+            "note": "These are details about the man, not about the policeman’s response."
+          }
+        ],
+        "not_required": [
+          "the exact time of night",
+          "the description of the avenue"
+        ],
+        "confirm": "Exactly. The officer’s short factual reply shows a practical, detached attitude.",
+        "miss_explanation": "The passage does not indicate the policeman is nostalgic or emotionally engaged; his answer is purely factual."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best fits the policeman’s response?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He eagerly joins the man in recalling the past."
+          },
+          {
+            "key": "B",
+            "text": "He offers a brief factual correction, indicating he’s uninterested in the man’s reminiscence."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The policeman’s reply is limited to “It was torn down then,” a factual statement, not an invitation to reminisce.",
+        "why_wrong": "The text shows no enthusiasm or shared nostalgia from the officer."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the whole excerpt, what do the differing attitudes of the man and the policeman reveal about their characters?",
+      "watch_for": "Compare the man’s nostalgic, promise-driven waiting with the officer’s practical, duty-focused description and reply.",
+      "target_clue": "the officer, with his stalwart form and slight swagger, made a fine picture of a guardian of the peace. ... “Until five years ago,” said the policeman. “It was torn down then.” ... “Twenty years ago to-night,” said the man. ... we agreed that night that we would meet here again exactly twenty years from that date and time, no matter what our conditions might be or from what distance we might have to come. ... We figured that in twenty years each of us ought to have our destiny worked out and our fortunes made, whatever they were going to be.",
+      "coaching_guidance": "Guide the student to articulate the contrast: the man is driven by memory and loyalty, while the policeman is grounded in present reality and duty. If they mention only one character, ask how the other behaves differently.",
+      "grading": {
+        "core_idea": "The man’s nostalgic loyalty to a long-ago promise contrasts with the policeman’s pragmatic, duty-bound demeanor, highlighting a clash between sentiment and practicality.",
+        "accept_ideas": [
+          "The man clings to a hopeful, sentimental pact, while the officer stays practical and focused on his role as a guardian.",
+          "His waiting shows loyalty and nostalgia; the policeman’s brief factual reply shows a realistic, detached approach.",
+          "The contrast reveals the man’s emotional devotion versus the officer’s matter-of-fact professionalism."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "man's nostalgic, promise-driven motivation",
+            "terms": [
+              "promise",
+              "twenty",
+              "Jimmy",
+              "nostalgic"
+            ]
+          },
+          {
+            "label": "policeman's practical, duty-focused demeanor",
+            "terms": [
+              "guardian",
+              "stalwart",
+              "pragmatic",
+              "duty"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "the scar",
+              "the diamond",
+              "the cigar"
+            ],
+            "note": "These describe the man’s appearance but do not address the overall attitude contrast."
+          },
+          {
+            "terms": [
+              "the chilly gusts",
+              "rain",
+              "empty streets"
+            ],
+            "note": "Setting details are true but irrelevant to the character contrast."
+          }
+        ],
+        "not_required": [
+          "the exact location of the hardware store",
+          "the name of the former restaurant"
+        ],
+        "confirm": "Right. The passage sets up a clear contrast between the man’s sentimental loyalty and the officer’s practical, duty-bound stance.",
+        "miss_explanation": "Focusing only on one character misses the intended comparison; the answer must mention both the man’s nostalgic promise and the policeman’s pragmatic attitude."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures the overall character contrast presented in the excerpt?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Both characters share the same hopeful outlook about their futures."
+          },
+          {
+            "key": "B",
+            "text": "The man’s nostalgic loyalty contrasts with the policeman’s pragmatic, duty-focused demeanor."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The man is driven by a sentimental pact, while the officer provides a brief factual correction and is described as a guardian of the peace, showing practicality.",
+        "why_wrong": "The passage does not indicate that the policeman shares the man’s hopeful outlook; his attitude is pragmatic."
+      }
+    }
+  ]
+}

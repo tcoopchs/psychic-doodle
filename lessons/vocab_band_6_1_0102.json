@@ -1,0 +1,374 @@
+{
+  "schema_version": 5,
+  "lesson_id": "vocab_band_6_1_0102",
+  "meta": {
+    "title": "What Is an Aurora?",
+    "skill": "vocab",
+    "skill_name": "Word Meaning in Context",
+    "target_grade": 6,
+    "band_label": "Band 6.1",
+    "learning_goal": "Use context clues in a passage to determine the meaning of scientific vocabulary and trace cause-effect relationships.",
+    "skill_frame": "Derive word meanings and linked processes from the surrounding sentences.",
+    "attribution": "NASA Space Place. \"What Is an Aurora?.\" NASA Jet Propulsion Laboratory / NASA Science. U.S. Government work (public domain).",
+    "source_url": "https://spaceplace.nasa.gov/aurora/en/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "If you're ever near the North or South Pole, you may be in for a very special treat. Frequently there are beautiful light shows in the sky. These lights are called auroras. If you're near the North Pole, it is called an aurora borealis or northern lights. If you're near the South Pole, it is called an aurora australis or the southern lights.\n\nThe Sun sends us more than heat and light; it sends lots of other energy and small particles our way. The protective magnetic field around Earth shields us from most of the energy and particles, and we don't even notice them.\n\nBut the Sun doesn't send the same amount of energy all the time. There is a constant streaming solar wind and there are also solar storms. During one kind of solar storm called a coronal mass ejection, the Sun burps out a huge bubble of electrified gas that can travel through space at high speeds.",
+    "part_2": "When a solar storm comes toward us, some of the energy and small particles become trapped in Earth's magnetic field. There, some of the particles gain energy before traveling down magnetic field lines near the North and South Poles into Earth's atmosphere.\n\nThere, the particles interact with gases in our atmosphere resulting in beautiful displays of light in the sky. Oxygen gives off green and red light. Nitrogen glows blue and purple.\n\nThey sure do! Auroras are not just something that happen on Earth. If a planet has an atmosphere and magnetic field, they probably have auroras. We've seen amazing auroras on Jupiter and Saturn.\n\nCitizen Science Project: Aurorasaurus Our World: Two Eyes on the Sun Launchpad: Aurora Lights: Why They Exist and What Causes Them?"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "In Part 1, what does the term “aurora borealis” refer to, and which phrase tells you this?",
+      "watch_for": "Look at the sentence that mentions the North Pole and notice the name that follows it.",
+      "target_clue": "If you're near the North Pole, it is called an aurora borealis or northern lights.",
+      "coaching_guidance": "Accept any answer that identifies aurora borealis as the northern lights seen near the North Pole. If a student mentions only “lights” without the geographic link, point them to the phrase “near the North Pole”.",
+      "grading": {
+        "core_idea": "Aurora borealis is the northern lights, the aurora that appears near the North Pole.",
+        "accept_ideas": [
+          "It is the northern lights seen at the North Pole.",
+          "Aurora borealis means the lights of the north.",
+          "The aurora that occurs near the North Pole, called northern lights."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "geographic reference",
+            "terms": [
+              "North"
+            ]
+          },
+          {
+            "label": "synonymous name",
+            "terms": [
+              "borealis"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "beautiful",
+              "light",
+              "shows",
+              "sky"
+            ],
+            "note": "Describes auroras generally but does not define the term."
+          }
+        ],
+        "not_required": [
+          "a very special treat"
+        ],
+        "confirm": "Correct. Aurora borealis is the northern lights that appear near the North Pole.",
+        "miss_explanation": "The sentence after the North-Pole reference names the phenomenon as “aurora borealis or northern lights.”"
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings - what does “aurora borealis” mean in Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The northern lights that appear near the North Pole."
+          },
+          {
+            "key": "B",
+            "text": "The southern lights that appear near the South Pole."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The sentence explicitly links “aurora borealis” with “northern lights” and the North Pole.",
+        "why_wrong": "The southern lights are called aurora australis, not aurora borealis."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does Part 1 describe a “coronal mass ejection,” and which wording signals that description?",
+      "watch_for": "Find the clause that names the solar storm and notice the vivid picture it paints.",
+      "target_clue": "During one kind of solar storm called a coronal mass ejection, the Sun burps out a huge bubble of electrified gas that can travel through space at high speeds.",
+      "coaching_guidance": "Accept any answer that says a coronal mass ejection is a solar storm that ejects a large, charged gas bubble moving quickly. If a student mentions only “solar storm” without the bubble detail, ask them to point to the phrase “huge bubble of electrified gas”.",
+      "grading": {
+        "core_idea": "A coronal mass ejection is a solar storm where the Sun releases a huge bubble of electrified gas that travels through space at high speed.",
+        "accept_ideas": [
+          "It is a burst of charged gas from the Sun that moves fast.",
+          "A massive bubble of electrified gas ejected by the Sun at high speeds.",
+          "The Sun “burps out” a large, fast-moving bubble of ionized gas."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the physical description",
+            "terms": [
+              "bubble",
+              "gas",
+              "electrified",
+              "huge",
+              "mass",
+              "coronal"
+            ]
+          },
+          {
+            "label": "the motion",
+            "terms": [
+              "high",
+              "speeds",
+              "travel",
+              "fast"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "solar",
+              "wind",
+              "constant",
+              "streaming"
+            ],
+            "note": "Mentions solar wind, which is different from a coronal mass ejection."
+          }
+        ],
+        "not_required": [
+          "the Sun sends us more than heat and light"
+        ],
+        "confirm": "Right. A coronal mass ejection is a huge, fast-moving bubble of electrified gas released by the Sun.",
+        "miss_explanation": "The sentence defines it directly: the Sun “burps out a huge bubble of electrified gas that can travel… at high speeds.”"
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings - what does “coronal mass ejection” refer to in Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A steady stream of sunlight that warms Earth."
+          },
+          {
+            "key": "B",
+            "text": "A huge bubble of electrified gas the Sun ejects at high speed."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage describes it as a “huge bubble of electrified gas… at high speeds.”",
+        "why_wrong": "The Sun’s steady sunlight is not called a coronal mass ejection."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What role does the “magnetic field” play according to Part 1, and which clause indicates that role?",
+      "watch_for": "Locate the sentence that mentions the field as protective and see what it shields.",
+      "target_clue": "The protective magnetic field around Earth shields us from most of the energy and particles, and we don't even notice them.",
+      "coaching_guidance": "Accept any answer that says Earth’s magnetic field protects us by shielding most solar energy and particles. If a student only mentions “magnetic field” without the shielding idea, point them to the word “shields”.",
+      "grading": {
+        "core_idea": "Earth’s magnetic field protects us by shielding most of the Sun’s energy and particles.",
+        "accept_ideas": [
+          "It blocks the majority of solar particles and energy.",
+          "The field acts as a shield against incoming solar energy and particles.",
+          "It keeps most of the Sun’s energy and particles away from us."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "protective action",
+            "terms": [
+              "shields",
+              "protect",
+              "protective",
+              "blocks"
+            ]
+          },
+          {
+            "label": "what is shielded",
+            "terms": [
+              "energy",
+              "particles",
+              "solar",
+              "Sun"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "coronal",
+              "mass",
+              "ejection",
+              "bubble"
+            ],
+            "note": "Describes a solar storm, not the magnetic field’s function."
+          }
+        ],
+        "not_required": [
+          "we don't even notice them"
+        ],
+        "confirm": "Correct. The magnetic field shields Earth from most solar energy and particles.",
+        "miss_explanation": "The sentence says the “protective magnetic field… shields us from most of the energy and particles.”"
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings - what does the magnetic field do in Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It shields Earth from most of the Sun’s energy and particles."
+          },
+          {
+            "key": "B",
+            "text": "It creates the colorful lights directly."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly calls it a “protective magnetic field… shields us.”",
+        "why_wrong": "The lights are produced later, after particles travel along field lines."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "In Part 2, what happens to the particles after they become trapped, and which sentence shows this?",
+      "watch_for": "Find the clause that follows the trapping description and note the verbs applied to the particles.",
+      "target_clue": "There, some of the particles gain energy before traveling down magnetic field lines near the North and South Poles into Earth's atmosphere.",
+      "coaching_guidance": "Accept any answer that says the trapped particles become energized and then move down magnetic field lines toward the poles into the atmosphere. If a student mentions only “trapped” without the gain-energy step, ask them to locate the verb “gain”.",
+      "grading": {
+        "core_idea": "After being trapped, some particles gain energy and travel down magnetic field lines toward the North and South Poles into Earth’s atmosphere.",
+        "accept_ideas": [
+          "They become energized and move along field lines into the atmosphere near the poles.",
+          "The particles gain energy then travel down magnetic lines to the poles.",
+          "Energy-boosted particles descend the field lines into Earth’s atmosphere."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "energy gain",
+            "terms": [
+              "gain",
+              "energy",
+              "energized"
+            ]
+          },
+          {
+            "label": "movement toward poles",
+            "terms": [
+              "travel",
+              "field",
+              "lines",
+              "poles",
+              "atmosphere"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Oxygen",
+              "gives",
+              "green",
+              "red"
+            ],
+            "note": "Describes the light emission, not the particle energizing step."
+          }
+        ],
+        "not_required": [
+          "some of the particles"
+        ],
+        "confirm": "Right. The trapped particles gain energy and then travel down magnetic field lines into the atmosphere near the poles.",
+        "miss_explanation": "The passage says the particles “gain energy before traveling down magnetic field lines… into Earth's atmosphere.”"
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings - what do the trapped particles do next in Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They immediately bounce back into space unchanged."
+          },
+          {
+            "key": "B",
+            "text": "They become energized and move down magnetic field lines toward the poles into the atmosphere."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The sentence specifies that particles “gain energy before traveling down magnetic field lines… into Earth's atmosphere.”",
+        "why_wrong": "The passage never says particles bounce back unchanged."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the whole passage, describe the chain of events that leads from a solar storm to the colored lights we see, and cite the parts that support each step.",
+      "watch_for": "Connect the description of a coronal mass ejection, the particle energizing, the travel to the poles, and the gas-light reactions.",
+      "target_clue": "During one kind of solar storm called a coronal mass ejection, the Sun burps out a huge bubble of electrified gas that can travel through space at high speeds ... There, some of the particles gain energy before traveling down magnetic field lines near the North and South Poles into Earth's atmosphere ... There, the particles interact with gases in our atmosphere resulting in beautiful displays of light in the sky. Oxygen gives off green and red light. Nitrogen glows blue and purple.",
+      "coaching_guidance": "Look for the cause-effect links: storm → charged gas → energized particles → travel to poles → collide with gases → colored light. Accept any answer that includes those steps in order, even if phrased slightly differently.",
+      "grading": {
+        "core_idea": "A coronal mass ejection ejects a bubble of electrified gas; particles from that bubble become trapped, gain energy, and travel down magnetic field lines to the poles where they collide with atmospheric oxygen and nitrogen, causing green/red and blue/purple lights that form an aurora.",
+        "accept_ideas": [
+          "The Sun’s coronal mass ejection sends charged gas that energizes particles; the particles move along field lines to the poles and excite oxygen (green/red) and nitrogen (blue/purple), producing auroras.",
+          "A solar storm releases a fast-moving gas bubble; trapped particles gain energy, descend the magnetic lines to the atmosphere, and make oxygen glow green/red and nitrogen glow blue/purple.",
+          "During a coronal mass ejection, the Sun throws out electrified gas; the resulting particles are energized, travel to the poles, hit atmospheric gases, and create colored lights."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "solar storm and particle energizing",
+            "terms": [
+              "coronal",
+              "mass",
+              "ejection",
+              "bubble",
+              "electrified",
+              "gain",
+              "energy",
+              "particles"
+            ]
+          },
+          {
+            "label": "atmospheric gas reactions and colors",
+            "terms": [
+              "oxygen",
+              "green",
+              "red",
+              "nitrogen",
+              "blue",
+              "purple",
+              "light"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Auroras are not just something that happen on Earth",
+              "Jupiter",
+              "Saturn"
+            ],
+            "note": "True statement about other planets but not part of the cause-effect chain."
+          }
+        ],
+        "not_required": [
+          "If a planet has an atmosphere and magnetic field, they probably have auroras."
+        ],
+        "confirm": "Exactly. The passage links a coronal mass ejection to energized particles that travel to the poles and make oxygen and nitrogen emit green/red and blue/purple light, creating auroras.",
+        "miss_explanation": "The chain is spelled out across the sentences: the ejection releases gas, particles gain energy, travel down field lines, interact with gases, and the gases emit colored light."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings - which description correctly captures the full cause-effect sequence from a solar storm to the colored aurora lights?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The Sun’s heat directly warms the atmosphere, making it glow green and red."
+          },
+          {
+            "key": "B",
+            "text": "A coronal mass ejection sends a bubble of electrified gas; particles gain energy, travel to the poles, and excite oxygen (green/red) and nitrogen (blue/purple), producing the aurora."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B follows the exact steps described in the passage, from the ejection to the gas-light reactions.",
+        "why_wrong": "Option A misattributes the colors to simple heating, which the passage never states."
+      }
+    }
+  ]
+}

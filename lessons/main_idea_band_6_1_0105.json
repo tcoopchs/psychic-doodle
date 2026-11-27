@@ -1,0 +1,337 @@
+{
+  "schema_version": 5,
+  "lesson_id": "main_idea_band_6_1_0105",
+  "meta": {
+    "title": "American football: Watch Your Head!",
+    "skill": "main_idea",
+    "skill_name": "Central Idea & Summarizing",
+    "target_grade": 6,
+    "band_label": "Band 6.1",
+    "learning_goal": "Students will identify each passage segment’s main claim and explain how sensor data supports the argument about measuring head impacts in youth sports.",
+    "skill_frame": "Summarize main ideas and connect evidence across sections",
+    "attribution": "Kelly Sarmiento, Dana Waltzman. \"American football: Watch Your Head!.\" Frontiers for Young Minds (2021).",
+    "source_url": "https://doi.org/10.3389/frym.2021.652519",
+    "license": "CC BY 4.0 (Frontiers for Young Minds)"
+  },
+  "passage": {
+    "part_1": "You have probably heard about professional athletes getting concussions while playing sports. You may even know someone who has had a concussion, or maybe you have even had one yourself. If so, you may already know that a concussion is a brain injury (). Concussions can change the way a person thinks, acts, feels, or learns during recovery []. For example, some kids get headaches, feel sick to their stomachs, or feel like they are in a fog while they are recovering from concussions. Others may have trouble concentrating and feel more tired than usual, making it hard to wake up for school.\n\nDuring recovery, kids with concussions may need extra help at school for a short time []. They may also need to take a break from activities that can increase the chances of another head or brain injury, like playing sports or riding a bike []. Most kids have good recoveries and can get back to their regular activities within a couple of weeks after the concussion []. However, scientists have found that people with repeated concussions may experience longer recovery times or more severe symptoms [].",
+    "part_2": "Scientists are also trying to learn more about the long-term effects on the brains of people who experience multiple or repeated head impacts. Repeated head impacts include not only those that lead to concussions, but also impacts that do not cause the person to feel symptoms. Collisions experienced while playing sports are one way a person may receive repeated head impacts. There is a lot we do not know about head impacts that do not cause a person to feel symptoms. For example, we do not know whether these head impacts affect the brains of young athletes over time.\n\nTo learn more about head impacts, scientists created tiny sensors. There are many types of sensors. Some were designed to be placed in a mouthguard or in an American football helmet. Others were created to fit in a patch that can be placed like a sticker on the side of an athlete’s head. The sensors keep count of each time an athlete gets a hit or bump to the head. The sensors can also tell whether the hit made the athlete’s head move front-to-back or side-to-side, or if the head twisted (). However, sensors cannot tell if an athlete got a concussion from the impact.",
+    "part_3": "Importantly, scientists also use sensors to measure the strength of each head impact, meaning whether an athlete got a hard or soft hit to the head. The sensor reports the strength of the head impact as a g-force, which stands for “gravitational force equivalent.” We may think of g-forces as what astronauts feel when they are launched into space. However, we experience g-forces to our brains many times during a normal day. When you are sitting still, you are at 1g. When you move your head, the g-force changes. For example, when your head moves when you sneeze or walk, you experience about a 3g head impact. Running or jumping is about a 5g head impact. Getting a hit to the face during a pillow fight may be as high as a 20g head impact. A hit while playing American football can be as high as a 180g head impact () []."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How would you summarize what Part 1 mainly tells us about concussions in kids?",
+      "watch_for": "Notice the description of symptoms, recovery time, and the effect of having more than one concussion.",
+      "target_clue": "You have probably heard about professional athletes getting concussions while playing sports. You may even know someone who has had a concussion, or maybe you have even had one yourself. If so, you may already know that a concussion is a brain injury (). Concussions can change the way a person thinks, acts, feels, or learns during recovery []. For example, some kids get headaches, feel sick to their stomachs, or feel like they are in a fog while they are recovering from concussions. Others may have trouble concentrating and feel more tired than usual, making it hard to wake up for school.\n\nDuring recovery, kids with concussions may need extra help at school for a short time []. They may also need to take a break from activities that can increase the chances of another head or brain injury, like playing sports or riding a bike []. Most kids have good recoveries and can get back to their regular activities within a couple of weeks after the concussion []. However, scientists have found that people with repeated concussions may experience longer recovery times or more severe symptoms [].",
+      "coaching_guidance": "Accept any concise statement that the paragraph explains what concussions do to children and that having multiple concussions can lengthen recovery. If a response focuses only on one symptom (e.g., headaches) or only on school help, mark it as true_off_target and prompt the student to consider the whole paragraph.",
+      "grading": {
+        "core_idea": "Part 1 explains that concussions cause symptoms and recovery challenges for kids, and repeated concussions can lead to longer or more severe recovery.",
+        "accept_ideas": [
+          "concussions affect kids and may need extra help at school",
+          "multiple concussions can lengthen recovery",
+          "head injuries cause symptoms and longer recovery if repeated"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "effects of concussions on children",
+            "terms": [
+              "recovery",
+              "repeated"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "headaches",
+              "fog",
+              "sick to stomach",
+              "trouble concentrating"
+            ],
+            "note": "These are real details in Part 1 but they represent individual symptoms rather than the overall point about recovery and repeated impacts."
+          }
+        ],
+        "not_required": [
+          "extra help at school"
+        ],
+        "confirm": "Exactly. The paragraph is about how concussions affect children’s health and how repeated injuries can make recovery harder.",
+        "miss_explanation": "Part 1 is mostly about the symptoms and recovery issues that kids face after a concussion, especially when concussions happen more than once."
+      },
+      "two_choices": {
+        "prompt": "Which of these two summaries best captures the main point of Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Concussions cause symptoms and can make recovery take longer when they happen repeatedly in children."
+          },
+          {
+            "key": "B",
+            "text": "Kids with concussions often need extra help at school and may feel sick to their stomachs."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A reflects the overall claim about symptoms, recovery, and the added risk of repeated concussions.",
+        "why_wrong": "Option B mentions a true detail but limits the idea to school help and a single symptom, missing the broader point about repeated impacts."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What is the primary purpose of the sensors described in Part 2?",
+      "watch_for": "Look for what the devices can count, detect, and what they cannot determine.",
+      "target_clue": "Scientists are also trying to learn more about the long-term effects on the brains of people who experience multiple or repeated head impacts. Repeated head impacts include not only those that lead to concussions, but also impacts that do not cause the person to feel symptoms. Collisions experienced while playing sports are one way a person may receive repeated head impacts. There is a lot we do not know about head impacts that do not cause a person to feel symptoms. For example, we do not know whether these head impacts affect the brains of young athletes over time.\n\nTo learn more about head impacts, scientists created tiny sensors. There are many types of sensors. Some were designed to be placed in a mouthguard or in an American football helmet. Others were created to fit in a patch that can be placed like a sticker on the side of an athlete’s head. The sensors keep count of each time an athlete gets a hit or bump to the head. The sensors can also tell whether the hit made the athlete’s head move front-to-back or side-to-side, or if the head twisted (). However, sensors cannot tell if an athlete got a concussion from the impact.",
+      "coaching_guidance": "Accept any answer that says the sensors are built to record how often a head is hit, the direction of the movement, and the type of impact. If a response only mentions where the sensors are placed, treat it as off-target and ask the student to look again at what the devices actually measure.",
+      "grading": {
+        "core_idea": "The sensors are designed to count head impacts and record their direction, but they cannot diagnose concussions.",
+        "accept_ideas": [
+          "sensors track each hit and its motion",
+          "they count impacts and tell front-to-back or side-to-side movement",
+          "devices record frequency and direction, not concussion status"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "what the sensors measure",
+            "terms": [
+              "count",
+              "direction",
+              "motion"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "mouthguard",
+              "helmet",
+              "sticker patch"
+            ],
+            "note": "These describe where sensors can be placed, not what they actually measure."
+          }
+        ],
+        "not_required": [
+          "cannot tell if concussion"
+        ],
+        "confirm": "Right. The paragraph tells us the sensors record hits and motion, but they don’t diagnose concussions.",
+        "miss_explanation": "Part 2 explains that scientists built tiny sensors to count head impacts and capture the direction of movement, while noting that the devices cannot determine whether a concussion occurred."
+      },
+      "two_choices": {
+        "prompt": "Choose the statement that best reflects the main purpose of the sensors discussed in Part 2.",
+        "options": [
+          {
+            "key": "A",
+            "text": "The sensors are primarily used to diagnose concussions in athletes."
+          },
+          {
+            "key": "B",
+            "text": "The sensors count each head hit and indicate how the head moved, though they cannot confirm a concussion."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B captures both what the sensors can do (count hits, show motion) and what they cannot do (diagnose concussion).",
+        "why_wrong": "Option A misstates the purpose; the passage explicitly says sensors cannot tell if a concussion occurred."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How does Part 3 illustrate the range of head-impact forces that people experience?",
+      "watch_for": "Notice the everyday examples compared with the football example and the definition of g-force.",
+      "target_clue": "Importantly, scientists also use sensors to measure the strength of each head impact, meaning whether an athlete got a hard or soft hit to the head. The sensor reports the strength of the head impact as a g-force, which stands for “gravitational force equivalent.” We may think of g-forces as what astronauts feel when they are launched into space. However, we experience g-forces to our brains many times during a normal day. When you are sitting still, you are at 1g. When you move your head, the g-force changes. For example, when your head moves when you sneeze or walk, you experience about a 3g head impact. Running or jumping is about a 5g head impact. Getting a hit to the face during a pillow fight may be as high as a 20g head impact. A hit while playing American football can be as high as a 180g head impact () [].",
+      "coaching_guidance": "Accept any concise description that the paragraph uses everyday activities (sneezing, walking, running, pillow fight) to show low-to-moderate g-forces and then contrasts them with a football hit that reaches 180g. If a student only mentions the definition of g-force, prompt them to add the comparative examples.",
+      "grading": {
+        "core_idea": "The paragraph shows that everyday motions produce low g-forces, while a football hit can reach a much higher 180g, illustrating the wide range of impact strength.",
+        "accept_ideas": [
+          "g-forces range from 1g when still to 180g in football",
+          "everyday actions cause small g-forces, football hits are huge",
+          "the sensor measures impact strength from low to very high"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "range of g-force values",
+            "terms": [
+              "low-g",
+              "high-g",
+              "range"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "astronauts",
+              "space",
+              "launch"
+            ],
+            "note": "The astronaut comparison is a metaphor, not the core illustration of the range."
+          }
+        ],
+        "not_required": [
+          "1g when sitting still"
+        ],
+        "confirm": "Exactly. The passage uses common activities to set a low baseline and then shows how a football hit can be dramatically higher.",
+        "miss_explanation": "Part 3 explains that g-force measurements reveal a spectrum from everyday low-impact movements (like sneezing) up to very high impacts such as a football collision."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures how Part 3 demonstrates the spectrum of head-impact forces?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It defines g-force and says astronauts feel the same forces as football players."
+          },
+          {
+            "key": "B",
+            "text": "It compares everyday low-g activities with a football hit that can reach 180g, showing a wide range of impact strength."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B mentions both the everyday examples and the high-g football hit, which is the central illustration.",
+        "why_wrong": "Option A misrepresents the passage; the astronaut reference is only a metaphor, not the main point."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "Explain how the sensor information described in Parts 2 and 3 helps researchers study repeated head impacts.",
+      "watch_for": "Connect the counting and direction data from Part 2 with the g-force strength data from Part 3.",
+      "target_clue": "The sensors keep count of each time an athlete gets a hit or bump to the head. The sensors can also tell whether the hit made the athlete’s head move front-to-back or side-to-side, or if the head twisted (). ... Importantly, scientists also use sensors to measure the strength of each head impact, meaning whether an athlete got a hard or soft hit to the head. The sensor reports the strength of the head impact as a g-force, which stands for “gravitational force equivalent.”",
+      "coaching_guidance": "Accept any answer that says the combined data (frequency, direction, and g-force) lets scientists quantify how often and how hard sub-concussive hits occur. If a response mentions only one type of data (e.g., just counting hits), ask them to add the strength measurement.",
+      "grading": {
+        "core_idea": "Together, the sensors provide counts, motion direction, and g-force strength, giving researchers a detailed picture of how many sub-concussive hits occur and how severe they are.",
+        "accept_ideas": [
+          "the devices record hit frequency, direction, and force, so scientists can assess cumulative exposure",
+          "counting impacts plus measuring g-force lets researchers evaluate repeated low-level hits",
+          "sensor data on number, movement, and strength helps study hidden risks"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "sensor data types",
+            "terms": [
+              "count",
+              "direction",
+              "force"
+            ]
+          },
+          {
+            "label": "research purpose",
+            "terms": [
+              "repeated",
+              "sub-concussive",
+              "risk"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "cannot tell concussion",
+              "mouthguard",
+              "helmet"
+            ],
+            "note": "These are factual details but do not address how the data are used for research."
+          }
+        ],
+        "not_required": [
+          "type of sensor"
+        ],
+        "confirm": "Right. The paragraph shows that counting hits, noting their direction, and measuring g-force together give a full picture of repeated sub-concussive exposure.",
+        "miss_explanation": "The combined sensor capabilities—counting each hit, identifying its motion, and measuring its g-force—allow scientists to evaluate how often and how hard athletes experience sub-concussive impacts."
+      },
+      "two_choices": {
+        "prompt": "Which statement best explains why the sensor data described across Parts 2 and 3 are valuable for studying repeated head impacts?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They mainly help determine whether a single hit caused a concussion."
+          },
+          {
+            "key": "B",
+            "text": "They let researchers count hits, note head direction, and measure force, giving a full picture of sub-concussive exposure."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B captures both the quantitative (count) and qualitative (direction, force) information that researchers need.",
+        "why_wrong": "Option A is inaccurate; the passage explicitly says sensors cannot tell if a concussion occurred."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "What overall claim does the passage make about measuring head impacts in youth sports?",
+      "watch_for": "Consider both the health concerns raised early on and the detailed sensor evidence presented later.",
+      "target_clue": "You have probably heard about professional athletes getting concussions while playing sports ... However, scientists have found that people with repeated concussions may experience longer recovery times or more severe symptoms []. ... To learn more about head impacts, scientists created tiny sensors ... The sensors keep count of each time an athlete gets a hit or bump to the head ... Importantly, scientists also use sensors to measure the strength of each head impact ... A hit while playing American football can be as high as a 180g head impact () [].",
+      "coaching_guidance": "Accept any concise statement that the passage argues measuring even mild or sub-concussive hits with sensors is important because repeated impacts may affect young athletes’ brains, even if they don’t cause obvious concussions.",
+      "grading": {
+        "core_idea": "The passage argues that measuring all head impacts—including sub-concussive hits—with sensors is crucial because repeated impacts can have lasting effects on young athletes’ brains.",
+        "accept_ideas": [
+          "sensor data on every hit helps identify hidden risks for youth athletes",
+          "measuring sub-concussive impacts is important since repeated hits may affect brain health",
+          "the article stresses the need to track even mild impacts because they could be harmful over time"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "measurement technology",
+            "terms": [
+              "sensor",
+              "g-force",
+              "measure",
+              "impact"
+            ]
+          },
+          {
+            "label": "health implication for youth",
+            "terms": [
+              "young",
+              "athlete",
+              "brain",
+              "repeated",
+              "sub-concussive"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "astronauts",
+              "pillow fight",
+              "sneeze"
+            ],
+            "note": "These are vivid examples of g-forces but do not convey the overall claim about why measurement matters."
+          }
+        ],
+        "not_required": [
+          "extra help at school"
+        ],
+        "confirm": "Exactly. The passage’s central claim is that sensor-based measurement of all head impacts, even those that don’t cause obvious concussions, is vital for protecting young athletes’ brain health.",
+        "miss_explanation": "The overall argument is that tracking every head impact with sensors—count, direction, and g-force—helps researchers understand and mitigate the potential long-term brain effects of repeated sub-concussive hits in youth sports."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the passage’s overall claim?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Measuring every head impact with sensors is essential because repeated sub-concussive hits may affect the brains of young athletes."
+          },
+          {
+            "key": "B",
+            "text": "The main point is that concussions always require a break from sports and extra school help."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A reflects both the technology (sensors) and the health concern for youth athletes, matching the core idea.",
+        "why_wrong": "Option B focuses only on recovery steps and misses the central argument about measurement and hidden risks."
+      }
+    }
+  ]
+}

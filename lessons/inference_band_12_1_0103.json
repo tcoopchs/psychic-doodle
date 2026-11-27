@@ -1,0 +1,357 @@
+{
+  "schema_version": 5,
+  "lesson_id": "inference_band_12_1_0103",
+  "meta": {
+    "title": "From \"The War of the Worlds\": The Eve of the War",
+    "skill": "inference",
+    "skill_name": "Making Inferences",
+    "target_grade": 12,
+    "band_label": "Band 12.1",
+    "learning_goal": "Use explicit textual evidence to infer the narrator’s perspective and the implications of the Martian threat.",
+    "skill_frame": "Analyze authorial tone and analogical reasoning through close reading",
+    "attribution": "Wells, H. G. The War of the Worlds (1898), Book 1, Chapter 1. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/The_War_of_the_Worlds_(1898)/Book_1/Chapter_1",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "No one would have believed, in the last years of the nineteenth century, that human affairs were being watched keenly and closely by intelligences greater than man’s and yet as mortal as his own; that as men busied themselves about their affairs they were scrutinized and studied, perhaps almost as narrowly as a man with a microscope might scrutinize the transient creatures that swarm and multiply in a drop of water. With infinite complacency men went to and fro over this globe about their little affairs, serene in their assurance of their empire over matter. It is possible that the infusoria under the microscope do the same. No one gave a thought to the older worlds of space as sources of human danger, or thought of them only to dismiss the idea of life upon them as impossible or improbable. It is curious to recall some of the mental habits of those departed days. At most, terrestrial men fancied there might be other men upon Mars, perhaps inferior to themselves and ready to welcome a missionary enterprise. Yet, across the gulf of space, minds that are to our minds as ours are to those of the beasts that perish, intellects vast and cool and unsympathetic, regarded this earth with envious eyes, and slowly and surely drew their plans against us. And early in the twentieth century came the great disillusionment.",
+    "part_2": "The planet Mars, I scarcely need remind the reader, revolves about the sun at a mean distance of 140,000,000 miles, and the light and heat it receives from the sun is barely half of that received by this world. It must be, if the nebular hypothesis has any truth, older than our world, and long before this earth ceased to be molten life upon its surface must have begun its course. The fact that it is scarcely one-seventh of the volume of the earth must have accelerated its cooling to the temperature at which life could begin. It has air and water, and all that is necessary for the support of animated existence.\n\nYet so vain is man, and so blinded by his vanity, that no writer, up to the very end of the nineteenth century, expressed any idea that intelligent life might have developed there far, or indeed at all, beyond its earthly level. Nor was it generally understood that since Mars is older than our earth, with scarcely a quarter of the superficial area, and remoter from the sun, it necessarily follows that it is not only more distant from life’s beginning but nearer its end.",
+    "part_3": "The secular cooling that must some day overtake our planet has already gone far indeed with our neighbor. Its physical condition is still largely a mystery, but we know now that even in its equatorial region the mid-day temperature barely approaches that of our coldest winter. Its air is much more attenuated than ours, its oceans have shrunk until they cover but a third of its surface, and as its slow seasons change huge snow caps gather and melt about either pole and periodically inundate its temperate zones. That last stage of exhaustion, which to us is still incredibly remote, has become a present-day problem for the inhabitants of Mars. The immediate pressure of necessity has brightened their intellects, enlarged their powers, and hardened their hearts. And looking across space, with instruments and intelligences such as we have scarcely dreamed of, they see, at its nearest distance, only 35,000,000 of miles sunward of them, a morning star of hope, our own warmer planet, green with vegetation and gray with water, with a cloudy atmosphere eloquent of fertility, with glimpses through its drifting cloud-wisps of broad stretches of populous country and narrow, navy-crowded seas.\n\nAnd we men, the creatures who inhabit this earth, must be to them at least as alien and lowly as are the monkeys and lemurs to us. The intellectual side of man already admits that life is an incessant struggle for existence, and it would seem that this too is the belief of the minds upon Mars. Their world is far gone in its cooling, and this world is still crowded with life, but crowded only with what they regard as inferior animals. To carry warfare sunward is, indeed, their only escape from the destruction that generation after generation creeps upon them."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does the narrator achieve by likening human affairs to organisms examined with a microscope?",
+      "watch_for": "Notice how the microscope image frames humanity’s scale and vulnerability.",
+      "target_clue": "No one would have believed, in the last years of the nineteenth century, that human affairs were being watched keenly and closely by intelligences greater than man’s and yet as mortal as his own; that as men busied themselves about their affairs they were scrutinized and studied, perhaps almost as narrowly as a man with a microscope might scrutinize the transient creatures that swarm and multiply in a drop of water.",
+      "coaching_guidance": "Prompt the student to explain how the microscope comparison makes human activity seem small, observed, and vulnerable. If they mention “tiny” without linking it to the analogy, ask them to connect the two ideas.",
+      "grading": {
+        "core_idea": "The microscope analogy makes human affairs appear minuscule and easily examined by superior intelligences.",
+        "accept_ideas": [
+          "It suggests humanity is like tiny organisms under a lens, insignificant compared to the watchers.",
+          "The comparison frames humans as small, observable, and vulnerable.",
+          "By likening us to microscopic life, the narrator implies we are barely noticed."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "evidence of the microscope analogy’s implication",
+            "terms": [
+              "microscope",
+              "tiny",
+              "observed",
+              "scrutinized"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "intelligences greater than man’s",
+              "envious eyes",
+              "Martian perspective"
+            ],
+            "note": "These details appear in the passage but do not explain the effect of the microscope comparison."
+          }
+        ],
+        "not_required": [
+          "the nineteenth century",
+          "the drop of water"
+        ],
+        "confirm": "Exactly. The microscope image makes humanity appear tiny and easily examined.",
+        "miss_explanation": "The passage isn’t saying humans are powerful; it’s showing them as small, like organisms under a microscope."
+      },
+      "two_choices": {
+        "prompt": "Which reading best reflects the purpose of the microscope comparison?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It portrays human affairs as tiny and easily examined, emphasizing our insignificance."
+          },
+          {
+            "key": "B",
+            "text": "It suggests humans are actively studying microscopic life with great curiosity."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The narrator explicitly likens human affairs to creatures observed under a microscope, implying smallness and vulnerability.",
+        "why_wrong": "The passage never says humans are the ones doing the microscopic study; the comparison is about how they are being watched."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Based on the description of Mars’s age and cooling, what can be inferred about the condition of its inhabitants?",
+      "watch_for": "Look for how the passage links planetary age to societal pressure.",
+      "target_clue": "It must be, if the nebular hypothesis has any truth, older than our world, and long before this earth ceased to be molten life upon its surface must have begun its course. ... Yet so vain is man, and so blinded by his vanity, that no writer, up to the very end of the nineteenth century, expressed any idea that intelligent life might have developed there far, or indeed at all, beyond its earthly level.",
+      "coaching_guidance": "Encourage the student to connect the planet’s ancient, cooling condition with the idea that Martians are under pressure to survive. If they only repeat the fact that Mars receives less heat, ask how that might shape a civilization.",
+      "grading": {
+        "core_idea": "Mars’s great age and cooling imply its civilization is under severe environmental pressure, leading to desperation.",
+        "accept_ideas": [
+          "The ancient, cooling planet creates urgency that drives the Martians toward aggressive action.",
+          "Because Mars is older and cooler, its inhabitants face a pressing need that shapes a desperate society.",
+          "The passage hints that planetary exhaustion forces Martians into a strained, urgent way of life."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "planetary age and cooling",
+            "terms": [
+              "older",
+              "cooling",
+              "ancient"
+            ]
+          },
+          {
+            "label": "resulting societal pressure",
+            "terms": [
+              "pressure",
+              "desperate",
+              "urgency"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "140,000,000 miles",
+              "half of the light",
+              "nebular hypothesis"
+            ],
+            "note": "These are factual details about Mars’s distance and temperature, but they do not address the inferred societal pressure."
+          }
+        ],
+        "not_required": [
+          "the exact distance from the sun",
+          "the nebular hypothesis"
+        ],
+        "confirm": "Right. The passage suggests that Mars’s age and cooling create a pressing need for its inhabitants.",
+        "miss_explanation": "The text does not simply describe a cold planet; it implies that this condition forces the Martians into a desperate stance."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation aligns with the passage’s implication about Martian society?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The Martians live comfortably because the planet’s age gives them stable conditions."
+          },
+          {
+            "key": "B",
+            "text": "The ancient, cooling planet creates urgency that drives the Martians toward aggressive action."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Part 2 explicitly notes that because Mars is older, smaller, and farther from the sun, it is 'nearer its end,' implying its inhabitants face mounting environmental decline rather than comfort.",
+        "why_wrong": "The text never describes Martian life as comfortable; it emphasizes environmental strain."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How does the phrase “envious eyes” together with the description of Earth shape our understanding of the Martians’ motives?",
+      "watch_for": "Notice the emotion attached to the vivid Earth imagery.",
+      "target_clue": "intellects vast and cool and unsympathetic, regarded this earth with envious eyes, and slowly and surely drew their plans against us. ... a morning star of hope, our own warmer planet, green with vegetation and gray with water, with a cloudy atmosphere eloquent of fertility",
+      "coaching_guidance": "Prompt the student to explain how “envious eyes” signals desire and how the lush description of Earth sets it up as a target. If they focus only on the physical description, ask what the emotion implies.",
+      "grading": {
+        "core_idea": "The narrator shows Martians coveting Earth, viewing it as a fertile prize for their plans.",
+        "accept_ideas": [
+          "The “envious eyes” reveal a longing for Earth’s resources.",
+          "The vivid, fertile picture of Earth underscores why the Martians covet it.",
+          "The passage implies Earth is a tempting prize for the Martians."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Martian envy toward Earth",
+            "terms": [
+              "envious",
+              "envy",
+              "covet"
+            ]
+          },
+          {
+            "label": "Earth portrayed as fertile hope",
+            "terms": [
+              "morning star of hope",
+              "green",
+              "fertility",
+              "vegetation"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "35,000,000 of miles",
+              "cloudy atmosphere",
+              "gray with water"
+            ],
+            "note": "These are factual descriptors of Earth but do not explain the Martians’ attitude."
+          }
+        ],
+        "not_required": [
+          "the exact distance in miles",
+          "the color of the clouds"
+        ],
+        "confirm": "Exactly. The narrator uses envy and a lush image of Earth to show Martians see it as a coveted prize.",
+        "miss_explanation": "The passage isn’t merely describing Earth’s beauty; it links that beauty to Martian longing."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures the Martians’ attitude toward Earth?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The Martians view Earth with envy, seeing it as a fertile target for their plans."
+          },
+          {
+            "key": "B",
+            "text": "The Martians admire Earth’s beauty and intend to protect it from harm."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The text explicitly says the Martians regard Earth with “envious eyes” and describe it as a “morning star of hope,” indicating desire, not protection.",
+        "why_wrong": "The passage never mentions protection; it emphasizes covetous intent."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "Why does the passage present “carrying warfare sunward” as the Martians’ only way out?",
+      "watch_for": "Connect the “pressure of necessity” to the choice of war.",
+      "target_clue": "The immediate pressure of necessity has brightened their intellects, enlarged their powers, and hardened their hearts. ... To carry warfare sunward is, indeed, their only escape from the destruction that generation after generation creeps upon them.",
+      "coaching_guidance": "Encourage the student to tie the idea of environmental pressure to the decision to wage war. If they only repeat “warfare sunward,” ask what “pressure of necessity” means in context.",
+      "grading": {
+        "core_idea": "Facing planetary exhaustion, Martians turn to warfare as a desperate escape.",
+        "accept_ideas": [
+          "The need created by their planet’s decline forces them to seek escape through war.",
+          "Environmental pressure drives the Martians to use warfare as a last resort.",
+          "War is presented as the only way for the Martians to avoid annihilation."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "environmental pressure from planetary decline",
+            "terms": [
+              "pressure",
+              "necessity",
+              "exhaustion"
+            ]
+          },
+          {
+            "label": "warfare as the sole escape",
+            "terms": [
+              "warfare",
+              "escape",
+              "only"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "brightened their intellects",
+              "enlarged their powers",
+              "hardened their hearts"
+            ],
+            "note": "These describe changes in the Martians but do not explain why warfare is chosen."
+          }
+        ],
+        "not_required": [
+          "the exact phrase “sunward”",
+          "the word “generation after generation”"
+        ],
+        "confirm": "Right. The passage links the Martians’ environmental crisis to their turn toward warfare as an escape.",
+        "miss_explanation": "It isn’t simply that they like war; it’s presented as a forced response to planetary pressure."
+      },
+      "two_choices": {
+        "prompt": "Which reading correctly explains the Martians’ motive for “carrying warfare sunward”?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They launch wars to expand their empire and gain glory."
+          },
+          {
+            "key": "B",
+            "text": "War is portrayed as the only desperate means to avoid the ongoing planetary destruction."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage ties warfare directly to “the immediate pressure of necessity” and planetary decline, not to a desire for glory.",
+        "why_wrong": "The text never mentions enjoyment or glory; it frames war as a forced response."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "In what way do the narrator’s detached, ironic voice and the recurring analogies shape the overall impression of the Martian threat?",
+      "watch_for": "Observe tone words and analogies across the passage.",
+      "target_clue": "No one would have believed, in the last years of the nineteenth century, that human affairs were being watched keenly and closely by intelligences greater than man’s and yet as mortal as his own; that as men busied themselves about their affairs they were scrutinized and studied, perhaps almost as narrowly as a man with a microscope might scrutinize the transient creatures that swarm and multiply in a drop of water. ... intellects vast and cool and unsympathetic, regarded this earth with envious eyes, and slowly and surely drew their plans against us.",
+      "coaching_guidance": "Prompt the student to identify the narrator’s cool, almost clinical distance and how the analogies (microscope, beasts, envious eyes) reinforce a sense of human insignificance and looming danger. If they mention only one element, ask how the other contributes to the same impression.",
+      "grading": {
+        "core_idea": "The detached, ironic narrator, using analogies (microscope, beasts, envious eyes), makes humanity seem insignificant and the Martian threat appear coldly calculated.",
+        "accept_ideas": [
+          "The clinical tone and comparisons make human affairs seem tiny and the Martians appear unemotional and threatening.",
+          "Through irony and analogies, the narrator portrays Earth as a prey-like world observed by superior, indifferent intelligences.",
+          "The distant voice and vivid analogies together create an impression of an ominous, detached Martian menace."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "detached, ironic narrator tone",
+            "terms": [
+              "detached",
+              "ironic",
+              "clinical"
+            ]
+          },
+          {
+            "label": "analogies (microscope, beasts, envious eyes)",
+            "terms": [
+              "microscope",
+              "beasts",
+              "envious eyes",
+              "analogy"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "last years of the nineteenth century",
+              "intelligences greater than man’s"
+            ],
+            "note": "These are factual context details that do not address tone or analogical strategy."
+          }
+        ],
+        "not_required": [
+          "the exact distance of Mars from the sun",
+          "the specific temperature figures"
+        ],
+        "confirm": "Exactly. The narrator’s cool distance and the analogies together make the Martian threat feel both inevitable and unsettlingly impersonal.",
+        "miss_explanation": "The passage isn’t simply describing Martian technology; it uses tone and analogy to make humanity seem small and the threat calculated."
+      },
+      "two_choices": {
+        "prompt": "Which synthesis best captures the narrator’s overall effect on the reader?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A detached, ironic voice paired with vivid analogies makes humanity appear insignificant and the Martian menace seem coldly methodical."
+          },
+          {
+            "key": "B",
+            "text": "An alarmed, emotional narrator condemns human weakness while portraying the Martians as chaotic, unthinking monsters."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage consistently uses a clinical, ironic tone and analogies that diminish human importance and highlight Martian calculation.",
+        "why_wrong": "The narrator's tone is cool and analytical rather than alarmed, and he depicts the Martians as calculating, superior intellects rather than unthinking monsters."
+      }
+    }
+  ]
+}

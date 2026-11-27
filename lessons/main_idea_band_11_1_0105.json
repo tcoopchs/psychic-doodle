@@ -1,0 +1,352 @@
+{
+  "schema_version": 5,
+  "lesson_id": "main_idea_band_11_1_0105",
+  "meta": {
+    "title": "NASA Hubble’s New View of NGC 4394 Raises the Bar",
+    "skill": "main_idea",
+    "skill_name": "Central Idea & Summarizing",
+    "target_grade": 11,
+    "band_label": "Band 11.1",
+    "learning_goal": "Students will identify each passage segment’s central idea and synthesize them into an overall main idea.",
+    "skill_frame": "Extract the main idea: determine what a passage segment is mostly about, then combine segments for a full-text summary.",
+    "attribution": "NASA Science. \"NASA Hubble’s New View of NGC 4394 Raises the Bar\" (2026-11-24). U.S. Government work (public domain).",
+    "source_url": "https://science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "A brilliant galaxy with a distinct galactic bar takes center stage in this NASA/ESA Hubble Space Telescope image. The galaxy, called NGC 4394, is in the constellation Coma Berenices (Berenice’s Hair). At about 55 million light-years away, NGC 4394 is considered relatively nearby for a galaxy. It’s one of more than 1,000 galaxies that make up the Virgo Cluster, which is the galaxy cluster closest to us.\n\nWith its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able to view it from a similar face-on vantage point. In a universe full of arcing spiral galaxies and nebulae organically shaped by the death and birth of stars, straight streaks of stars like NGC 4394’s galactic bar stand out. Galactic bars are extremely common; astronomers estimate 65 percent of nearby spiral galaxies have one. Hubble has imaged a wide variety of stunning barred spiral galaxies, including NGC 5728, NGC 685, and NGC 613, but how do these striking features form?",
+    "part_2": "Explanations for how galactic bars might form tend to center on a galaxy’s disk of stars becoming unstable. This could happen because of gravitational nudges from passing galaxies, interactions between stars, or other forces. Once the disk becomes unstable, the circular orbits of stars become elongated, leading to the barred shape seen in galaxies like NGC 4394. Observations show that galactic bars are more common among galaxies in the universe today than they were several billion years ago. Though stellar bars are in fashion today, research suggests that this is only temporary; as bars become more massive, they can themselves become unstable.\n\nIn addition to their stellar bars and spiral arms, NGC 4394 and the Milky Way galaxy share another important similarity, in that they might both contain a LINER (low-ionization nuclear emission-line region). LINER refers to an area near the center of a galaxy where its spectra feature certain ionized or neutral elements. Researchers do not yet know exactly how LINERs form, though either hungry supermassive black holes or intense star formation likely play a role.",
+    "part_3": "Hubble has paid a visit to NGC 4394’s patch of sky more than once, and a previous image of NGC 4394 was released a decade ago. That image was part of an observing program (#10515; PI: Peng) that focused on NGC 4394’s galactic neighbor, Messier 85. While one of Hubble’s instruments examined Messier 85 to study its unusual collection of star clusters, another (Hubble’s Advanced Camera for Surveys) captured a parallel area of the sky that contained NGC 4394.\n\nToday’s image also incorporates observations from a recent program (#18103; PI: Thilker) dedicated to understanding how star formation comes to an end in galaxies in dense cluster environments, and how this process differs from more isolated galaxies adrift in the field. For this observing program, researchers used Hubble’s Wide Field Camera 3 and its sensitivity to a broad wavelength range to determine the ages of individual star clusters. NGC 4394 is one of 40 galaxies they studied in this way.\n\nSince its 1990 launch, the Hubble Space Telescope has changed our fundamental understanding of the universe.\n\nHubble's most notable scientific discoveries reflect the broad range of research and the breakthroughs it has achieved."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "Summarize what Part 1 mainly conveys about NGC 4394.",
+      "watch_for": "Notice the description of the galaxy’s appearance and the question it raises.",
+      "target_clue": "A brilliant galaxy with a distinct galactic bar takes center stage in this NASA/ESA Hubble Space Telescope image. The galaxy, called NGC 4394, is in the constellation Coma Berenices (Berenice’s Hair). ... Galactic bars are extremely common; astronomers estimate 65 percent of nearby spiral galaxies have one. ... but how do these striking features form?",
+      "coaching_guidance": "Accept any concise summary that Part 1 introduces NGC 4394, highlights its prominent bar and similarity to the Milky Way, and poses the question of how such bars form.",
+      "grading": {
+        "core_idea": "Part 1 introduces NGC 4394, highlights its galactic bar and similarity to the Milky Way, and asks how bars form.",
+        "accept_ideas": [
+          "NGC 4394 is presented with its bar and a question about bar formation",
+          "the passage opens by describing the galaxy’s bar and wondering how it arises",
+          "it introduces the galaxy and raises the issue of bar creation"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "central subject introduced",
+            "terms": [
+              "NGC4394",
+              "galactic bar",
+              "Milky",
+              "formation"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "65",
+              "percent",
+              "nearby",
+              "spiral",
+              "galaxies",
+              "have",
+              "one"
+            ],
+            "note": "a real statistic in Part 1 but not the main point"
+          }
+        ],
+        "not_required": [
+          "the name of the constellation"
+        ],
+        "confirm": "Right. Part 1 introduces NGC 4394, its bar, and the question of how such bars form.",
+        "miss_explanation": "Part 1 is mostly about presenting NGC 4394, its bar, and the mystery of bar formation, not about the Virgo Cluster count or other side details."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two summaries — which one captures what all of Part 1 is mostly about?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The passage introduces NGC 4394, describes its prominent galactic bar and similarity to the Milky Way, and asks how such bars form."
+          },
+          {
+            "key": "B",
+            "text": "It lists the number of galaxies in the Virgo Cluster and the percentage of barred spirals."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "All details in Part 1—description of the galaxy, its bar, and the question of formation—support this summary.",
+        "why_wrong": "The count of Virgo Cluster members and bar prevalence are supporting facts, not the main focus of the paragraph."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What explanation does Part 2 give for the creation of galactic bars?",
+      "watch_for": "Look for the idea of disk instability and its possible causes.",
+      "target_clue": "Explanations for how galactic bars might form tend to center on a galaxy’s disk of stars becoming unstable. This could happen because of gravitational nudges from passing galaxies, interactions between stars, or other forces. Once the disk becomes unstable, the circular orbits of stars become elongated, leading to the barred shape seen in galaxies like NGC 4394.",
+      "coaching_guidance": "Accept any answer that mentions a destabilized stellar disk—often due to gravitational interactions—causing stars’ orbits to elongate into a bar.",
+      "grading": {
+        "core_idea": "Bars form when a galaxy’s stellar disk becomes unstable, often because of gravitational nudges, causing stars’ orbits to elongate into a bar.",
+        "accept_ideas": [
+          "disk instability caused by gravitational interactions creates bars",
+          "unstable stellar disks lead to elongated orbits and a bar shape",
+          "bars arise when passing galaxies or star interactions destabilize the disk"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "mechanism described",
+            "terms": [
+              "disk",
+              "unstable",
+              "gravitational",
+              "nudges",
+              "orbits",
+              "elongated",
+              "bar"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "LINER",
+              "low-ionization",
+              "nuclear",
+              "emission-line",
+              "region"
+            ],
+            "note": "the LINER discussion appears later in Part 2 but does not answer the bar-formation question"
+          }
+        ],
+        "not_required": [
+          "the observation that bars are more common today than billions of years ago"
+        ],
+        "confirm": "Correct. Part 2 explains that bar formation is linked to disk instability caused by gravitational influences.",
+        "miss_explanation": "Part 2 is mostly about the disk-instability model for bar creation, not about LINERs or other unrelated details."
+      },
+      "two_choices": {
+        "prompt": "Choose the summary that best reflects Part 2’s explanation of bar formation.",
+        "options": [
+          {
+            "key": "A",
+            "text": "The paragraph discusses LINERs and their uncertain origins in galaxy centers, noting possible links to black holes or star formation."
+          },
+          {
+            "key": "B",
+            "text": "It explains that a galaxy’s stellar disk can become unstable, causing stars to follow elongated orbits that form a bar."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B directly restates the disk-instability explanation presented in Part 2.",
+        "why_wrong": "Option A describes a different topic (LINERs) that is mentioned later in the same part."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How does Part 3 describe Hubble’s observations of NGC 4394?",
+      "watch_for": "Identify the programs, instruments, and goals mentioned.",
+      "target_clue": "Hubble has paid a visit to NGC 4394’s patch of sky more than once, and a previous image of NGC 4394 was released a decade ago. That image was part of an observing program (#10515; PI: Peng) ... Today’s image also incorporates observations from a recent program (#18103; PI: Thilker) ... used Hubble’s Wide Field Camera 3 and its sensitivity to a broad wavelength range to determine the ages of individual star clusters. NGC 4394 is one of 40 galaxies they studied in this way.",
+      "coaching_guidance": "Accept any concise description that Hubble has imaged NGC 4394 in multiple programs—an earlier program #10515 using the Advanced Camera for Surveys and a recent program #18103 using the Wide Field Camera 3 to study its star clusters.",
+      "grading": {
+        "core_idea": "Part 3 explains that Hubble has observed NGC 4394 in several programs, using ACS and WFC3 to study its star clusters and compare environments.",
+        "accept_ideas": [
+          "multiple Hubble programs have imaged NGC 4394 with different cameras",
+          "the passage notes earlier and recent observations, including ACS and WFC3 data on star clusters",
+          "Hubble’s visits involve program #10515 and program #18103 to examine clusters"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "observational programs and instruments",
+            "terms": [
+              "program",
+              "ACS",
+              "WFC3",
+              "image",
+              "star",
+              "clusters",
+              "Hubble"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Since",
+              "1990",
+              "launch",
+              "fundamental",
+              "understanding",
+              "universe"
+            ],
+            "note": "a broader statement about Hubble appears later in Part 3 but does not describe the specific observations of NGC 4394."
+          }
+        ],
+        "not_required": [
+          "the exact number of galaxies (40) studied in the recent program"
+        ],
+        "confirm": "Right. Part 3 details Hubble’s multiple imaging programs of NGC 4394, using ACS and WFC3 to study star clusters.",
+        "miss_explanation": "Part 3 is mostly about the specific Hubble programs and instruments that have observed NGC 4394, not about the general impact of Hubble."
+      },
+      "two_choices": {
+        "prompt": "Select the statement that accurately reflects Part 3’s description of Hubble’s work on NGC 4394.",
+        "options": [
+          {
+            "key": "A",
+            "text": "It says Hubble has taken several images of NGC 4394, first in program #10515 with the Advanced Camera for Surveys and later in program #18103 with the Wide Field Camera 3 to study star-cluster ages."
+          },
+          {
+            "key": "B",
+            "text": "It focuses on how far NGC 4394 is from Earth and its location in the Virgo Cluster."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A directly mirrors the program numbers, instruments, and scientific goal described in Part 3.",
+        "why_wrong": "Option B mentions distance and cluster location, which are not the focus of the observational description."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What broader claim about Hubble’s impact is made in the final sentences of Part 3?",
+      "watch_for": "Notice the statement about fundamental understanding and scientific breakthroughs.",
+      "target_clue": "Since its 1990 launch, the Hubble Space Telescope has changed our fundamental understanding of the universe. ... Hubble's most notable scientific discoveries reflect the broad range of research and the breakthroughs it has achieved.",
+      "coaching_guidance": "Accept any answer that states the passage claims Hubble has fundamentally changed our understanding of the universe and produced many notable scientific breakthroughs.",
+      "grading": {
+        "core_idea": "The passage concludes that Hubble has transformed our fundamental understanding of the universe and generated many notable scientific breakthroughs.",
+        "accept_ideas": [
+          "Hubble has changed how we understand the universe and led to major discoveries",
+          "the final sentences say Hubble reshaped fundamental knowledge and produced breakthroughs",
+          "it claims Hubble’s work has altered our basic view of the cosmos"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "overall significance claim",
+            "terms": [
+              "fundamental",
+              "understanding",
+              "universe",
+              "discoveries",
+              "breakthroughs",
+              "Hubble"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "galactic",
+              "bars",
+              "disk",
+              "unstable"
+            ],
+            "note": "the bar-formation discussion appears earlier in the passage but is not part of the concluding claim."
+          }
+        ],
+        "not_required": [
+          "the exact launch year (1990)"
+        ],
+        "confirm": "Correct. The final sentences assert that Hubble has changed our fundamental understanding of the universe and produced many breakthroughs.",
+        "miss_explanation": "The main point of the concluding sentences is the broad impact of Hubble, not details about bar formation or galaxy distances."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the concluding claim about Hubble in Part 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It repeats that galactic bars become unstable as they grow more massive."
+          },
+          {
+            "key": "B",
+            "text": "It states that Hubble has changed our fundamental understanding of the universe and produced many notable scientific breakthroughs."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B directly reflects the two concluding sentences about Hubble’s transformative impact.",
+        "why_wrong": "Option A repeats an earlier point about bar instability, not the final claim about Hubble."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Combine the ideas from all three parts: what is the main purpose of this article about NGC 4394?",
+      "watch_for": "Synthesize the introduction, the formation explanation, and the Hubble observations.",
+      "target_clue": "A brilliant galaxy with a distinct galactic bar takes center stage in this NASA/ESA Hubble Space Telescope image. ... Explanations for how galactic bars might form tend to center on a galaxy’s disk of stars becoming unstable. ... Hubble has paid a visit to NGC 4394’s patch of sky more than once, and a previous image of NGC 4394 was released a decade ago. ... Since its 1990 launch, the Hubble Space Telescope has changed our fundamental understanding of the universe.",
+      "coaching_guidance": "Accept any concise synthesis that the article introduces NGC 4394 and its bar, explains that bars arise from disk instability, and highlights Hubble observations that study the galaxy, illustrating how Hubble advances knowledge of bar formation.",
+      "grading": {
+        "core_idea": "The article introduces NGC 4394, explains that galactic bars form via disk instability, and showcases Hubble observations that study the galaxy, demonstrating Hubble’s role in advancing our understanding of bar formation.",
+        "accept_ideas": [
+          "It presents NGC 4394, describes bar formation through an unstable disk, and shows how Hubble images help us learn about that process",
+          "The piece highlights the galaxy’s bar, the instability mechanism behind bars, and Hubble’s observations that deepen our knowledge",
+          "It uses NGC 4394 as a case study to explain bar creation and to illustrate Hubble’s impact on our understanding"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "galaxy introduction and comparison",
+            "terms": [
+              "NGC4394",
+              "bar",
+              "Milky"
+            ]
+          },
+          {
+            "label": "formation mechanism and Hubble study",
+            "terms": [
+              "disk",
+              "unstable",
+              "Hubble",
+              "observations",
+              "understanding"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "LINER",
+              "low-ionization",
+              "nuclear",
+              "emission-line",
+              "region"
+            ],
+            "note": "the LINER discussion appears in Part 2 but is not central to the overall main purpose."
+          }
+        ],
+        "not_required": [
+          "the exact number of galaxies in the Virgo Cluster"
+        ],
+        "confirm": "Exactly. The passage’s main purpose is to introduce NGC 4394, explain bar formation via disk instability, and illustrate how Hubble observations advance that understanding.",
+        "miss_explanation": "A correct answer must mention both the introduction of NGC 4394 (and its bar) and the explanation of bar formation plus Hubble’s observational role; focusing on only one element misses the full purpose."
+      },
+      "two_choices": {
+        "prompt": "Which of these two statements best captures the overall main purpose of the article?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The article introduces NGC 4394, explains that galactic bars arise from disk instability, and highlights Hubble observations that study the galaxy, showing how Hubble advances our understanding of bar formation."
+          },
+          {
+            "key": "B",
+            "text": "The piece mainly reports that 65 percent of nearby spiral galaxies have bars and that LINERs may be linked to black holes."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A synthesizes the introduction, formation mechanism, and Hubble observations—the three core ideas of the passage.",
+        "why_wrong": "Option B isolates a statistic and a side discussion about LINERs, missing the central purpose."
+      }
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "schema_version": 5,
+  "lesson_id": "main_idea_band_9_1_0105",
+  "meta": {
+    "title": "Amateur Astronomer? Be a Kilonova Catcher!",
+    "skill": "main_idea",
+    "skill_name": "Central Idea & Summarizing",
+    "target_grade": 9,
+    "band_label": "Band 9.1",
+    "learning_goal": "Students will be able to identify the central claim of a multi-paragraph passage and explain how each section contributes to that claim.",
+    "skill_frame": "Summarize the main idea: determine what the whole passage is mostly about, not just a single detail.",
+    "attribution": "NASA Science. \"Amateur Astronomer? Be a Kilonova Catcher!\" (2026-11-24). U.S. Government work (public domain).",
+    "source_url": "https://science.nasa.gov/get-involved/citizen-science/amateur-astronomer-be-a-kilonova-catcher/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "Neutron stars are the ultra-dense, city-sized leftovers of dead stars. When they collide, they can release a brief flash of light called a kilonova. These immensely powerful events forge much of the universe’s gold, platinum and other heavy elements. Since a kilonova fades within days, astronomers have to find it fast, and no single observatory can watch the whole sky. But if you have a telescope with a camera, or access to one, you can help find and follow these cosmic fireworks as a part of NASA’s Kilonova Catcher project!\n\nKilonova Catcher connects amateur astronomers around the world into a rapid-response network. When gravitational wave detectors or space telescopes send out an alert, volunteers point their own telescopes at the sky to help find and track the fading light. The network also follows up on gamma-ray bursts, the most powerful explosions in the universe, and catches other short-lived cosmic events whenever the opportunity arises.",
+    "part_2": "The Kilonova Catcher network has more than 150 registered members on several continents. Volunteers work side by side with professional astronomers and observatories. They have already contributed to more than 64 official reports shared through NASA’s General Coordinates Network, the system scientists use to share discoveries in real time. Volunteers’ observations have been credited for their contributions by being named authors in peer-reviewed scientific research papers. Kilonova Catcher volunteers also joined NASA’s lunar Impact Flash! project campaign during the Artemis II mission, recording the tiny flashes of light made when meteoroids strike the Moon. The network is getting ready to help follow up thousands of new alerts from NASA’s new Nancy Grace Roman Space Telescope.",
+    "part_3": "“Here at Kilonova Catcher, by chasing the light from gravitational-wave events, we’re seeing how a single collision reaches across the universe,” said Cristina Andrade, Kilonova Catcher head of operations at the Minnesota Institute for Astrophysics. “The observatories that make this possible will produce an unprecedented amount of data. We need more human minds, more people with their eyes on the sky and on the data, both literally and figuratively. And more importantly, we need more people to realize they are capable of great feats of science, regardless of their background.”\n\nThe Kilonova Catcher project is co-led by Andrade and Principal Investigator Dr. Damien Turpin, a researcher at the French Alternative Energies and Atomic Energy Commission (CEA). Damien said, “I am inspired by the expertise and drive of our amateur astronomers. They are always digging for more information and pushing the limits of their understanding. This science could not be done without their contributions.”\n\nTo register and become a Kilonova Catcher, visit https://kilonovacatcher.in2p3.fr/ or send an email to kilonovacatcher@gmail.com. Anyone who has access to a telescope with a camera can take part!"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What is the overarching focus of the first paragraph?",
+      "watch_for": "Notice the explanation of the phenomenon and the invitation that follows—it points to a larger purpose beyond the scientific facts.",
+      "target_clue": "Neutron stars are the ultra-dense, city-sized leftovers of dead stars. When they collide, they can release a brief flash of light called a kilonova. These immensely powerful events forge much of the universe’s gold, platinum and other heavy elements. Since a kilonova fades within days, astronomers have to find it fast, and no single observatory can watch the whole sky. But if you have a telescope with a camera, or access to one, you can help find and follow these cosmic fireworks as a part of NASA’s Kilonova Catcher project!",
+      "coaching_guidance": "Accept any concise answer that states the paragraph explains what kilonovae are and introduces the Kilonova Catcher project as a way for amateurs to help locate them quickly. If a student only mentions the gold-making or the size of neutron stars, mark it as true_off_target and prompt them to look for the broader purpose.",
+      "grading": {
+        "core_idea": "The paragraph explains kilonovae and introduces the Kilonova Catcher project so amateurs can help locate them fast.",
+        "accept_ideas": [
+          "kilonovae are described and amateurs are invited to help",
+          "the passage introduces a citizen-science project for finding kilonovae",
+          "it sets up the idea that amateurs can aid rapid kilonova detection"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "overall purpose of the paragraph",
+            "terms": [
+              "kilonova",
+              "catcher",
+              "amateur",
+              "help",
+              "find",
+              "project"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "city-sized leftovers",
+              "gold, platinum",
+              "days",
+              "single observatory"
+            ],
+            "note": "These are factual details in Part 1 but they do not capture the main purpose of the paragraph."
+          }
+        ],
+        "not_required": [
+          "the phrase “ultra-dense”",
+          "the mention of “camera”"
+        ],
+        "confirm": "Correct. The paragraph both defines kilonovae and invites amateur participation through the Kilonova Catcher project.",
+        "miss_explanation": "Part 1 is mostly about explaining what a kilonova is and presenting the Kilonova Catcher project as a way for amateurs to help find these brief events."
+      },
+      "two_choices": {
+        "prompt": "Which of these two summaries best captures what Part 1 is mostly about?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It defines kilonovae and invites amateur astronomers to join a NASA project that helps locate them quickly."
+          },
+          {
+            "key": "B",
+            "text": "It explains how astronomers use space telescopes to monitor the sky for distant galaxies."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "All of the details—definition, rapid fading, and the invitation to join Kilonova Catcher—support the idea that the paragraph’s main point is introducing the citizen-science effort.",
+        "why_wrong": "Option B describes activities that are not mentioned in Part 1."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does the second paragraph demonstrate the network’s real-world impact?",
+      "watch_for": "Look for concrete numbers, collaborations, and credited outcomes that show what volunteers have actually achieved.",
+      "target_clue": "The Kilonova Catcher network has more than 150 registered members on several continents. Volunteers work side by side with professional astronomers and observatories. They have already contributed to more than 64 official reports shared through NASA’s General Coordinates Network, the system scientists use to share discoveries in real time. Volunteers’ observations have been credited for their contributions by being named authors in peer-reviewed scientific research papers. Kilonova Catcher volunteers also joined NASA’s lunar Impact Flash! project campaign during the Artemis II mission, recording the tiny flashes of light made when meteoroids strike the Moon. The network is getting ready to help follow up thousands of new alerts from NASA’s new Nancy Grace Roman Space Telescope.",
+      "coaching_guidance": "Accept any answer that mentions the network’s size, the 64 reports, authorship in peer-reviewed papers, and the lunar-impact campaign as evidence of impact. If a student only cites the number of members, note that it is true but does not fully answer the question.",
+      "grading": {
+        "core_idea": "The paragraph shows that the network’s large volunteer base has produced dozens of official reports, earned authorship on scientific papers, and contributed to a lunar-impact campaign, illustrating tangible scientific impact.",
+        "accept_ideas": [
+          "the network’s members have generated 64 reports and earned paper authorship",
+          "volunteers have contributed real data, including a lunar impact campaign",
+          "the paragraph lists concrete achievements that prove the network’s impact"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "evidence of scientific contribution",
+            "terms": [
+              "reports",
+              "authors",
+              "lunar",
+              "alerts",
+              "data"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "several continents",
+              "150",
+              "Nancy Grace Roman Space Telescope"
+            ],
+            "note": "These details are factual but they do not by themselves explain the network’s impact."
+          }
+        ],
+        "not_required": [
+          "the exact name of the General Coordinates Network"
+        ],
+        "confirm": "Right. The paragraph points to concrete outputs—reports, authorship, and a lunar-impact campaign—that prove the network’s scientific contribution.",
+        "miss_explanation": "Part 2 is mostly about the measurable achievements of the Kilonova Catcher network, showing how volunteers help produce reports, earn authorship, and support other missions."
+      },
+      "two_choices": {
+        "prompt": "Which summary best reflects the main point of Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The paragraph emphasizes that the network includes more than 150 volunteers spread across continents."
+          },
+          {
+            "key": "B",
+            "text": "The paragraph highlights concrete achievements—64 reports, peer-review authorship, and a lunar-impact campaign—demonstrating the network’s scientific impact."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The paragraph’s focus is on the tangible contributions (reports, authorship, lunar campaign) rather than merely the size of the volunteer pool.",
+        "why_wrong": "While the number of volunteers is mentioned, it is background information, not the central claim about impact."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "According to the quoted leaders, what role do amateur astronomers play in this research?",
+      "watch_for": "Find the statements that describe why the project needs more human eyes and how the science depends on volunteers.",
+      "target_clue": "“Here at Kilonova Catcher, by chasing the light from gravitational-wave events, we’re seeing how a single collision reaches across the universe,” said Cristina Andrade, Kilonova Catcher head of operations at the Minnesota Institute for Astrophysics. “The observatories that make this possible will produce an unprecedented amount of data. We need more human minds, more people with their eyes on the sky and on the data, both literally and figuratively. And more importantly, we need more people to realize they are capable of great feats of science, regardless of their background.” ... “I am inspired by the expertise and drive of our amateur astronomers. They are always digging for more information and pushing the limits of their understanding. This science could not be done without their contributions.”",
+      "coaching_guidance": "Accept any answer that says the leaders view amateurs as essential—providing additional eyes, handling massive data, and making contributions that the science could not achieve without. If a student only mentions “more data,” prompt them to include the idea of indispensability.",
+      "grading": {
+        "core_idea": "The leaders claim that amateur astronomers are indispensable, providing extra eyes on the sky and data, and that the science would not be possible without their contributions.",
+        "accept_ideas": [
+          "amateurs are essential for handling data and spotting events",
+          "the project needs more human minds and cannot succeed without volunteers",
+          "their contributions are critical to the science"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "essential contribution of volunteers",
+            "terms": [
+              "essential",
+              "indispensable",
+              "crucial",
+              "contributions",
+              "needed"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Minnesota Institute for Astrophysics",
+              "French Alternative Energies and Atomic Energy Commission"
+            ],
+            "note": "These are institutional details that appear in the quotes but are not the central claim about amateurs."
+          }
+        ],
+        "not_required": [
+          "the phrase “unprecedented amount of data”"
+        ],
+        "confirm": "Correct. Both leaders stress that amateurs are vital—more eyes, more minds, and contributions that the science cannot do without.",
+        "miss_explanation": "The quoted leaders argue that amateur astronomers are essential to the project, providing manpower and expertise that the science relies on."
+      },
+      "two_choices": {
+        "prompt": "Which of the following captures the leaders’ claim about amateurs?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They are essential; the project needs more human eyes and the science could not be done without their contributions."
+          },
+          {
+            "key": "B",
+            "text": "They mainly help by operating telescopes, but professional scientists do the critical analysis."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Both quotes explicitly state that more people are needed and that the science could not be done without amateur contributions.",
+        "why_wrong": "Option B downplays the indispensability that the leaders emphasize."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What invitation does the passage extend to people who have a telescope with a camera?",
+      "watch_for": "Identify the call-to-action and the means of joining the project.",
+      "target_clue": "To register and become a Kilonova Catcher, visit https://kilonovacatcher.in2p3.fr/ or send an email to kilonovacatcher@gmail.com. Anyone who has access to a telescope with a camera can take part!",
+      "coaching_guidance": "Accept any answer that says the passage invites anyone with a camera-equipped telescope to register online or by email to join the Kilonova Catcher project. If a student only repeats the URL, note that the broader invitation is the key idea.",
+      "grading": {
+        "core_idea": "The passage invites anyone with a telescope and a camera to register online or via email to join the Kilonova Catcher project.",
+        "accept_ideas": [
+          "anyone with a camera-equipped telescope can sign up",
+          "the call-to-action is to register through the website or email",
+          "the project is open to all qualified volunteers"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "open invitation to volunteers",
+            "terms": [
+              "register",
+              "website",
+              "email",
+              "join",
+              "participate"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "https://kilonovacatcher.in2p3.fr/",
+              "kilonovacatcher@gmail.com"
+            ],
+            "note": "These are the specific contact details, which are true but not the central invitation itself."
+          }
+        ],
+        "not_required": [
+          "the exact wording of the URL"
+        ],
+        "confirm": "Right. The passage tells anyone with a suitable telescope to register online or email to become a Kilonova Catcher.",
+        "miss_explanation": "The passage’s final paragraph is a clear invitation for any telescope-owner with a camera to join the project by registering through the website or email."
+      },
+      "two_choices": {
+        "prompt": "Which summary best reflects the call-to-action in the last paragraph?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The passage urges readers to purchase telescopes for the project."
+          },
+          {
+            "key": "B",
+            "text": "Anyone who has access to a telescope with a camera can register online or email to become a Kilonova Catcher."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly states that anyone with a camera-equipped telescope may take part by registering via the website or email.",
+        "why_wrong": "Option A invents a requirement that is not present in the text."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the main idea of the entire passage in one sentence.",
+      "watch_for": "Combine the definition of kilonovae, the network’s achievements, and the leaders’ statements about amateur importance.",
+      "target_clue": "When they collide, they can release a brief flash of light called a kilonova. ... They have already contributed to more than 64 official reports shared through NASA’s General Coordinates Network, the system scientists use to share discoveries in real time. ... This science could not be done without their contributions.",
+      "coaching_guidance": "Accept any concise statement that captures both (1) kilonovae are brief, valuable events that need rapid detection, and (2) the Kilonova Catcher network lets amateur astronomers make essential scientific contributions such as reports, authorship, and data collection.",
+      "grading": {
+        "core_idea": "The passage argues that amateur astronomers, through the Kilonova Catcher network, are essential for rapidly detecting kilonovae and producing concrete scientific results such as reports and authorship.",
+        "accept_ideas": [
+          "amateurs are essential for finding kilonovae and producing real scientific outputs",
+          "the citizen-science network lets volunteers help detect short-lived events and earn authorship",
+          "the main claim is that amateur contributions are indispensable to kilonova research"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "amateur involvement",
+            "terms": [
+              "amateur",
+              "volunteer",
+              "citizen",
+              "essential",
+              "indispensable"
+            ]
+          },
+          {
+            "label": "scientific contributions",
+            "terms": [
+              "reports",
+              "authors",
+              "data",
+              "observations",
+              "alerts"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "gold, platinum",
+              "city-sized leftovers",
+              "lunar Impact Flash!"
+            ],
+            "note": "These are factual details that appear in the passage but do not convey the overall claim about amateur impact."
+          }
+        ],
+        "not_required": [
+          "the name of the Nancy Grace Roman Space Telescope"
+        ],
+        "confirm": "Exactly. The passage’s central message is that citizen scientists are crucial for detecting kilonovae and delivering measurable scientific results.",
+        "miss_explanation": "Across all three parts, the text builds the claim that amateur astronomers, organized through the Kilonova Catcher network, are indispensable for rapid kilonova detection and for producing concrete scientific outputs."
+      },
+      "two_choices": {
+        "prompt": "Which of these two statements best captures the passage’s overall main idea?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The passage explains what kilonovae are and shows how the Kilonova Catcher network enables amateur astronomers to make essential scientific contributions, such as reports and authorship."
+          },
+          {
+            "key": "B",
+            "text": "The passage primarily describes the physical properties of neutron stars and the heavy elements they create."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A accurately reflects the combined focus on kilonova detection and the indispensable role of amateur contributors, which is the passage’s central claim.",
+        "why_wrong": "Option B isolates only the astrophysical background and ignores the main argument about citizen-science involvement."
+      }
+    }
+  ]
+}

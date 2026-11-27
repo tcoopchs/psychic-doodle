@@ -1,0 +1,383 @@
+{
+  "schema_version": 5,
+  "lesson_id": "inference_band_6_1_0104",
+  "meta": {
+    "title": "From \"Where Love Is, God Is\"",
+    "skill": "inference",
+    "skill_name": "Making Inferences",
+    "target_grade": 6,
+    "band_label": "Band 6.1",
+    "learning_goal": "Use textual evidence to infer how the narrator moves from describing Martin’s reliable craftsmanship to revealing his inner despair after his son’s death.",
+    "skill_frame": "Making inferences from explicit details and notable omissions",
+    "attribution": "Tolstoy, Leo. \"Where Love Is, God Is,\" in Twenty-three Tales (1906). Translated by Louise and Aylmer Maude. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/Twenty-three_Tales/Where_Love_Is,_God_Is",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "In a certain town there lived a cobbler, Martin Avdéitch by name. He had a tiny room in a basement, the one window of which looked out on to the street. Through it one could only see the feet of those who passed by, but Martin recognized the people by their boots. He had lived long in the place and had many acquaintances. There was hardly a pair of boots in the neighbourhood that had not been once or twice through his hands, so he often saw his own handiwork through the window. Some he had re-soled, some patched, some stitched up, and to some he had even put fresh uppers. He had plenty to do, for he worked well, used good material, did not charge too much, and could be relied on. If he could do a job by the day required, he undertook it; if not, he told the truth and gave no false promises; so he was well known and never short of work.",
+    "part_2": "Martin had always been a good man; but in his old age he began to think more about his soul and to draw nearer to God. While he still worked for a master, before he set up on his own account, his wife had died, leaving him with a three-year old son. None of his elder children had lived, they had all died in infancy. At first Martin thought of sending his little son to his sister's in the country, but then he felt sorry to part with the boy, thinking: 'It would be hard for my little Kapitón to have to grow up in a strange family; I will keep him with me.'",
+    "part_3": "Martin left his master and went into lodgings with his little son. But he had no luck with his children. No sooner had the boy reached an age when he could help his father and be a support as well as a joy to him, than he fell ill and, after being laid up for a week with a burning fever, died. Martin buried his son, and gave way to despair so great and overwhelming that he murmured against God. In his sorrow he prayed again and again that he too might die, reproaching God for having taken the son he loved, his only son, while he, old as he was, remained alive. After that Martin left off going to church."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does the passage tell us about how the townspeople view Martin’s work?",
+      "watch_for": "Notice the descriptions of his reliability, pricing, and promises.",
+      "target_clue": "He had plenty to do, for he worked well, used good material, did not charge too much, and could be relied on. If he could do a job by the day required, he undertook it; if not, he told the truth and gave no false promises; so he was well known and never short of work.",
+      "coaching_guidance": "Ask the student to point to the specific language that shows Martin’s honesty, skill, and fair pricing. If they mention only that he works a lot, prompt them to locate the part about not charging too much or keeping promises. Validate any true detail that isn’t the core idea and redirect back to the reputation evidence.",
+      "grading": {
+        "core_idea": "The townspeople regard Martin as a trustworthy, skilled, and fairly priced cobbler.",
+        "accept_ideas": [
+          "He is known for honest, skilled, and reasonably priced work.",
+          "People see him as reliable and fair in his trade.",
+          "His reputation is that of a dependable and honest craftsman."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "how the townspeople view Martin’s work",
+            "terms": [
+              "reliable",
+              "trusted",
+              "trustworthy",
+              "skilled",
+              "fair",
+              "reasonable",
+              "well known",
+              "honest",
+              "good material"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "boots",
+              "window",
+              "recognised",
+              "tiny room",
+              "basement"
+            ],
+            "note": "These details appear in Part 1 but do not address his reputation."
+          }
+        ],
+        "not_required": [
+          "the one window of which looked out on to the street",
+          "the number of acquaintances he had"
+        ],
+        "confirm": "Right. The passage says he worked well, used good material, didn’t overcharge, and could be relied on, so the town trusts him.",
+        "miss_explanation": "The answer must mention his honesty, skill, and fair pricing—not just that he has many customers or a tiny room."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — which one matches what the passage actually says about Martin’s reputation?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He is known for honest, skilled, and reasonably priced work."
+          },
+          {
+            "key": "B",
+            "text": "He is known for charging high prices and making false promises."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The text explicitly states he did not charge too much and could be relied on, showing honesty and fairness.",
+        "why_wrong": "The passage never says he overcharges or breaks promises; that is the opposite of what is described."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does Martin’s thinking about his soul and relationship to God begin to change in Part 2?",
+      "watch_for": "Look at the sentence that mentions his age, his wife’s death, and the phrase about drawing nearer to God.",
+      "target_clue": "Martin had always been a good man; but in his old age he began to think more about his soul and to draw nearer to God.",
+      "coaching_guidance": "Encourage the student to cite the exact wording about ‘thinking more about his soul’ and ‘draw nearer to God.’ If they focus only on his family decisions, ask them to locate the line that signals a spiritual shift.",
+      "grading": {
+        "core_idea": "In his old age Martin starts to contemplate his soul and seeks a closer relationship with God.",
+        "accept_ideas": [
+          "He begins to think more about his soul and to draw nearer to God.",
+          "His old age prompts a new focus on spiritual matters.",
+          "He turns his thoughts toward his soul and God."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "spiritual reflection",
+            "terms": [
+              "soul",
+              "draw nearer",
+              "God",
+              "old age",
+              "think more"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "send",
+              "sister",
+              "country",
+              "little Kapitón",
+              "part with the boy"
+            ],
+            "note": "These details describe his decision about his son but do not address his spiritual shift."
+          }
+        ],
+        "not_required": [
+          "the death of his wife",
+          "the death of his elder children"
+        ],
+        "confirm": "Correct. The passage says that in his old age he began to think more about his soul and to draw nearer to God.",
+        "miss_explanation": "The answer must mention the explicit turn toward his soul and God, not just his family considerations."
+      },
+      "two_choices": {
+        "prompt": "Which reading matches what the passage says about Martin’s new focus in Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He begins sending his son to live with relatives in the country."
+          },
+          {
+            "key": "B",
+            "text": "He begins to think more about his soul and to draw nearer to God."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The sentence about his old age and thinking more about his soul directly states this shift.",
+        "why_wrong": "Martin initially considers sending Kapitón to his sister's in the country, but he decides to keep the boy with him instead."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What reaction does Martin have after his son’s death, and what action does he take that signals his despair?",
+      "watch_for": "Find the description of his mourning, any curses, wishes, and the change in his church attendance.",
+      "target_clue": "Martin buried his son, and gave way to despair so great and overwhelming that he murmured against God. In his sorrow he prayed again and again that he too might die, reproaching God for having taken the son he loved, his only son, while he, old as he was, remained alive. After that Martin left off going to church.",
+      "coaching_guidance": "Prompt the student to cite the language about ‘despair so great,’ ‘murmured against God,’ and ‘left off going to church.’ If they only mention the burial, ask what the passage says about his emotional state and subsequent habit.",
+      "grading": {
+        "core_idea": "Martin is overwhelmed by despair, curses God, wishes to die, and stops attending church.",
+        "accept_ideas": [
+          "He is filled with great despair, reproaches God, and quits church.",
+          "He mourns so deeply he curses God and ceases church attendance.",
+          "His grief leads him to wish death and abandon going to church."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "despair and curse",
+            "terms": [
+              "despair",
+              "murmured against God",
+              "reproaching",
+              "prayed to die",
+              "wished to die",
+              "curses"
+            ]
+          },
+          {
+            "label": "behavior change",
+            "terms": [
+              "left off going to church",
+              "stopped attending church",
+              "quit church",
+              "ceased church attendance"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "buried his son",
+              "gave way to despair",
+              "great and overwhelming"
+            ],
+            "note": "The burial is factual but does not alone capture the inference about his inner turmoil and habit change."
+          }
+        ],
+        "not_required": [
+          "the boy’s fever",
+          "the week he was laid up"
+        ],
+        "confirm": "Exactly. The passage says his grief is so overwhelming that he curses God, wishes for death, and stops going to church.",
+        "miss_explanation": "An answer must include both the intense despair (cursing, wishing death) and the concrete action of leaving church."
+      },
+      "two_choices": {
+        "prompt": "Which reading best reflects Martin’s response after his son’s death?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He is overwhelmed with despair, curses God, and stops going to church."
+          },
+          {
+            "key": "B",
+            "text": "He becomes even more regular in his church attendance."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The text explicitly describes his despair, murmuring against God, and the decision to stop attending church.",
+        "why_wrong": "The text states the opposite: after burying his son, Martin stops going to church altogether."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What does Martin’s decision to stop attending church reveal about the depth of his inner turmoil?",
+      "watch_for": "Compare the earlier statement about drawing nearer to God with the later note that he left off going to church.",
+      "target_clue": "Martin had always been a good man; but in his old age he began to think more about his soul and to draw nearer to God. ... After that Martin left off going to church.",
+      "coaching_guidance": "Guide the student to link the contrast: earlier he seeks God, later he abandons a key religious practice. If they only note that he stopped going, ask why that matters given his earlier spiritual turn.",
+      "grading": {
+        "core_idea": "Ceasing church attendance shows a profound loss of faith and deep grief.",
+        "accept_ideas": [
+          "It indicates a deep loss of faith and overwhelming grief.",
+          "Stopping church shows how far his despair has driven him away from the spiritual life he once sought.",
+          "His abandonment of church signals a severe inner crisis."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "spiritual shift",
+            "terms": [
+              "draw nearer",
+              "soul",
+              "God",
+              "old age",
+              "think more",
+              "loss of faith",
+              "spiritual crisis"
+            ]
+          },
+          {
+            "label": "abandoning practice",
+            "terms": [
+              "left off going to church",
+              "stopped attending church",
+              "ceased church attendance",
+              "quit church",
+              "deep grief",
+              "overwhelming grief"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "murmured against God",
+              "prayed again and again",
+              "reproaching"
+            ],
+            "note": "These show his anger but do not directly address the significance of leaving church."
+          }
+        ],
+        "not_required": [
+          "the burning fever",
+          "the week he was laid up"
+        ],
+        "confirm": "Right. The passage moves from his desire to draw nearer to God to him abandoning church, which signals a deep spiritual and emotional crisis.",
+        "miss_explanation": "The answer must mention both his earlier spiritual aim and the later abandonment of church as evidence of profound turmoil."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best captures what Martin’s quitting church tells us?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It shows he had become too busy with customers to attend services."
+          },
+          {
+            "key": "B",
+            "text": "It indicates a deep loss of faith and overwhelming grief."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The contrast between his earlier wish to draw nearer to God and his later cessation of church attendance signals a severe inner crisis.",
+        "why_wrong": "The passage gives no indication that work demands caused him to stop attending church."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "How does the narrator shift the focus from describing Martin’s reliable craftsmanship to revealing his inner despair, and what textual clues signal this shift?",
+      "watch_for": "Track the transition from the concrete details of his work in Part 1 to the spiritual crisis and abandonment of church in Parts 2-3.",
+      "target_clue": "He had plenty to do, for he worked well, used good material, did not charge too much, and could be relied on. ... After that Martin left off going to church.",
+      "coaching_guidance": "Ask the student to point out the passage that talks about his skill and honesty, then the later passage that mentions his despair and stopping church. Emphasize the contrast as the narrative move.",
+      "grading": {
+        "core_idea": "The narrator moves from concrete descriptions of Martin’s skill and honesty to implicit evidence of his profound grief, using the contrast between his dependable work and his abandonment of church to signal the shift.",
+        "accept_ideas": [
+          "The text starts with details of his honest, reliable work and ends with his despair-driven quitting of church, showing the shift.",
+          "By juxtaposing his craftsmanship with his later loss of faith, the narrator signals a move from external facts to internal turmoil.",
+          "The shift is marked by moving from descriptions of his trade to the evidence of his grief and ceased church attendance."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "craftsmanship description",
+            "terms": [
+              "worked well",
+              "good material",
+              "did not charge too much",
+              "relied on",
+              "well known",
+              "honest",
+              "skillful",
+              "reliable",
+              "fair pricing"
+            ]
+          },
+          {
+            "label": "despair evidence",
+            "terms": [
+              "despair",
+              "murmured against God",
+              "prayed to die",
+              "left off going to church",
+              "stopped attending church",
+              "ceased church attendance",
+              "curses",
+              "grief",
+              "inner turmoil"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "boots",
+              "window",
+              "recognised",
+              "tiny room"
+            ],
+            "note": "These details are true but pertain to the setting, not the narrative shift."
+          }
+        ],
+        "not_required": [
+          "the number of children he lost in infancy",
+          "the fever that killed his son"
+        ],
+        "confirm": "Exactly. The passage begins with concrete evidence of his reliable work and ends with his profound grief and abandonment of church, marking the narrative shift.",
+        "miss_explanation": "An answer must mention both the early description of his craftsmanship and the later evidence of his despair, showing how the focus changes."
+      },
+      "two_choices": {
+        "prompt": "Which reading accurately reflects the narrator’s shift from Martin’s work to his inner despair?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The passage starts with details of his honest work and ends with his grief-driven abandonment of church, showing the shift."
+          },
+          {
+            "key": "B",
+            "text": "The passage consistently focuses only on his business practices without mentioning his emotions."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The contrast between the reliable-craftsmanship paragraph and the later paragraph about despair and leaving church signals the shift.",
+        "why_wrong": "The text does move from business details to emotional turmoil; option B ignores the later sections."
+      }
+    }
+  ]
+}

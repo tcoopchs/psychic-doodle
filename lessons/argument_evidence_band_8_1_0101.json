@@ -1,0 +1,382 @@
+{
+  "schema_version": 5,
+  "lesson_id": "argument_evidence_band_8_1_0101",
+  "meta": {
+    "title": "Is sea level rising?",
+    "skill": "argument_evidence",
+    "skill_name": "Evaluating Claims & Evidence",
+    "target_grade": 8,
+    "band_label": "Band 8.1",
+    "learning_goal": "Students will be able to locate and combine specific evidence about sea-level measurement, recent changes, and physical causes to evaluate the claim that sea level is rising.",
+    "skill_frame": "Evaluating Evidence - match quantitative data and causal explanations to the claim.",
+    "attribution": "National Ocean Service (NOAA). \"Is sea level rising?.\" National Oceanic and Atmospheric Administration. U.S. Government work (public domain).",
+    "source_url": "https://oceanservice.noaa.gov/facts/sealevel.html",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "Global sea level trends and relative sea level trends are different measurements. Just as the surface of the Earth is not flat, the surface of the ocean is also not flat—in other words, the sea surface is not changing at the same rate globally. Sea level rise at specific locations may be more or less than the global average due to many local factors: subsidence, upstream flood control, erosion, regional ocean currents, variations in land height, and whether the land is still rebounding from the compressive weight of Ice Age glaciers.\n\nSea level is primarily measured using tide stations and satellite laser altimeters. Tide stations around the globe tell us what is happening at a local level—the height of the water as measured along the coast relative to a specific point on land. Satellite measurements provide us with the average height of the entire ocean. Taken together, these tools tell us how our ocean sea levels are changing over time.",
+    "part_2": "Global sea level has been rising over the past century, and the rate has increased in recent decades. In 2014, global sea level was 2.6 inches above the 1993 average—the highest annual average in the satellite record (1993-present). Sea level continues to rise at a rate of about one-eighth of an inch per year.\n\nHigher sea levels mean that deadly and destructive storm surges push farther inland than they once did, which also means more frequent nuisance flooding. Disruptive and expensive, nuisance flooding is estimated to be from 300 percent to 900 percent more frequent within U.S. coastal communities than it was just 50 years ago.",
+    "part_3": "The two major causes of global sea level rise are thermal expansion caused by warming of the ocean (since water expands as it warms) and increased melting of land-based ice, such as glaciers and ice sheets. The ocean is absorbing more than 90 percent of the increased atmospheric heat associated with emissions from human activity.\n\nWith continued ocean and atmospheric warming, sea levels will likely rise for many centuries at rates higher than that of the current century. In the United States, almost 40 percent of the population lives in relatively high-population-density coastal areas, where sea level plays a role in flooding, shoreline erosion, and hazards from storms. Globally, eight of the world's 10 largest cities are near a coast, according to the U.N. Atlas of the Oceans."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the passage describe the two main ways scientists measure sea level, and what does each method reveal?",
+      "watch_for": "Notice the two measurement tools and the distinct information each provides.",
+      "target_clue": "Sea level is primarily measured using tide stations and satellite laser altimeters. ... Tide stations around the globe tell us what is happening at a local level—the height of the water as measured along the coast relative to a specific point on land. ... Satellite measurements provide us with the average height of the entire ocean.",
+      "coaching_guidance": "If a student mentions only one tool or only one piece of information, acknowledge what they got and prompt them to locate the other sentence that describes the second tool or the other type of information.",
+      "grading": {
+        "core_idea": "Scientists use tide stations to record local water height relative to land, and satellite laser altimeters to determine the average height of the whole ocean.",
+        "accept_ideas": [
+          "Tide stations give local sea-level readings along the coast, while satellites give a global average ocean height.",
+          "The passage says tide stations measure water height at specific coastal points and satellites measure the ocean’s overall average height."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the two measurement tools",
+            "terms": [
+              "tide",
+              "station",
+              "satellite",
+              "laser",
+              "altimeter"
+            ]
+          },
+          {
+            "label": "what each tool tells us",
+            "terms": [
+              "local",
+              "coast",
+              "global",
+              "average",
+              "height"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "sea surface is not flat",
+              "local factors",
+              "subsidence",
+              "erosion"
+            ],
+            "note": "These details appear in part 1 but do not answer the question about measurement methods."
+          }
+        ],
+        "not_required": [
+          "the list of local factors such as subsidence or erosion",
+          "the statement that the ocean surface is not flat"
+        ],
+        "confirm": "You identified both tools—tide stations for local readings and satellite altimeters for the global average—and explained what each reveals.",
+        "miss_explanation": "The answer should name both tide stations and satellite laser altimeters and state that tide stations give local water height while satellites give the ocean’s average height."
+      },
+      "two_choices": {
+        "prompt": "Which of the following statements accurately captures both the measurement methods and the information they provide?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Tide stations record local water height along the coast, whereas satellite laser altimeters give the average height of the entire ocean."
+          },
+          {
+            "key": "B",
+            "text": "Satellite laser altimeters measure local sea level at specific harbors, and tide stations calculate the global average ocean height."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A correctly pairs tide stations with local measurements and satellites with the global average.",
+        "why_wrong": "Choice B reverses the roles of the two tools, misrepresenting what each measures."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What specific figures does the passage give for the 2014 sea-level anomaly and the current annual rise rate?",
+      "watch_for": "Look for the exact numbers describing how much higher sea level was in 2014 and how fast it is increasing each year.",
+      "target_clue": "In 2014, global sea level was 2.6 inches above the 1993 average—the highest annual average in the satellite record (1993-present). ... Sea level continues to rise at a rate of about one-eighth of an inch per year.",
+      "coaching_guidance": "If a student provides only one of the two numbers, confirm that part and ask them to return to the paragraph for the missing figure.",
+      "grading": {
+        "core_idea": "In 2014 global sea level was 2.6 inches above the 1993 average, and sea level now rises about one-eighth of an inch per year.",
+        "accept_ideas": [
+          "The passage says sea level was 2.6 inches higher than the 1993 average in 2014 and is increasing at roughly 1/8 inch each year.",
+          "It reports a 2.6-inch rise over the 1993 baseline and a current growth rate of about one-eighth inch annually."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "2014 sea-level anomaly",
+            "terms": [
+              "2.6",
+              "2.6 inches",
+              "two point six"
+            ]
+          },
+          {
+            "label": "current annual rise rate",
+            "terms": [
+              "one-eighth",
+              "1/8",
+              "0.125",
+              "inch per year"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "storm surges",
+              "nuisance flooding",
+              "300 percent",
+              "900 percent"
+            ],
+            "note": "These impacts are mentioned later in part 2 but do not answer the question about numeric sea-level change."
+          }
+        ],
+        "not_required": [
+          "the claim that 2014 was the highest annual average in the satellite record",
+          "the description of storm surges pushing farther inland"
+        ],
+        "confirm": "You captured both the 2.6-inch anomaly for 2014 and the roughly one-eighth-inch-per-year rise rate.",
+        "miss_explanation": "Both the 2.6-inch figure and the one-eighth-inch-per-year rate are required to answer the question."
+      },
+      "two_choices": {
+        "prompt": "Which option correctly reports the two numbers the passage provides?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Sea level was 3.1 inches above the 1993 average in 2014, and it now rises about one-quarter of an inch each year."
+          },
+          {
+            "key": "B",
+            "text": "Sea level was 2.6 inches above the 1993 average in 2014, and it now rises about one-eighth of an inch each year."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B accurately repeats the 2.6-inch anomaly and the one-eighth-inch-per-year increase.",
+        "why_wrong": "Choice A misstates both numbers, giving values that do not appear in the passage."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "Identify the two primary physical processes driving global sea-level rise mentioned in the passage, and state how much of the added atmospheric heat the ocean absorbs.",
+      "watch_for": "Find the two causes and the percentage of heat taken up by the ocean.",
+      "target_clue": "The two major causes of global sea level rise are thermal expansion caused by warming of the ocean (since water expands as it warms) and increased melting of land-based ice, such as glaciers and ice sheets. ... The ocean is absorbing more than 90 percent of the increased atmospheric heat associated with emissions from human activity.",
+      "coaching_guidance": "If a response lists only one cause or omits the heat-absorption figure, acknowledge the correct piece and prompt the student to locate the missing detail.",
+      "grading": {
+        "core_idea": "Thermal expansion of warming ocean water and melting of land-based ice are the two main causes, and the ocean absorbs more than 90 % of the added atmospheric heat from human emissions.",
+        "accept_ideas": [
+          "The passage cites thermal expansion and ice melt as the two drivers, and says the ocean takes up over 90 % of the extra heat.",
+          "It names warming-induced expansion and glacier/ice-sheet melting, with the ocean absorbing more than ninety percent of the extra heat."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the two causes",
+            "terms": [
+              "thermal",
+              "expansion",
+              "melting",
+              "ice",
+              "glaciers"
+            ]
+          },
+          {
+            "label": "heat absorption percentage",
+            "terms": [
+              "90",
+              "ninety",
+              "percent",
+              "heat",
+              "absorbing"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "sea level will likely rise for many centuries",
+              "higher rates than the current century"
+            ],
+            "note": "These projections are in part 3 but do not answer the question about causes and heat absorption."
+          }
+        ],
+        "not_required": [
+          "the statement that almost 40 percent of the U.S. population lives in coastal areas",
+          "the fact that eight of the world’s ten largest cities are near a coast"
+        ],
+        "confirm": "You identified both thermal expansion and ice melt as the drivers, and noted that the ocean absorbs more than 90 % of the added heat.",
+        "miss_explanation": "Both the two physical causes and the >90 % heat-absorption figure must be included."
+      },
+      "two_choices": {
+        "prompt": "Which statement accurately reflects the passage’s explanation of why sea level is rising?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Thermal expansion of warming water and melting of land ice drive the rise, and the ocean absorbs over 90 % of the extra atmospheric heat."
+          },
+          {
+            "key": "B",
+            "text": "Increased river runoff and volcanic activity are the main causes, and the ocean absorbs about 50 % of the added heat."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A correctly lists thermal expansion and ice melt and the >90 % heat-absorption statistic.",
+        "why_wrong": "Choice B invents causes and a heat-absorption figure that are not in the passage."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What two specific consequences of higher sea levels does the passage highlight for U.S. coastal communities?",
+      "watch_for": "Identify the effects on storm surges and on the frequency of nuisance flooding.",
+      "target_clue": "Higher sea levels mean that deadly and destructive storm surges push farther inland than they once did, which also means more frequent nuisance flooding. ... nuisance flooding is estimated to be from 300 percent to 900 percent more frequent within U.S. coastal communities than it was just 50 years ago.",
+      "coaching_guidance": "If a student mentions only one of the two impacts, confirm it and ask them to look back for the second impact described in the same paragraph.",
+      "grading": {
+        "core_idea": "Higher sea levels cause storm surges to reach farther inland and make nuisance flooding 300-900 % more frequent in U.S. coastal communities.",
+        "accept_ideas": [
+          "The passage says storm surges push farther inland and nuisance flooding becomes 300-900 % more common.",
+          "It notes that higher sea level drives inland-reaching storm surges and a three-to-nine-fold increase in nuisance flooding."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "storm surges push farther inland",
+            "terms": [
+              "storm",
+              "surge",
+              "inland",
+              "push"
+            ]
+          },
+          {
+            "label": "nuisance flooding frequency increase",
+            "terms": [
+              "nuisance",
+              "flooding",
+              "300",
+              "900",
+              "percent",
+              "more frequent"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "sea level will likely rise for many centuries",
+              "almost 40 percent of the population lives in coastal areas"
+            ],
+            "note": "These statements are true but do not answer the question about specific consequences."
+          }
+        ],
+        "not_required": [
+          "the claim that sea level has been rising over the past century",
+          "the description of local factors affecting relative sea level"
+        ],
+        "confirm": "You captured both the inland-reaching storm surges and the 300-900 % rise in nuisance flooding frequency.",
+        "miss_explanation": "Both the storm-surge impact and the dramatic increase in nuisance flooding must be included."
+      },
+      "two_choices": {
+        "prompt": "Which option correctly lists the two impacts of higher sea levels on U.S. coasts mentioned in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Coastal erosion slows and marine biodiversity dramatically declines."
+          },
+          {
+            "key": "B",
+            "text": "Storm surges push farther inland and nuisance flooding becomes 300-900 % more frequent in coastal communities."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B accurately lists the two impacts: inland-reaching storm surges and the 300-900 % increase in nuisance flooding frequency.",
+        "why_wrong": "Choice A introduces effects (erosion slowdown, biodiversity loss) that are not discussed in the passage."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize how scientists measure sea level, the recent changes observed, and the main physical causes driving those changes, as presented in the passage.",
+      "watch_for": "Combine the measurement methods, the 2014 anomaly and rise rate, and the two causes plus the ocean’s heat-absorption percentage.",
+      "target_clue": "Sea level is primarily measured using tide stations and satellite laser altimeters. ... Tide stations around the globe tell us what is happening at a local level—the height of the water as measured along the coast relative to a specific point on land. ... Satellite measurements provide us with the average height of the entire ocean. ... In 2014, global sea level was 2.6 inches above the 1993 average—the highest annual average in the satellite record (1993-present). ... Sea level continues to rise at a rate of about one-eighth of an inch per year. ... The two major causes of global sea level rise are thermal expansion caused by warming of the ocean (since water expands as it warms) and increased melting of land-based ice, such as glaciers and ice sheets. ... The ocean is absorbing more than 90 percent of the increased atmospheric heat associated with emissions from human activity.",
+      "coaching_guidance": "If a response includes only measurement details or only the recent numbers, acknowledge that part and prompt the student to add the missing cause or heat-absorption fact.",
+      "grading": {
+        "core_idea": "Scientists use tide stations for local water-height readings and satellite laser altimeters for the global average; recent data show sea level was 2.6 inches above the 1993 average in 2014 and is rising about one-eighth inch per year; the rise is driven by thermal expansion and melting of land ice, with the ocean absorbing over 90 % of the added atmospheric heat from human emissions.",
+        "accept_ideas": [
+          "The passage says tide stations give local measurements while satellites give a global average; sea level was 2.6 inches higher than the 1993 baseline in 2014 and now rises roughly one-eighth inch annually; thermal expansion and ice melt cause the rise, and the ocean takes up more than 90 % of the extra heat.",
+          "It explains that tide stations record coastal water height and satellites record the ocean’s average height, notes a 2.6-inch anomaly in 2014 and a 1/8-inch-per-year rise, and attributes the increase to warming-induced expansion and melting ice, with >90 % of the added heat absorbed by the ocean."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "measurement methods and what they reveal",
+            "terms": [
+              "tide",
+              "station",
+              "satellite",
+              "laser",
+              "altimeter",
+              "local",
+              "global",
+              "average",
+              "height"
+            ]
+          },
+          {
+            "label": "recent change figures and primary causes with heat absorption",
+            "terms": [
+              "2.6",
+              "one-eighth",
+              "thermal",
+              "expansion",
+              "melting",
+              "ice",
+              "90",
+              "percent",
+              "heat"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "almost 40 percent of the population lives in coastal areas",
+              "eight of the world's ten largest cities are near a coast"
+            ],
+            "note": "These demographic facts are true but not required for the synthesis answer."
+          }
+        ],
+        "not_required": [
+          "the statement that sea surface is not flat",
+          "the description of local factors such as subsidence or erosion"
+        ],
+        "confirm": "You combined the measurement tools, the 2.6-inch anomaly and 1/8-inch-per-year rise, and the two causes (thermal expansion and ice melt) plus the >90 % heat-absorption fact.",
+        "miss_explanation": "A complete answer must include both how sea level is measured, the recent rise figures, and the two physical causes together with the ocean’s >90 % heat-absorption statistic."
+      },
+      "two_choices": {
+        "prompt": "Which summary best reflects the passage’s full set of evidence about sea-level rise?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Scientists use tide stations for local readings and satellite laser altimeters for global averages; sea level was 2.6 inches above the 1993 average in 2014 and now rises about one-eighth inch per year; the rise is driven by thermal expansion and melting of land ice, with the ocean absorbing more than 90 % of the added heat from human emissions."
+          },
+          {
+            "key": "B",
+            "text": "Sea level is measured only by satellites that give a global average; the passage notes a 3-inch rise since 1993 and a current increase of one-quarter inch per year; the main cause is volcanic activity, and the ocean absorbs roughly half of the extra heat."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A correctly includes the measurement methods, the 2.6-inch and one-eighth-inch figures, the two causes, and the >90 % heat-absorption statistic.",
+        "why_wrong": "Choice B misstates the measurement method, the numeric data, the causes, and the heat-absorption percentage."
+      }
+    }
+  ]
+}

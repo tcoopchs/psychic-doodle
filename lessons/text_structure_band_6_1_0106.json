@@ -1,0 +1,350 @@
+{
+  "schema_version": 5,
+  "lesson_id": "text_structure_band_6_1_0106",
+  "meta": {
+    "title": "Why is the ocean salty?",
+    "skill": "text_structure",
+    "skill_name": "Text Structure, Sequence & Cause-Effect",
+    "target_grade": 6,
+    "band_label": "Band 6.1",
+    "learning_goal": "Identify the cause-effect chain that introduces salts to the ocean and explain how those sources relate to global salinity patterns.",
+    "skill_frame": "Trace cause-effect sequences: locate each source of salt and link it to the resulting salinity distribution.",
+    "attribution": "National Ocean Service (NOAA). \"Why is the ocean salty?.\" National Oceanic and Atmospheric Administration. U.S. Government work (public domain).",
+    "source_url": "https://oceanservice.noaa.gov/facts/whysalty.html",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "Salt in the ocean comes from two sources: runoff from the land and openings in the seafloor.\n\nRocks on land are the major source of salts dissolved in seawater. Rainwater that falls on land is slightly acidic, so it erodes rocks. This releases ions that are carried away to streams and rivers that eventually feed into the ocean. Many of the dissolved ions are used by organisms in the ocean and are removed from the water. Others are not removed, so their concentrations increase over time.\n\nAnother source of salts in the ocean is hydrothermal fluids, which come from vents in the seafloor. Ocean water seeps into cracks in the seafloor and is heated by magma from the Earth’s core. The heat causes a series of chemical reactions. The water tends to lose oxygen, magnesium, and sulfates, and pick up metals such as iron, zinc, and copper from surrounding rocks. The heated water is released through vents in the seafloor, carrying the metals with it. Some ocean salts come from underwater volcanic eruptions, which directly release minerals into the ocean.",
+    "part_2": "Salt domes also contribute to the ocean's saltiness. These domes, vast deposits of salt that form over geological timescales, are found underground and undersea around the world. They are common across the continental shelf of the northwestern Gulf of America.\n\nTwo of the most prevalent ions in seawater are chloride and sodium. Together, they make up around 85 percent of all dissolved ions in the ocean. Magnesium and sulfate make up another 10 percent of the total. Other ions are found in very small concentrations. The concentration of salt in seawater (salinity) varies with temperature, evaporation, and precipitation. Salinity is generally low at the equator and at the poles, and high at mid-latitudes. The average salinity is about 35 parts per thousand. Stated in another way, about 3.5 percent of the weight of seawater comes from the dissolved salts."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "According to Part 1, how does rainwater on land lead to salts ending up in the ocean?",
+      "watch_for": "Follow the chain that starts with rain and ends with ions in seawater.",
+      "target_clue": "Rainwater that falls on land is slightly acidic, so it erodes rocks. This releases ions that are carried away to streams and rivers that eventually feed into the ocean.",
+      "coaching_guidance": "Accept answers that describe acidic rain eroding rocks, releasing ions, and rivers transporting those ions to the sea. If a student mentions organisms using ions, note that is a later step, not the primary cause.",
+      "grading": {
+        "core_idea": "Acidic rain erodes rocks, releasing ions that rivers carry into the ocean.",
+        "accept_ideas": [
+          "Rain erodes rocks, freeing ions that streams deliver to the sea.",
+          "The slightly acidic rain wears away rock, releasing ions that end up in ocean water via rivers.",
+          "Rainwater’s acidity causes erosion, which releases ions that are transported by streams into the ocean."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "process from rain to ocean",
+            "terms": [
+              "acidic",
+              "erodes",
+              "rocks",
+              "releases",
+              "ions",
+              "streams",
+              "rivers"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "organisms",
+              "use",
+              "dissolved"
+            ],
+            "note": "The passage notes organisms use some ions, but that is not the cause of salts entering the ocean."
+          }
+        ],
+        "not_required": [
+          "the phrase \"slightly acidic\"",
+          "the detail about concentrations increasing over time"
+        ],
+        "confirm": "Right. Acidic rain erodes rocks, releasing ions that rivers carry into the sea.",
+        "miss_explanation": "Rainwater’s slight acidity erodes rocks, which releases ions that streams and rivers transport to the ocean."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two explanations for how rain contributes to ocean salt:",
+        "options": [
+          {
+            "key": "A",
+            "text": "Acidic rain erodes rocks, releasing ions that rivers carry to the sea."
+          },
+          {
+            "key": "B",
+            "text": "Rainwater directly adds sodium chloride to the ocean without any intermediate steps."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage describes rainwater’s acidity eroding rocks, releasing ions that streams and rivers transport to the ocean.",
+        "why_wrong": "The passage never says rainwater itself adds sodium chloride directly; transport via rivers is required."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What chemical changes does seawater undergo as it passes through hydrothermal vents?",
+      "watch_for": "Identify what the water loses and what it gains before being released.",
+      "target_clue": "The water tends to lose oxygen, magnesium, and sulfates, and pick up metals such as iron, zinc, and copper from surrounding rocks.",
+      "coaching_guidance": "Accept answers that mention loss of oxygen, magnesium, sulfates and gain of iron, zinc, copper. If a student only mentions heating, remind them the question asks about the chemical exchange.",
+      "grading": {
+        "core_idea": "Water loses oxygen, magnesium and sulfates while gaining iron, zinc and copper as it moves through hydrothermal vents.",
+        "accept_ideas": [
+          "It sheds oxygen, magnesium and sulfates and picks up iron, zinc and copper.",
+          "The vent water loses O, Mg and sulfates and gains Fe, Zn, Cu from the rocks.",
+          "During venting, oxygen, magnesium and sulfates are removed and iron, zinc and copper are added."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "chemical exchange at vents",
+            "terms": [
+              "oxygen",
+              "magnesium",
+              "sulfates",
+              "iron",
+              "zinc",
+              "copper"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "heated",
+              "magma",
+              "core"
+            ],
+            "note": "The passage notes water is heated by magma, but the question focuses on the specific chemical losses and gains."
+          }
+        ],
+        "not_required": [
+          "the phrase \"hydrothermal fluids\"",
+          "the detail about water seeping into cracks"
+        ],
+        "confirm": "Correct. The vent water loses oxygen, magnesium and sulfates and picks up iron, zinc, and copper.",
+        "miss_explanation": "As seawater passes through hydrothermal vents, it loses oxygen, magnesium and sulfates and gains metals such as iron, zinc, and copper from surrounding rocks."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two statements about the vent chemistry:",
+        "options": [
+          {
+            "key": "A",
+            "text": "The water gains large amounts of sodium and chloride from the vents."
+          },
+          {
+            "key": "B",
+            "text": "The water loses oxygen, magnesium and sulfates and picks up iron, zinc, and copper."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly says the water loses oxygen, magnesium, sulfates and picks up iron, zinc, copper.",
+        "why_wrong": "Sodium and chloride are not mentioned as being added by hydrothermal vents."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How do salt domes add to the ocean’s overall salinity?",
+      "watch_for": "Notice the description of what salt domes are and where they are located.",
+      "target_clue": "Salt domes also contribute to the ocean's saltiness. These domes, vast deposits of salt that form over geological timescales, are found underground and undersea around the world.",
+      "coaching_guidance": "Accept answers that explain that large underground or undersea salt deposits release salt into the ocean. If a student mentions the Gulf of America region only, note that the broader contribution is the key point.",
+      "grading": {
+        "core_idea": "Large underground and undersea salt deposits (salt domes) release salt into the ocean, increasing its salinity.",
+        "accept_ideas": [
+          "Salt domes are huge underground/undersea salt deposits that leach salt into seawater.",
+          "These vast salt deposits release minerals that add to ocean salinity.",
+          "Underground and undersea salt domes contribute salt to the ocean."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "salt dome contribution",
+            "terms": [
+              "salt",
+              "domes",
+              "deposits",
+              "underground",
+              "undersea",
+              "release",
+              "contribute"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "northwestern",
+              "Gulf",
+              "America"
+            ],
+            "note": "The passage notes they are common in that region, but the region itself is not the essential idea of how domes add salt."
+          }
+        ],
+        "not_required": [
+          "the phrase \"over geological timescales\"",
+          "the specific continental shelf mention"
+        ],
+        "confirm": "Exactly. Salt domes are large underground or undersea deposits that release salt into the ocean.",
+        "miss_explanation": "Salt domes are vast underground and undersea salt deposits that release salt, thereby contributing to ocean salinity."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two statements about salt domes:",
+        "options": [
+          {
+            "key": "A",
+            "text": "Large underground and undersea salt deposits release salt into the ocean."
+          },
+          {
+            "key": "B",
+            "text": "They trap freshwater, reducing the ocean’s overall salinity."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage says salt domes contribute to the ocean’s saltiness by releasing salt.",
+        "why_wrong": "The passage does not describe domes trapping freshwater; they add salt."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Where is seawater salinity generally lower, and what does the passage say about that pattern?",
+      "watch_for": "Connect the locations mentioned with the adjective describing salinity.",
+      "target_clue": "Salinity is generally low at the equator and at the poles, and high at mid-latitudes.",
+      "coaching_guidance": "Accept answers that state salinity is low at the equator and poles and high at mid-latitudes. If a student mentions temperature or evaporation, note those are influencing factors but not the direct pattern asked for.",
+      "grading": {
+        "core_idea": "Salinity is low at the equator and the poles and high at mid-latitudes.",
+        "accept_ideas": [
+          "It is lower near the equator and the poles, higher in mid-latitude regions.",
+          "Salinity drops at the equator and poles and rises in the mid-latitudes.",
+          "The ocean is less salty at the equator and poles, more salty at mid-latitudes."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "salinity pattern",
+            "terms": [
+              "mid-latitudes",
+              "generally"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "average",
+              "35",
+              "parts",
+              "per",
+              "thousand"
+            ],
+            "note": "The average salinity value is true but not the pattern asked for."
+          }
+        ],
+        "not_required": [
+          "the exact numeric average",
+          "the phrase \"generally low\""
+        ],
+        "confirm": "Correct. Salinity is low at the equator and poles and high at mid-latitudes.",
+        "miss_explanation": "The passage states that salinity is generally low at the equator and at the poles, and high at mid-latitudes."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two descriptions of the salinity distribution:",
+        "options": [
+          {
+            "key": "A",
+            "text": "It is highest at the equator and lowest at the poles."
+          },
+          {
+            "key": "B",
+            "text": "It is low at the equator and poles, and high at mid-latitudes."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly says salinity is low at the equator and poles and high at mid-latitudes.",
+        "why_wrong": "The opposite pattern is not supported by the text."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize how the various salt sources described in the passage lead to the global pattern of salinity.",
+      "watch_for": "Link the sources (runoff, vents, volcanoes, domes) to the overall amount of salt, then connect that amount to the low-equator/high-mid-latitude distribution.",
+      "target_clue": "Salt in the ocean comes from two sources: runoff from the land and openings in the seafloor ... Salt domes also contribute to the ocean's saltiness ... Salinity is generally low at the equator and at the poles, and high at mid-latitudes.",
+      "coaching_guidance": "Accept answers that mention multiple sources adding salt to the ocean and then state that the resulting salinity is lower near the equator and poles and higher in mid-latitudes. If a student only lists sources or only describes the pattern, prompt them to connect the two ideas.",
+      "grading": {
+        "core_idea": "Runoff from land, hydrothermal vents, volcanic eruptions and salt domes all add salts to the ocean, producing a total salinity that is low at the equator and poles and high at mid-latitudes.",
+        "accept_ideas": [
+          "Land runoff, vent fluids, volcanic minerals and salt domes increase ocean salt, which is lower at the equator and poles and higher in mid-latitude regions.",
+          "Multiple sources (runoff, vents, volcanoes, domes) supply salts, and the ocean ends up less salty near the equator and poles and more salty in mid-latitude regions.",
+          "The combined input from rivers, seafloor vents, eruptions and domes raises overall salinity, which the passage says is low at the equator and poles and high at mid-latitudes."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "major salt sources",
+            "terms": [
+              "runoff",
+              "land",
+              "vents",
+              "hydrothermal",
+              "volcano",
+              "domes"
+            ]
+          },
+          {
+            "label": "salinity pattern",
+            "terms": [
+              "low",
+              "equator",
+              "poles",
+              "high",
+              "mid-latitudes",
+              "midlatitudes"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "average",
+              "35",
+              "parts",
+              "per",
+              "thousand"
+            ],
+            "note": "The average salinity figure is true but does not address the cause-effect relationship asked for."
+          }
+        ],
+        "not_required": [
+          "the exact percentages of chloride and sodium",
+          "the phrase \"about 3.5 percent of the weight\""
+        ],
+        "confirm": "Exactly. Multiple sources add salts, and the resulting salinity is low at the equator and poles and high at mid-latitudes.",
+        "miss_explanation": "Runoff, hydrothermal vents, volcanic eruptions and salt domes all contribute salts to the ocean, and the passage notes that this overall salinity is generally low at the equator and poles and high at mid-latitudes."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two summaries of the cause-effect relationship:",
+        "options": [
+          {
+            "key": "A",
+            "text": "Land runoff, hydrothermal vents, volcanic eruptions and salt domes add salts, and the ocean’s salinity is low at the equator and poles and high at mid-latitudes."
+          },
+          {
+            "key": "B",
+            "text": "Only runoff adds salt to the ocean, and salinity is the same everywhere."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage lists several sources of salt and states the global pattern of low salinity at the equator and poles and high salinity at mid-latitudes.",
+        "why_wrong": "The passage clearly mentions multiple sources and a varying salinity pattern, not a single source or uniform salinity."
+      }
+    }
+  ]
+}

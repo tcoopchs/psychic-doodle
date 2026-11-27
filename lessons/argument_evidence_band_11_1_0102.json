@@ -1,0 +1,396 @@
+{
+  "schema_version": 5,
+  "lesson_id": "argument_evidence_band_11_1_0102",
+  "meta": {
+    "title": "Eruption Extends Iwo Jima’s Beach",
+    "skill": "argument_evidence",
+    "skill_name": "Evaluating Claims & Evidence",
+    "target_grade": 11,
+    "band_label": "Band 11.1",
+    "learning_goal": "Students will evaluate how multiple satellite datasets and historical comparisons are used as evidence for a claim about new volcanic land and its likely short lifespan.",
+    "skill_frame": "Evaluating Claims & Evidence - linking observational data and past cases to assess a scientific assertion.",
+    "attribution": "NASA Science. \"Eruption Extends Iwo Jima’s Beach\" (2026-11-24). U.S. Government work (public domain).",
+    "source_url": "https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "A volcanic eruption in the shallows near Iwo Jima has extended the Japanese island’s famed black sand beaches, at least temporarily.\n\nSigns of unrest began in late October 2026. On October 27, seismic sensors recorded a sharp uptick in activity, and Japan’s Meteorological Agency reported that the first photographs of the eruption were captured. Soon after, sensors on several satellites began to capture an array of observations.\n\nThe OLI (Operational Land Imager) on Landsat 9 captured the left image on October 26, when the coast was still quiet. On November 11, Landsat 9 got its first clear view of the land the submarine volcano has built (right). A shortwave-infrared signature, a sign of the eruption’s heat, is shown in orange. A faint gray volcanic plume drifts southeast of the vent, and a streak of floating pumice stretches across the water in the same direction.\n\nA false-color backscatter radar image from the NISAR (NASA-ISRO Synthetic Aperture Radar) satellite offered an even earlier look at the eruption. On October 28, despite heavy cloud cover, the radar detected a large disturbance in the water in the same area that erupted in December 2023. When the clouds cleared in early November, the MODIS (Moderate Resolution Imaging Spectroradiometer) and VIIRS (Visible Infrared Imaging Radiometer Suite) sensors on NASA and NOAA satellites also captured signs of the ongoing eruption’s volcanic plumes and infrared signature.",
+    "part_2": "Japan’s Coast Guard released a report on November 16 confirming the formation of new land connected to the pre-existing beach. The eruption appears to have added roughly 50 hectares (125 acres) of new beach, about the area of 90 American football fields. That would enlarge the island by about 1.7 percent. The new land adjoins the southeast beach where American troops landed on February 19, 1945, beginning one of the bloodiest battles in the history of the U.S. Marines.\n\nThe location of the eruption is no surprise to scientists. In addition to the 2023 eruption off the southeast coast, Iwo Jima had an eruption off its west coast in August 2025, said Daniel Slayback, a scientist at NASA’s Goddard Space Flight Center.\n\nHow long the new land will persist remains an open question. New land created by the 2023 eruption succumbed to wave action after just a few weeks, Slayback said. New land on volcanic islands has persisted more than a decade only a handful of times in recent times, including at Capelinhos, Surtsey, McDonald Island, and Home Reef, he added. “I imagine we’ll see this new land wash away within a few months,” he said. “But we’ll have to wait and see.”\n\nAmong the scientists watching closely is James Garvin, the chief scientist at Goddard and a geologist with a long-standing interest in how underwater volcanic eruptions create new islands and other landforms.",
+    "part_3": "Typically, tephra-dominated eruptions like this form new land that is quickly “attacked” by ocean waves and other hydrologic forces, Garvin explained. An exception is when the eruption also injects certain types of lava that “cement” the ash into stronger material. “If we do see injection of basaltic-andesitic lava within the new materials, then it’s possible the new land could follow a pattern different from what we monitored in 2023,” he said.\n\nNISAR will be especially valuable for tracking the site, Garvin said, because it makes frequent, high-resolution interferometric observations through clouds and can show whether the new land erodes, subsides, or grows. The satellite has already recorded major changes at the eruption site between October 28 and November 11.\n\nNASA scientists will also analyze sub-meter-resolution imagery from commercial satellites through NASA’s Commercial Satellite Data Acquisition Program. These images can reveal subtle deformation features like rilles, fractures, and cracks that offer clues about the stability of the new land.\n\nBoth Slayback and Garvin have studied new volcanic land before. They were part of a team that monitored new land in the Kingdom of Tonga after an eruption in the Southwest Pacific but before most of it was obliterated during the highly explosive Hunga Tonga-Hunga Ha‘apai caldera collapse and eruption in January 2022."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "Evaluate which satellite instrument provides the strongest early evidence for the eruption and describe the observation it recorded.",
+      "watch_for": "Identify the first instrument mentioned and note the specific feature it detected despite cloud cover.",
+      "target_clue": "A false-color backscatter radar image from the NISAR (NASA-ISRO Synthetic Aperture Radar) satellite offered an even earlier look at the eruption. On October 28, despite heavy cloud cover, the radar detected a large disturbance in the water in the same area that erupted in December 2023.",
+      "coaching_guidance": "If a response names the radar but omits the disturbance, or mentions the disturbance without naming the radar, acknowledge the half they captured and prompt them to locate the missing piece in the same sentence.",
+      "grading": {
+        "core_idea": "The NISAR radar gave the earliest view on Oct 28 and detected a large disturbance in the water despite heavy cloud cover.",
+        "accept_ideas": [
+          "NISAR’s radar was the first to see the eruption on Oct 28, spotting a big water disturbance even though clouds were thick.",
+          "The earliest detection came from the NISAR synthetic-aperture radar on Oct 28, which recorded a large disturbance in the water."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the instrument that provided the earliest view",
+            "terms": [
+              "NISAR",
+              "radar",
+              "synthetic",
+              "aperture",
+              "satellite"
+            ]
+          },
+          {
+            "label": "the observed feature indicating eruption",
+            "terms": [
+              "disturbance",
+              "water",
+              "large",
+              "large disturbance",
+              "feature"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Landsat",
+              "OLI",
+              "MODIS",
+              "VIIRS",
+              "pumice"
+            ],
+            "note": "These instruments are mentioned later in Part 1 but are not the earliest view described in the target clue."
+          }
+        ],
+        "not_required": [
+          "the exact date of October 28",
+          "the mention of December 2023 eruption"
+        ],
+        "confirm": "Exactly—you identified the NISAR radar as the first instrument and the large water disturbance it recorded.",
+        "miss_explanation": "The answer should name the NISAR radar and note that it detected a large disturbance in the water on Oct 28 despite cloud cover."
+      },
+      "two_choices": {
+        "prompt": "Choose the statement that accurately captures both the instrument and the observation described above.",
+        "options": [
+          {
+            "key": "A",
+            "text": "The NISAR radar gave the earliest view on Oct 28, detecting a large disturbance in the water despite heavy clouds."
+          },
+          {
+            "key": "B",
+            "text": "Landsat 9’s OLI captured the first clear image on Oct 26, showing an orange heat signature."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A names the NISAR radar and the large water disturbance, matching the passage.",
+        "why_wrong": "Choice B describes a later Landsat observation and does not mention the earliest radar detection."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "Assess how the November 11 Landsat 9 image contributes to understanding the eruption by identifying the three visual features it shows.",
+      "watch_for": "Locate the sentence that lists each separate feature and note all three details.",
+      "target_clue": "On November 11, Landsat 9 got its first clear view of the land the submarine volcano has built (right). A shortwave-infrared signature, a sign of the eruption’s heat, is shown in orange. A faint gray volcanic plume drifts southeast of the vent, and a streak of floating pumice stretches across the water in the same direction.",
+      "coaching_guidance": "If a student mentions only one or two of the features, confirm those and ask them to return to the same sentence for any remaining details.",
+      "grading": {
+        "core_idea": "The image showed a shortwave-infrared heat signature in orange, a faint gray volcanic plume drifting southeast, and a streak of floating pumice across the water.",
+        "accept_ideas": [
+          "An orange shortwave-infrared heat signature, a gray plume moving southeast, and floating pumice stretching across the sea.",
+          "The Landsat 9 photo displayed a heat signature in orange, a southeast-drifting gray plume, and a line of pumice on the water."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "heat-signature feature",
+            "terms": [
+              "shortwave",
+              "infrared",
+              "heat",
+              "orange",
+              "signature"
+            ]
+          },
+          {
+            "label": "plume and pumice features",
+            "terms": [
+              "plume",
+              "gray",
+              "pumice",
+              "streak",
+              "floating",
+              "southeast"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "NISAR",
+              "radar",
+              "disturbance",
+              "October",
+              "cloud"
+            ],
+            "note": "These details belong to the earlier radar observation, not the November 11 Landsat image."
+          }
+        ],
+        "not_required": [
+          "the exact date November 11",
+          "the phrase “right” indicating the image side"
+        ],
+        "confirm": "Correct—you identified the orange infrared heat signature, the gray plume moving southeast, and the floating pumice streak.",
+        "miss_explanation": "The answer must include all three: the shortwave-infrared heat signature (orange), the faint gray plume drifting southeast, and the streak of floating pumice across the water."
+      },
+      "two_choices": {
+        "prompt": "Select the description that fully reflects the three features shown in the November 11 Landsat 9 image.",
+        "options": [
+          {
+            "key": "A",
+            "text": "The image displayed an orange shortwave-infrared heat signature, a faint gray plume drifting southeast, and a streak of floating pumice across the water."
+          },
+          {
+            "key": "B",
+            "text": "It showed only an orange plume of ash and a bright spot of lava."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A accurately lists the orange shortwave-infrared heat signature, the faint gray plume drifting southeast, and the streak of floating pumice across the water as described in the passage.",
+        "why_wrong": "Choice B mischaracterizes the features, mentioning an orange plume of ash and a bright spot of lava, which are not present in the passage."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Interpret the Coast Guard’s figures: how does the reported new beach area and its percentage increase support the claim that the eruption noticeably expanded the island?",
+      "watch_for": "Find the Coast Guard report details that give both the size of the new land and the island-wide growth figure.",
+      "target_clue": "The eruption appears to have added roughly 50 hectares (125 acres) of new beach, about the area of 90 American football fields. That would enlarge the island by about 1.7 percent.",
+      "coaching_guidance": "If a response gives only the area or only the percentage, acknowledge that part and prompt the student to locate the missing figure in the same paragraph.",
+      "grading": {
+        "core_idea": "The eruption added roughly 50 hectares (125 acres) of new beach, enlarging the island by about 1.7 percent.",
+        "accept_ideas": [
+          "About 50 hectares (125 acres) of new beach were created, which would increase Iwo Jima’s size by roughly 1.7 percent.",
+          "The new land is estimated at 50 ha (125 ac) and would make the island about 1.7 % larger."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "quantity of new beach area",
+            "terms": [
+              "50",
+              "fifty",
+              "hectares",
+              "125",
+              "acres",
+              "new beach",
+              "area"
+            ]
+          },
+          {
+            "label": "percentage increase for the island",
+            "terms": [
+              "1.7",
+              "percent",
+              "enlarge",
+              "increase",
+              "growth"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Capelinhos",
+              "Surtsey",
+              "McDonald",
+              "Home Reef",
+              "2023"
+            ],
+            "note": "These historical examples appear later in the passage and do not give the size or percent increase."
+          }
+        ],
+        "not_required": [
+          "the comparison to 90 football fields",
+          "the exact date of the Coast Guard report"
+        ],
+        "confirm": "Exactly—you reported the 50 hectares (125 acres) figure and the 1.7 % island growth.",
+        "miss_explanation": "Both the area (≈ 50 ha/125 ac) and the 1.7 % increase must be included."
+      },
+      "two_choices": {
+        "prompt": "Pick the statement that correctly combines the new-land size with the island-wide growth percentage.",
+        "options": [
+          {
+            "key": "A",
+            "text": "The eruption added roughly 50 hectares (125 acres) of new beach, enlarging the island by about 1.7 percent."
+          },
+          {
+            "key": "B",
+            "text": "The eruption created about 100 hectares of new land, increasing the island’s size by roughly 3 percent."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A matches the Coast Guard figures for area and percentage.",
+        "why_wrong": "Choice B doubles both numbers and does not reflect the passage."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "Analyze Garvin’s statement: which lava type could cement the ash, and why is this important for the new land’s potential durability?",
+      "watch_for": "Locate the sentence where Garvin explains an exception to the usual rapid erosion of tephra-dominated islands.",
+      "target_clue": "An exception is when the eruption also injects certain types of lava that “cement” the ash into stronger material. “If we do see injection of basaltic-andesitic lava within the new materials, then it’s possible the new land could follow a pattern different from what we monitored in 2023,” he said.",
+      "coaching_guidance": "If a student mentions only the lava type or only the cementing effect, confirm that part and ask them to retrieve the missing detail from the same passage.",
+      "grading": {
+        "core_idea": "Injection of basalt-andesitic lava could cement the ash into stronger material, potentially allowing the new land to persist longer.",
+        "accept_ideas": [
+          "Basaltic-andesitic lava can cement ash into a tougher substance, which might let the new island resist wave erosion.",
+          "If basaltic-andesitic lava is injected, it “cements” the ash, creating stronger material that could change the erosion pattern."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "lava type that could cement the ash",
+            "terms": [
+              "basaltic",
+              "andesitic",
+              "basaltic-andesitic",
+              "lava"
+            ]
+          },
+          {
+            "label": "effect on the ash material",
+            "terms": [
+              "cement",
+              "stronger",
+              "material",
+              "cements",
+              "strengthen"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "tephra",
+              "waves",
+              "hydrologic",
+              "attack"
+            ],
+            "note": "These describe the usual rapid erosion but not the exception involving lava."
+          }
+        ],
+        "not_required": [
+          "the exact quote “If we do see injection…\"",
+          "the reference to 2023 monitoring"
+        ],
+        "confirm": "Correct—you identified basaltic-andesitic lava and its cementing effect on the ash.",
+        "miss_explanation": "Both the specific lava type (basaltic-andesitic) and its role in cementing ash into stronger material must be mentioned."
+      },
+      "two_choices": {
+        "prompt": "Choose the option that accurately reflects Garvin’s explanation of how certain lava could alter the erosion pattern.",
+        "options": [
+          {
+            "key": "A",
+            "text": "Basaltic-andesitic lava can cement ash into stronger material, potentially allowing the new land to resist wave erosion."
+          },
+          {
+            "key": "B",
+            "text": "Basaltic lava would increase the ash’s fragility, making the island erode even faster."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A correctly states that basaltic-andesitic lava can cement ash into a stronger material, matching Garvin’s point.",
+        "why_wrong": "Choice B incorrectly claims basaltic lava makes ash more fragile, which contradicts the passage."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize how the passage combines satellite observations with historical examples to support the claim that the new land is likely temporary.",
+      "watch_for": "Identify the evidence from the satellite data and the past eruptions that together suggest a short lifespan for the new beach.",
+      "target_clue": "A false-color backscatter radar image from the NISAR (NASA-ISRO Synthetic Aperture Radar) satellite offered an even earlier look at the eruption. On October 28, despite heavy cloud cover, the radar detected a large disturbance in the water ... When the clouds cleared in early November, the MODIS (Moderate Resolution Imaging Spectroradiometer) and VIIRS (Visible Infrared Imaging Radiometer Suite) sensors on NASA and NOAA satellites also captured signs of the ongoing eruption’s volcanic plumes and infrared signature. ... New land created by the 2023 eruption succumbed to wave action after just a few weeks, Slayback said. New land on volcanic islands has persisted more than a decade only a handful of times in recent times, including at Capelinhos, Surtsey, McDonald Island, and Home Reef, he added.",
+      "coaching_guidance": "If a student mentions only the satellite data or only the historical cases, acknowledge that part and prompt them to include the missing evidence type from the same combined excerpt.",
+      "grading": {
+        "core_idea": "Satellite observations (NISAR radar, MODIS, VIIRS) document the new land’s formation, while historical examples (the 2023 land washed away after weeks and the rarity of islands persisting over a decade) indicate the new beach is probably temporary.",
+        "accept_ideas": [
+          "The radar, MODIS and VIIRS images show the eruption’s fresh material, and past eruptions—especially the 2023 land that vanished in weeks and the few islands that lasted over ten years—suggest the new beach will not last long.",
+          "Satellite data captured the eruption’s plume and heat, and history shows the 2023 island disappeared after weeks and long-lived islands are rare, supporting the idea that this new land is temporary."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "satellite evidence of new land formation",
+            "terms": [
+              "NISAR",
+              "radar",
+              "MODIS",
+              "VIIRS",
+              "plume",
+              "infrared",
+              "satellite",
+              "image"
+            ]
+          },
+          {
+            "label": "historical precedent indicating short lifespan",
+            "terms": [
+              "2023",
+              "weeks",
+              "wave",
+              "washed away",
+              "decade",
+              "Capelinhos",
+              "Surtsey",
+              "McDonald",
+              "Home Reef",
+              "rare"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "50 hectares",
+              "1.7 percent",
+              "Coast Guard",
+              "new beach area"
+            ],
+            "note": "These size figures are factual but do not address the evidence about temporality."
+          }
+        ],
+        "not_required": [
+          "the exact phrase “cement” used for lava",
+          "the names of the scientists Slayback and Garvin"
+        ],
+        "confirm": "Well done—you linked the satellite detections with the historical pattern of rapid erosion, showing why the new land is expected to be short-lived.",
+        "miss_explanation": "The answer must mention both the satellite observations (NISAR, MODIS, VIIRS) and the historical examples (2023 land washed away after weeks and the rarity of islands persisting >10 years)."
+      },
+      "two_choices": {
+        "prompt": "Select the synthesis that best reflects how the passage uses data and history to argue the new land’s temporary nature.",
+        "options": [
+          {
+            "key": "A",
+            "text": "The Coast Guard measured a 1.7 percent island growth, and scientists predict the new land will expand indefinitely."
+          },
+          {
+            "key": "B",
+            "text": "Satellite radar and imaging sensors captured the eruption’s fresh material, and past eruptions—especially the 2023 land that vanished after weeks and the few islands that lasted over a decade—show that the new beach is likely to be short-lived."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B accurately combines satellite evidence with historical cases that together suggest the new land is temporary.",
+        "why_wrong": "Choice A focuses only on size increase and makes an unsupported claim about indefinite expansion, which the passage does not state."
+      }
+    }
+  ]
+}

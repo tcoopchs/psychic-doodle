@@ -1,0 +1,379 @@
+{
+  "schema_version": 5,
+  "lesson_id": "inference_band_7_1_0104",
+  "meta": {
+    "title": "From \"The Adventure of the Speckled Band\"",
+    "skill": "inference",
+    "skill_name": "Making Inferences",
+    "target_grade": 7,
+    "band_label": "Band 7.1",
+    "learning_goal": "Use explicit details from the passage to infer what is happening beyond the stated words.",
+    "skill_frame": "Make inferences by linking concrete textual evidence to unstated meaning.",
+    "attribution": "Doyle, Arthur Conan. \"The Adventure of the Speckled Band,\" in The Adventures of Sherlock Holmes (1892). Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/The_Adventures_of_Sherlock_Holmes_(1892,_US)/The_Adventure_of_the_Speckled_Band",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "It was early in April in the year '83 that I woke one morning to find Sherlock Holmes standing, fully dressed, by the side of my bed. He was a late riser as a rule, and as the clock on the mantel-piece showed me that it was only a quarter past seven, I blinked up at him in some surprise, and perhaps just a little resentment, for I was myself regular in my habits.\n\n\"Very sorry to knock you up, Watson,\" said he, \"but it's the common lot this morning. Mrs. Hudson has been knocked up, she retorted upon me, and I on you.\"\n\n\"No; a client. It seems that a young lady has arrived in a considerable state of excitement, who insists upon seeing me. She is waiting now in the sitting-room. Now, when young ladies wander about the metropolis at this hour of the morning, and knock sleepy people up out of their beds, I presume that it is something very pressing which they have to communicate. Should it prove to be an interesting case, you would, I am sure, wish to follow it from the outset. I thought, at any rate, that I should call you and give you the chance.\"",
+    "part_2": "I had no keener pleasure than in following Holmes in his professional investigations, and in admiring the rapid deductions, as swift as intuitions, and yet always founded on a logical basis, with which he unravelled the problems which were submitted to him. I rapidly threw on my clothes, and was ready in a few minutes to accompany my friend down to the sitting-room. A lady dressed in black and heavily veiled, who had been sitting in the window, rose as we entered.\n\n\"Good-morning, madam,\" said Holmes, cheerily. \"My name is Sherlock Holmes. This is my intimate friend and associate, Dr. Watson, before whom you can speak as freely as before myself. Ha! I am glad to see that Mrs. Hudson has had the good sense to light the fire. Pray draw up to it, and I shall order you a cup of hot coffee, for I observe that you are shivering.\"\n\n\"It is not cold which makes me shiver,\" said the woman, in a low voice, changing her seat as requested.",
+    "part_3": "\"It is fear, Mr. Holmes. It is terror.\" She raised her veil as she spoke, and we could see that she was indeed in a pitiable state of agitation, her face all drawn and gray, with restless, frightened eyes, like those of some hunted animal. Her features and figure were those of a woman of thirty, but her hair was shot with premature gray, and her expression was weary and haggard. Sherlock Holmes ran her over with one of his quick, all-comprehensive glances.\n\n\"You must not fear,\" said he, soothingly, bending forward and patting her forearm. \"We shall soon set matters right, I have no doubt. You have come in by train this morning, I see.\"\n\n\"No, but I observe the second half of a return ticket in the palm of your left glove. You must have started early, and yet you had a good drive in a dog-cart, along heavy roads, before you reached the station.\"\n\nThe lady gave a violent start, and stared in bewilderment at my companion.\n\n\"There is no mystery, my dear madam,\" said he, smiling. \"The left arm of your jacket is spattered with mud in no less than seven places. The marks are perfectly fresh. There is no vehicle save a dog-cart which throws up mud in that way, and then only when you sit on the left-hand side of the driver.\""
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "Why does Holmes think the early-morning visit is important?",
+      "watch_for": "Notice how Holmes describes the reason a young lady would wake someone at this hour.",
+      "target_clue": "Now, when young ladies wander about the metropolis at this hour of the morning, and knock sleepy people up out of their beds, I presume that it is something very pressing which they have to communicate.",
+      "coaching_guidance": "Guide the student to the phrase \"something very pressing\". If they mention a generic reason (e.g., \"she needs help\"), ask them to point to the exact wording that signals urgency. Validate any answer that cites the word \"pressing\" or a synonym that captures the urgency.",
+      "grading": {
+        "core_idea": "Holmes believes the client has something very pressing to tell him.",
+        "accept_ideas": [
+          "She has a pressing matter.",
+          "It is an urgent case that needs immediate attention.",
+          "The lady has something important to communicate."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the nature of the matter the client brings",
+            "terms": [
+              "pressing",
+              "urgent",
+              "important",
+              "crucial",
+              "critical"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Mrs. Hudson",
+              "knocked up",
+              "quarter past seven",
+              "clock"
+            ],
+            "note": "These details appear in Part 1 but do not explain why the visit matters."
+          },
+          {
+            "terms": [
+              "coffee",
+              "fire",
+              "light"
+            ],
+            "note": "Mentioned later, unrelated to the inference about urgency."
+          }
+        ],
+        "not_required": [
+          "the exact time on the clock",
+          "Mrs. Hudson's condition"
+        ],
+        "confirm": "Exactly. Holmes infers that the lady has a very pressing matter to discuss.",
+        "miss_explanation": "The passage does not say she is simply polite or that she wants tea; it says she has something very pressing to communicate."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — which one matches Holmes's inference about why the lady woke them?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She has something very pressing to communicate."
+          },
+          {
+            "key": "B",
+            "text": "She simply wanted a cup of tea."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The text explicitly says \"something very pressing which they have to communicate.\"",
+        "why_wrong": "There is no mention of tea; the reason given is urgency, not a beverage."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What does the woman say is the real cause of her shivering?",
+      "watch_for": "Compare her statement about cold with her later explanation of fear.",
+      "target_clue": "\"It is not cold which makes me shiver,\" said the woman, in a low voice, changing her seat as requested. ... \"It is fear, Mr. Holmes. It is terror.\"",
+      "coaching_guidance": "Direct the student to the contrast between \"not cold\" and the later admission of \"fear\" and \"terror.\" If they answer with \"she is cold,\" ask them to locate the sentence that denies cold as the cause.",
+      "grading": {
+        "core_idea": "She shivers because she is frightened, not because she is cold.",
+        "accept_ideas": [
+          "She is trembling from fear.",
+          "The shivering is caused by terror.",
+          "She feels terror, not cold."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "emotional cause of shivering",
+            "terms": [
+              "fear",
+              "terror",
+              "fright",
+              "agitation",
+              "panic"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "cold",
+              "temperature",
+              "winter"
+            ],
+            "note": "The passage explicitly denies cold as the cause."
+          },
+          {
+            "terms": [
+              "low voice",
+              "changing seat"
+            ],
+            "note": "These are true details but irrelevant to the cause of shivering."
+          }
+        ],
+        "not_required": [
+          "the woman's low voice",
+          "the fact that she changed seats"
+        ],
+        "confirm": "Right. She tells Holmes the shiver comes from fear and terror, not from cold.",
+        "miss_explanation": "The passage says \"It is not cold which makes me shiver\" and then names \"fear\" and \"terror\" as the cause."
+      },
+      "two_choices": {
+        "prompt": "Which reading correctly captures the woman's explanation for her shivering?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She is shivering because she is cold."
+          },
+          {
+            "key": "B",
+            "text": "She is shivering because she is terrified."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "She explicitly says \"It is fear, Mr. Holmes. It is terror.\"",
+        "why_wrong": "The text directly denies cold as the reason."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How does Holmes read the mud spots on the woman's jacket?",
+      "watch_for": "Look at Holmes's explanation of the vehicle and the seat position that creates those marks.",
+      "target_clue": "The left arm of your jacket is spattered with mud in no less than seven places. The marks are perfectly fresh. There is no vehicle save a dog-cart which throws up mud in that way, and then only when you sit on the left-hand side of the driver.",
+      "coaching_guidance": "Encourage the student to connect \"left-hand side\" with the dog-cart. If they mention only \"mud\" without the seat detail, ask them what Holmes says about where the rider must have been seated.",
+      "grading": {
+        "core_idea": "The mud shows she rode on the left side of a dog-cart.",
+        "accept_ideas": [
+          "She was seated on the left-hand side of the driver in a dog-cart.",
+          "The pattern of mud indicates a left-side position in a dog-cart.",
+          "The fresh mud marks point to a dog-cart ride with her on the left."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "evidence from mud pattern",
+            "terms": [
+              "dog-cart",
+              "left-hand side",
+              "driver",
+              "spattered",
+              "fresh"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "fell",
+              "puddle",
+              "walking"
+            ],
+            "note": "The passage never mentions a fall; the mud is linked to a vehicle."
+          },
+          {
+            "terms": [
+              "seven places",
+              "exact number"
+            ],
+            "note": "The count is true but does not itself explain the cause."
+          }
+        ],
+        "not_required": [
+          "the exact number of spots",
+          "the freshness of the mud"
+        ],
+        "confirm": "Correct. Holmes concludes the mud marks mean she sat on the left side of a dog-cart.",
+        "miss_explanation": "He links the fresh mud on the left arm of the jacket to a dog-cart ride with the rider on the left-hand side of the driver."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation aligns with Holmes's deduction about the mud?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She was seated on the left side of a dog-cart."
+          },
+          {
+            "key": "B",
+            "text": "She slipped into a mud puddle while walking."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Holmes explicitly ties the mud pattern to a dog-cart and the left-hand side of the driver.",
+        "why_wrong": "There is no mention of a puddle or a slip; the mud is described as vehicle-related."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What does the half-ticket the woman shows reveal about her travel that morning?",
+      "watch_for": "Notice the detail about the return ticket and Holmes's comment on an early start.",
+      "target_clue": "No, but I observe the second half of a return ticket in the palm of your left glove. You must have started early, and yet you had a good drive in a dog-cart, along heavy roads, before you reached the station.",
+      "coaching_guidance": "Prompt the student to link \"second half of a return ticket\" with the idea that she had already begun her journey. If they only note the ticket exists, ask what Holmes infers from the word \"second half\" and \"started early\".",
+      "grading": {
+        "core_idea": "She had already begun her journey earlier that day, as shown by the half-return ticket and the early dog-cart ride.",
+        "accept_ideas": [
+          "She started early and already traveled before reaching the station.",
+          "The ticket half indicates she was part-way through a round trip.",
+          "She possessed a return ticket, meaning she had already made the first leg of the trip."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "evidence of prior travel",
+            "terms": [
+              "return ticket",
+              "second half",
+              "started early",
+              "dog-cart",
+              "drive",
+              "station"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "missed train",
+              "late arrival"
+            ],
+            "note": "These ideas are not stated; the passage says she started early."
+          },
+          {
+            "terms": [
+              "glove color",
+              "heavy roads"
+            ],
+            "note": "True details but not central to the inference about travel timing."
+          }
+        ],
+        "not_required": [
+          "the glove she holds the ticket in",
+          "the description of the roads"
+        ],
+        "confirm": "Exactly. The ticket half and Holmes's comment show she had already begun traveling earlier that morning.",
+        "miss_explanation": "She shows a second half of a return ticket, and Holmes notes she \"must have started early\" before reaching the station."
+      },
+      "two_choices": {
+        "prompt": "Which reading correctly reflects what the ticket tells us about her journey?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She is about to begin a new trip."
+          },
+          {
+            "key": "B",
+            "text": "She has already begun her travel earlier that day."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage mentions a \"second half of a return ticket\" and that she \"must have started early\" before reaching the station.",
+        "why_wrong": "The text does not say she is just starting; it indicates she is already partway through a round trip."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Putting together the mud, the ticket, and her agitation, what overall picture does Holmes form of the woman's recent experience?",
+      "watch_for": "Connect the physical clues (mud, ticket) with the emotional clue (fear/terror).",
+      "target_clue": "\"It is fear, Mr. Holmes. It is terror.\" ... \"The left arm of your jacket is spattered with mud in no less than seven places. The marks are perfectly fresh. There is no vehicle save a dog-cart which throws up mud in that way, and then only when you sit on the left-hand side of the driver.\" ... \"No, but I observe the second half of a return ticket in the palm of your left glove. You must have started early, and yet you had a good drive in a dog-cart, along heavy roads, before you reached the station.\"",
+      "coaching_guidance": "Ask the student to synthesize: the mud shows a recent dog-cart ride on the left side, the ticket shows she had already begun a round trip, and her fear explains her agitation. If they mention only one piece, prompt them to bring in the other evidence.",
+      "grading": {
+        "core_idea": "Holmes concludes the woman is a terrified traveler who has just come from a dog-cart ride, already partway through a round trip, and her fear explains her agitation.",
+        "accept_ideas": [
+          "She is frightened after a recent dog-cart ride and is already on a return journey.",
+          "The mud and ticket prove she rode a dog-cart on the left side, started early, and now she is terrified.",
+          "Holmes sees a scared woman who has just traveled by dog-cart and is midway through a trip."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "physical clues of travel",
+            "terms": [
+              "mud",
+              "dog-cart",
+              "left side",
+              "ticket",
+              "return",
+              "started early"
+            ]
+          },
+          {
+            "label": "emotional clue",
+            "terms": [
+              "fear",
+              "terror",
+              "agitation",
+              "shiver"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "needs coffee",
+              "fire lit"
+            ],
+            "note": "These are true details from earlier parts but do not contribute to the overall inference."
+          },
+          {
+            "terms": [
+              "Mrs. Hudson",
+              "knocked up"
+            ],
+            "note": "Relevant to the scene but unrelated to the woman's recent experience."
+          }
+        ],
+        "not_required": [
+          "Holmes offering coffee",
+          "the time shown on the clock"
+        ],
+        "confirm": "Correct. Holmes pieces together the mud, ticket, and terror to picture a frightened traveler who has just completed a dog-cart ride and is already partway through a journey.",
+        "miss_explanation": "The passage gives three strands: her fear, the fresh mud on the left side indicating a dog-cart ride, and the half-return ticket showing she started early. Holmes combines them to see a terrified woman who has just traveled."
+      },
+      "two_choices": {
+        "prompt": "Which synthesis best matches Holmes's overall inference about the woman?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She is a terrified woman who has just come from a dog-cart ride and is already partway through a round trip."
+          },
+          {
+            "key": "B",
+            "text": "She is simply cold, shivering from the chill, and asks for a blanket to keep warm."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Holmes links her fear, the mud from a dog-cart, and the half-return ticket to form that picture.",
+        "why_wrong": "The passage never mentions cold or a blanket; the inference is built on fear, mud, and the ticket."
+      }
+    }
+  ]
+}

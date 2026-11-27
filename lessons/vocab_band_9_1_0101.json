@@ -1,0 +1,371 @@
+{
+  "schema_version": 5,
+  "lesson_id": "vocab_band_9_1_0101",
+  "meta": {
+    "title": "Hand Gestures and How They Help Children Learn",
+    "skill": "vocab",
+    "skill_name": "Word Meaning in Context",
+    "target_grade": 9,
+    "band_label": "Band 9.1",
+    "learning_goal": "Determine the meaning of specific vocabulary words about gestures by using context clues in the passage.",
+    "skill_frame": "Infer word meanings from surrounding sentences and examples.",
+    "attribution": "Sharice Clough, Caitlin Hilverman. \"HAND GESTURES AND HOW THEY HELP CHILDREN LEARN.\" Frontiers for Young Minds (2018).",
+    "source_url": "https://doi.org/10.3389/frym.2018.00029",
+    "license": "CC BY 4.0 (Frontiers for Young Minds)"
+  },
+  "passage": {
+    "part_1": "When we talk, we often make hand movements called gestures at the same time. Although just about everyone gestures when they talk, we usually do not even notice the gestures. Our hand gestures play an important role in helping us learn and remember! When we see other people gesturing when they talk—or when we gesture when we talk ourselves—we are more likely to remember the information being talked about than if gestures were not involved. Our hand gestures can even indicate when we are ready to learn new things! In this article, we explain how gestures can help learning. To investigate this, we studied children learning a new mathematical concept called equivalence. We hope that this article will help you notice when you, your friends and family, and your teachers are gesturing, and that it will help you understand how those gestures can help people learn.",
+    "part_2": "We all make spontaneous hand movements, called gestures, when we talk. These co-speech gestures are produced in rhythm with our speech and are related to the meaning of what we are saying. For example, when talking about attending a piano recital, you might move your fingers right and left in front of you to illustrate what playing a piano looks like.\n\nThere are several different types of gestures that serve different purposes. Some gestures describe objects or actions, like the piano example above. These are called iconic gestures, because they create a picture. Sometimes our gestures do not make pictures, but they move in rhythm with our speech. These are called beat gestures, because they follow the beat of our speech. For example, you might flick both wrists downward when saying the word amazing in the following sentence: “The recital was amazing.” These gestures can help the speaker emphasize certain words. Deictic (DIKE-tick) gestures help the speaker direct the listener’s attention by pointing something out. For example, at a recital, you might use your forefinger to point toward the pianist when whispering to your friend about a song that you particularly enjoyed.",
+    "part_3": "These terms for the different types of gestures are useful for the people who study gestures, including psychologists, cognitive scientists, linguists, and neuroscientists. These scientists often study related ideas: psychologists study thinking and human behavior, cognitive scientists study thinking and learning, linguists study language and communication, and neuroscientists study the structure and function of the brain. Many different researchers are beginning to study co-speech gestures, because they can tell us more about what is happening in people’s minds.\n\nEven though gestures are related to speech, they can sometimes show us information that is not present in speech. For example, if I said, “I caught a fish last weekend,” you would not know how big it was. What if, while telling you I caught a fish, I put my hands out 18 inches apart? (). You would know I caught a big fish, even though I did not say anything about its size! People use gestures to convey information that is not present in speech, and they sometimes do this without even realizing it. The listener uses the unstated information in the gesture to understand what is being said. Gestures can be helpful to both the listener viewing the gestures and to the speaker producing them, and we are going to tell you how."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "In Part 2, how does the passage define “iconic gestures,” and which wording signals that definition?",
+      "watch_for": "Locate the sentence that introduces the term and the clause that follows it.",
+      "target_clue": "These are called iconic gestures, because they create a picture.",
+      "coaching_guidance": "Accept any clear statement that iconic gestures are gestures that describe objects or actions and form a visual picture for the listener. If a response mentions “visual” or “illustrate” together with the term iconic, confirm it. Do not accept answers that only repeat the word iconic without explaining its function.",
+      "grading": {
+        "core_idea": "Iconic gestures are gestures that describe objects or actions and create a visual picture in the listener’s mind.",
+        "accept_ideas": [
+          "Iconic gestures are picture-making gestures that illustrate what is being talked about.",
+          "They are gestures that form a visual image by describing an object or action.",
+          "Gestures that create a visual picture of the subject are called iconic."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the purpose of the gesture",
+            "terms": [
+              "visual",
+              "illustrate",
+              "describe",
+              "object",
+              "action"
+            ]
+          },
+          {
+            "label": "the label being defined",
+            "terms": [
+              "iconic"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "flick both wrists downward",
+              "amazing",
+              "beat gestures"
+            ],
+            "note": "This is an example of beat gestures, not the definition of iconic gestures."
+          }
+        ],
+        "not_required": [
+          "the piano example that precedes the definition",
+          "the phrase “create a picture”"
+        ],
+        "confirm": "Right. Iconic gestures are gestures that describe objects or actions and create a visual picture.",
+        "miss_explanation": "The sentence says “These are called iconic gestures, because they create a picture,” which tells you exactly what iconic gestures do."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does “iconic gestures” refer to in Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Gestures that create a picture by describing objects or actions."
+          },
+          {
+            "key": "B",
+            "text": "Gestures that move in rhythm with speech without forming pictures."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The clause “because they create a picture” directly defines iconic gestures.",
+        "why_wrong": "Beat gestures, not iconic gestures, are the ones that follow the rhythm of speech."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What does the passage say about “beat gestures,” and which phrase tells you their defining feature?",
+      "watch_for": "Find the sentence that names beat gestures and the clause that explains why they are called beat.",
+      "target_clue": "These are called beat gestures, because they follow the beat of our speech.",
+      "coaching_guidance": "Look for a description that links the gestures to the rhythm or beat of spoken language. Accept answers that mention “rhythm,” “beat,” or “follow the speech beat.” Do not accept answers that describe picture-making or pointing.",
+      "grading": {
+        "core_idea": "Beat gestures are gestures that move in rhythm with speech, following its beat.",
+        "accept_ideas": [
+          "Beat gestures are rhythmic hand movements that match the cadence of spoken words.",
+          "They are gestures that follow the beat of what is being said.",
+          "Gestures that move in time with speech are called beat gestures."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the rhythmic relationship",
+            "terms": [
+              "rhythm",
+              "beat",
+              "follow",
+              "speech"
+            ]
+          },
+          {
+            "label": "the label being defined",
+            "terms": [
+              "beat"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "flick both wrists downward",
+              "amazing",
+              "example"
+            ],
+            "note": "This illustrates a beat gesture but does not define the term."
+          }
+        ],
+        "not_required": [
+          "the word “amazing” in the example sentence",
+          "the specific motion of flicking wrists"
+        ],
+        "confirm": "Right. Beat gestures are gestures that move in rhythm with speech, following its beat.",
+        "miss_explanation": "The passage defines them with the clause “because they follow the beat of our speech.”"
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does “beat gestures” mean in Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Gestures that create a picture of what is being described."
+          },
+          {
+            "key": "B",
+            "text": "Gestures that move in rhythm with speech, following its beat."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The definition explicitly says they “follow the beat of our speech.”",
+        "why_wrong": "Picture-making describes iconic gestures, not beat gestures."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "According to Part 2, what function do “deictic gestures” serve, and which wording signals that function?",
+      "watch_for": "Locate the sentence that defines deictic gestures and note the phrase about directing attention.",
+      "target_clue": "Deictic (DIKE-tick) gestures help the speaker direct the listener’s attention by pointing something out.",
+      "coaching_guidance": "Accept any answer that says deictic gestures are used to point or otherwise direct a listener’s focus. If a response mentions “point” or “direct attention,” it is correct. Do not accept answers that talk about rhythm or picture-making.",
+      "grading": {
+        "core_idea": "Deictic gestures help the speaker direct the listener’s attention by pointing to something.",
+        "accept_ideas": [
+          "They are pointing gestures that guide the listener’s focus.",
+          "Deictic gestures are used to direct attention by indicating an object or person.",
+          "These gestures point something out so the listener knows where to look."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the attention-directing purpose",
+            "terms": [
+              "point",
+              "direct",
+              "attention",
+              "listener",
+              "focus",
+              "indicate"
+            ]
+          },
+          {
+            "label": "the label being defined",
+            "terms": [
+              "deictic"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "move your fingers right and left",
+              "piano example",
+              "iconic"
+            ],
+            "note": "An iconic gesture example, not related to the definition of deictic gestures."
+          }
+        ],
+        "not_required": [
+          "the pronunciation guide (DIKE-tick)",
+          "the specific example of pointing at the pianist"
+        ],
+        "confirm": "Right. Deictic gestures help the speaker direct the listener’s attention by pointing something out.",
+        "miss_explanation": "The passage says they “help the speaker direct the listener’s attention by pointing something out.”"
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does “deictic gestures” mean in Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They point to something to direct the listener’s attention."
+          },
+          {
+            "key": "B",
+            "text": "They create a visual picture of an object or action."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The definition explicitly mentions “direct the listener’s attention by pointing something out.”",
+        "why_wrong": "Creating a picture describes iconic gestures, not deictic gestures."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "In Part 3, how does the passage describe the extra information gestures can provide beyond spoken words, and which sentence signals this idea?",
+      "watch_for": "Find the statement that says gestures can convey information not present in speech.",
+      "target_clue": "People use gestures to convey information that is not present in speech, and they sometimes do this without even realizing it.",
+      "coaching_guidance": "Accept answers that note gestures add unstated information—such as size, direction, or other details—that listeners use to understand the message. Do not accept answers that claim gestures merely repeat spoken content.",
+      "grading": {
+        "core_idea": "Gestures can convey information not present in speech, allowing listeners to infer details like size that the speaker did not say.",
+        "accept_ideas": [
+          "Gestures add unstated details, such as how big a fish was, that speech alone does not give.",
+          "They provide extra, non-verbal information that listeners use to interpret the message.",
+          "Gestures can supply information the speaker didn’t say, helping the listener fill in gaps."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "information not in speech",
+            "terms": [
+              "unstated",
+              "extra",
+              "non-verbal",
+              "size"
+            ]
+          },
+          {
+            "label": "listener use",
+            "terms": [
+              "interpret",
+              "understand"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "hands out 18 inches apart",
+              "big fish example"
+            ],
+            "note": "This is an illustration of the concept, not the defining sentence itself."
+          }
+        ],
+        "not_required": [
+          "the phrase “You would know I caught a big fish”",
+          "the example of whispering about a song"
+        ],
+        "confirm": "Right. Gestures can convey information not present in speech, which listeners use to understand the message.",
+        "miss_explanation": "The passage states that people use gestures to convey information that is not present in speech, even without realizing it."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does the passage say about the information gestures add beyond speech?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Gestures repeat exactly what the speaker says, adding no new information."
+          },
+          {
+            "key": "B",
+            "text": "Gestures can add information not spoken, such as indicating size, which listeners use to understand."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The sentence about conveying information not present in speech makes this clear.",
+        "why_wrong": "Gestures do more than repeat speech; they can supply unstated details."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the whole passage, how do iconic, beat, and deictic gestures each contribute to learning and memory, according to the author?",
+      "watch_for": "Combine the definitions of each gesture type with the claim that gestures help us learn and remember information.",
+      "target_clue": "Our hand gestures play an important role in helping us learn and remember! ... we are more likely to remember the information being talked about than if gestures were not involved. ... These are called iconic gestures, because they create a picture. ... These are called beat gestures, because they follow the beat of our speech. ... Deictic (DIKE-tick) gestures help the speaker direct the listener’s attention by pointing something out.",
+      "coaching_guidance": "Accept any answer that mentions (1) iconic gestures create visual pictures, (2) beat gestures emphasize words through rhythm, (3) deictic gestures point to relevant items, and (4) together they make spoken information more memorable. If a response omits one of the three functions or the overall learning benefit, prompt for the missing piece.",
+      "grading": {
+        "core_idea": "Iconic gestures create visual pictures, beat gestures emphasize words through rhythm, and deictic gestures point to relevant items; together they make spoken information easier to learn and remember.",
+        "accept_ideas": [
+          "The three gesture types each aid memory—iconic gives a picture, beat highlights key words, and deictic directs attention—so listeners retain the spoken material better.",
+          "By providing pictures, rhythmic emphasis, and pointing cues, iconic, beat, and deictic gestures help learners remember what is said.",
+          "Each gesture serves a different role (visual, rhythmic, directional) that collectively improves learning and recall."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "how each gesture type functions",
+            "terms": [
+              "picture",
+              "visual",
+              "rhythm",
+              "emphasize",
+              "point",
+              "attention",
+              "iconic",
+              "beat",
+              "deictic"
+            ]
+          },
+          {
+            "label": "effect on learning and memory",
+            "terms": [
+              "learn",
+              "remember",
+              "memory",
+              "recall",
+              "help",
+              "easier"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "study children learning equivalence",
+              "researchers",
+              "psychologists"
+            ],
+            "note": "These details are about the study context, not the functions of the gestures."
+          }
+        ],
+        "not_required": [
+          "the specific example of moving fingers to illustrate a piano",
+          "the fish-size hand-spread illustration"
+        ],
+        "confirm": "Right. Iconic gestures give a picture, beat gestures add rhythmic emphasis, and deictic gestures point out things, and together they help us learn and remember spoken information.",
+        "miss_explanation": "The passage links each gesture type to a distinct function and then states that gestures overall improve learning and recall."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — how do the three gesture types together support learning and memory?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Each type aids learning in a different way—iconic gives a picture, beat emphasizes, deictic points—making the spoken information easier to remember."
+          },
+          {
+            "key": "B",
+            "text": "All gestures work the same way by simply repeating the spoken words, which improves memory."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage describes distinct functions for each gesture type and then says gestures help us learn and remember.",
+        "why_wrong": "Gestures do more than repeat speech; they provide visual, rhythmic, and directional cues."
+      }
+    }
+  ]
+}

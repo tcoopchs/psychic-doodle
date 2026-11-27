@@ -1,0 +1,382 @@
+{
+  "schema_version": 5,
+  "lesson_id": "vocab_band_11_1_0101",
+  "meta": {
+    "title": "Helping People Hear Better with “Smart” Hearing Devices",
+    "skill": "vocab",
+    "skill_name": "Word Meaning in Context",
+    "target_grade": 11,
+    "band_label": "Band 11.1",
+    "learning_goal": "Use context clues in the passage to determine the meaning of technical hearing-related terms.",
+    "skill_frame": "Derive word meanings from surrounding sentences and the process described in the text.",
+    "attribution": "Tobias Goehring, Jessica Monaghan. \"Helping People Hear Better with “Smart” Hearing Devices.\" Frontiers for Young Minds (2022).",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC/",
+    "license": "CC BY 4.0 (Frontiers for Young Minds)"
+  },
+  "passage": {
+    "part_1": "Sound is created when objects vibrate. These vibrations travel through the air as sound waves. When sound waves reach our ears, they travel from the outer ear, down a tube called the ear canal, then they vibrate the eardrum and tiny bones in the middle ear, to reach the inner ear or . In the cochlea, thousands of sensory hair cells translate sound vibrations into electrical signals that then travel along nerves to the brain. The brain receives these signals and perceives them as speech, music, or other sounds.\n\nAround one in five people in the world has some degree of hearing loss. This adds up to around 1.5 billion people, so hearing loss is a huge problem with societal, health, and economic impact. The World Health Organization predicts numbers will rise to one in four people by 2050. Currently, 400,000,000 people have hearing loss serious enough to require hearing aids. There are many different reasons why hearing loss occurs, for example getting older, listening to too much very loud music, or due to illnesses or medicines that harm the ears. The most common type of hearing loss affects important processes in the inner ear that convert sound waves into nerve signals and this can cause difficulties understanding speech.",
+    "part_2": "Certain devices can help people with hearing loss. Depending on the amount of hearing loss, two main types of hearing devices are available. For most forms of hearing loss, work well. These have a tiny microphone that changes sound into an electrical signal that is sent to a —a device that can very quickly modify sounds and amplify them (make them louder), to make sounds easier for the person to hear (). The louder, modified sound is carefully optimized to suit the specific needs of the person before it is played into the person’s ear using a small loudspeaker positioned by the ear canal.\n\nA small computer chip used in many electronic devices to process signals such as speech, sound, video, or other digital data.",
+    "part_3": "If hearing loss is severe, acoustic hearing aids may not provide enough amplification. In these cases, can be used. Cochlear implants also have an external microphone and a digital signal processor, but they also have an internal part, consisting of tiny electrodes, that is implanted inside a person’s cochlea by a surgeon. The internal part of the cochlear implant turns the sound information into electrical signals (). The sound is split into different , ranging from low to high tones. Higher tones stimulate electrodes at the beginning of the cochlea and lower tones stimulate electrodes further into the cochlea. It is important to match the electrical signal to the location of the nerves along the cochlea so that the person can hear different tones and hear them in the correct order, from low to high.\n\nA small electronic device to let people hear via electrical stimulation of the auditory nerve in the cochlea.\n\nThe rate at which a sound wave vibrates. Lower frequencies (slower vibrations) are heard as lower tones (like a man’s voice); higher frequencies are heard as higher tones (like a child’s voice)."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the passage explain what “vibrations” are, and which sentence gives you that clue?",
+      "watch_for": "Look at the first two sentences where the word appears and notice the description of motion.",
+      "target_clue": "These vibrations travel through the air as sound waves.",
+      "coaching_guidance": "Accept any answer that says vibrations are rapid back-and-forth movements of objects that create sound, and point to the sentence that links vibrations to sound waves. If a student mentions only “sound waves” without the motion idea, ask them to locate the word “vibrate” earlier in the paragraph.",
+      "grading": {
+        "core_idea": "Vibrations are rapid back-and-forth movements of objects that create sound.",
+        "accept_ideas": [
+          "Vibrations are the quick movements that produce sound.",
+          "A vibration is a fast motion that generates sound waves.",
+          "The passage defines vibrations as rapid motions that travel as sound."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "type of motion described",
+            "terms": [
+              "vibrate",
+              "vibrations",
+              "back-and-forth",
+              "motion"
+            ]
+          },
+          {
+            "label": "result of that motion",
+            "terms": [
+              "sound",
+              "sound waves",
+              "creates",
+              "produces"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "brain",
+              "receives",
+              "perceives",
+              "speech"
+            ],
+            "note": "This detail is in Part 1 but talks about perception, not the definition of vibrations."
+          }
+        ],
+        "not_required": [
+          "how the brain interprets the signals",
+          "the statistics about hearing loss"
+        ],
+        "confirm": "Correct. The passage defines vibrations as rapid back-and-forth movements that create sound.",
+        "miss_explanation": "Sentence 2 says “These vibrations travel through the air as sound waves,” which tells you that vibrations are the quick motions that generate sound."
+      },
+      "two_choices": {
+        "prompt": "Which reading of “vibrations” fits the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Rapid back-and-forth movements of objects that create sound."
+          },
+          {
+            "key": "B",
+            "text": "The steady hum of a machine that runs continuously."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage links vibrations directly to the creation of sound waves.",
+        "why_wrong": "The passage never mentions a steady hum; it describes quick motions that generate sound."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What part of the ear does the term “cochlea” refer to, and what function does the passage assign to it?",
+      "watch_for": "Find the sentence that names the cochlea and see what cells inside it do.",
+      "target_clue": "In the cochlea, thousands of sensory hair cells translate sound vibrations into electrical signals",
+      "coaching_guidance": "Accept any answer that identifies the cochlea as the spiral organ of the inner ear that houses hair cells which convert vibrations to electrical signals. If a student only mentions “inner ear” without the conversion role, ask them to point to the phrase “translate sound vibrations into electrical signals.”",
+      "grading": {
+        "core_idea": "The cochlea is the spiral part of the inner ear that contains sensory hair cells which turn sound vibrations into electrical signals.",
+        "accept_ideas": [
+          "The cochlea is the inner-ear organ where hair cells change vibrations into nerve signals.",
+          "It is the spiral inner-ear structure whose hair cells convert sound into electrical impulses.",
+          "A part of the inner ear that houses hair cells that translate vibrations into signals."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "anatomical description",
+            "terms": [
+              "spiral",
+              "organ",
+              "hair cells"
+            ]
+          },
+          {
+            "label": "conversion function",
+            "terms": [
+              "translate",
+              "electrical",
+              "signals",
+              "convert"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "one in five",
+              "people",
+              "hearing loss",
+              "statistics"
+            ],
+            "note": "These numbers appear in Part 1 but do not define the cochlea."
+          }
+        ],
+        "not_required": [
+          "the exact number of hair cells",
+          "the global prevalence of hearing loss"
+        ],
+        "confirm": "Right. The cochlea is the inner-ear spiral that contains hair cells which convert vibrations into electrical signals.",
+        "miss_explanation": "The sentence beginning with “In the cochlea…” tells you that it houses sensory hair cells that translate sound vibrations into electrical signals."
+      },
+      "two_choices": {
+        "prompt": "Which description matches the passage’s use of “cochlea”?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A spiral part of the inner ear where hair cells turn vibrations into electrical signals."
+          },
+          {
+            "key": "B",
+            "text": "A small muscle in the middle ear that amplifies sound."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage describes the cochlea as a spiral organ with hair cells that translate vibrations into electrical signals.",
+        "why_wrong": "The passage does not describe the cochlea as a muscle; it is an inner-ear structure."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "According to the text, what does the verb “amplify” mean in the context of hearing devices?",
+      "watch_for": "Locate the parenthetical explanation that follows the word.",
+      "target_clue": "modify sounds and amplify them (make them louder)",
+      "coaching_guidance": "Accept any answer that says amplify means to make a sound louder. If a student mentions only “modify,” prompt them to include the parenthetical “make them louder.”",
+      "grading": {
+        "core_idea": "To amplify means to increase the volume of a sound, making it louder.",
+        "accept_ideas": [
+          "Amplify is to make a sound louder.",
+          "It means increasing the volume of a sound.",
+          "The device boosts sound so it can be heard more easily."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "action of increasing loudness",
+            "terms": [
+              "amplify",
+              "louder",
+              "increase",
+              "boost"
+            ]
+          },
+          {
+            "label": "purpose for the listener",
+            "terms": [
+              "hear",
+              "easier",
+              "person",
+              "user"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "tiny microphone",
+              "electrical signal",
+              "sent to",
+              "device"
+            ],
+            "note": "Describes the signal path but does not define amplify."
+          }
+        ],
+        "not_required": [
+          "the speed at which the device processes signals",
+          "the type of chip used"
+        ],
+        "confirm": "Exactly. In the passage, amplify means to make a sound louder.",
+        "miss_explanation": "The phrase “amplify them (make them louder)” directly defines the word."
+      },
+      "two_choices": {
+        "prompt": "What reading of “amplify” fits the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "To change the pitch of a sound without affecting its volume."
+          },
+          {
+            "key": "B",
+            "text": "To increase the loudness of a sound so it can be heard more easily."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly says “amplify them (make them louder).”",
+        "why_wrong": "Changing pitch is not mentioned as the meaning of amplify."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What are “electrodes” as described in the cochlear-implant section, and why are they important?",
+      "watch_for": "Find the clause that introduces the internal part of the implant.",
+      "target_clue": "tiny electrodes, that is implanted inside a person’s cochlea",
+      "coaching_guidance": "Accept any answer that says electrodes are small conductive contacts placed inside the cochlea to deliver electrical signals that stimulate the auditory nerve. If a student mentions only “tiny” or only “inside the cochlea,” ask them to add the function of stimulating the nerve.",
+      "grading": {
+        "core_idea": "Electrodes are tiny conductive contacts implanted in the cochlea that deliver electrical signals to stimulate the auditory nerve.",
+        "accept_ideas": [
+          "They are small contacts placed inside the cochlea to send electrical signals to the nerve.",
+          "Tiny electrodes inside the cochlea provide stimulation to the auditory nerve.",
+          "The implant’s electrodes are miniature conductors that activate the nerve."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "physical description",
+            "terms": [
+              "conductive",
+              "electrodes",
+              "tiny"
+            ]
+          },
+          {
+            "label": "functional role",
+            "terms": [
+              "stimulate",
+              "auditory",
+              "nerve",
+              "electrical"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "higher tones",
+              "lower tones",
+              "stimulate electrodes",
+              "beginning of the cochlea"
+            ],
+            "note": "These describe how tones map to electrodes but do not define what electrodes are."
+          }
+        ],
+        "not_required": [
+          "the exact number of electrodes used",
+          "the surgical procedure details"
+        ],
+        "confirm": "Correct. Electrodes are tiny conductive contacts implanted in the cochlea that stimulate the auditory nerve.",
+        "miss_explanation": "The phrase “tiny electrodes, that is implanted inside a person’s cochlea” tells you both what they are and where they go."
+      },
+      "two_choices": {
+        "prompt": "Which explanation matches the passage’s use of “electrodes”?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Small conductive contacts placed inside the cochlea to send electrical signals to the auditory nerve."
+          },
+          {
+            "key": "B",
+            "text": "Microphones that pick up sound and send it to a speaker."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly reflects the passage’s definition of electrodes.",
+        "why_wrong": "Option B describes microphones, not electrodes."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize how the passage connects frequency (or pitch) with the placement of electrodes in a cochlear implant.",
+      "watch_for": "Combine the definition of frequency with the description of which electrodes receive which tones.",
+      "target_clue": "The rate at which a sound wave vibrates. Lower frequencies (slower vibrations) are heard as lower tones (like a man’s voice); higher frequencies are heard as higher tones (like a child’s voice) ... Higher tones stimulate electrodes at the beginning of the cochlea and lower tones stimulate electrodes further into the cochlea.",
+      "coaching_guidance": "Accept any answer that states: frequency is the vibration rate of a sound wave, higher frequencies produce higher-pitch tones, and in a cochlear implant those higher-pitch tones stimulate electrodes near the base of the cochlea while lower-pitch sounds go to electrodes farther inside. If a student mentions only one part, prompt them to include both the definition of frequency and the electrode mapping.",
+      "grading": {
+        "core_idea": "Frequency is the rate of vibration of a sound wave; higher frequencies produce higher-pitch tones, and in a cochlear implant those higher-pitch tones stimulate electrodes near the beginning of the cochlea, while lower-pitch tones stimulate electrodes farther inside.",
+        "accept_ideas": [
+          "Frequency measures how fast a sound wave vibrates; high-frequency (high-pitch) sounds are sent to electrodes at the base of the cochlea, low-frequency sounds to electrodes deeper inside.",
+          "The passage says that faster vibrations equal higher tones, which are routed to the front electrodes, and slower vibrations equal lower tones, routed to the back electrodes.",
+          "Higher pitch (higher frequency) activates electrodes at the start of the cochlea; lower pitch (lower frequency) activates electrodes further along."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "definition of frequency/pitch",
+            "terms": [
+              "frequency",
+              "rate",
+              "vibrates",
+              "vibration",
+              "pitch",
+              "high",
+              "low"
+            ]
+          },
+          {
+            "label": "mapping of tones to electrode locations",
+            "terms": [
+              "electrodes",
+              "beginning",
+              "base",
+              "farther",
+              "inside",
+              "cochlea",
+              "higher",
+              "lower"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "digital signal processor",
+              "microphone",
+              "modify sounds"
+            ],
+            "note": "These components are mentioned elsewhere but do not address the frequency-to-electrode relationship."
+          }
+        ],
+        "not_required": [
+          "the role of the external microphone",
+          "how the device is surgically implanted"
+        ],
+        "confirm": "Exactly. Frequency is the vibration rate; higher frequencies (higher pitch) stimulate electrodes at the start of the cochlea, lower frequencies stimulate electrodes farther inside.",
+        "miss_explanation": "The passage first defines frequency as the vibration rate and then explains that higher tones (high frequency) stimulate electrodes at the beginning of the cochlea, while lower tones stimulate electrodes further in."
+      },
+      "two_choices": {
+        "prompt": "Which statement best captures the passage’s explanation of frequency and electrode placement?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Higher-frequency (higher-pitch) sounds are routed to electrodes near the base of the cochlea, while lower-frequency sounds go to electrodes farther inside."
+          },
+          {
+            "key": "B",
+            "text": "All frequencies are sent to the same set of electrodes, which then adjust volume based on pitch."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A matches the passage’s description of frequency and electrode mapping.",
+        "why_wrong": "Option B contradicts the passage, which specifies different electrode locations for different frequencies."
+      }
+    }
+  ]
+}

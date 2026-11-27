@@ -1,0 +1,388 @@
+{
+  "schema_version": 5,
+  "lesson_id": "argument_evidence_band_7_1_0101",
+  "meta": {
+    "title": "From \"The Bet\"",
+    "skill": "argument_evidence",
+    "skill_name": "Evaluating Claims & Evidence",
+    "target_grade": 7,
+    "band_label": "Band 7.1",
+    "learning_goal": "Identify explicit claims, evidence, and motives in a debate about capital punishment and evaluate how the wager reflects those motives.",
+    "skill_frame": "Evaluating Claims & Evidence - locate a speaker’s asserted point and the concrete detail that backs it.",
+    "attribution": "Chekhov, Anton. \"The Bet,\" in The Bet and Other Stories (1915). Translated by S. S. Koteliansky and J. M. Murry. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/The_Bet_and_Other_Stories/The_Bet",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "It was a dark autumn night. The old banker was pacing from corner to corner of his study, recalling to his mind the party he gave in the autumn fifteen years ago. There were many clever people at the party and much interesting conversation. They talked among other things of capital punishment. The guests, among them not a few scholars and journalists, for the most part disapproved of capital punishment. They found it obsolete as a means of punishment, unfitted to a Christian State and immoral. Some of them thought that capital punishment should be replaced universally by life-imprisonment.\n\n\"I don't agree with you,\" said the host. \"I myself have experienced neither capital punishment nor life-imprisonment, but if one may judge a priori, then in my opinion capital punishment is more moral and more humane than imprisonment. Execution kills instantly, life-imprisonment kills by degrees. Who is the more humane executioner, one who kills you in a few seconds or one who draws the life out of you incessantly, for years?\"\n\n\"They're both equally immoral,\" remarked one of the guests, \"because their purpose is the same, to take away life. The State is not God. It has no right to take away that which it cannot give back, if it should so desire.\"\n\nAmong the company was a lawyer, a young man of about twenty-five. On being asked his opinion, he said:",
+    "part_2": "\"Capital punishment and life-imprisonment are equally immoral; but if I were offered the choice between them, I would certainly choose the second. It's better to live somehow than not to live at all.\"\n\nThere ensued a lively discussion. The banker who was then younger and more nervous suddenly lost his temper, banged his fist on the table, and turning to the young lawyer, cried out:\n\n\"It's a lie. I bet you two millions you wouldn't stick in a cell even for five years.\"\n\n\"If that's serious,\" replied the lawyer, \"then I bet I'll stay not five but fifteen.\"\n\nSo this wild, ridiculous bet came to pass. The banker, who at that time had too many millions to count, spoiled and capricious, was beside himself with rapture. During supper he said to the lawyer jokingly:\n\n\"Come to your senses, young man, before it's too late. Two millions are nothing to me, but you stand to lose three or four of the best years of your life. I say three or four, because you'll never stick it out any longer. Don't forget either, you unhappy man, that voluntary is much heavier than enforced imprisonment. The idea that you have the right to free yourself at any moment will poison the whole of your life in the cell. I pity you.\"\n\nAnd now the banker pacing from corner to corner, recalled all this and asked himself:",
+    "part_3": "\"Why did I make this bet? What's the good? The lawyer loses fifteen years of his life and I throw away two millions. Will it convince people that capital punishment is worse or better than imprisonment for life. No, No! All stuff and rubbish. On my part, it was the caprice of a well-fed man; on the lawyer's, pure greed of gold.\"\n\nHe recollected further what happened after the evening party. It was decided that the lawyer must undergo his imprisonment under the strictest observation, in a garden-wing of the banker's house. It was agreed that during the period he would be deprived of the right to cross the threshold, to see living people, to hear human voices, and to receive letters and newspapers. He was permitted to have a musical instrument, to read books, to write letters, to drink wine and smoke tobacco. By the agreement he could communicate, but only in silence, with the outside world through a little window specially constructed for this purpose. Everything necessary, books, music, wine, he could receive in any quantity by sending a note through the window. The agreement provided for all the minutest details, which made the confinement strictly solitary, and it obliged the lawyer to remain exactly fifteen years from twelve o'clock of November 14th 1870 to twelve o'clock of November 14th 1885. The least attempt on his part to violate the conditions, to escape if only for two minutes before the time freed the banker from the obligation to pay him the two millions."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the banker justify his view that execution is more humane than life-imprisonment, and what comparison does he use to support that view?",
+      "watch_for": "Look for the banker’s stated opinion about which punishment is more humane and the concrete contrast he draws between the two punishments.",
+      "target_clue": "I don't agree with you,\" said the host. \"I myself have experienced neither capital punishment nor life-imprisonment, but if one may judge a priori, then in my opinion capital punishment is more moral and more humane than imprisonment. Execution kills instantly, life-imprisonment kills by degrees. Who is the more humane executioner, one who kills you in a few seconds or one who draws the life out of you incessantly, for years?",
+      "coaching_guidance": "If a student mentions only the banker’s claim or only the contrast, acknowledge what they have and prompt them to locate the missing half in the same quotation.",
+      "grading": {
+        "core_idea": "The banker argues that execution is more humane than life-imprisonment because it ends life instantly, whereas imprisonment prolongs suffering.",
+        "accept_ideas": [
+          "He says execution is more humane since it kills at once, while life-imprisonment drags out death over years.",
+          "His claim is that capital punishment is more moral because it ends a life quickly, unlike the gradual suffering of lifelong incarceration."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the claim that execution is more humane than life-imprisonment",
+            "terms": [
+              "execution",
+              "humane",
+              "more humane",
+              "capital punishment",
+              "life-imprisonment"
+            ]
+          },
+          {
+            "label": "the evidence contrasting instant death with prolonged suffering",
+            "terms": [
+              "instantly",
+              "kills instantly",
+              "by degrees",
+              "kills by degrees",
+              "seconds",
+              "years"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "scholars",
+              "journalists",
+              "Christian State",
+              "obsolete"
+            ],
+            "note": "These details appear in the same paragraph but are not part of the banker’s humane-execution argument."
+          }
+        ],
+        "not_required": [
+          "The fact that the party was fifteen years ago",
+          "The guest who said both punishments are equally immoral"
+        ],
+        "confirm": "You identified the banker’s claim that execution is more humane and the supporting contrast between an instant death and a prolonged life-sentence.",
+        "miss_explanation": "The banker says execution is more humane because it kills instantly, whereas life-imprisonment kills by degrees."
+      },
+      "two_choices": {
+        "prompt": "Which of the following captures both the banker’s claim and the evidence he offers?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He argues execution is more humane because it ends a life instantly, while life-imprisonment drags out suffering for years."
+          },
+          {
+            "key": "B",
+            "text": "He says both punishments are immoral and should be abolished, without giving any comparison."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A states the banker’s claim (execution more humane) and the exact contrast (instant death vs. prolonged suffering).",
+        "why_wrong": "Choice B misrepresents the passage; the banker does not call for abolition and provides a specific comparison."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What are the two key elements of the wager the banker proposes to the lawyer—how much money is at stake and what duration each side expects?",
+      "watch_for": "Identify the monetary amount the banker puts on the bet and the time spans each participant mentions for staying in the cell.",
+      "target_clue": "\"It's a lie. I bet you two millions you wouldn't stick in a cell even for five years.\" ... \"If that's serious,\" replied the lawyer, \"then I bet I'll stay not five but fifteen.\"",
+      "coaching_guidance": "If a response includes only the amount or only one of the time frames, confirm that part and ask the student to return to the quotation for the missing detail.",
+      "grading": {
+        "core_idea": "The banker wagers two million that the lawyer cannot endure five years in a cell; the lawyer counters by betting he will stay fifteen years.",
+        "accept_ideas": [
+          "The banker puts two million on the lawyer failing to stay five years, while the lawyer says he can endure fifteen years.",
+          "Two million is the stake, and the lawyer claims he can last fifteen years, not just five."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the monetary stake of the bet",
+            "terms": [
+              "two million",
+              "two millions",
+              "money",
+              "stake"
+            ]
+          },
+          {
+            "label": "the contrasting durations each side mentions",
+            "terms": [
+              "five years",
+              "five",
+              "fifteen",
+              "fifteen years",
+              "stay",
+              "cell"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "well-fed man",
+              "caprice",
+              "greed of gold"
+            ],
+            "note": "These motives appear later in the passage but are not part of the bet’s explicit terms."
+          }
+        ],
+        "not_required": [
+          "The banker’s emotional reaction (banging his fist)",
+          "The lawyer’s age"
+        ],
+        "confirm": "You captured both the two-million stake and the five-year vs. fifteen-year time frames that define the wager.",
+        "miss_explanation": "The banker bets two million that the lawyer won’t stay five years; the lawyer replies he will stay fifteen."
+      },
+      "two_choices": {
+        "prompt": "Which statement accurately reflects both the amount and the time frames involved in the wager?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The banker offers two million that the lawyer cannot stay five years, and the lawyer counters that he will stay fifteen years."
+          },
+          {
+            "key": "B",
+            "text": "The banker says he will give the lawyer two million if the lawyer stays five years, and the lawyer refuses the bet."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A correctly states the banker’s two-million bet that the lawyer cannot endure five years and the lawyer’s claim he could stay fifteen years.",
+        "why_wrong": "Choice B misstates the direction of the bet and adds a refusal that never occurs in the passage."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "When the banker later reflects on why he made the bet, what reasons does he give for his own motive and for the lawyer’s motive?",
+      "watch_for": "Find the banker’s self-assessment of his own reason and his description of the lawyer’s reason.",
+      "target_clue": "\"Why did I make this bet? What's the good? The lawyer loses fifteen years of his life and I throw away two millions. Will it convince people that capital punishment is worse or better than imprisonment for life. No, No! All stuff and rubbish. On my part, it was the caprice of a well-fed man; on the lawyer's, pure greed of gold.\"",
+      "coaching_guidance": "If a student mentions only one of the two motives, acknowledge it and ask them to locate the other half of the sentence that follows the semicolon.",
+      "grading": {
+        "core_idea": "The banker says his own motive was caprice, while the lawyer’s motive was greed for gold.",
+        "accept_ideas": [
+          "He admits he acted on a whim (caprice) and that the lawyer was driven by the desire for money (greed).",
+          "The banker calls his reason a capricious fancy and labels the lawyer’s reason pure gold-greed."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the banker’s self-described motive",
+            "terms": [
+              "caprice",
+              "well-fed",
+              "my part",
+              "caprice of a well-fed man"
+            ]
+          },
+          {
+            "label": "the lawyer’s motive as described by the banker",
+            "terms": [
+              "greed",
+              "gold",
+              "lawyer",
+              "pure greed of gold"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "fifteen years of his life",
+              "two millions",
+              "garden-wing"
+            ],
+            "note": "These details are in the same part but do not answer the question about motives."
+          }
+        ],
+        "not_required": [
+          "The exact dates of the confinement period",
+          "The description of the window for silent communication"
+        ],
+        "confirm": "You identified both motives: the banker’s caprice and the lawyer’s greed for gold.",
+        "miss_explanation": "The banker says his motive was caprice, and the lawyer’s motive was pure greed of gold."
+      },
+      "two_choices": {
+        "prompt": "Which answer correctly states both motives as the banker describes them?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He claims his motive was moral outrage over capital punishment, and the lawyer wanted to prove a philosophical point."
+          },
+          {
+            "key": "B",
+            "text": "He says he acted on caprice, while the lawyer was motivated by pure greed for gold."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B repeats the banker’s exact wording about his own caprice and the lawyer’s gold-greed.",
+        "why_wrong": "Choice A invents motives that are not mentioned in the passage."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "List two categories of restrictions placed on the lawyer during his confinement and two items he was allowed to have.",
+      "watch_for": "Locate the sentence that enumerates what the lawyer is deprived of and the sentence that lists what he may keep.",
+      "target_clue": "It was agreed that during the period he would be deprived of the right to cross the threshold, to see living people, to hear human voices, and to receive letters and newspapers. He was permitted to have a musical instrument, to read books, to write letters, to drink wine and smoke tobacco.",
+      "coaching_guidance": "If a response mentions only restrictions or only allowances, validate that part and prompt the student to find the other sentence for the missing details.",
+      "grading": {
+        "core_idea": "The lawyer was barred from crossing the threshold, seeing people, hearing voices, and receiving letters or newspapers, but he could keep a musical instrument, books, wine, and tobacco.",
+        "accept_ideas": [
+          "He could not cross the threshold, see anyone, hear voices, or get letters/newspapers, yet he was allowed a musical instrument, books, wine and tobacco.",
+          "Restrictions included no contact with people or media; allowances included music, reading material, wine and tobacco."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the set of prohibitions during confinement",
+            "terms": [
+              "cross",
+              "threshold",
+              "see",
+              "living people",
+              "hear",
+              "human voices",
+              "receive",
+              "letters",
+              "newspapers",
+              "deprived"
+            ]
+          },
+          {
+            "label": "the items the lawyer was permitted to have",
+            "terms": [
+              "instrument",
+              "musical",
+              "books",
+              "wine",
+              "tobacco",
+              "allowed",
+              "permitted"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "communicate in silence through a little window",
+              "send notes",
+              "garden-wing"
+            ],
+            "note": "These are true details about communication but are not part of the restriction/allowance categories asked for."
+          }
+        ],
+        "not_required": [
+          "The exact wording about ‘silence’ in the communication clause",
+          "The fact that the confinement was in a garden-wing of the house"
+        ],
+        "confirm": "You correctly named both the prohibitions (no crossing, seeing, hearing, receiving letters/newspapers) and the permitted items (instrument, books, wine, tobacco).",
+        "miss_explanation": "He was barred from crossing the threshold, seeing people, hearing voices, and receiving letters or newspapers, yet he could keep a musical instrument, books, wine and tobacco."
+      },
+      "two_choices": {
+        "prompt": "Which pair accurately reflects the restrictions and the allowances described for the lawyer?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He may not cross the threshold, see anyone, hear voices, or receive letters, but he may keep a musical instrument, books, wine and tobacco."
+          },
+          {
+            "key": "B",
+            "text": "He is allowed to leave the cell at will and receive daily newspapers, but he cannot have any books or music."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A correctly states the four prohibitions and the four items the lawyer is allowed to have.",
+        "why_wrong": "Choice B contradicts the passage by saying the lawyer can leave the cell and receive newspapers while denying him books and music."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Explain the banker’s original purpose for the bet and why, after the events, he judges the bet to have been ineffective.",
+      "watch_for": "Find the banker’s question about convincing people regarding capital punishment and his later assessment that the whole thing was “rubbish.”",
+      "target_clue": "Will it convince people that capital punishment is worse or better than imprisonment for life. No, No! All stuff and rubbish.",
+      "coaching_guidance": "If a student mentions only the intended purpose or only the later judgment, confirm that piece and ask them to locate the other clause in the same sentence.",
+      "grading": {
+        "core_idea": "The banker hoped the bet would prove something about capital punishment, but he later concludes it was meaningless, driven by caprice rather than proof.",
+        "accept_ideas": [
+          "He wanted the wager to show whether execution or life-imprisonment is better, yet he later calls the whole effort rubbish and attributes it to his own whim.",
+          "His aim was to convince others about the morality of capital punishment, but he ends up seeing the bet as pointless, a product of caprice."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the intended purpose of the bet (to influence views on capital punishment)",
+            "terms": [
+              "convince",
+              "people",
+              "capital punishment",
+              "worse",
+              "better",
+              "purpose",
+              "bet"
+            ]
+          },
+          {
+            "label": "the banker’s later assessment that the bet was futile",
+            "terms": [
+              "no",
+              "rubbish",
+              "caprice",
+              "well-fed",
+              "meaningless",
+              "futile"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "garden-wing of the banker's house",
+              "exact dates November 14th 1870 to November 14th 1885",
+              "window for silent communication"
+            ],
+            "note": "These details are factual but do not answer the question about purpose and judgment."
+          }
+        ],
+        "not_required": [
+          "The precise amount of money wagered",
+          "The lawyer’s exact age"
+        ],
+        "confirm": "You captured both the banker’s goal of using the bet to sway opinion on capital punishment and his later conclusion that the whole episode was mere caprice and therefore ineffective.",
+        "miss_explanation": "He wanted to convince people about capital punishment, but later calls the whole thing rubbish and attributes it to his own caprice."
+      },
+      "two_choices": {
+        "prompt": "Which answer best reflects both the banker’s original aim for the bet and his final judgment of it?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He hoped the wager would prove something about capital punishment, but later dismissed it as rubbish, saying it was just his caprice."
+          },
+          {
+            "key": "B",
+            "text": "He intended the bet to make money for himself and felt satisfied that it demonstrated the superiority of execution over imprisonment."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A mentions the intended influence on views of capital punishment and the later view that the effort was meaningless and driven by caprice.",
+        "why_wrong": "Choice B invents a profit motive and a claim about execution’s superiority that are not in the passage."
+      }
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "schema_version": 5,
+  "lesson_id": "craft_and_perspective_band_8_1_0103",
+  "meta": {
+    "title": "From \"The Call of the Wild\": Into the Primitive",
+    "skill": "craft_and_perspective",
+    "skill_name": "Author's Craft, Character & Perspective",
+    "target_grade": 8,
+    "band_label": "Band 8.1",
+    "learning_goal": "Identify how concrete details of setting, foreshadowing, and character hierarchy signal impending disruption to Buck’s world.",
+    "skill_frame": "Author's craft: trace setting, hierarchy, and early imagery to build tension",
+    "attribution": "London, Jack. The Call of the Wild (1903), Chapter 1. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/The_Call_of_the_Wild_(London)/Chapter_1",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "\"Old longings nomadic leap, Chafing at custom's chain; Again from its brumal sleep Wakens the ferine strain.\"\n\nBUCK did not read the newspapers, or he would have known that trouble was brewing, not alone for himself, but for every tide-water dog, strong of muscle and with warm, long hair, from Puget Sound to San Diego. Because men, groping in the Arctic darkness, had found a yellow metal, and because steamship and transportation companies were booming the find, thousands of men were rushing into the Northland. These men wanted dogs, and the dogs they wanted were heavy dogs, with strong muscles by which to toil, and furry coats to protect them from the frost.",
+    "part_2": "Buck lived at a big house in the sun-kissed Santa Clara Valley. Judge Miller's place, it was called. It stood back from the road, half hidden among the trees, through which glimpses could be caught of the wide cool veranda that ran around its four sides. The house was approached by gravelled driveways which wound about through wide-spreading lawns and under the interlacing boughs of tall poplars. At the rear things were on even a more spacious scale than at the front. There were great stables, where a dozen grooms and boys held forth, rows of vine-clad servants' cottages, an endless and orderly array of outhouses, long grape arbors, green pastures, orchards, and berry patches. Then there was the pumping plant for the artesian well, and the big cement tank where Judge Miller's boys took their morning plunge and kept cool in the hot afternoon.",
+    "part_3": "And over this great demesne Buck ruled. Here he was born, and here he had lived the four years of his life. It was true, there were other dogs. There could not but be other dogs on so vast a place, but they did not count. They came and went, resided in the populous kennels, or lived obscurely in the recesses of the house after the fashion of Toots, the Japanese pug, or Ysabel, the Mexican hairless,—strange creatures that rarely put nose out of doors or set foot to ground. On the other hand, there were the fox terriers, a score of them at least, who yelped fearful promises at Toots and Ysabel looking out of the windows at them and protected by a legion of housemaids armed with brooms and mops."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What mood does the opening poem create, and which words in the poem signal that mood?",
+      "watch_for": "Look at the adjectives and images in the poem at the start of Part 1 for clues about the feeling it evokes.",
+      "target_clue": "Old longings nomadic leap, Chafing at custom's chain; Again from its brumal sleep Wakens the ferine strain.",
+      "coaching_guidance": "Both the overall mood and the specific signal words matter. If a student mentions only one, mark partial and prompt them to note the other half.",
+      "grading": {
+        "core_idea": "The poem sets a restless, wild mood, signaled by words such as “nomadic,” “ferine,” “brumal,” and “chafing.”",
+        "accept_ideas": [
+          "It conveys a restless, untamed feeling; words like “nomadic” and “ferine” show that.",
+          "The mood is wild and uneasy, indicated by “brumal” and “chafing.”",
+          "A primitive, restless tone is created, highlighted by “nomadic” and “ferine.”"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the mood created (restless, wild, primitive)",
+            "terms": [
+              "restless",
+              "wild",
+              "untamed",
+              "primitive",
+              "uneasy"
+            ]
+          },
+          {
+            "label": "the words that signal the mood",
+            "terms": [
+              "nomadic",
+              "ferine",
+              "brumal",
+              "chafing",
+              "leap",
+              "Old longings",
+              "sleep",
+              "strain"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "yellow metal",
+              "steamship",
+              "Northland",
+              "dogs"
+            ],
+            "note": "These appear later in Part 1 but do not answer the mood question."
+          }
+        ],
+        "not_required": [
+          "Identifying the speaker of the poem",
+          "Explaining the poem’s meter"
+        ],
+        "confirm": "The poem creates a restless, wild mood, signaled by words like “nomadic” and “ferine.”",
+        "miss_explanation": "The opening poem’s language evokes a primitive, uneasy feeling, shown by terms such as “nomadic,” “brumal,” and “ferine.”"
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures the poem’s effect?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It sets a restless, wild mood, shown by words like “nomadic” and “ferine.”"
+          },
+          {
+            "key": "B",
+            "text": "It creates a nostalgic, domestic mood, recalling a dog's comfortable loyalty to home and custom."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The poem uses words such as “nomadic,” “brumal,” and “ferine” to convey a restless, wild feeling.",
+        "why_wrong": "The poem actually describes 'chafing at custom's chain' and awakening a 'ferine' (wild) strain, signaling restlessness rather than domestic comfort."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "According to Part 1, what development is drawing thousands of men into the Northland, and what does this imply for the dogs?",
+      "watch_for": "Find the sentence that explains the cause of the rush and the resulting demand for a particular type of dog.",
+      "target_clue": "Because men, groping in the Arctic darkness, had found a yellow metal, and because steamship and transportation companies were booming the find, thousands of men were rushing into the Northland.",
+      "coaching_guidance": "Look for the cause (the yellow metal and booming transport) and the consequence (the need for heavy, strong dogs). If a student mentions only one side, ask them to add the other.",
+      "grading": {
+        "core_idea": "The discovery of a yellow metal (gold) and booming transport cause men to flood the Northland, creating a demand for heavy, strong, furry-coated dogs.",
+        "accept_ideas": [
+          "Gold’s discovery and transport boom bring men north, which creates a need for heavy, strong dogs.",
+          "The find of a yellow metal and booming steamship traffic cause a rush of men who want big, muscular dogs with thick coats.",
+          "Men are rushing north because of gold and shipping, and they need heavy dogs to work in the frost."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the cause of the rush (gold discovery, transport boom)",
+            "terms": [
+              "yellow metal",
+              "gold",
+              "Arctic darkness",
+              "groping",
+              "steamship",
+              "transportation",
+              "companies",
+              "booming",
+              "men",
+              "rushing",
+              "Northland",
+              "found"
+            ]
+          },
+          {
+            "label": "the implication for dogs (need for heavy, strong, furry dogs)",
+            "terms": [
+              "heavy dogs",
+              "strong muscles",
+              "strong",
+              "muscle",
+              "furry coats",
+              "protect",
+              "frost",
+              "toil",
+              "muscular",
+              "thick coats"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Old longings",
+              "nomadic",
+              "ferine"
+            ],
+            "note": "These are from the poem, not the economic development described."
+          }
+        ],
+        "not_required": [
+          "The exact number of men rushing north",
+          "The precise location of the Arctic darkness"
+        ],
+        "confirm": "Gold’s discovery and booming transport bring men north, creating demand for heavy, strong dogs.",
+        "miss_explanation": "The passage explains that the find of a yellow metal and the boom in steamship transport cause a flood of men into the Northland, which in turn creates a demand for heavy, muscular dogs with thick coats."
+      },
+      "two_choices": {
+        "prompt": "Which statement correctly links the cause of the rush with the dogs’ role?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The gold find and booming transport bring men north, creating demand for swift, lightweight dogs suited to racing ahead of steamships."
+          },
+          {
+            "key": "B",
+            "text": "The gold find and booming transport bring men north, creating a demand for heavy, strong dogs with furry coats."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B directly reflects the sentence about men rushing north and the description of the dogs they want.",
+        "why_wrong": "Option A misstates the kind of dog wanted; Part 1 specifies heavy, muscular dogs with furry coats to toil in the frost."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does the author portray Buck’s home environment, and which details signal its spaciousness and pleasant climate?",
+      "watch_for": "Identify adjectives and nouns that describe size, layout, and weather in the description of Judge Miller’s estate.",
+      "target_clue": "Buck lived at a big house in the sun-kissed Santa Clara Valley. Judge Miller's place, it was called. It stood back from the road, half hidden among the trees, through which glimpses could be caught of the wide cool veranda that ran around its four sides.",
+      "coaching_guidance": "Both the sense of space (big house, wide veranda, lawns) and the pleasant climate (sun-kissed, cool) are needed. If a student mentions only one, prompt them for the other.",
+      "grading": {
+        "core_idea": "The estate is described as large and sun-kissed, with a wide cool veranda, gravelled driveways, and expansive lawns, indicating a spacious, pleasant setting.",
+        "accept_ideas": [
+          "It’s a big, sun-kissed house with a wide veranda and extensive lawns, showing both size and a nice climate.",
+          "The description mentions a big house, sun-kissed valley, wide cool veranda, and wide-spreading lawns, signaling spaciousness and pleasant weather.",
+          "The author uses “big house,” “sun-kissed,” and “wide cool veranda” plus lawns and poplars to convey a large, comfortable, sunny environment."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "spaciousness (size, layout)",
+            "terms": [
+              "big house",
+              "wide",
+              "spacious",
+              "gravelled driveways",
+              "wide-spreading lawns",
+              "endless",
+              "array",
+              "four sides",
+              "poplars",
+              "lavish",
+              "extensive"
+            ]
+          },
+          {
+            "label": "pleasant climate (sun, cool)",
+            "terms": [
+              "sun-kissed",
+              "cool veranda",
+              "hot afternoon",
+              "artesian well",
+              "Santa Clara Valley",
+              "pleasant",
+              "sunny"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "pumping plant",
+              "cement tank",
+              "boys took their morning plunge"
+            ],
+            "note": "These details appear later in Part 2 but do not directly answer the question about spaciousness and climate."
+          }
+        ],
+        "not_required": [
+          "The exact number of poplar trees",
+          "The specific depth of the artesian well"
+        ],
+        "confirm": "The passage describes a big, sun-kissed house with a wide cool veranda and extensive lawns, showing spaciousness and pleasant weather.",
+        "miss_explanation": "The author paints Buck’s home as a large, sun-kissed estate with a wide cool veranda, gravelled driveways, and sprawling lawns, conveying both spaciousness and a pleasant climate."
+      },
+      "two_choices": {
+        "prompt": "Which description best matches the author’s portrayal of Buck’s estate?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A modest, secluded farmhouse tucked into dense woods with little cleared ground around it."
+          },
+          {
+            "key": "B",
+            "text": "A large, sun-kissed house with a wide cool veranda, lawns and poplars, indicating spacious, pleasant surroundings."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B directly uses the language “big house,” “sun-kissed,” and “wide cool veranda” from the passage.",
+        "why_wrong": "While the house is half hidden among trees, the passage emphasizes its vast scale—wide-spreading lawns, great stables, orchards, and a four-sided veranda."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What language in Part 3 shows Buck’s dominance, and how are the other dogs described?",
+      "watch_for": "Find the sentence that states Buck’s rule and the passages that characterize the other dogs.",
+      "target_clue": "And over this great demesne Buck ruled. Here he was born, and here he had lived the four years of his life. It was true, there were other dogs. ... but they did not count. They came and went, resided in the populous kennels, or lived obscurely in the recesses of the house after the fashion of Toots, the Japanese pug, or Ysabel, the Mexican hairless,—strange creatures that rarely put nose out of doors or set foot to ground.",
+      "coaching_guidance": "Both Buck’s ruling language and the depiction of other dogs matter. If a response mentions only one, ask for the missing piece.",
+      "grading": {
+        "core_idea": "The passage declares “Buck ruled” the great demesne, while other dogs are portrayed as peripheral, obscure, or protected, underscoring Buck’s supremacy.",
+        "accept_ideas": [
+          "Buck is said to rule the estate, and the other dogs are described as obscure, in kennels, or as small breeds that rarely go outside.",
+          "The text says “Buck ruled,” and then lists other dogs like Toots and Ysabel who live hidden or are protected, showing they are less important.",
+          "Buck’s dominance is shown by “Buck ruled,” while other dogs are depicted as hidden, kennel-bound, or strange small breeds."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "Buck’s dominance",
+            "terms": [
+              "ruled",
+              "great demesne",
+              "Buck ruled",
+              "four years of his life",
+              "born",
+              "dominance",
+              "supremacy"
+            ]
+          },
+          {
+            "label": "characterization of other dogs",
+            "terms": [
+              "obscurely",
+              "Japanese pug",
+              "Mexican hairless",
+              "rarely put nose out of doors",
+              "set foot to ground",
+              "fox terriers",
+              "yelped fearful promises",
+              "protected by housemaids",
+              "brooms",
+              "mops",
+              "populous kennels",
+              "strange creatures",
+              "obscure",
+              "protected",
+              "peripheral",
+              "kennels"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "pumping plant",
+              "artesian well",
+              "cement tank"
+            ],
+            "note": "These are from Part 2 and do not address Buck’s status or other dogs."
+          }
+        ],
+        "not_required": [
+          "The exact number of fox terriers",
+          "The specific breeds of every dog"
+        ],
+        "confirm": "The passage says “Buck ruled” and describes other dogs as obscure or protected, highlighting his supremacy.",
+        "miss_explanation": "Buck is presented as the ruler of the estate, while the other dogs are depicted as hidden, kennel-bound, or small breeds that are protected, emphasizing Buck’s dominant position."
+      },
+      "two_choices": {
+        "prompt": "Which reading correctly reflects Buck’s status and the portrayal of the other dogs?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The passage says “Buck ruled” and notes other dogs are obscure or protected, showing his supremacy."
+          },
+          {
+            "key": "B",
+            "text": "It says Buck shares power equally with the fox terriers, who dominate the house."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A matches the explicit language “Buck ruled” and the description of other dogs as obscure or protected.",
+        "why_wrong": "Option B misreads Part 3: the passage explicitly states that Buck alone ruled and that the other dogs, including the fox terriers, 'did not count.'"
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the whole passage, how do the opening poem and the gold-rush paragraph together hint at a coming change to Buck’s tranquil estate?",
+      "watch_for": "Connect the restless tone of the poem with the news of men and dogs flooding the Northland.",
+      "target_clue": "\"Old longings nomadic leap, Chafing at custom's chain; Again from its brumal sleep Wakens the ferine strain.\" ... Because men, groping in the Arctic darkness, had found a yellow metal, and because steamship and transportation companies were booming the find, thousands of men were rushing into the Northland.",
+      "coaching_guidance": "Students must link the poem’s restless, wild mood with the influx of men seeking dogs, showing that disruption is foreshadowed. If they mention only one element, prompt them to add the other.",
+      "grading": {
+        "core_idea": "The restless, wild mood of the opening poem combined with the description of a gold-rush influx of men creates foreshadowing that Buck’s peaceful life will soon be disturbed.",
+        "accept_ideas": [
+          "The poem’s restless tone and the news of men rushing north signal an upcoming disruption to Buck’s calm estate.",
+          "The wild yearning in the poem and the gold-rush rush of men and dogs together hint that Buck’s world will be changed.",
+          "By pairing the primitive poem with the influx of men seeking heavy dogs, the author foreshadows trouble for Buck’s tranquil life."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "poem’s restless tone",
+            "terms": [
+              "nomadic",
+              "ferine",
+              "brumal",
+              "leap",
+              "chafing",
+              "Old longings",
+              "wild",
+              "brumal sleep",
+              "ferine strain"
+            ]
+          },
+          {
+            "label": "gold-rush disruption",
+            "terms": [
+              "yellow metal",
+              "gold",
+              "men rushing",
+              "Northland",
+              "dogs wanted",
+              "heavy dogs",
+              "steamship",
+              "transportation",
+              "booming",
+              "groping",
+              "Arctic darkness"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "big house",
+              "sun-kissed",
+              "veranda"
+            ],
+            "note": "These describe Buck’s estate but do not convey the foreshadowing of disruption."
+          }
+        ],
+        "not_required": [
+          "The exact number of men rushing north",
+          "The precise location of the Arctic darkness"
+        ],
+        "confirm": "The poem’s restless mood and the gold-rush influx together foreshadow a disruption to Buck’s tranquil estate.",
+        "miss_explanation": "The opening poem’s wild, restless language paired with the description of men flooding the Northland for gold and dogs signals that Buck’s peaceful life is about to be unsettled."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best captures the foreshadowing created by the poem and the gold-rush news?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The poem celebrates ancient loyalty to custom, while the gold rush promises profitable business for Judge Miller’s estate."
+          },
+          {
+            "key": "B",
+            "text": "The poem’s restless tone and the influx of men seeking dogs together hint at an upcoming disruption to Buck’s tranquil life."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B directly links the restless poem and the gold-rush rush as foreshadowing of change, matching the passage.",
+        "why_wrong": "Option A misreads both clues: the poem describes 'chafing at custom's chain,' and Part 1 warns that 'trouble was brewing' for Buck and other tide-water dogs."
+      }
+    }
+  ]
+}

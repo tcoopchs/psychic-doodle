@@ -1,0 +1,371 @@
+{
+  "schema_version": 5,
+  "lesson_id": "craft_and_perspective_band_5_1_0102",
+  "meta": {
+    "title": "From \"The Tell-Tale Heart\"",
+    "skill": "craft_and_perspective",
+    "skill_name": "Author's Craft, Character & Perspective",
+    "target_grade": 5,
+    "band_label": "Band 5.1",
+    "learning_goal": "Analyze how Poe’s use of direct address, repeated diction, and the vulture-eye fixation constructs an unreliable narrator who claims sanity while revealing obsession.",
+    "skill_frame": "Author's craft: examine how narrator’s voice, repetition, and detail shape reader perception.",
+    "attribution": "Poe, Edgar Allan. \"The Tell-Tale Heart\" (1843). Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/Poe%27s_Tales_of_Mystery_and_Imagination/The_Tell-Tale_Heart",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "It is impossible to say how first the idea entered my brain; but once conceived, it haunted me day and night. Object there was none. Passion there was none. I loved the old man. He had never wronged me. He had never given me insult. For his gold I had no desire. I think it was his eye! yes, it was this! He had the eye of a vulture—a pale blue eye, with a film over it. Whenever it fell upon me, my blood ran cold; and so by degrees—very gradually—I made up my mind to take the life of the old man, and thus rid myself of the eye for ever.",
+    "part_2": "Now this is the point. You fancy me mad. Madmen know nothing. But you should have seen me. You should have seen how wisely I proceeded—with what caution—with what foresight—with what dissimulation I went to work! I was never kinder to the old man than during the whole week before I killed him. And every night, about midnight, I turned the latch of his door and opened it—oh, so gently! And then, when I had made an opening sufficient for my head, I put in a dark lantern, all closed, closed, so that no light shone out, and then I thrust in my head. Oh, you would have laughed to see how cunningly I thrust it in! I moved it slowly—very, very slowly, so that I might not disturb the old man’s sleep. It took me an hour to place my whole head within the opening so far that I could see him as he lay upon his bed. Ha!—would a madman have been so wise as this? And then, when my head was well in the room, I undid the lantern cautiously—oh, so cautiously—cautiously (for the hinges creaked)—I undid it just so much that a single thin ray fell upon the vulture eye. And this I did for seven long nights—every night just at midnight—but I found the eye always closed; and so it was impossible to do the work; for it was not the old man who vexed me, but his Evil Eye. And every morning, when the day broke, I went boldly into the chamber, and spoke courageously to him, calling him by name in a hearty tone, and inquiring how he had passed the night. So you see he would have been a very profound old man, indeed, to suspect that every night, just at twelve, I looked in upon him while he slept."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What specific feature of the old man’s eye does the narrator focus on, and how does it affect him?",
+      "watch_for": "Look for the description of the eye and the physical reaction that follows it.",
+      "target_clue": "He had the eye of a vulture—a pale blue eye, with a film over it. Whenever it fell upon me, my blood ran cold;",
+      "coaching_guidance": "Both the description and the reaction matter. If a student mentions only one, mark partial and prompt them to note the other.",
+      "grading": {
+        "core_idea": "The narrator fixates on the vulture-like, pale blue eye, and it makes his blood run cold.",
+        "accept_ideas": [
+          "He zeroes in on the pale blue, film-covered eye and feels his blood turn cold.",
+          "The eye is described as a vulture’s, and the sight chills him.",
+          "He is haunted by the eye’s pale, film-covered look, which makes his blood run cold."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the detail the narrator emphasizes about the eye",
+            "terms": [
+              "eye",
+              "vulture",
+              "pale",
+              "blue",
+              "film"
+            ]
+          },
+          {
+            "label": "the narrator’s physical reaction to that detail",
+            "terms": [
+              "blood",
+              "ran",
+              "cold"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "I loved the old man",
+              "He had never wronged me",
+              "For his gold I had no desire"
+            ],
+            "note": "These statements appear in Part 1 but do not answer the question about the eye."
+          }
+        ],
+        "not_required": [
+          "The narrator’s love for the old man",
+          "The old man’s wealth"
+        ],
+        "confirm": "He focuses on the vulture-like eye and feels his blood run cold.",
+        "miss_explanation": "The passage shows the narrator’s obsession with the eye and the chilling physical response, which fuels his later actions."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures the narrator’s focus in this excerpt?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He concentrates on the vulture-like eye, and the sight makes his blood run cold."
+          },
+          {
+            "key": "B",
+            "text": "He emphasizes the old man’s wealth and his own lack of desire for gold."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly describes the eye and the cold reaction.",
+        "why_wrong": "Option B mentions details that are present but irrelevant to the question."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does the narrator address the reader, and what claim does he make about his own cleverness?",
+      "watch_for": "Find the sentences where the narrator speaks directly to ‘you’ and describes his wisdom and caution.",
+      "target_clue": "You fancy me mad. Madmen know nothing. But you should have seen me. You should have seen how wisely I proceeded—with what caution—with what foresight—",
+      "coaching_guidance": "Students should note both the direct address and the claim of wisdom/caution. If they miss one, ask them to locate the phrase “you should have seen how wisely I proceeded”.",
+      "grading": {
+        "core_idea": "The narrator directly tells the reader they think he’s mad, then asserts he acted wisely and cautiously.",
+        "accept_ideas": [
+          "He speaks to the reader, saying they think he’s mad, but he claims he was wise and careful.",
+          "He addresses ‘you’, denies madness, and boasts about his foresight and caution.",
+          "He tells the reader he is not mad, emphasizing his clever planning."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the narrator’s direct address to the reader",
+            "terms": [
+              "you",
+              "you fancy",
+              "mad",
+              "madmen",
+              "know nothing"
+            ]
+          },
+          {
+            "label": "the claim of wisdom and caution",
+            "terms": [
+              "wisely",
+              "caution",
+              "foresight",
+              "dissimulation",
+              "clever"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "I was never kinder to the old man",
+              "And every night, about midnight"
+            ],
+            "note": "These lines are in Part 2 but do not address the narrator’s direct address or claim of wisdom."
+          }
+        ],
+        "not_required": [
+          "The narrator’s description of the lantern",
+          "The exact time of night he acts"
+        ],
+        "confirm": "He tells the reader they think he’s mad, then says he acted wisely and cautiously.",
+        "miss_explanation": "The passage shows the narrator’s attempt to convince the reader of his sanity through direct address and self-praise."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation aligns with the narrator’s strategy in this passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He admits he is mad and confesses he acted without any planning."
+          },
+          {
+            "key": "B",
+            "text": "He claims madness is assumed, then insists he proceeded with great wisdom and caution."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B reflects the narrator’s denial of madness and his boast of careful planning.",
+        "why_wrong": "Option A misstates the narrator’s stance; he does not admit madness."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What word does the narrator repeat several times in the same sentence, and what effect does that repetition create?",
+      "watch_for": "Locate the clause where the narrator mentions the word multiple times in a row.",
+      "target_clue": "cautiously—oh, so cautiously—cautiously (for the hinges creaked)—",
+      "coaching_guidance": "Students should identify the repeated word and explain that the repetition stresses the narrator’s obsessive attention to carefulness.",
+      "grading": {
+        "core_idea": "The narrator repeats “cautiously” to emphasize his obsessive concern for being careful.",
+        "accept_ideas": [
+          "He repeats ‘cautiously’ to underline how careful he is.",
+          "The repeated word shows his fixation on being careful.",
+          "Repeating ‘cautiously’ stresses his obsessive attention to caution."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the repeated word",
+            "terms": [
+              "cautiously"
+            ]
+          },
+          {
+            "label": "the purpose of the repetition",
+            "terms": [
+              "emphasize",
+              "stress",
+              "highlight",
+              "obsess",
+              "careful"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "I moved it slowly—very, very slowly",
+              "I undid the lantern"
+            ],
+            "note": "These details appear nearby but do not involve the repeated word “cautiously”."
+          }
+        ],
+        "not_required": [
+          "The reason the hinges creaked",
+          "The exact time of midnight"
+        ],
+        "confirm": "He repeats ‘cautiously’ to stress his obsessive carefulness.",
+        "miss_explanation": "The passage’s triple use of ‘cautiously’ highlights the narrator’s fixation on being careful, reinforcing his unreliable self-presentation."
+      },
+      "two_choices": {
+        "prompt": "What does the triple use of the word reveal about the narrator?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It underscores his obsessive focus on being careful."
+          },
+          {
+            "key": "B",
+            "text": "It shows he is indifferent to the details of his actions."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The repetition directly signals an obsessive emphasis on caution.",
+        "why_wrong": "Option B contradicts the clear emphasis created by the repetition."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does the narrator describe his behavior toward the old man, and how does this contrast with his underlying motive?",
+      "watch_for": "Find the statement where the narrator claims kindness and compare it with his fixation on the eye.",
+      "target_clue": "I was never kinder to the old man than during the whole week before I killed him.",
+      "coaching_guidance": "Students should note the claim of kindness and then link it to the earlier obsession with the eye that drives the murder.",
+      "grading": {
+        "core_idea": "He says he was exceptionally kind, yet his obsession with the vulture eye pushes him toward murder.",
+        "accept_ideas": [
+          "He claims great kindness, but the eye’s obsession reveals a darker motive.",
+          "He boasts of being kinder than ever, while his fixation on the eye shows his true intent.",
+          "His statement of kindness conflicts with the murderous plan sparked by the eye."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the narrator’s claim of kindness",
+            "terms": [
+              "kinder",
+              "kind",
+              "kindness",
+              "never kinder"
+            ]
+          },
+          {
+            "label": "the underlying obsession that drives him",
+            "terms": [
+              "eye",
+              "vulture",
+              "obsession",
+              "fixation"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "You fancy me mad",
+              "You should have seen how wisely I proceeded"
+            ],
+            "note": "These lines are in Part 2 but do not address the kindness claim versus the eye obsession."
+          }
+        ],
+        "not_required": [
+          "The exact method he uses to look at the eye",
+          "The time of night he acts"
+        ],
+        "confirm": "He says he was very kind, yet his fixation on the eye drives him toward murder.",
+        "miss_explanation": "The contrast between the narrator’s self-portrayal of kindness and his obsessive focus on the eye reveals his unreliability."
+      },
+      "two_choices": {
+        "prompt": "Which reading captures the tension in the narrator’s self-description?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He admits he was indifferent to the old man and acted without any personal motive."
+          },
+          {
+            "key": "B",
+            "text": "He boasts of extraordinary kindness while his eye-fixation pushes him toward murder."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B correctly identifies the contrast between claimed kindness and the hidden motive.",
+        "why_wrong": "Option A misstates the narrator’s claim; he does not admit indifference."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the narrator’s direct address, repeated diction, and fixation on the vulture eye, how do these craft choices together reveal an unreliable voice that insists on sanity while exposing obsession?",
+      "watch_for": "Combine evidence from Part 1 (the eye description) and Part 2 (the direct address and repeated “cautiously”).",
+      "target_clue": "He had the eye of a vulture—a pale blue eye, with a film over it ... You should have seen how wisely I proceeded—with what caution—with what foresight— ... cautiously—oh, so cautiously—cautiously",
+      "coaching_guidance": "Accept any answer that links the three techniques (direct address, repetition, eye fixation) to the effect of an unreliable narrator claiming rationality while his obsession shows otherwise.",
+      "grading": {
+        "core_idea": "The narrator’s direct address, the repeated emphasis on caution, and the obsessive focus on the vulture eye combine to create a voice that claims sanity but actually reveals his madness.",
+        "accept_ideas": [
+          "His speaking to the reader, the repeated “cautiously,” and the eye obsession together expose his unreliable, obsessive mind despite his claims of wisdom.",
+          "The combination of addressing the audience, stressing carefulness, and fixating on the eye shows he is trying to prove sanity while betraying obsession.",
+          "Through direct address, repeated diction, and the eye fixation, Poe builds a narrator who insists he is rational but whose behavior proves otherwise."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the narrative techniques used (direct address, repetition, eye fixation)",
+            "terms": [
+              "direct address",
+              "you",
+              "cautiously",
+              "wisely",
+              "eye",
+              "vulture"
+            ]
+          },
+          {
+            "label": "the effect of those techniques on the narrator’s reliability",
+            "terms": [
+              "unreliable",
+              "sanity",
+              "obsession",
+              "madness",
+              "claims"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "I moved it slowly—very, very slowly",
+              "I undid the lantern"
+            ],
+            "note": "These actions are described but do not directly explain the overall effect on reliability."
+          }
+        ],
+        "not_required": [
+          "The exact number of nights he watches the eye",
+          "The specific time (midnight) he acts"
+        ],
+        "confirm": "The direct address, repeated caution, and eye fixation together show an unreliable narrator who claims sanity while revealing obsession.",
+        "miss_explanation": "Poe layers direct address, obsessive repetition, and the vulture-eye fixation to construct a narrator who insists on rationality yet betrays his own madness."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best captures the overall impact of these craft choices?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They build a narrator who insists on rational planning but whose obsessive focus on the eye reveals his underlying madness."
+          },
+          {
+            "key": "B",
+            "text": "They demonstrate a calm, methodical killer whose actions are purely logical and free of any personal fixation."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly links the techniques to the narrator’s unreliable, obsessive voice.",
+        "why_wrong": "Option B ignores the obsessive eye fixation and the narrator’s self-contradictory claims."
+      }
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "schema_version": 5,
+  "lesson_id": "main_idea_band_12_1_0105",
+  "meta": {
+    "title": "Computer Simulations in Service of Biology",
+    "skill": "main_idea",
+    "skill_name": "Central Idea & Summarizing",
+    "target_grade": 12,
+    "band_label": "Band 12.1",
+    "learning_goal": "Summarize the central message of each passage section and synthesize the overall argument about how computer simulations serve learning and scientific inquiry.",
+    "skill_frame": "Identify the main idea: capture what a whole passage segment is mostly about, not a single detail.",
+    "attribution": "Michael Levitt. \"COMPUTER SIMULATIONS IN SERVICE OF BIOLOGY.\" Frontiers for Young Minds (2021).",
+    "source_url": "https://doi.org/10.3389/frym.2020.603629",
+    "license": "CC BY 4.0 (Frontiers for Young Minds)"
+  },
+  "passage": {
+    "part_1": "Professor Levitt won the Nobel prize in Chemistry in 2013 for the development of multiscale models for complex chemical systems\n\nA simple way to understand a computer simulation is to think about computer games. Think, for example, about an adventure game, in which your character walks around an environment performing various actions. For the game to look realistic, the computer must build a virtual world that behaves like the real world. For example, if you throw a ball during the game, the computer must use the appropriate physical equation (Newton’s equation of motion, in this case) in order to compute the motion of the ball and create a realistic simulation of the physical path of the ball during its motion (). By the same principle, the computer can simulate other real-life processes, assuming we know the physical laws that govern them. In other words, not only the laws governing the motion of objects could be simulated, as we saw in the above example, but also more complex processes, such as the weather, chemical reactions, and also a variety of biological processes, such as the folding of proteins, which we will discuss below.",
+    "part_2": "Let us think about an adventure game, like Assassin’s Creed. Assuming that your mission takes place in Florence, Italy, you walk around this city using a computer simulation of the streets of Florence. While walking, you see various houses and historical sites, such as the beautiful cathedral called the Duomo. After many hours playing this game, you will know a great deal about the geography of Florence. With this knowledge, you could walk around the real city of Florence, feel familiar with it, and identify different places and sites that you encountered in the computer game. This means that the game provided you with real knowledge of the city itself, even though you had never actually visited the city. Such learning through computer simulations is a safe process—you are not afraid to get hurt while playing the game, so you can let yourselves perform actions in the game that you would not dare to perform in real life. Depending on the game, sometimes there are even actions that cannot be performed in real life but can be done in the computer game (like you having the power to fly or meeting imaginary creatures).",
+    "part_3": "This principle of acquiring knowledge through computer simulations is also used in the scientific world: we build a model of a physical or a chemical process that we are studying and then simulate it using a computer. The model is based on mathematical equations describing the process (as in , where the model utilizes the equations that describe Newton’s laws and govern the physical behavior of a ball). The computer allows us to view how the process unfolds with time, so we can examine whether the results of the simulation fit the real-world process. If the results fit, then we conclude that the model is good and could be used to better understand the phenomenon that we are investigating. If the computer results do not fit the real-world results, then we conclude that the model needs to be revised. Modifying the model can help us to identify errors in our understanding of the process we are studying. Since a simulation is not dangerous, we might try all sorts of models and possibilities that might even be impossible to explore in real life situations. Sometimes there are surprises during such computer simulations, and we might find that a “wild” model that we have examined actually best describes the phenomenon under investigation. Computer models give us the freedom to be creative and find explanations of reality that are otherwise hard to find."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How would you describe the primary point of the first part?",
+      "watch_for": "Notice the comparison being drawn rather than the list of examples.",
+      "target_clue": "A simple way to understand a computer simulation is to think about computer games. ... By the same principle, the computer can simulate other real-life processes, assuming we know the physical laws that govern them.",
+      "coaching_guidance": "Accept any brief statement that the passage uses video-game physics as an analogy for how simulations work by applying known physical laws. If a response focuses only on the ball example or on weather, note that it is a true detail but not the main point.",
+      "grading": {
+        "core_idea": "Computer simulations are explained by comparing them to video-game physics, showing that they use known physical laws to model real processes.",
+        "accept_ideas": [
+          "simulations work like game physics",
+          "the analogy shows simulations use physical laws",
+          "computer games illustrate how simulations model reality"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "analogy that links simulations to games",
+            "terms": [
+              "simulation",
+              "game",
+              "physics",
+              "analogy"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Newton’s equation of motion",
+              "ball",
+              "weather",
+              "chemical reactions",
+              "folding of proteins"
+            ],
+            "note": "These are specific examples mentioned in Part 1 but they do not capture the overall point."
+          }
+        ],
+        "not_required": [
+          "the exact wording of Newton’s equation"
+        ],
+        "confirm": "Correct. The first part uses a video-game analogy to explain that simulations apply known physical laws to model real phenomena.",
+        "miss_explanation": "Part 1 is mostly about using a game-physics analogy to illustrate how computer simulations work by employing established physical laws."
+      },
+      "two_choices": {
+        "prompt": "Which of these two summaries best captures what Part 1 is mostly about?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The passage explains computer simulations by comparing them to video-game physics, showing that known laws let computers model real processes."
+          },
+          {
+            "key": "B",
+            "text": "The passage lists many scientific topics—weather, chemistry, protein folding—that computers can simulate."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A reflects the central analogy; Option B merely enumerates examples without stating the main explanatory idea.",
+        "why_wrong": "Listing examples does not convey the overarching point that the analogy is the main explanatory device."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What central claim does the second part make about learning through simulations?",
+      "watch_for": "Look for the benefit described rather than the specific game details.",
+      "target_clue": "While walking, you see various houses and historical sites ... After many hours playing this game, you will know a great deal about the geography of Florence. ... This means that the game provided you with real knowledge of the city itself, even though you had never actually visited the city. Such learning through computer simulations is a safe process—you are not afraid to get hurt while playing the game",
+      "coaching_guidance": "Accept any concise answer that the passage says simulations let you acquire real knowledge safely, even enabling actions you couldn’t do in real life. If a student only mentions the Duomo or the name of the game, treat that as off-target.",
+      "grading": {
+        "core_idea": "Simulations let learners acquire real knowledge safely, even allowing experiences impossible in the real world.",
+        "accept_ideas": [
+          "simulations provide safe, realistic learning",
+          "you can learn about a real place without visiting it",
+          "games let you try actions you couldn’t safely do"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "knowledge gained safely via simulation",
+            "terms": [
+              "knowledge",
+              "safe",
+              "learning",
+              "simulation",
+              "geography"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Assassin’s Creed",
+              "Florence, Italy",
+              "the Duomo",
+              "fly",
+              "imaginary creatures"
+            ],
+            "note": "These are concrete details of the game but do not express the broader claim about learning."
+          }
+        ],
+        "not_required": [
+          "the exact name of the cathedral"
+        ],
+        "confirm": "Right. The second part emphasizes that computer simulations give safe, realistic learning experiences, even for actions you couldn’t try in real life.",
+        "miss_explanation": "Part 2 is mostly about how simulations let you acquire real knowledge safely, not about the specific game settings."
+      },
+      "two_choices": {
+        "prompt": "Choose the summary that best reflects the main point of Part 2.",
+        "options": [
+          {
+            "key": "A",
+            "text": "The passage argues that playing a game like Assassin’s Creed can teach you real-world geography and let you try actions you couldn’t safely attempt outside the game."
+          },
+          {
+            "key": "B",
+            "text": "The passage describes the beautiful architecture of Florence, such as the Duomo, that you can see while playing the game."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A captures the learning-safety claim; Option B focuses on architecture details without the safety/knowledge emphasis.",
+        "why_wrong": "Option B mentions architecture but omits the central idea of safe, knowledge-building simulation."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "Summarize the key message of the third section in one sentence.",
+      "watch_for": "Focus on what happens when a simulation’s results don’t match reality.",
+      "target_clue": "If the results fit, then we conclude that the model is good ... If the computer results do not fit the real-world results, then we conclude that the model needs to be revised. Modifying the model can help us to identify errors ... Since a simulation is not dangerous, we might try all sorts of models ... Sometimes there are surprises during such computer simulations, and we might find that a “wild” model that we have examined actually best describes the phenomenon under investigation.",
+      "coaching_guidance": "Accept any brief statement that scientists use simulations to test models, revise them when they don’t match, and explore creative possibilities. Details about the ball or Newton’s laws alone are off-target.",
+      "grading": {
+        "core_idea": "Scientists test models with simulations, revise them when they mismatch reality, and use the safe environment to explore creative, even wild, possibilities.",
+        "accept_ideas": [
+          "simulations help refine scientific models",
+          "mismatched results trigger model revision",
+          "the safe nature of simulations encourages creative exploration"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "model testing and revision via simulation",
+            "terms": [
+              "model",
+              "revise",
+              "mismatch",
+              "test",
+              "simulation",
+              "creative"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Newton’s laws",
+              "ball",
+              "wild model",
+              "real-world results"
+            ],
+            "note": "These are specific examples mentioned, but they do not convey the overarching process of testing and revising models."
+          }
+        ],
+        "not_required": [
+          "the exact mathematical form of Newton’s equations"
+        ],
+        "confirm": "Exactly. Part 3 explains that scientists use simulations to evaluate models, revise them when they don’t fit, and take advantage of the low-risk setting to try unconventional ideas.",
+        "miss_explanation": "The third part is mostly about using simulations to test and improve scientific models, especially when results differ from reality."
+      },
+      "two_choices": {
+        "prompt": "Which of these two statements best captures the main idea of Part 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Scientists use simulations to check whether a model matches reality, revise it when it doesn’t, and explore creative alternatives safely."
+          },
+          {
+            "key": "B",
+            "text": "Scientists rely on Newton’s equations to simulate the motion of a ball and compare it to real-world trajectories."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A reflects the process of testing, revising, and creatively exploring models; Option B narrows the focus to a single example.",
+        "why_wrong": "Option B mentions an example but misses the broader methodological point."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How does the passage explain the role of unexpected simulation results in scientific discovery?",
+      "watch_for": "Identify the connection between surprise and model revision without restating the whole process.",
+      "target_clue": "If the computer results do not fit the real-world results, then we conclude that the model needs to be revised ... Since a simulation is not dangerous, we might try all sorts of models ... Sometimes there are surprises during such computer simulations, and we might find that a “wild” model that we have examined actually best describes the phenomenon under investigation.",
+      "coaching_guidance": "Accept any answer that notes unexpected results prompt scientists to revise models and can lead to discovering that unconventional models may best explain reality. If a response only mentions that models are revised, note that the surprise aspect is also required.",
+      "grading": {
+        "core_idea": "When simulations give surprising results, scientists revise their models and may discover that unconventional, “wild” models actually explain the phenomenon best.",
+        "accept_ideas": [
+          "surprises lead to model revision and creative breakthroughs",
+          "unexpected outcomes push scientists to try unconventional models",
+          "wild models can end up being the best explanation after a surprise"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "surprise triggers revision",
+            "terms": [
+              "surprise",
+              "unexpected",
+              "mismatch",
+              "revise",
+              "model"
+            ]
+          },
+          {
+            "label": "creative exploration of wild models",
+            "terms": [
+              "wild",
+              "creative",
+              "alternative",
+              "possibility",
+              "best describes"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Newton’s laws",
+              "ball",
+              "real-world results"
+            ],
+            "note": "These are factual details but do not address the role of surprise."
+          }
+        ],
+        "not_required": [
+          "the exact definition of a ‘wild’ model"
+        ],
+        "confirm": "Right. The passage says that surprising simulation outcomes cause scientists to revise models and can reveal that an unconventional model actually fits reality best.",
+        "miss_explanation": "The key point is that unexpected results prompt revision and open the door to creative, sometimes “wild,” models that may ultimately be the most accurate."
+      },
+      "two_choices": {
+        "prompt": "Select the option that best reflects how the passage treats surprising simulation outcomes.",
+        "options": [
+          {
+            "key": "A",
+            "text": "Surprising results cause scientists to discard simulations altogether because they are unreliable."
+          },
+          {
+            "key": "B",
+            "text": "Surprising results lead to model revision and can reveal that an unconventional ‘wild’ model best explains the phenomenon."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B captures both the revision and creative discovery aspects; Option A misrepresents the passage’s stance.",
+        "why_wrong": "Option A falsely claims scientists abandon simulations, which contradicts the text."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "What is the overall central idea of the entire passage?",
+      "watch_for": "Encourage the student to connect the game analogy, the learning benefits, and the scientific modeling process.",
+      "target_clue": "A simple way to understand a computer simulation is to think about computer games ... This principle of acquiring knowledge through computer simulations is also used in the scientific world ... The computer allows us to view how the process unfolds with time ... If the results fit, then we conclude that the model is good ... If the computer results do not fit the real-world results, then we conclude that the model needs to be revised ... Computer models give us the freedom to be creative and find explanations of reality that are otherwise hard to find.",
+      "coaching_guidance": "Accept any concise synthesis that states the passage argues computer simulations—illustrated by video-game analogies—help us learn safely and enable scientists to test, revise, and creatively explore models of biological processes.",
+      "grading": {
+        "core_idea": "The passage argues that computer simulations, explained through video-game analogies, let us safely acquire knowledge and give scientists a creative tool to test, revise, and improve models of biological phenomena.",
+        "accept_ideas": [
+          "simulations are like games and help both learning and scientific modeling",
+          "the game analogy shows how simulations let us explore safely and revise models",
+          "computer simulations provide a safe, creative way to understand biology by testing and improving models"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "analogy and safe learning",
+            "terms": [
+              "game",
+              "analogy",
+              "safe",
+              "learning",
+              "knowledge"
+            ]
+          },
+          {
+            "label": "scientific testing and creative revision",
+            "terms": [
+              "model",
+              "revise",
+              "creative",
+              "simulation",
+              "biology"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Assassin’s Creed",
+              "Florence",
+              "Duomo",
+              "Newton’s equation of motion",
+              "protein folding"
+            ],
+            "note": "These are specific examples that illustrate points but do not themselves state the overall central idea."
+          }
+        ],
+        "not_required": [
+          "the exact year Levitt won the Nobel prize"
+        ],
+        "confirm": "Exactly. The passage’s central message is that computer simulations, likened to video-game physics, provide a safe learning environment and a powerful, creative method for scientists to test and refine models of biological processes.",
+        "miss_explanation": "The overall main idea is that simulations—explained through game analogies—enable safe knowledge acquisition and give scientists a flexible tool for modeling and improving our understanding of biology."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the whole passage’s main point?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The passage shows that computer simulations, illustrated by video-game analogies, let us learn safely and give scientists a creative way to test, revise, and improve models of biological processes."
+          },
+          {
+            "key": "B",
+            "text": "The passage describes how video games like Assassin’s Creed accurately recreate real cities such as Florence, allowing players to explore historic sites."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A integrates the analogy, safe learning, and scientific modeling; Option B focuses only on a single game example and misses the broader argument.",
+        "why_wrong": "Option B limits the discussion to a single game example and does not address the scientific relevance."
+      }
+    }
+  ]
+}
