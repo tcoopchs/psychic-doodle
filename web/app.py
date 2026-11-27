@@ -1,0 +1,803 @@
+"""Production FastAPI ASGI server for Guided Reading Coach (v2).
+
+Run locally:
+    uvicorn web.app:app --host 127.0.0.1 --port 8000 --reload
+
+Run in production (Linux systemd):
+    gunicorn web.app:app -k uvicorn.workers.UvicornWorker --workers 2 --bind 127.0.0.1:8000
+
+Zero database, zero PII:
+- All lessons load from local disk (`LESSONS_DIR`, default `<repo>/lessons`).
+- Session state, exit tickets, teacher launch links, and teacher auth cookies are
+  stateless HMAC-SHA256 signed tokens using `SESSION_SECRET`.
+- Selectable coach backends via `.env` (`GRADER_BACKEND`):
+  xai | gemini | openrouter | local-llm | local | auto.
+"""
+from __future__ import annotations
+
+import hmac
+import json
+import os
+import re
+import threading
+import time
+from collections import defaultdict, deque
+from contextlib import asynccontextmanager
+from dataclasses import dataclass
+from datetime import date
+from pathlib import Path
+from typing import Any
+
+import httpx
+from fastapi import FastAPI, HTTPException, Request, Response
+from fastapi.concurrency import run_in_threadpool
+from fastapi.responses import FileResponse, JSONResponse
+from fastapi.staticfiles import StaticFiles
+
+from coach.catalog import CatalogEntry, LessonCatalog, default_lessons_dir
+from coach.engine import LessonEngine, TokenSigner
+from coach.grader import (
+    ALL_BACKENDS,
+    SELECTABLE_BACKENDS,
+    SemanticGrader,
+    list_configured_backends,
+    load_dotenv,
+)
+from coach.progression import (
+    DEFAULT_CARRY,
+    CarryState,
+    LessonOutcome,
+    evaluate_progression,
+)
+from coach.schema import CANONICAL_SKILLS
+
+STATIC_DIR = Path(__file__).resolve().parent / "static"
+MAX_REQUEST_BODY_BYTES = 32768
+TEACHER_COOKIE_NAME = "pd_teacher"
+DEFAULT_DEV_SECRET = "dev-local-secret-change-me"
+DEFAULT_DEV_PIN = "1234"
+DEFAULT_LAUNCH_TTL_DAYS = 7
+
+FLAG_DESCRIPTIONS: dict[str, str] = {
+    "stopped_incomplete": "Lesson stopped early; progression window unchanged.",
+    "copy_paste_habit": "Repeated passage copy-pasting detected; check in on paraphrasing in own words.",
+    "recognition_vs_writing_gap": "Missed open-response questions but succeeded on A/B weigh-ins across 2 lessons (writing/expression gap).",
+    "daily_move_cap_deferred": "Earned a band move, deferred until tomorrow (max 1 band move per day).",
+    "at_top_band": "Earned Clear criteria while already at the top band.",
+    "at_bottom_band": "Triggered Frustration criteria while already at the Band 4 floor.",
+    "teacher_hold_two_downs": "HOLD (2d): 2 consecutive downward band moves — teacher check-in required before resuming.",
+    "teacher_hold_rung_exhausted": "HOLD (rx): Completed all lessons in this band's rung without moving — teacher check-in required.",
+    "rung_1_complete": "Completed Rung 1 (6 lessons in this band); continuing into Rung 2.",
+}
+
+
+class _RateLimiter:
+    """Thread-safe in-memory sliding-window rate limiter per client IP."""
+
+    def __init__(self) -> None:
+        self._lock = threading.Lock()
+        self._hits: dict[tuple[str, str], deque[float]] = defaultdict(deque)
+
+    def allow(self, bucket: str, client_ip: str, *, limit: int, window_sec: float) -> bool:
+        now = time.monotonic()
+        cutoff = now - window_sec
+        key = (bucket, client_ip)
+        with self._lock:
+            dq = self._hits[key]
+            while dq and dq[0] < cutoff:
+                dq.popleft()
+            if len(dq) >= limit:
+                return False
+            dq.append(now)
+            return True
+
+
+@dataclass
+class AppRuntime:
+    app_env: str
+    show_inspector: bool
+    catalog: LessonCatalog
+    signer: TokenSigner
+    teacher_pin: str
+    grader: SemanticGrader
+    http_client: httpx.Client
+    rate_limiter: _RateLimiter
+    grader_lock: threading.Lock
+
+
+def _make_pooled_http_post(client: httpx.Client):
+    def _post(url: str, headers: dict[str, str], body: dict[str, Any], timeout: int = 25) -> dict[str, Any]:
+        merged_headers = {"User-Agent": "psychic-doodle-server/2.0", **headers}
+        try:
+            resp = client.post(url, headers=merged_headers, json=body, timeout=float(timeout))
+        except httpx.HTTPError as exc:
+            raise ValueError(f"HTTP transport error: {exc}") from exc
+        if resp.status_code >= 400:
+            raise ValueError(f"HTTP {resp.status_code}: {resp.text[:300]}")
+        return resp.json()
+
+    return _post
+
+
+def _client_ip(request: Request) -> str:
+    forwarded = request.headers.get("x-forwarded-for", "").strip()
+    if forwarded:
+        return forwarded.split(",")[0].strip()
+    if request.client and request.client.host:
+        return request.client.host
+    return "unknown"
+
+
+def _extract_band_fallback(lesson_id: str, default_band: int = 6) -> int:
+    m = re.search(r"_band_(\d+)_", lesson_id)
+    if m:
+        return max(4, min(12, int(m.group(1))))
+    return default_band
+
+
+def _backend_missing_env_hint(backend: str) -> str | None:
+    if backend == "xai" and not (os.environ.get("XAI_API_KEY") or os.environ.get("XAI_KEY")):
+        return "XAI_API_KEY is not set in .env"
+    if backend == "gemini" and not os.environ.get("GEMINI_API_KEY"):
+        return "GEMINI_API_KEY is not set in .env"
+    if backend == "openrouter" and not os.environ.get("OPENROUTER_API_KEY"):
+        return "OPENROUTER_API_KEY is not set in .env"
+    if backend == "openai" and not os.environ.get("OPENAI_API_KEY"):
+        return "OPENAI_API_KEY is not set in .env"
+    if backend == "deepseek" and not os.environ.get("DEEPSEEK_API_KEY"):
+        return "DEEPSEEK_API_KEY is not set in .env"
+    if backend == "anthropic" and not os.environ.get("ANTHROPIC_API_KEY"):
+        return "ANTHROPIC_API_KEY is not set in .env"
+    return None
+
+
+def _build_route_payload(
+    rt: AppRuntime,
+    ticket: str,
+    *,
+    today: date | str | None = None,
+) -> dict[str, Any]:
+    fields = rt.signer.verify_ticket(ticket.strip())
+    outcome = LessonOutcome.from_ticket_fields(fields)
+
+    completed_entry: CatalogEntry | None = None
+    try:
+        completed_entry = rt.catalog.get_entry(outcome.lesson_id)
+        current_band = completed_entry.target_grade
+    except KeyError:
+        current_band = _extract_band_fallback(outcome.lesson_id, default_band=rt.catalog.min_band)
+
+    rung_length = rt.catalog.rung_length_for_band(current_band)
+    prog = evaluate_progression(
+        outcome,
+        current_band=current_band,
+        min_band=rt.catalog.min_band,
+        max_band=rt.catalog.max_band,
+        rung_length=rung_length,
+        today=today if today is not None else date.today(),
+    )
+
+    next_entry = rt.catalog.lesson_for_slot(prog.next_band, prog.next_seq)
+    next_launch_token: str | None = None
+    if not prog.held:
+        next_launch_token = rt.signer.sign_launch(
+            {
+                "lesson_id": next_entry.lesson_id,
+                "carry": prog.next_carry_str,
+                "lock_lesson": False,
+            },
+            ttl_seconds=DEFAULT_LAUNCH_TTL_DAYS * 86400,
+        )
+
+    carry_before = CarryState.parse(outcome.carry, max_seq=rung_length)
+    return {
+        "valid": True,
+        "fields": fields,
+        "accounting": {
+            "done": outcome.done,
+            "u": outcome.u,
+            "g": outcome.g,
+            "x": outcome.x,
+            "wc": outcome.wc,
+            "yc": outcome.yc,
+            "anchor": outcome.anchor,
+            "items": fields.get("items", "-"),
+            "stopped": outcome.stopped,
+        },
+        "completed_lesson": completed_entry.summary() if completed_entry else {
+            "lesson_id": outcome.lesson_id,
+            "title": outcome.lesson_id,
+            "target_grade": current_band,
+            "skill": "",
+            "skill_name": "",
+        },
+        "carry_before": {
+            "raw": outcome.carry,
+            "seq": carry_before.seq,
+            "window": carry_before.window or "-",
+            "downs": carry_before.downs,
+            "m_streak": carry_before.m_streak,
+            "wc_streak": carry_before.wc_streak,
+            "yc_streak": carry_before.yc_streak,
+            "last_move_day": carry_before.last_move_day or "-",
+            "hold": carry_before.hold or "",
+        },
+        "progression": {
+            "bucket": prog.bucket,
+            "decision": prog.decision,
+            "prev_band": prog.prev_band,
+            "next_band": prog.next_band,
+            "next_seq": prog.next_seq,
+            "rung_length": rt.catalog.rung_length_for_band(prog.next_band),
+            "next_carry": prog.next_carry_str,
+            "held": prog.held,
+            "hold_code": prog.next_carry.hold,
+            "flags": list(prog.flags),
+            "flag_details": [
+                {"code": f, "description": FLAG_DESCRIPTIONS.get(f, f)}
+                for f in prog.flags
+            ],
+            "rationale": prog.rationale,
+        },
+        "next_lesson": next_entry.summary(),
+        "next_launch_token": next_launch_token,
+    }
+
+
+def _resolve_launch_token(rt: AppRuntime, launch_token: str) -> dict[str, Any]:
+    payload = rt.signer.verify_launch(launch_token)
+    lesson_id = str(payload.get("lesson_id") or "").strip()
+    if lesson_id:
+        entry = rt.catalog.get_entry(lesson_id)
+    else:
+        band = int(payload.get("band", rt.catalog.min_band))
+        seq = int(payload.get("seq", 1))
+        entry = rt.catalog.lesson_for_slot(band, seq)
+    carry_raw = str(payload.get("carry") or DEFAULT_CARRY)
+    # Validate carry parses cleanly
+    CarryState.parse(carry_raw, max_seq=rt.catalog.rung_length_for_band(entry.target_grade))
+    return {
+        "valid": True,
+        "lesson": entry.summary(),
+        "lesson_id": entry.lesson_id,
+        "carry": carry_raw,
+        "lock_lesson": bool(payload.get("lock_lesson", False)),
+        "exp": payload.get("exp"),
+    }
+
+
+def _require_teacher_auth(request: Request, rt: AppRuntime) -> None:
+    if not rt.teacher_pin:
+        raise HTTPException(
+            status_code=503,
+            detail="Teacher console is disabled (set TEACHER_PIN in .env to enable).",
+        )
+    cookie = request.cookies.get(TEACHER_COOKIE_NAME)
+    if not rt.signer.verify_teacher_cookie(cookie):
+        raise HTTPException(status_code=401, detail="Teacher PIN authentication required.")
+
+
+def create_app(
+    *,
+    lessons_dir: Path | str | None = None,
+    session_secret: str | None = None,
+    teacher_pin: str | None = None,
+    backend: str | None = None,
+    model: str | None = None,
+    base_url: str | None = None,
+    app_env: str | None = None,
+    show_inspector: bool | None = None,
+    load_env_file: bool = True,
+) -> FastAPI:
+    if load_env_file:
+        load_dotenv()
+
+    resolved_env = (app_env or os.environ.get("APP_ENV", "dev")).strip().lower()
+    is_prod = resolved_env in ("prod", "production")
+
+    resolved_secret = (session_secret if session_secret is not None else os.environ.get("SESSION_SECRET", "")).strip()
+    if is_prod:
+        if not resolved_secret or resolved_secret == DEFAULT_DEV_SECRET or len(resolved_secret) < 24:
+            raise RuntimeError(
+                "APP_ENV=production requires a strong non-default SESSION_SECRET (>= 24 chars)."
+            )
+    elif not resolved_secret:
+        resolved_secret = DEFAULT_DEV_SECRET
+
+    resolved_pin = (teacher_pin if teacher_pin is not None else os.environ.get("TEACHER_PIN", "")).strip()
+    if not resolved_pin and not is_prod:
+        resolved_pin = DEFAULT_DEV_PIN
+
+    if show_inspector is None:
+        raw_ins = os.environ.get("SHOW_INSPECTOR", "").strip().lower()
+        resolved_inspector = (not is_prod) if not raw_ins else raw_ins in ("1", "true", "yes", "on")
+    else:
+        resolved_inspector = bool(show_inspector)
+
+    catalog = LessonCatalog.from_dir(
+        lessons_dir if lessons_dir is not None else default_lessons_dir(),
+        validate=True,
+        strict_fail=is_prod,
+    )
+    signer = TokenSigner(secret=resolved_secret)
+    http_client = httpx.Client(
+        timeout=25.0,
+        limits=httpx.Limits(max_connections=64, max_keepalive_connections=32),
+    )
+    grader = SemanticGrader(
+        backend=backend or "auto",
+        model=model,
+        base_url=base_url,
+        http_post=_make_pooled_http_post(http_client),
+    )
+
+    rt = AppRuntime(
+        app_env="production" if is_prod else "dev",
+        show_inspector=resolved_inspector,
+        catalog=catalog,
+        signer=signer,
+        teacher_pin=resolved_pin,
+        grader=grader,
+        http_client=http_client,
+        rate_limiter=_RateLimiter(),
+        grader_lock=threading.Lock(),
+    )
+
+    @asynccontextmanager
+    async def lifespan(_app: FastAPI):
+        try:
+            yield
+        finally:
+            rt.http_client.close()
+
+    app = FastAPI(
+        title="Guided Reading Coach (v2)",
+        docs_url=None if is_prod else "/docs",
+        redoc_url=None,
+        openapi_url=None if is_prod else "/openapi.json",
+        lifespan=lifespan,
+    )
+    app.state.runtime = rt
+
+    @app.middleware("http")
+    async def security_and_body_cap(request: Request, call_next):
+        if request.method in ("POST", "PUT", "PATCH"):
+            cl_header = request.headers.get("content-length")
+            if cl_header:
+                try:
+                    if int(cl_header) > MAX_REQUEST_BODY_BYTES:
+                        return JSONResponse(
+                            {"detail": f"Request body too large (max {MAX_REQUEST_BODY_BYTES} bytes)."},
+                            status_code=413,
+                        )
+                except ValueError:
+                    return JSONResponse({"detail": "Invalid Content-Length header."}, status_code=400)
+            body_bytes = await request.body()
+            if len(body_bytes) > MAX_REQUEST_BODY_BYTES:
+                return JSONResponse(
+                    {"detail": f"Request body too large (max {MAX_REQUEST_BODY_BYTES} bytes)."},
+                    status_code=413,
+                )
+
+        response = await call_next(request)
+        response.headers["X-Content-Type-Options"] = "nosniff"
+        response.headers["X-Frame-Options"] = "DENY"
+        response.headers["Referrer-Policy"] = "no-referrer"
+        response.headers["Content-Security-Policy"] = (
+            "default-src 'self'; "
+            "style-src 'self' 'unsafe-inline'; "
+            "script-src 'self'; "
+            "img-src 'self' data:; "
+            "base-uri 'self'; "
+            "form-action 'self'; "
+            "frame-ancestors 'none'"
+        )
+        return response
+
+    if STATIC_DIR.is_dir():
+        app.mount("/static", StaticFiles(directory=str(STATIC_DIR)), name="static")
+
+    def _current_grader() -> SemanticGrader:
+        with rt.grader_lock:
+            return rt.grader
+
+    async def _read_json(request: Request) -> dict[str, Any]:
+        raw = await request.body()
+        if not raw:
+            return {}
+        try:
+            obj = json.loads(raw.decode("utf-8"))
+        except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+            raise HTTPException(status_code=400, detail=f"Invalid JSON body: {exc}") from exc
+        if not isinstance(obj, dict):
+            raise HTTPException(status_code=400, detail="JSON body must be an object.")
+        return obj
+
+    # -------------------- Pages & Health --------------------
+
+    @app.get("/", include_in_schema=False)
+    async def student_page():
+        return FileResponse(STATIC_DIR / "student.html")
+
+    @app.get("/teacher", include_in_schema=False)
+    async def teacher_page():
+        return FileResponse(STATIC_DIR / "teacher.html")
+
+    @app.get("/healthz")
+    async def healthz():
+        g = _current_grader()
+        return {
+            "status": "ok",
+            "app_env": rt.app_env,
+            "lessons_total": rt.catalog.total_count,
+            "lessons_rung": rt.catalog.rung_count,
+            "lessons_legacy": rt.catalog.legacy_count,
+            "bands": rt.catalog.bands(include_legacy=False),
+            "backend": g.backend,
+            "model": g.resolved_model,
+            "teacher_enabled": bool(rt.teacher_pin),
+        }
+
+    @app.get("/api/config")
+    async def public_config():
+        g = _current_grader()
+        return {
+            "app_env": rt.app_env,
+            "show_inspector": rt.show_inspector,
+            "backend": g.backend,
+            "model": g.resolved_model,
+            "bands": rt.catalog.bands(include_legacy=False),
+            "rung_total": rt.catalog.rung_count,
+            "legacy_total": rt.catalog.legacy_count,
+            "teacher_enabled": bool(rt.teacher_pin),
+            "skills": [{"id": k, "name": v} for k, v in CANONICAL_SKILLS.items()],
+        }
+
+    # -------------------- Student Catalog & Progression Routes --------------------
+
+    @app.get("/api/catalog")
+    async def get_catalog(
+        include_legacy: bool = False,
+        band: int | None = None,
+        skill: str | None = None,
+    ):
+        allow_legacy = bool(include_legacy and rt.app_env != "production")
+        entries = rt.catalog.list_entries(include_legacy=allow_legacy, band=band, skill=skill)
+        return {
+            "lessons": entries,
+            "bands": rt.catalog.bands(include_legacy=allow_legacy),
+            "skills": [{"id": k, "name": v} for k, v in CANONICAL_SKILLS.items()],
+            "include_legacy": allow_legacy,
+        }
+
+    @app.post("/api/route-ticket")
+    async def route_ticket(request: Request):
+        body = await _read_json(request)
+        ticket = str(body.get("ticket", "")).strip()
+        if not ticket:
+            raise HTTPException(status_code=400, detail="Paste a signed v5 exit ticket.")
+        try:
+            return _build_route_payload(rt, ticket)
+        except (ValueError, KeyError) as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+    @app.post("/api/launch")
+    async def verify_launch(request: Request):
+        body = await _read_json(request)
+        token = str(body.get("launch_token", "")).strip()
+        if not token:
+            raise HTTPException(status_code=400, detail="Missing launch_token.")
+        try:
+            return _resolve_launch_token(rt, token)
+        except (ValueError, KeyError) as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+    @app.post("/api/start")
+    async def start_lesson(request: Request):
+        body = await _read_json(request)
+        launch_token = str(body.get("launch_token", "")).strip()
+        lock_lesson = False
+        try:
+            if launch_token:
+                resolved = _resolve_launch_token(rt, launch_token)
+                lesson_id = resolved["lesson_id"]
+                carry = resolved["carry"]
+                lock_lesson = resolved["lock_lesson"]
+            else:
+                lesson_id = str(body.get("lesson_id", "")).strip()
+                if not lesson_id:
+                    band = int(body.get("band", rt.catalog.min_band))
+                    seq = int(body.get("seq", 1))
+                    lesson_id = rt.catalog.lesson_for_slot(band, seq).lesson_id
+                carry = str(body.get("carry", DEFAULT_CARRY) or DEFAULT_CARRY)
+                entry = rt.catalog.get_entry(lesson_id)
+                CarryState.parse(carry, max_seq=rt.catalog.rung_length_for_band(entry.target_grade))
+            lesson = rt.catalog.get(lesson_id)
+        except (ValueError, KeyError) as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+        engine = LessonEngine(lesson, _current_grader(), rt.signer)
+        res = engine.start(carry=carry)
+        res["lock_lesson"] = lock_lesson
+        return res
+
+    @app.post("/api/step")
+    async def step_lesson(request: Request):
+        if not rt.rate_limiter.allow("step", _client_ip(request), limit=120, window_sec=60.0):
+            raise HTTPException(status_code=429, detail="Too many requests. Wait a few seconds and try again.")
+        body = await _read_json(request)
+        state_token = str(body.get("state_token", "")).strip()
+        answer = str(body.get("answer", ""))
+        if not state_token:
+            raise HTTPException(status_code=400, detail="Missing state_token.")
+        try:
+            state = rt.signer.verify_state(state_token)
+            lesson = rt.catalog.get(state.lesson_id)
+        except (ValueError, KeyError) as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+        engine = LessonEngine(lesson, _current_grader(), rt.signer)
+        res = await run_in_threadpool(engine.step, state_token, answer)
+
+        # Attach stateless progression outcome + one-click next lesson launch token upon completion
+        if res.get("phase") == "DONE" and res.get("ticket"):
+            try:
+                res["next_step"] = _build_route_payload(rt, res["ticket"])
+            except Exception:
+                res["next_step"] = None
+        return res
+
+    @app.post("/api/verify")
+    async def verify_ticket(request: Request):
+        body = await _read_json(request)
+        ticket = str(body.get("ticket", "")).strip()
+        if not ticket:
+            raise HTTPException(status_code=400, detail="Missing ticket.")
+        try:
+            fields = rt.signer.verify_ticket(ticket)
+            return {"valid": True, "fields": fields}
+        except ValueError as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+    # -------------------- Teacher Console (Stateless PIN Auth) --------------------
+
+    @app.get("/api/teacher/session")
+    async def teacher_session(request: Request):
+        return {
+            "authenticated": bool(rt.teacher_pin) and rt.signer.verify_teacher_cookie(request.cookies.get(TEACHER_COOKIE_NAME)),
+            "teacher_enabled": bool(rt.teacher_pin),
+            "app_env": rt.app_env,
+        }
+
+    @app.post("/api/teacher/login")
+    async def teacher_login(request: Request, response: Response):
+        if not rt.teacher_pin:
+            raise HTTPException(
+                status_code=503,
+                detail="Teacher console is disabled (set TEACHER_PIN in .env).",
+            )
+        if not rt.rate_limiter.allow("teacher_pin", _client_ip(request), limit=10, window_sec=300.0):
+            raise HTTPException(status_code=429, detail="Too many PIN attempts. Wait 5 minutes and try again.")
+        body = await _read_json(request)
+        pin = str(body.get("pin", "")).strip()
+        if not pin or not hmac.compare_digest(pin, rt.teacher_pin):
+            raise HTTPException(status_code=401, detail="Invalid Teacher PIN.")
+        cookie_val = rt.signer.sign_teacher_cookie(ttl_seconds=8 * 3600)
+        response.set_cookie(
+            key=TEACHER_COOKIE_NAME,
+            value=cookie_val,
+            httponly=True,
+            samesite="lax",
+            secure=(rt.app_env == "production"),
+            max_age=8 * 3600,
+            path="/",
+        )
+        return {"authenticated": True}
+
+    @app.post("/api/teacher/logout")
+    async def teacher_logout(response: Response):
+        response.delete_cookie(key=TEACHER_COOKIE_NAME, path="/")
+        return {"authenticated": False}
+
+    @app.post("/api/teacher/decode")
+    async def teacher_decode(request: Request):
+        _require_teacher_auth(request, rt)
+        body = await _read_json(request)
+        raw_tickets: list[str] = []
+        if isinstance(body.get("tickets"), list):
+            raw_tickets = [str(t).strip() for t in body["tickets"] if str(t).strip()]
+        elif body.get("ticket"):
+            raw_tickets = [line.strip() for line in str(body["ticket"]).splitlines() if line.strip()]
+        if not raw_tickets:
+            raise HTTPException(status_code=400, detail="Provide at least one v5 exit ticket.")
+
+        decoded: list[dict[str, Any]] = []
+        for raw in raw_tickets[:50]:
+            try:
+                info = _build_route_payload(rt, raw)
+                # Also pre-mint a cleared-hold launch link if currently held
+                if info["progression"]["held"]:
+                    next_band = info["progression"]["next_band"]
+                    cleared_carry = CarryState.parse(
+                        info["progression"]["next_carry"],
+                        max_seq=rt.catalog.rung_length_for_band(next_band),
+                    ).clear_hold(reset_seq=True)
+                    resume_entry = rt.catalog.lesson_for_slot(next_band, 1)
+                    clear_tok = rt.signer.sign_launch(
+                        {
+                            "lesson_id": resume_entry.lesson_id,
+                            "carry": cleared_carry.serialize(),
+                            "lock_lesson": False,
+                        },
+                        ttl_seconds=DEFAULT_LAUNCH_TTL_DAYS * 86400,
+                    )
+                    info["clear_hold_preview"] = {
+                        "band": next_band,
+                        "lesson": resume_entry.summary(),
+                        "carry": cleared_carry.serialize(),
+                        "launch_token": clear_tok,
+                        "launch_path": f"/?launch={clear_tok}",
+                    }
+                decoded.append(info)
+            except (ValueError, KeyError) as exc:
+                decoded.append({"valid": False, "raw": raw[:80], "error": str(exc)})
+        return {"results": decoded}
+
+    @app.post("/api/teacher/mint-link")
+    async def teacher_mint_link(request: Request):
+        _require_teacher_auth(request, rt)
+        body = await _read_json(request)
+        try:
+            lock_lesson = bool(body.get("lock_lesson", False))
+            expires_days_raw = body.get("expires_days", DEFAULT_LAUNCH_TTL_DAYS)
+            ttl_seconds: int | None = None
+            if expires_days_raw not in (None, "", 0, "0"):
+                days = int(expires_days_raw)
+                if days > 0:
+                    ttl_seconds = min(days, 365) * 86400
+
+            carry_str = str(body.get("carry") or DEFAULT_CARRY)
+            from_ticket = str(body.get("from_ticket") or "").strip()
+            clear_hold = bool(body.get("clear_hold", False))
+            if from_ticket:
+                routed = _build_route_payload(rt, from_ticket)
+                carry_str = routed["progression"]["next_carry"]
+                if clear_hold:
+                    c_obj = CarryState.parse(carry_str, max_seq=12).clear_hold(reset_seq=True)
+                    carry_str = c_obj.serialize()
+                default_band = routed["progression"]["next_band"]
+                default_seq = 1 if clear_hold else routed["progression"]["next_seq"]
+            else:
+                default_band = rt.catalog.min_band
+                default_seq = 1
+
+            lesson_id = str(body.get("lesson_id") or "").strip()
+            if lesson_id:
+                entry = rt.catalog.get_entry(lesson_id)
+            else:
+                band = int(body.get("band") or default_band)
+                seq = int(body.get("seq") or default_seq)
+                entry = rt.catalog.lesson_for_slot(band, seq)
+
+            CarryState.parse(carry_str, max_seq=rt.catalog.rung_length_for_band(entry.target_grade))
+            token = rt.signer.sign_launch(
+                {
+                    "lesson_id": entry.lesson_id,
+                    "carry": carry_str,
+                    "lock_lesson": lock_lesson,
+                },
+                ttl_seconds=ttl_seconds,
+            )
+            return {
+                "launch_token": token,
+                "launch_path": f"/?launch={token}",
+                "lesson": entry.summary(),
+                "carry": carry_str,
+                "lock_lesson": lock_lesson,
+                "expires_days": int(expires_days_raw) if ttl_seconds else None,
+            }
+        except (ValueError, KeyError) as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+    @app.post("/api/teacher/override")
+    async def teacher_override_hold(request: Request):
+        """In-class over-the-shoulder PIN unlock for a student hold (never sets a teacher cookie)."""
+        if not rt.teacher_pin:
+            raise HTTPException(status_code=503, detail="Teacher override disabled (TEACHER_PIN not set).")
+        if not rt.rate_limiter.allow("teacher_pin", _client_ip(request), limit=10, window_sec=300.0):
+            raise HTTPException(status_code=429, detail="Too many PIN attempts. Wait 5 minutes and try again.")
+        body = await _read_json(request)
+        pin = str(body.get("pin", "")).strip()
+        if not pin or not hmac.compare_digest(pin, rt.teacher_pin):
+            raise HTTPException(status_code=401, detail="Invalid Teacher PIN.")
+        ticket = str(body.get("ticket", "")).strip()
+        if not ticket:
+            raise HTTPException(status_code=400, detail="Missing student ticket to override.")
+        try:
+            routed = _build_route_payload(rt, ticket)
+            target_band = int(body.get("target_band") or routed["progression"]["next_band"])
+            target_band = max(rt.catalog.min_band, min(rt.catalog.max_band, target_band))
+            cleared = CarryState.parse(
+                routed["progression"]["next_carry"],
+                max_seq=rt.catalog.rung_length_for_band(target_band),
+            ).clear_hold(reset_seq=True)
+            entry = rt.catalog.lesson_for_slot(target_band, 1)
+            token = rt.signer.sign_launch(
+                {
+                    "lesson_id": entry.lesson_id,
+                    "carry": cleared.serialize(),
+                    "lock_lesson": False,
+                },
+                ttl_seconds=DEFAULT_LAUNCH_TTL_DAYS * 86400,
+            )
+            return {
+                "cleared": True,
+                "target_band": target_band,
+                "carry": cleared.serialize(),
+                "lesson": entry.summary(),
+                "launch_token": token,
+            }
+        except (ValueError, KeyError) as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+    @app.get("/api/teacher/catalog")
+    async def teacher_catalog(request: Request):
+        _require_teacher_auth(request, rt)
+        return rt.catalog.band_skill_matrix(include_legacy=True)
+
+    @app.get("/api/teacher/backends")
+    async def teacher_backends(request: Request):
+        _require_teacher_auth(request, rt)
+        g = _current_grader()
+        return {
+            "active": {
+                "backend": g.backend,
+                "model": g.resolved_model,
+                "base_url": g.resolved_base_url,
+            },
+            "backends": list_configured_backends(),
+            "selectable": list(SELECTABLE_BACKENDS),
+            "note": (
+                "Changes here apply immediately in this server process (ideal for testing). "
+                "For persistent multi-worker production, set GRADER_BACKEND (and provider keys/models) in .env and restart."
+            ),
+        }
+
+    @app.post("/api/teacher/backend")
+    async def teacher_set_backend(request: Request):
+        _require_teacher_auth(request, rt)
+        body = await _read_json(request)
+        requested = str(body.get("backend", "")).strip().lower()
+        if requested not in ALL_BACKENDS:
+            raise HTTPException(
+                status_code=400,
+                detail=f"Unsupported backend {requested!r}. Choose one of: {', '.join(SELECTABLE_BACKENDS)}.",
+            )
+        missing = _backend_missing_env_hint(requested)
+        if missing:
+            raise HTTPException(status_code=400, detail=f"Cannot switch to {requested}: {missing}.")
+
+        model_val = str(body.get("model") or "").strip() or None
+        base_url_val = str(body.get("base_url") or "").strip() or None
+
+        new_grader = SemanticGrader(
+            backend=requested,
+            model=model_val,
+            base_url=base_url_val,
+            http_post=_make_pooled_http_post(rt.http_client),
+        )
+        with rt.grader_lock:
+            rt.grader = new_grader
+        return {
+            "active": {
+                "backend": new_grader.backend,
+                "model": new_grader.resolved_model,
+                "base_url": new_grader.resolved_base_url,
+            },
+            "backends": list_configured_backends(),
+        }
+
+    return app
+
+
+app = create_app()

@@ -12,15 +12,23 @@ psychic-doodle/
 ├── coach/
 │   ├── __init__.py
 │   ├── benchmark.py           # A/B LLM coach benchmark (gemini vs xai, plus offline local dry-run)
+│   ├── catalog.py             # Local-disk multi-lesson catalog loader & Band/Rung slot router
 │   ├── catalog_audit.py       # $0 pre-flight audit for legacy v3 source lessons
-│   ├── engine.py              # Deterministic 3-turn FSM, copy-paste Yellow Cards, sandboxed Tutor Asides & off-task caps, HMAC v5 tokens
-│   ├── grader.py              # Stateless bounded LLM coach (LearnLM PARTS prompt, prompt-injection fence, hard max_tokens caps, .env loader)
-│   ├── progression.py         # Stateless v2 band progression engine (Band 4 floor, 3-lesson window, orthogonal teacher flags)
+│   ├── engine.py              # Deterministic 3-turn FSM, copy-paste Yellow Cards, sandboxed Tutor Asides, HMAC v5 tokens & launch links
+│   ├── grader.py              # Stateless bounded LLM coach (xai, gemini, openrouter, local-llm, local heuristic)
+│   ├── progression.py         # Stateless v2 band progression engine (Band 4 floor, dynamic 6->12 rung length, orthogonal flags)
 │   ├── schema.py              # Canonical 6-skill registry, band word-count/FK targets, v5 validator
 │   ├── simulator.py           # $0 multi-persona ladder simulator
 │   ├── skill_guides.json      # Centralized canonical 6-skill student guides
-│   └── server.py              # Dev web UI + question progress rail + question-top scroll + 32 KB body cap + --cli mode
-├── lessons/                   # Promoted v5 lessons
+│   └── server.py              # Zero-dependency single-lesson dev server + --cli mode
+├── web/
+│   ├── app.py                 # Production FastAPI ASGI server (multi-lesson catalog, ticket router, /teacher console, httpx pool)
+│   └── static/                # Student app (lobby, Full Passage drawer, hold override) & Teacher console UI
+├── deploy/
+│   ├── Caddyfile              # Reverse-proxy config for Linux behind school firewall
+│   └── systemd/               # Hardened systemd unit (Gunicorn + Uvicorn workers)
+├── requirements-server.txt    # Optional ASGI server dependencies (core coach/ remains pure stdlib)
+├── lessons/                   # Promoted v5 lessons (54 Wave 1 across Bands 4-12 x 6 skills + 6 legacy exemplars)
 ├── tools/
 │   ├── human_pilot_sources.json # 4-passage verbatim human pilot manifest
 │   ├── wave1_sources.json     # Approved 54-passage Wave 1 verbatim human manifest (Bands 4-12 x 6 skills)
@@ -53,28 +61,37 @@ python3 -m coach.benchmark --backends local
 # python3 -m coach.benchmark --backends gemini,xai
 ```
 
-### 3. Run the dev web UI
-
-Without any API key, the server runs in offline `local` heuristic mode:
+### 3. Run the full multi-lesson web server (FastAPI + `/teacher` console)
 
 ```bash
-python3 -m coach.server
-# Or test the Band 5.1 inference lesson ("The Warm Cooler"):
-python3 -m coach.server --lesson lessons/inference_band_5_1_0001.json
-# Open http://127.0.0.1:8000
-```
-
-Or enable a live LLM coach by putting your key in `.env` (auto-loaded by `coach.server`, `coach.benchmark`, `tools/source_ranker.py`, and `tools/lesson_factory.py` — see `.env.example`) or exporting it in your shell:
-
-```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements-server.txt
 cp .env.example .env
-# Set XAI_API_KEY (default: grok-4.3) or GEMINI_API_KEY / OPENAI_API_KEY / DEEPSEEK_API_KEY / ANTHROPIC_API_KEY
-python3 -m coach.server --port 8000
+# Choose GRADER_BACKEND in .env: xai | gemini | openrouter | local-llm | local | auto
+# Add the matching API key (XAI_API_KEY, GEMINI_API_KEY, OPENROUTER_API_KEY, or LOCAL_LLM_BASE_URL)
+.venv/bin/uvicorn web.app:app --host 127.0.0.1 --port 8000 --reload
+# Student app:     http://127.0.0.1:8000/
+# Teacher console: http://127.0.0.1:8000/teacher  (default dev PIN: 1234)
+# Health check:    http://127.0.0.1:8000/healthz
 ```
 
-### 4. Run in terminal CLI mode
+**Production Linux deployment (`systemd` + Caddy, local disk lessons):**
 
 ```bash
+# On the Linux server at /opt/psychic-doodle:
+git pull && .venv/bin/pip install -r requirements-server.txt
+# Set APP_ENV=production, strong SESSION_SECRET (>= 24 chars), TEACHER_PIN, and GRADER_BACKEND in .env
+sudo cp deploy/systemd/psychic-doodle.service /etc/systemd/system/
+sudo systemctl daemon-reload && sudo systemctl enable --now psychic-doodle
+# After future catalog updates (e.g. Wave 2): git pull && sudo systemctl restart psychic-doodle
+```
+
+### 4. Zero-dependency dev single-lesson server & CLI mode
+
+Without installing any third-party packages, you can still run single lessons via pure Python stdlib:
+
+```bash
+python3 -m coach.server --lesson lessons/vocab_band_4_1_0103.json --port 8000
 python3 -m coach.server --cli
 ```
 

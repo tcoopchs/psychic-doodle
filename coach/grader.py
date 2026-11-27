@@ -13,11 +13,12 @@ Design goal:
 
 Zero third-party dependencies (uses Python stdlib urllib.request).
 Supports:
-- xAI API           (XAI_API_KEY or XAI_KEY, default model grok-4.3)
-- Gemini API        (GEMINI_API_KEY)
-- OpenAI-compatible (OPENAI_API_KEY or DEEPSEEK_API_KEY + optional GRADER_BASE_URL)
-- Anthropic API     (ANTHROPIC_API_KEY)
-- Local heuristic   (no API key required — demonstrates all 4 verdicts offline)
+- xAI API           (XAI_API_KEY or XAI_KEY, XAI_MODEL default grok-4.3)
+- Gemini API        (GEMINI_API_KEY, GEMINI_MODEL default gemini-2.5-flash)
+- OpenRouter API    (OPENROUTER_API_KEY, OPENROUTER_MODEL default google/gemini-2.5-flash)
+- Local LLM server  (local-llm via LOCAL_LLM_BASE_URL / LOCAL_LLM_MODEL, e.g. Ollama / llama.cpp / vLLM)
+- OpenAI / DeepSeek / Anthropic (optional legacy env-key support)
+- Local heuristic   (local — zero API key / offline deterministic mode)
 """
 from __future__ import annotations
 
@@ -27,6 +28,7 @@ import re
 import time
 import urllib.error
 import urllib.request
+from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -165,20 +167,119 @@ def build_grading_payload(
     return payload
 
 
+SELECTABLE_BACKENDS = ("xai", "gemini", "openrouter", "local-llm", "local")
+ALL_BACKENDS = ("xai", "gemini", "openrouter", "local-llm", "openai", "deepseek", "anthropic", "local")
+
+HttpPostFn = Callable[[str, dict[str, str], dict[str, Any], int], dict[str, Any]]
+
+
+def _resolve_provider_model(provider: str, override: str | None = None) -> str:
+    if override and override.strip():
+        return override.strip()
+    env_specific = {
+        "xai": ("XAI_MODEL", "grok-4.3"),
+        "gemini": ("GEMINI_MODEL", "gemini-2.5-flash"),
+        "openrouter": ("OPENROUTER_MODEL", "google/gemini-2.5-flash"),
+        "local-llm": ("LOCAL_LLM_MODEL", "llama3.1:8b"),
+        "deepseek": ("DEEPSEEK_MODEL", "deepseek-chat"),
+        "openai": ("OPENAI_MODEL", "gpt-4o-mini"),
+        "anthropic": ("ANTHROPIC_MODEL", "claude-3-5-haiku-latest"),
+        "local": ("", "local-heuristic"),
+    }
+    var_name, default_model = env_specific.get(provider, ("", ""))
+    if var_name and os.environ.get(var_name, "").strip():
+        return os.environ[var_name].strip()
+    if provider != "local" and os.environ.get("GRADER_MODEL", "").strip():
+        return os.environ["GRADER_MODEL"].strip()
+    return default_model
+
+
+def _resolve_provider_base_url(provider: str, override: str | None = None) -> str:
+    if override and override.strip():
+        return override.strip()
+    env_specific = {
+        "xai": ("XAI_BASE_URL", "https://api.x.ai/v1"),
+        "openrouter": ("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1"),
+        "local-llm": ("LOCAL_LLM_BASE_URL", "http://127.0.0.1:11434/v1"),
+        "deepseek": ("DEEPSEEK_BASE_URL", "https://api.deepseek.com/v1"),
+        "openai": ("OPENAI_BASE_URL", "https://api.openai.com/v1"),
+    }
+    var_name, default_url = env_specific.get(provider, ("", ""))
+    if var_name and os.environ.get(var_name, "").strip():
+        return os.environ[var_name].strip()
+    if provider in env_specific and os.environ.get("GRADER_BASE_URL", "").strip():
+        return os.environ["GRADER_BASE_URL"].strip()
+    return default_url
+
+
 def detect_backend(requested: str | None = None) -> str:
-    if requested and requested != "auto":
-        return requested
+    req = (requested or "").strip().lower()
+    if req and req != "auto":
+        return req
+    env_choice = os.environ.get("GRADER_BACKEND", "").strip().lower()
+    if env_choice and env_choice != "auto":
+        return env_choice
     if os.environ.get("XAI_API_KEY") or os.environ.get("XAI_KEY"):
         return "xai"
     if os.environ.get("GEMINI_API_KEY"):
         return "gemini"
+    if os.environ.get("OPENROUTER_API_KEY"):
+        return "openrouter"
     if os.environ.get("OPENAI_API_KEY"):
         return "openai"
     if os.environ.get("DEEPSEEK_API_KEY"):
         return "deepseek"
     if os.environ.get("ANTHROPIC_API_KEY"):
         return "anthropic"
+    if os.environ.get("LOCAL_LLM_BASE_URL") or os.environ.get("LOCAL_LLM_MODEL"):
+        return "local-llm"
     return "local"
+
+
+def list_configured_backends() -> list[dict[str, Any]]:
+    """Report availability & resolved model for each primary coach backend (never exposes secrets)."""
+    return [
+        {
+            "id": "xai",
+            "label": "xAI (Grok)",
+            "configured": bool(os.environ.get("XAI_API_KEY") or os.environ.get("XAI_KEY")),
+            "model": _resolve_provider_model("xai"),
+            "base_url": _resolve_provider_base_url("xai"),
+            "env_hint": "XAI_API_KEY",
+        },
+        {
+            "id": "gemini",
+            "label": "Google Gemini",
+            "configured": bool(os.environ.get("GEMINI_API_KEY")),
+            "model": _resolve_provider_model("gemini"),
+            "base_url": "https://generativelanguage.googleapis.com/v1beta",
+            "env_hint": "GEMINI_API_KEY",
+        },
+        {
+            "id": "openrouter",
+            "label": "OpenRouter API",
+            "configured": bool(os.environ.get("OPENROUTER_API_KEY")),
+            "model": _resolve_provider_model("openrouter"),
+            "base_url": _resolve_provider_base_url("openrouter"),
+            "env_hint": "OPENROUTER_API_KEY",
+        },
+        {
+            "id": "local-llm",
+            "label": "Local LLM Server (Ollama / llama.cpp / vLLM)",
+            "configured": bool(os.environ.get("LOCAL_LLM_BASE_URL") or os.environ.get("LOCAL_LLM_MODEL")),
+            "model": _resolve_provider_model("local-llm"),
+            "base_url": _resolve_provider_base_url("local-llm"),
+            "env_hint": "LOCAL_LLM_BASE_URL + LOCAL_LLM_MODEL",
+        },
+        {
+            "id": "local",
+            "label": "Offline Heuristic ($0, no LLM)",
+            "configured": True,
+            "model": "local-heuristic",
+            "base_url": "",
+            "env_hint": "No key required",
+        },
+    ]
 
 
 def _http_json(url: str, headers: dict[str, str], body: dict[str, Any], timeout: int = 25) -> dict[str, Any]:
@@ -194,10 +295,18 @@ def _http_json(url: str, headers: dict[str, str], body: dict[str, Any], timeout:
 
 
 def _extract_json(text: str) -> dict[str, str]:
-    text = text.strip()
-    if text.startswith("```"):
-        text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.DOTALL).strip()
-    obj = json.loads(text)
+    cleaned = re.sub(r"<think>.*?</think>", "", text, flags=re.DOTALL | re.IGNORECASE).strip()
+    if cleaned.startswith("```"):
+        cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", cleaned, flags=re.DOTALL).strip()
+    try:
+        obj = json.loads(cleaned)
+    except json.JSONDecodeError:
+        start = cleaned.find("{")
+        end = cleaned.rfind("}")
+        if start != -1 and end > start:
+            obj = json.loads(cleaned[start : end + 1])
+        else:
+            raise
     verdict = str(obj.get("verdict", "miss")).strip().lower()
     if verdict not in VALID_VERDICTS:
         verdict = "miss"
@@ -220,9 +329,14 @@ GEMINI_RESPONSE_SCHEMA: dict[str, Any] = {
 }
 
 
-def _grade_gemini(payload: dict[str, Any]) -> tuple[str, str, str, str]:
+def _grade_gemini(
+    payload: dict[str, Any],
+    *,
+    model_override: str | None = None,
+    http_post: HttpPostFn = _http_json,
+) -> tuple[str, str, str, str]:
     api_key = os.environ["GEMINI_API_KEY"]
-    model = os.environ.get("GRADER_MODEL", "gemini-2.5-flash")
+    model = _resolve_provider_model("gemini", model_override)
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
     body = {
         "systemInstruction": {"parts": [{"text": SYSTEM_PROMPT}]},
@@ -234,50 +348,73 @@ def _grade_gemini(payload: dict[str, Any]) -> tuple[str, str, str, str]:
             "responseSchema": GEMINI_RESPONSE_SCHEMA,
         },
     }
-    resp = _http_json(url, {"Content-Type": "application/json"}, body)
+    resp = http_post(url, {"Content-Type": "application/json"}, body, 25)
     text = resp["candidates"][0]["content"]["parts"][0]["text"]
     parsed = _extract_json(text)
     return parsed["verdict"], parsed["reason"], parsed["student_feedback"], f"gemini:{model}"
 
 
-def _grade_openai_compat(payload: dict[str, Any], provider: str) -> tuple[str, str, str, str]:
+def _grade_openai_compat(
+    payload: dict[str, Any],
+    provider: str,
+    *,
+    model_override: str | None = None,
+    base_url_override: str | None = None,
+    http_post: HttpPostFn = _http_json,
+) -> tuple[str, str, str, str]:
+    headers: dict[str, str] = {"Content-Type": "application/json"}
     if provider == "xai":
         api_key = os.environ.get("XAI_API_KEY") or os.environ["XAI_KEY"]
-        base_url = os.environ.get("GRADER_BASE_URL", "https://api.x.ai/v1")
-        model = os.environ.get("GRADER_MODEL", "grok-4.3")
+    elif provider == "openrouter":
+        api_key = os.environ["OPENROUTER_API_KEY"]
+        site_url = os.environ.get("OPENROUTER_SITE_URL", "").strip()
+        if site_url:
+            headers["HTTP-Referer"] = site_url
+        headers["X-Title"] = os.environ.get("OPENROUTER_APP_NAME", "Guided Reading Coach").strip() or "Guided Reading Coach"
+    elif provider == "local-llm":
+        api_key = os.environ.get("LOCAL_LLM_API_KEY", "").strip() or "EMPTY"
     elif provider == "deepseek":
         api_key = os.environ["DEEPSEEK_API_KEY"]
-        base_url = os.environ.get("GRADER_BASE_URL", "https://api.deepseek.com/v1")
-        model = os.environ.get("GRADER_MODEL", "deepseek-chat")
     else:
         api_key = os.environ["OPENAI_API_KEY"]
-        base_url = os.environ.get("GRADER_BASE_URL", "https://api.openai.com/v1")
-        model = os.environ.get("GRADER_MODEL", "gpt-4o-mini")
+
+    base_url = _resolve_provider_base_url(provider, base_url_override)
+    model = _resolve_provider_model(provider, model_override)
 
     url = base_url.rstrip("/") + "/chat/completions"
-    body: dict[str, Any] = {
+    base_body: dict[str, Any] = {
         "model": model,
         "temperature": 0.2,
         "max_tokens": get_max_output_tokens(),
-        "response_format": {"type": "json_object"},
         "messages": [
             {"role": "system", "content": SYSTEM_PROMPT},
             {"role": "user", "content": json.dumps(payload, ensure_ascii=False)},
         ],
     }
-    headers = {
-        "Content-Type": "application/json",
-        "Authorization": f"Bearer {api_key}",
-    }
-    resp = _http_json(url, headers, body)
+    if api_key:
+        headers["Authorization"] = f"Bearer {api_key}"
+
+    body_with_rf = {**base_body, "response_format": {"type": "json_object"}}
+    try:
+        resp = http_post(url, headers, body_with_rf, 25)
+    except ValueError as exc:
+        if "400" in str(exc) or "response_format" in str(exc):
+            resp = http_post(url, headers, base_body, 25)
+        else:
+            raise
     text = resp["choices"][0]["message"]["content"]
     parsed = _extract_json(text)
     return parsed["verdict"], parsed["reason"], parsed["student_feedback"], f"{provider}:{model}"
 
 
-def _grade_anthropic(payload: dict[str, Any]) -> tuple[str, str, str, str]:
+def _grade_anthropic(
+    payload: dict[str, Any],
+    *,
+    model_override: str | None = None,
+    http_post: HttpPostFn = _http_json,
+) -> tuple[str, str, str, str]:
     api_key = os.environ["ANTHROPIC_API_KEY"]
-    model = os.environ.get("GRADER_MODEL", "claude-3-5-haiku-latest")
+    model = _resolve_provider_model("anthropic", model_override)
     url = "https://api.anthropic.com/v1/messages"
     body = {
         "model": model,
@@ -291,7 +428,7 @@ def _grade_anthropic(payload: dict[str, Any]) -> tuple[str, str, str, str]:
         "x-api-key": api_key,
         "anthropic-version": "2023-06-01",
     }
-    resp = _http_json(url, headers, body)
+    resp = http_post(url, headers, body, 25)
     text = resp["content"][0]["text"]
     parsed = _extract_json(text)
     return parsed["verdict"], parsed["reason"], parsed["student_feedback"], f"anthropic:{model}"
@@ -467,8 +604,26 @@ def _grade_local_heuristic(
 
 
 class SemanticGrader:
-    def __init__(self, backend: str = "auto"):
+    def __init__(
+        self,
+        backend: str = "auto",
+        *,
+        model: str | None = None,
+        base_url: str | None = None,
+        http_post: HttpPostFn | None = None,
+    ):
         self.backend = detect_backend(backend)
+        self.model = model.strip() if model and model.strip() else None
+        self.base_url = base_url.strip() if base_url and base_url.strip() else None
+        self._http_post: HttpPostFn = http_post or _http_json
+
+    @property
+    def resolved_model(self) -> str:
+        return _resolve_provider_model(self.backend, self.model)
+
+    @property
+    def resolved_base_url(self) -> str:
+        return _resolve_provider_base_url(self.backend, self.base_url)
 
     def grade_and_coach(
         self,
@@ -508,18 +663,32 @@ class SemanticGrader:
 
         try:
             if self.backend == "gemini":
-                verdict, reason, fb, label = _grade_gemini(payload)
-            elif self.backend in ("xai", "openai", "deepseek"):
-                verdict, reason, fb, label = _grade_openai_compat(payload, self.backend)
+                verdict, reason, fb, label = _grade_gemini(
+                    payload,
+                    model_override=self.model,
+                    http_post=self._http_post,
+                )
+            elif self.backend in ("xai", "openrouter", "local-llm", "openai", "deepseek"):
+                verdict, reason, fb, label = _grade_openai_compat(
+                    payload,
+                    self.backend,
+                    model_override=self.model,
+                    base_url_override=self.base_url,
+                    http_post=self._http_post,
+                )
             elif self.backend == "anthropic":
-                verdict, reason, fb, label = _grade_anthropic(payload)
+                verdict, reason, fb, label = _grade_anthropic(
+                    payload,
+                    model_override=self.model,
+                    http_post=self._http_post,
+                )
             else:
                 raise ValueError(f"Unknown backend: {self.backend}")
             if not fb:
                 fb = _fallback_feedback(verdict, attempt_number, grading_rubric)
             ms = int((time.perf_counter() - t0) * 1000)
             return GradeResult(verdict, reason, fb, label, True, ms, prompt_chars, payload)
-        except (urllib.error.URLError, KeyError, json.JSONDecodeError, ValueError) as exc:
+        except (urllib.error.URLError, KeyError, json.JSONDecodeError, ValueError, OSError) as exc:
             verdict, reason, fb, _ = _grade_local_heuristic(grading_rubric, student_answer, attempt_number)
             ms = int((time.perf_counter() - t0) * 1000)
             return GradeResult(

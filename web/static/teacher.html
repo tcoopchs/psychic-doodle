@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teacher Console — Guided Reading Coach</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header>
+    <div class="title-block">
+      <h1>
+        <span>Teacher Console</span>
+        <span class="skill-chip">Zero-DB · Stateless</span>
+      </h1>
+      <div class="sub">Decode student exit tickets, clear holds, mint signed launch links, and switch coach backends.</div>
+    </div>
+    <div class="controls">
+      <span id="teacherBackendPill" class="pill">Coach: —</span>
+      <a href="/" class="btn-link">Student App</a>
+      <button id="logoutBtn" type="button" class="hidden">Sign Out</button>
+    </div>
+  </header>
+
+  <main class="teacher-wrap">
+    <!-- PIN Gate -->
+    <section id="loginCard" class="card" style="max-width:460px;margin:32px auto;">
+      <h2>Teacher Sign-In</h2>
+      <div id="loginSubtitle" class="muted">Enter your configured <code>TEACHER_PIN</code> to access the console.</div>
+      <form id="loginForm" style="margin-top:14px;display:flex;flex-direction:column;gap:10px;">
+        <input id="pinInput" type="password" placeholder="Teacher PIN" autocomplete="current-password" required>
+        <button type="submit" class="primary">Sign In</button>
+        <div id="loginError" class="muted" style="color:#9a3412;"></div>
+      </form>
+    </section>
+
+    <!-- Authenticated Console -->
+    <section id="consoleView" class="hidden">
+      <div class="tabs">
+        <button type="button" class="tab-btn active" data-tab="decode">1. Decode Exit Tickets</button>
+        <button type="button" class="tab-btn" data-tab="mint">2. Mint Launch Links</button>
+        <button type="button" class="tab-btn" data-tab="catalog">3. Catalog &amp; Coach Backend</button>
+      </div>
+
+      <!-- Tab 1: Ticket Decoder -->
+      <div id="tab-decode" class="card">
+        <h2>Decode &amp; Audit Student Exit Tickets</h2>
+        <div class="muted">Paste one or more signed <code>v5|from=...|sig=...</code> tickets (one per line). Verifies HMAC signatures, shows exact item outcomes, flags, and generates 1-click resume links for held students.</div>
+        <form id="decodeForm" style="margin-top:12px;display:flex;flex-direction:column;gap:10px;">
+          <textarea id="decodeInput" rows="4" placeholder="v5|from=vocab_band_6_1_0102|done=5|u=4|g=1|x=0|wc=0|yc=0|an=u|items=uuuug|carry=...|sig=..."></textarea>
+          <div>
+            <button type="submit" class="primary">Decode Tickets</button>
+          </div>
+        </form>
+        <div id="decodeResults" style="margin-top:16px;display:grid;gap:12px;"></div>
+      </div>
+
+      <!-- Tab 2: Launch Link Builder -->
+      <div id="tab-mint" class="card hidden">
+        <h2>Mint Teacher-Directed Launch Link</h2>
+        <div class="muted">Create a stateless HMAC-signed link to assign a specific band or lesson (or resume/clear a student hold). Post directly in Google Classroom or Canvas.</div>
+        <form id="mintForm">
+          <div class="form-grid">
+            <div class="field">
+              <label for="mintBand">Target Band</label>
+              <select id="mintBand"></select>
+            </div>
+            <div class="field">
+              <label for="mintLesson">Lesson (optional — defaults to Rung Lesson 1)</label>
+              <select id="mintLesson"></select>
+            </div>
+            <div class="field">
+              <label for="mintExpires">Link Expiry</label>
+              <select id="mintExpires">
+                <option value="7" selected>7 days</option>
+                <option value="30">30 days</option>
+                <option value="90">90 days</option>
+                <option value="0">No expiration</option>
+              </select>
+            </div>
+          </div>
+          <div class="field" style="margin-bottom:10px;">
+            <label for="mintFromTicket">Optional: Carry over or clear hold from student's previous v5 ticket</label>
+            <input id="mintFromTicket" type="text" placeholder="Leave blank for fresh starting carry">
+          </div>
+          <div style="display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 14px;">
+            <label style="display:flex;align-items:center;gap:6px;font-size:0.88rem;cursor:pointer;">
+              <input id="mintLock" type="checkbox"> Lock student to this assigned lesson
+            </label>
+            <label style="display:flex;align-items:center;gap:6px;font-size:0.88rem;cursor:pointer;">
+              <input id="mintClearHold" type="checkbox" checked> Clear active hold (reset window/downs) when using ticket
+            </label>
+          </div>
+          <button type="submit" class="primary">Mint Signed Launch Link</button>
+        </form>
+        <div id="mintOutput" class="hidden" style="margin-top:14px;"></div>
+      </div>
+
+      <!-- Tab 3: Catalog & Coach Backend Selector -->
+      <div id="tab-catalog" class="hidden" style="display:grid;gap:16px;">
+        <div class="card">
+          <h2>LLM Coach Backend Selector</h2>
+          <div id="backendNote" class="muted"></div>
+          <div id="backendGrid" class="backend-grid"></div>
+          <form id="backendSwitchForm" class="form-grid" style="align-items:end;">
+            <div class="field">
+              <label for="backendSelect">Select Active Backend</label>
+              <select id="backendSelect">
+                <option value="xai">xAI (Grok)</option>
+                <option value="gemini">Google Gemini</option>
+                <option value="openrouter">OpenRouter API</option>
+                <option value="local-llm">Local LLM Server (Ollama / llama.cpp / vLLM)</option>
+                <option value="local">Offline Heuristic ($0, no LLM)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="backendModelInput">Model Override (optional — leave blank for .env default)</label>
+              <input id="backendModelInput" type="text" placeholder="e.g., grok-4.3, gemini-2.5-flash, google/gemini-2.5-flash, llama3.1:8b">
+            </div>
+            <div class="field">
+              <label for="backendBaseUrlInput">Base URL Override (optional, for local-llm)</label>
+              <input id="backendBaseUrlInput" type="text" placeholder="e.g., http://127.0.0.1:11434/v1">
+            </div>
+            <div>
+              <button type="submit" class="primary">Apply Backend</button>
+            </div>
+          </form>
+          <div id="backendSwitchStatus" class="muted" style="margin-top:6px;"></div>
+        </div>
+
+        <div class="card">
+          <h2>Loaded Lesson Catalog (Local Disk)</h2>
+          <div id="catalogSummary" class="muted"></div>
+          <div id="catalogMatrix" class="table-wrap"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/teacher.js"></script>
+</body>
+</html>

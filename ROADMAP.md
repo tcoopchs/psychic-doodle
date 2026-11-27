@@ -17,6 +17,8 @@ Living checklist for upcoming work. Core architecture, 6-skill taxonomy, band wo
 - [x] **Workstream 1 — Runpod 4-Lesson Human-Text Pilot Batch:** Verified `openai/gpt-oss-120b` (`vllm/vllm-openai:v0.32.0`, 1× `NVIDIA H100 NVL`, `$3.19/hr`, ~2.6 min wall time, `~$0.35` total run / `~$0.02–$0.04` marginal GPU cost per lesson) + `xai:grok-4.3` Stage 3 judge (`5/5/5/5` on Frederick Douglass & O. Henry) + deterministic post-processing fixes (typography normalization, compound matching, sentence-skip clue alignment, deterministic A/B key mixing).
 - [x] **Workstream 2 — Wave 1 Human Source Harvesting & xAI Ranking (54/54 Slots Approved):** Built zero-dependency verbatim harvester (`tools/source_harvester.py`: NASA Space Place, NASA Climate Kids, NASA Science, NOAA Ocean Service, Frontiers for Young Minds CC BY 4.0, Wikisource PD literature/speeches/classic translations) and resumable xAI ranker (`tools/source_ranker.py`: spoiler-cliffhanger detection, lossless title/display-text normalization, URL/title deduplication). Approved 54-slot Wave 1 manifest (`Bands 4–12 × 6 skills`, `54/54` passing Stage 1 screening).
 - [x] **Sandboxed Tutoring Lane & 4-Layer API Cost/Injection Guardrails (`coach/engine.py`, `coach/grader.py`, `coach/server.py`):** Added sandboxed `side_question` Tutor Asides (Hard Turn Nudge, never pollutes `previous_attempt`), capped `off_task` redirects (max 2/item), prompt-injection fence, `1,200`-char student input limit, `32 KB` HTTP POST cap, and strict `max_tokens`/`maxOutputTokens` (`350`, ceiling `600`) across all providers — verified live on `xai:grok-4.3`.
+- [x] **Workstream 3 — Wave 1 54-Lesson Runpod Batch (54/54 Promoted to `lessons/`):** Generated across Bands 4–12 × 6 skills on 1× `NVIDIA RTX PRO 6000 Blackwell Server Edition` (`vllm/vllm-openai:v0.32.0`, `openai/gpt-oss-120b`, `$1.79` total Runpod spend) + `xai:grok-4.3` independent Stage 3 judge (all 54/54 passing both `--strict-quality` and Grok-4.3).
+- [x] **Workstream 4 — Multi-Lesson FastAPI Server, Stateless Progression Loop, `/teacher` Console & Linux Deploy Stack (`coach/catalog.py`, `web/`, `deploy/`):** Local-disk catalog loader (`LESSONS_DIR`), dynamic 6→12 rung progression, selectable coach backends (`xai`, `gemini`, `openrouter`, `local-llm`, `local`), collapsible non-spoiler Full Passage drawer, ticket-paste progression router, PIN-protected `/teacher` console + in-class over-the-shoulder hold override, and hardened Linux `systemd` + `Caddyfile` templates.
 
 ## Catalog & Progression Decisions (Locked)
 - **Band 4 Floor (Bands 4–12):** Band 4 is the starting floor for autonomous guided-reading lessons (Band 3 readers need more focused 1-on-1 tutoring).
@@ -27,16 +29,9 @@ Living checklist for upcoming work. Core architecture, 6-skill taxonomy, band wo
   - Progression updates to pair with Wave 1/2: `min_band = 4` (done), support dynamic rung length (6 during Wave 1 → 12 in Wave 2), emit a non-blocking teacher flag after Rung 1 (Lesson 6), and trigger hard `hold="rx"` only when the student exhausts all available lessons in the band.
 
 ## Next Workstreams
-1. **Wave 1 Runpod 54-Lesson Generation Batch (Active — manifest approved & ready):**
-   - Deploy 1× `NVIDIA H100 NVL` (`vllm/vllm-openai:v0.32.0`, `openai/gpt-oss-120b`), run `tools/lesson_factory.py` on the approved 54-slot Wave 1 manifest (`tools/wave1_sources.json`) with `--judge-backend xai --concurrency 8 --resume`, terminate the Pod immediately, validate all 54 lessons via `python3 -m coach.schema --strict-quality`, and promote to `lessons/`.
-2. **Live A/B Coach Benchmark (`gemini-2.5-flash` vs. `grok-4.3`):**
+1. **Live A/B Coach Benchmark (`gemini-2.5-flash` vs. `grok-4.3` vs. `openrouter` / `local-llm`):**
    - Run `python3 -m coach.benchmark --backends gemini,xai` to compare verdict accuracy, Attempt-1 non-leakage, middle/high-school tone, and latency before choosing the default production model.
-3. **Multi-Lesson Catalog + Stateless Progression Loop + `/teacher` Console in UI:**
-   - Load all lessons in `lessons/`, add a lesson/skill picker and ticket-paste entry (verify previous `v5` ticket → `evaluate_progression()` → auto-route to next band/sequence, surfacing teacher flags cleanly, with dynamic 6→12 rung length support).
-   - Add a stateless, PIN-protected `/teacher` console (plus in-class over-the-shoulder override) to decode exit tickets, clear holds (`hold="2d"` / `hold="rx"`), and mint HMAC-signed launch links for teacher-directed lessons/bands with zero database and zero PII.
-   - Add a collapsible **"Full Passage"** drawer for upper-band lessons (Bands 9–12) so students can re-read earlier chunks on synthesis questions without scrolling chat history.
-4. **Wave 2 Expansion (+54 Fresh Passages → 108 Total) & Production Linux Deployment Stack:**
-   - Target: **Linux-only behind school firewall** (macOS dev, never Windows).
-   - Replace dev `ThreadingHTTPServer` with async **FastAPI/Starlette + Gunicorn/Uvicorn + `httpx`**; evaluate Gemini Context Caching for shared `SYSTEM_PROMPT + passage + skill_guide` prefix and Vertex AI vs. AI Studio for K-12 FERPA/firewall governance.
-   - Require fixed `SESSION_SECRET` env var; front with **Caddy or Nginx** under **`systemd`**.
-   - Confirm outbound HTTPS (port 443) to LLM API vs. self-hosted OpenAI-compatible `GRADER_BASE_URL` (vLLM / llama.cpp / Ollama).
+2. **Wave 2 Expansion (+54 Fresh Passages → 108 Total):**
+   - Harvest/rank Rung 2 (`seq 7–12` per band across Bands 4–12), generate on Runpod vLLM, validate via `coach.schema --strict-quality`, and deploy via `git pull && sudo systemctl restart psychic-doodle` (dynamic 6→12 rung progression is already live in `coach/progression.py` & `coach/catalog.py`).
+3. **Production School Firewall & Caching Evaluation:**
+   - Evaluate Gemini Context Caching for shared `SYSTEM_PROMPT + passage + skill_guide` prefix and Vertex AI vs. AI Studio / OpenRouter / self-hosted `local-llm` for K-12 FERPA/firewall governance.

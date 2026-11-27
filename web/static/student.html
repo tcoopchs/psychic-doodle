@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guided Reading Coach</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header>
+    <div class="title-block">
+      <h1>
+        <span id="lessonTitle">Guided Reading Coach</span>
+        <span id="skillChip" class="skill-chip hidden">Skill</span>
+      </h1>
+      <div id="lessonSub" class="sub">Choose a reading or paste your previous exit ticket to continue.</div>
+    </div>
+    <div class="controls">
+      <span id="backendPill" class="pill">Coach: loading...</span>
+      <span id="progressPill" class="pill hidden">Ready</span>
+      <span id="turnPill" class="pill hidden">Max 3 turns / item</span>
+      <button id="passageToggleBtn" type="button" class="link-btn hidden" disabled>Full Passage</button>
+      <button id="guideToggleBtn" type="button" class="link-btn hidden">Skill Guide</button>
+      <button id="lobbyBtn" type="button" class="hidden">All Lessons</button>
+      <button id="restartBtn" type="button" class="hidden">Restart</button>
+      <button id="toggleInspectorBtn" type="button" class="hidden">Hide Inspector</button>
+    </div>
+  </header>
+
+  <!-- Collapsible Skill Guide Drawer -->
+  <section id="guideDrawer" class="drawer" aria-label="Skill Guide">
+    <div class="drawer-card">
+      <div class="drawer-head">
+        <h2 id="guideHeading">Skill Guide</h2>
+        <button id="guideCloseBtn" type="button">Close</button>
+      </div>
+      <p id="guideSummary" class="guide-summary"></p>
+      <ul id="guideChecks" class="guide-checks"></ul>
+      <div id="guideExample" class="guide-example"></div>
+    </div>
+  </section>
+
+  <!-- Collapsible Full Passage Drawer (revealed parts only — zero spoilers) -->
+  <section id="passageDrawer" class="drawer" aria-label="Full Passage So Far">
+    <div class="drawer-card passage-drawer-card">
+      <div class="drawer-head">
+        <h2 id="passageDrawerHeading">Passage Revealed So Far</h2>
+        <button id="passageCloseBtn" type="button">Close</button>
+      </div>
+      <div id="passageDrawerBody"></div>
+    </div>
+  </section>
+
+  <!-- Student Entry Lobby -->
+  <section id="lobbyView" class="lobby-wrap">
+    <div id="launchErrorBanner" class="route-result error hidden"></div>
+
+    <div class="card">
+      <h2>Continue with Your Exit Ticket</h2>
+      <div class="muted">Finished a lesson already? Paste your signed <code>v5</code> exit ticket to jump straight to your next reading.</div>
+      <form id="ticketRouteForm" class="ticket-form-row">
+        <input id="ticketInput" type="text" placeholder="Paste v5|from=...|sig=... ticket here" autocomplete="off">
+        <button type="submit" class="primary">Continue</button>
+      </form>
+      <div id="ticketRouteResult" class="hidden"></div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+        <div>
+          <h2>Browse Wave 1 Readings (Bands 4–12)</h2>
+          <div id="catalogStats" class="muted">Loading catalog...</div>
+        </div>
+        <label id="legacyToggleWrap" class="muted hidden" style="display:flex;align-items:center;gap:6px;cursor:pointer;">
+          <input id="includeLegacyCheckbox" type="checkbox">
+          Include legacy demo lessons (dev)
+        </label>
+      </div>
+      <div id="bandFilterBar" class="filter-bar"></div>
+      <div id="skillFilterBar" class="filter-bar"></div>
+      <div id="lessonGrid" class="lesson-grid"></div>
+    </div>
+  </section>
+
+  <!-- Active Lesson Workspace -->
+  <main id="layout" class="workspace hidden">
+    <section class="panel chat-panel">
+      <div id="feed" class="feed"></div>
+      <form id="composer" class="composer">
+        <textarea id="answerInput" rows="2" maxlength="1200" placeholder="Type your answer..."></textarea>
+        <button id="sendBtn" type="submit" class="primary">Send</button>
+      </form>
+    </section>
+
+    <aside id="railPanel" class="panel" aria-label="Question Progress">
+      <div class="rail-head">
+        <span>Progress</span>
+        <span id="railCount" class="rail-count">0 / 5</span>
+      </div>
+      <div id="questionRail" class="rail-list"></div>
+    </aside>
+
+    <aside id="inspectorPanel" class="panel" aria-label="Engine Inspector">
+      <div class="ins-head">
+        <strong>Engine Inspector</strong>
+        <span id="costBadge" class="badge code">Pure Code ($0)</span>
+      </div>
+      <div class="ins-body">
+        <div class="ins-row"><span class="ins-k">Phase</span><span id="insPhase" class="ins-v">—</span></div>
+        <div class="ins-row"><span class="ins-k">Turn</span><span id="insTurn" class="ins-v">0 / 3</span></div>
+        <div class="ins-row"><span class="ins-k">Handler</span><span id="insHandler" class="ins-v">—</span></div>
+        <div class="ins-row"><span class="ins-k">Verdict / Note</span><span id="insReason" class="ins-v">—</span></div>
+        <div class="ins-row"><span class="ins-k">Ledger</span><span id="insLedger" class="ins-v">—</span></div>
+        <div class="ins-row"><span class="ins-k">Prompt Size</span><span id="insTokens" class="ins-v">0 chars</span></div>
+        <div>
+          <div class="ins-k" style="margin-bottom:4px;">Signed State Token</div>
+          <pre id="insToken" class="code-block">—</pre>
+        </div>
+        <div>
+          <div class="ins-k" style="margin-bottom:4px;">Last Grader Payload</div>
+          <pre id="insPayload" class="code-block">No LLM coach call yet.</pre>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="/static/student.js"></script>
+</body>
+</html>

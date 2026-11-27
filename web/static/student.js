@@ -1,0 +1,984 @@
+(() => {
+  const lobbyView = document.getElementById("lobbyView");
+  const workspace = document.getElementById("layout");
+  const feed = document.getElementById("feed");
+  const input = document.getElementById("answerInput");
+  const sendBtn = document.getElementById("sendBtn");
+  const guideDrawer = document.getElementById("guideDrawer");
+  const passageDrawer = document.getElementById("passageDrawer");
+  const passageToggleBtn = document.getElementById("passageToggleBtn");
+  const guideToggleBtn = document.getElementById("guideToggleBtn");
+  const lobbyBtn = document.getElementById("lobbyBtn");
+  const restartBtn = document.getElementById("restartBtn");
+  const toggleInspectorBtn = document.getElementById("toggleInspectorBtn");
+  const progressPill = document.getElementById("progressPill");
+  const turnPill = document.getElementById("turnPill");
+  const skillChip = document.getElementById("skillChip");
+  const launchErrorBanner = document.getElementById("launchErrorBanner");
+
+  let appConfig = { app_env: "dev", show_inspector: true, bands: [], skills: [] };
+  let catalogLessons = [];
+  let selectedBand = null;
+  let selectedSkill = "";
+  let includeLegacy = false;
+
+  let stateToken = null;
+  let currentLessonId = null;
+  let currentCarry = null;
+  let isLessonLocked = false;
+  let activeQuestionNumber = null;
+  let lastStudentMessageEl = null;
+
+  async function apiJson(url, options = {}) {
+    const res = await fetch(url, {
+      headers: { "Content-Type": "application/json", ...(options.headers || {}) },
+      ...options,
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) {
+      throw new Error(data.detail || data.error || `Request failed (${res.status})`);
+    }
+    return data;
+  }
+
+  async function copyText(text, btn) {
+    let copied = false;
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+        copied = true;
+      }
+    } catch (_) {
+      copied = false;
+    }
+    if (!copied) {
+      const tmp = document.createElement("textarea");
+      tmp.value = text;
+      tmp.setAttribute("readonly", "");
+      tmp.style.position = "fixed";
+      tmp.style.left = "-9999px";
+      document.body.appendChild(tmp);
+      tmp.select();
+      tmp.setSelectionRange(0, text.length);
+      try {
+        copied = document.execCommand("copy");
+      } finally {
+        document.body.removeChild(tmp);
+      }
+    }
+    if (btn) {
+      const prev = btn.textContent;
+      btn.textContent = copied ? "Copied!" : "Select & Copy";
+      if (copied) btn.classList.add("copied");
+      setTimeout(() => {
+        btn.textContent = prev;
+        btn.classList.remove("copied");
+      }, 2000);
+    }
+  }
+
+  function showLobby() {
+    guideDrawer.classList.remove("open");
+    passageDrawer.classList.remove("open");
+    workspace.classList.add("hidden");
+    lobbyView.classList.remove("hidden");
+    progressPill.classList.add("hidden");
+    turnPill.classList.add("hidden");
+    skillChip.classList.add("hidden");
+    passageToggleBtn.classList.add("hidden");
+    guideToggleBtn.classList.add("hidden");
+    lobbyBtn.classList.add("hidden");
+    restartBtn.classList.add("hidden");
+    toggleInspectorBtn.classList.add("hidden");
+    document.getElementById("lessonTitle").textContent = "Guided Reading Coach";
+    document.getElementById("lessonSub").textContent = "Choose a reading or paste your previous exit ticket to continue.";
+    if (window.location.search.includes("launch=")) {
+      window.history.replaceState({}, "", "/");
+    }
+  }
+
+  function showWorkspace() {
+    lobbyView.classList.add("hidden");
+    workspace.classList.remove("hidden");
+    progressPill.classList.remove("hidden");
+    turnPill.classList.remove("hidden");
+    skillChip.classList.remove("hidden");
+    passageToggleBtn.classList.remove("hidden");
+    guideToggleBtn.classList.remove("hidden");
+    restartBtn.classList.remove("hidden");
+    lobbyBtn.classList.toggle("hidden", isLessonLocked);
+    if (appConfig.show_inspector) {
+      toggleInspectorBtn.classList.remove("hidden");
+      workspace.classList.remove("hide-inspector");
+      toggleInspectorBtn.textContent = "Hide Inspector";
+    } else {
+      toggleInspectorBtn.classList.add("hidden");
+      workspace.classList.add("hide-inspector");
+    }
+  }
+
+  function renderBandAndSkillFilters() {
+    const bandBar = document.getElementById("bandFilterBar");
+    bandBar.innerHTML = "";
+    const allB = document.createElement("button");
+    allB.type = "button";
+    allB.className = "chip-btn" + (selectedBand === null ? " active" : "");
+    allB.textContent = "All Bands";
+    allB.addEventListener("click", () => {
+      selectedBand = null;
+      renderBandAndSkillFilters();
+      renderLessonGrid();
+    });
+    bandBar.appendChild(allB);
+
+    const bands = [...new Set(catalogLessons.map((l) => l.target_grade))].sort((a, b) => a - b);
+    for (const b of bands) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip-btn" + (selectedBand === b ? " active" : "");
+      btn.textContent = `Band ${b}`;
+      btn.addEventListener("click", () => {
+        selectedBand = b;
+        renderBandAndSkillFilters();
+        renderLessonGrid();
+      });
+      bandBar.appendChild(btn);
+    }
+
+    const skillBar = document.getElementById("skillFilterBar");
+    skillBar.innerHTML = "";
+    const allS = document.createElement("button");
+    allS.type = "button";
+    allS.className = "chip-btn" + (selectedSkill === "" ? " active" : "");
+    allS.textContent = "All Skills";
+    allS.addEventListener("click", () => {
+      selectedSkill = "";
+      renderBandAndSkillFilters();
+      renderLessonGrid();
+    });
+    skillBar.appendChild(allS);
+
+    for (const sk of appConfig.skills || []) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip-btn" + (selectedSkill === sk.id ? " active" : "");
+      btn.textContent = sk.name;
+      btn.addEventListener("click", () => {
+        selectedSkill = sk.id;
+        renderBandAndSkillFilters();
+        renderLessonGrid();
+      });
+      skillBar.appendChild(btn);
+    }
+  }
+
+  function renderLessonGrid() {
+    const grid = document.getElementById("lessonGrid");
+    grid.innerHTML = "";
+    const filtered = catalogLessons.filter((l) => {
+      if (selectedBand !== null && l.target_grade !== selectedBand) return false;
+      if (selectedSkill && l.skill !== selectedSkill) return false;
+      return true;
+    });
+    document.getElementById("catalogStats").textContent =
+      `Showing ${filtered.length} of ${catalogLessons.length} readings` +
+      (selectedBand !== null ? ` in Band ${selectedBand}` : " across Bands 4–12");
+
+    for (const item of filtered) {
+      const card = document.createElement("div");
+      card.className = "lesson-card";
+
+      const top = document.createElement("div");
+      top.className = "lesson-card-top";
+      const bandBadge = document.createElement("span");
+      bandBadge.className = "pill";
+      bandBadge.textContent = item.rung_seq ? `Band ${item.target_grade} · Lesson ${item.rung_seq}` : `${item.band_label} (Demo)`;
+      const skBadge = document.createElement("span");
+      skBadge.className = "skill-chip";
+      skBadge.textContent = item.skill_name;
+      top.appendChild(bandBadge);
+      top.appendChild(skBadge);
+
+      const title = document.createElement("div");
+      title.className = "lesson-card-title";
+      title.textContent = item.title;
+
+      const meta = document.createElement("div");
+      meta.className = "lesson-card-meta";
+      meta.textContent = `${item.word_count} words · ${item.part_count} parts · ${item.item_count} questions`;
+
+      const startBtn = document.createElement("button");
+      startBtn.type = "button";
+      startBtn.className = "primary";
+      startBtn.textContent = "Start Reading";
+      startBtn.addEventListener("click", () => startLesson({ lessonId: item.lesson_id }));
+
+      const bodyWrap = document.createElement("div");
+      bodyWrap.appendChild(top);
+      bodyWrap.appendChild(title);
+      bodyWrap.appendChild(meta);
+
+      card.appendChild(bodyWrap);
+      card.appendChild(startBtn);
+      grid.appendChild(card);
+    }
+  }
+
+  async function loadCatalog() {
+    const url = includeLegacy ? "/api/catalog?include_legacy=1" : "/api/catalog";
+    const data = await apiJson(url);
+    catalogLessons = data.lessons || [];
+    renderBandAndSkillFilters();
+    renderLessonGrid();
+  }
+
+  function renderHoldOverrideBox(container, ticket, suggestedBand) {
+    const wrap = document.createElement("div");
+    wrap.className = "override-box";
+
+    const title = document.createElement("div");
+    title.style.fontWeight = "700";
+    title.style.fontSize = "0.88rem";
+    title.style.marginBottom = "6px";
+    title.textContent = "In-Class Teacher Override (Clears Hold Without Signing In)";
+    wrap.appendChild(title);
+
+    const row = document.createElement("div");
+    row.className = "ticket-form-row";
+
+    const pinInput = document.createElement("input");
+    pinInput.type = "password";
+    pinInput.placeholder = "Teacher PIN";
+    pinInput.style.flex = "0 1 160px";
+
+    const bandSel = document.createElement("select");
+    bandSel.style.flex = "0 1 150px";
+    for (const b of appConfig.bands || [4, 5, 6, 7, 8, 9, 10, 11, 12]) {
+      const opt = document.createElement("option");
+      opt.value = String(b);
+      opt.textContent = `Band ${b}`;
+      if (b === suggestedBand) opt.selected = true;
+      bandSel.appendChild(opt);
+    }
+
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "primary";
+    btn.textContent = "Clear Hold & Start";
+
+    const err = document.createElement("div");
+    err.className = "muted";
+    err.style.color = "#9a3412";
+    err.style.marginTop = "6px";
+
+    btn.addEventListener("click", async () => {
+      err.textContent = "";
+      btn.disabled = true;
+      try {
+        const res = await apiJson("/api/teacher/override", {
+          method: "POST",
+          body: JSON.stringify({
+            pin: pinInput.value,
+            ticket,
+            target_band: Number(bandSel.value),
+          }),
+        });
+        await startLesson({ launchToken: res.launch_token });
+      } catch (e) {
+        err.textContent = e.message;
+        btn.disabled = false;
+      }
+    });
+
+    row.appendChild(pinInput);
+    row.appendChild(bandSel);
+    row.appendChild(btn);
+    wrap.appendChild(row);
+    wrap.appendChild(err);
+    container.appendChild(wrap);
+  }
+
+  function renderRouteResult(box, data, rawTicket) {
+    box.innerHTML = "";
+    box.classList.remove("hidden", "hold", "error");
+    const prog = data.progression;
+    box.className = "route-result" + (prog.held ? " hold" : "");
+
+    const head = document.createElement("div");
+    head.style.fontWeight = "700";
+    if (prog.held) {
+      head.textContent = "Check in with your teacher before starting your next reading.";
+    } else if (prog.decision === "UP") {
+      head.textContent = `Strong work! Moving up to Band ${prog.next_band} — Lesson ${prog.next_seq}.`;
+    } else if (prog.decision === "DOWN") {
+      head.textContent = `Adjusting to Band ${prog.next_band} — Lesson ${prog.next_seq} for a better fit.`;
+    } else {
+      head.textContent = `Ready for Band ${prog.next_band} — Lesson ${prog.next_seq}.`;
+    }
+    box.appendChild(head);
+
+    const sub = document.createElement("div");
+    sub.className = "muted";
+    sub.style.marginTop = "4px";
+    sub.textContent = `Last lesson: ${data.completed_lesson.title} (u=${data.accounting.u}, g=${data.accounting.g}, x=${data.accounting.x})`;
+    box.appendChild(sub);
+
+    if (prog.held) {
+      const note = document.createElement("div");
+      note.style.marginTop = "6px";
+      note.style.fontSize = "0.88rem";
+      note.textContent = "Show this screen (or your exit ticket) to your teacher to pick your next band together.";
+      box.appendChild(note);
+      renderHoldOverrideBox(box, rawTicket, prog.next_band);
+    } else if (data.next_launch_token) {
+      const nextInfo = document.createElement("div");
+      nextInfo.style.marginTop = "8px";
+      nextInfo.style.display = "flex";
+      nextInfo.style.alignItems = "center";
+      nextInfo.style.justifyContent = "space-between";
+      nextInfo.style.gap = "10px";
+      nextInfo.style.flexWrap = "wrap";
+
+      const lbl = document.createElement("div");
+      lbl.innerHTML = "";
+      const strong = document.createElement("strong");
+      strong.textContent = `Next: ${data.next_lesson.title}`;
+      const sk = document.createElement("span");
+      sk.className = "skill-chip";
+      sk.style.marginLeft = "8px";
+      sk.textContent = data.next_lesson.skill_name;
+      lbl.appendChild(strong);
+      lbl.appendChild(sk);
+
+      const goBtn = document.createElement("button");
+      goBtn.type = "button";
+      goBtn.className = "primary";
+      goBtn.textContent = "Start Next Lesson →";
+      goBtn.addEventListener("click", () => startLesson({ launchToken: data.next_launch_token }));
+
+      nextInfo.appendChild(lbl);
+      nextInfo.appendChild(goBtn);
+      box.appendChild(nextInfo);
+    }
+  }
+
+  function scrollFeedToElement(el, offset = 12) {
+    if (!el) return;
+    const feedRect = feed.getBoundingClientRect();
+    const elRect = el.getBoundingClientRect();
+    const targetTop = feed.scrollTop + (elRect.top - feedRect.top) - offset;
+    feed.scrollTo({ top: Math.max(0, targetTop), behavior: "smooth" });
+  }
+
+  function populateSkillGuide(guide) {
+    if (!guide) return;
+    document.getElementById("guideHeading").textContent = guide.heading || "Skill Guide";
+    document.getElementById("guideSummary").textContent = guide.summary || "";
+    const ul = document.getElementById("guideChecks");
+    ul.innerHTML = "";
+    for (const item of guide.checks || []) {
+      const li = document.createElement("li");
+      li.textContent = item;
+      ul.appendChild(li);
+    }
+    const ex = guide.worked_example;
+    const exDiv = document.getElementById("guideExample");
+    exDiv.innerHTML = "";
+    if (ex) {
+      const l1 = document.createElement("div");
+      const s1 = document.createElement("strong");
+      s1.textContent = "Quick example: ";
+      l1.appendChild(s1);
+      l1.appendChild(document.createTextNode(ex.claim));
+      const l2 = document.createElement("div");
+      l2.style.marginTop = "4px";
+      const s2 = document.createElement("strong");
+      s2.textContent = "What a reader checks: ";
+      l2.appendChild(s2);
+      l2.appendChild(document.createTextNode(ex.flaw));
+      exDiv.appendChild(l1);
+      exDiv.appendChild(l2);
+    }
+  }
+
+  function populatePassageDrawer(revealed) {
+    const parts = Array.isArray(revealed) ? revealed : [];
+    const body = document.getElementById("passageDrawerBody");
+    body.innerHTML = "";
+    if (parts.length === 0) {
+      passageToggleBtn.disabled = true;
+      passageToggleBtn.textContent = "Full Passage";
+      return;
+    }
+    passageToggleBtn.disabled = false;
+    passageToggleBtn.textContent = `Full Passage (${parts.length} ${parts.length === 1 ? "part" : "parts"})`;
+    for (const part of parts) {
+      const chunk = document.createElement("div");
+      chunk.className = "passage-chunk";
+      const lbl = document.createElement("div");
+      lbl.className = "passage-chunk-label";
+      lbl.textContent = part.label;
+      const txt = document.createElement("div");
+      txt.textContent = part.text;
+      chunk.appendChild(lbl);
+      chunk.appendChild(txt);
+      body.appendChild(chunk);
+    }
+  }
+
+  function appendMessage(m) {
+    const kind = m.kind || "tutor";
+    const div = document.createElement("div");
+    div.className = "msg " + (["meta", "ok", "coach", "miss", "yellow_card", "aside", "redirect", "student"].includes(kind) ? kind : "tutor");
+    if (kind === "yellow_card") {
+      const head = document.createElement("div");
+      head.className = "yellow-card-head";
+      const icon = document.createElement("span");
+      icon.className = "yellow-card-icon";
+      head.appendChild(icon);
+      head.appendChild(document.createTextNode(m.badge || "YELLOW CARD — Copy-Paste Detected"));
+      div.appendChild(head);
+    } else if (kind === "aside" || kind === "redirect") {
+      const head = document.createElement("div");
+      head.className = "aside-head";
+      head.textContent = m.badge || (kind === "aside" ? "Tutor Aside" : "Back to the Reading");
+      div.appendChild(head);
+    }
+    div.appendChild(document.createTextNode(m.text));
+
+    if (m.reanchor) {
+      const ra = document.createElement("div");
+      ra.className = "reanchor-callout";
+      const rlbl = document.createElement("div");
+      rlbl.className = "reanchor-label";
+      rlbl.textContent = "Back to the question";
+      const rbody = document.createElement("div");
+      rbody.textContent = m.reanchor;
+      ra.appendChild(rlbl);
+      ra.appendChild(rbody);
+      div.appendChild(ra);
+    }
+
+    if (m.clue) {
+      const callout = document.createElement("div");
+      callout.className = "clue-callout";
+      const lbl = document.createElement("div");
+      lbl.className = "clue-label";
+      lbl.textContent = "Look back at this line";
+      const body = document.createElement("div");
+      body.textContent = "“" + m.clue + "”";
+      callout.appendChild(lbl);
+      callout.appendChild(body);
+      div.appendChild(callout);
+    }
+    feed.appendChild(div);
+    return div;
+  }
+
+  function renderBriefing(meta) {
+    const box = document.createElement("div");
+    box.className = "briefing-card";
+
+    const kicker = document.createElement("div");
+    kicker.className = "briefing-kicker";
+    kicker.textContent = `What you are practicing — ${meta.skill_name}`;
+
+    const goal = document.createElement("p");
+    goal.className = "briefing-goal";
+    goal.textContent = meta.learning_goal;
+
+    const note = document.createElement("p");
+    note.className = "briefing-note";
+    note.textContent = "You'll read the passage in short chunks and work through 5 questions. Each question includes a Reading Tip, plus step-by-step coaching if you get stuck (at most 3 quick steps per question).";
+
+    const actions = document.createElement("div");
+    actions.className = "briefing-actions";
+
+    const startBtn = document.createElement("button");
+    startBtn.type = "button";
+    startBtn.className = "primary";
+    startBtn.textContent = "Start Reading";
+    startBtn.addEventListener("click", () => {
+      startBtn.disabled = true;
+      submitAnswer("read", "Start Reading");
+    });
+
+    const guideBtn = document.createElement("button");
+    guideBtn.type = "button";
+    guideBtn.className = "link-btn";
+    guideBtn.textContent = "Need a quick refresher? Open Skill Guide";
+    guideBtn.addEventListener("click", () => guideDrawer.classList.add("open"));
+
+    actions.appendChild(startBtn);
+    actions.appendChild(guideBtn);
+    box.appendChild(kicker);
+    box.appendChild(goal);
+    box.appendChild(note);
+    box.appendChild(actions);
+    feed.appendChild(box);
+  }
+
+  function renderItemView(view) {
+    if (!view) return null;
+    let anchorEl = null;
+    if (view.passage_text) {
+      const box = document.createElement("div");
+      box.className = "passage-box";
+      box.id = `question-anchor-${view.item_number}`;
+      anchorEl = box;
+      const lbl = document.createElement("div");
+      lbl.className = "passage-label";
+      lbl.textContent = view.passage_label;
+      const body = document.createElement("div");
+      body.textContent = view.passage_text;
+      box.appendChild(lbl);
+      box.appendChild(body);
+      feed.appendChild(box);
+    }
+    const q = document.createElement("div");
+    q.className = "question-box";
+    q.id = `question-card-${view.item_number}`;
+    if (!anchorEl) anchorEl = q;
+
+    const ql = document.createElement("div");
+    ql.className = "question-label";
+    ql.textContent = `Question ${view.item_number} of ${view.total_items}`;
+
+    const qb = document.createElement("div");
+    qb.className = "question-prompt";
+    qb.textContent = view.prompt;
+
+    q.appendChild(ql);
+    q.appendChild(qb);
+
+    if (view.watch_for) {
+      const wf = document.createElement("div");
+      wf.className = "watch-for";
+      const strong = document.createElement("strong");
+      strong.textContent = "Reading Tip: ";
+      wf.appendChild(strong);
+      wf.appendChild(document.createTextNode(view.watch_for));
+      q.appendChild(wf);
+    }
+
+    feed.appendChild(q);
+    return { anchor: anchorEl, card: q };
+  }
+
+  function renderTwoChoices(tc) {
+    if (!tc) return null;
+    const box = document.createElement("div");
+    box.className = "choice-box";
+
+    const prompt = document.createElement("div");
+    prompt.className = "choice-prompt";
+    prompt.textContent = tc.prompt;
+    box.appendChild(prompt);
+
+    const buttons = [];
+    for (const opt of tc.options) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "choice-btn";
+
+      const keyEl = document.createElement("span");
+      keyEl.className = "choice-key";
+      keyEl.textContent = opt.key;
+
+      const txtEl = document.createElement("span");
+      txtEl.textContent = opt.text;
+
+      btn.appendChild(keyEl);
+      btn.appendChild(txtEl);
+      btn.addEventListener("click", () => {
+        for (const b of buttons) b.disabled = true;
+        submitAnswer(opt.key, `Choice ${opt.key}: ${opt.text}`);
+      });
+      buttons.push(btn);
+      box.appendChild(btn);
+    }
+    feed.appendChild(box);
+    return box;
+  }
+
+  function renderSummaryAndTicket(summary, ticket, nextStep) {
+    const box = document.createElement("div");
+    box.className = "summary-box";
+
+    const heading = document.createElement("strong");
+    heading.textContent = "Lesson Summary & HMAC-Signed Exit Ticket";
+    box.appendChild(heading);
+
+    if (summary) {
+      const grid = document.createElement("div");
+      grid.className = "summary-grid";
+      const tiles = [
+        [summary.unaided, "Unaided (Try 1)"],
+        [summary.guided, "With Coaching (Try 2)"],
+        [summary.missed, "Recorded Miss"],
+        [summary.weigh_in_caught, "Caught on Weigh-In"],
+      ];
+      for (const [num, lbl] of tiles) {
+        const tile = document.createElement("div");
+        tile.className = "stat-tile";
+        const n = document.createElement("div");
+        n.className = "stat-num";
+        n.textContent = String(num);
+        const l = document.createElement("div");
+        l.className = "stat-lbl";
+        l.textContent = lbl;
+        tile.appendChild(n);
+        tile.appendChild(l);
+        grid.appendChild(tile);
+      }
+      box.appendChild(grid);
+      if (summary.yellow_cards > 0) {
+        const ycNote = document.createElement("div");
+        ycNote.style.fontSize = "0.82rem";
+        ycNote.style.color = "#854d0e";
+        ycNote.style.marginBottom = "8px";
+        ycNote.textContent = `Yellow cards issued for copy-pasting: ${summary.yellow_cards}`;
+        box.appendChild(ycNote);
+      }
+    }
+
+    if (ticket) {
+      const row = document.createElement("div");
+      row.className = "ticket-row";
+
+      const code = document.createElement("div");
+      code.className = "ticket-code";
+      code.textContent = ticket;
+
+      const copyBtn = document.createElement("button");
+      copyBtn.type = "button";
+      copyBtn.className = "copy-ticket-btn";
+      copyBtn.textContent = "Copy";
+      copyBtn.setAttribute("aria-label", "Copy exit ticket to clipboard");
+      copyBtn.addEventListener("click", () => copyText(ticket, copyBtn));
+
+      row.appendChild(code);
+      row.appendChild(copyBtn);
+      box.appendChild(row);
+    }
+
+    if (nextStep && ticket) {
+      const nextBox = document.createElement("div");
+      renderRouteResult(nextBox, nextStep, ticket);
+      box.appendChild(nextBox);
+    }
+
+    feed.appendChild(box);
+    return box;
+  }
+
+  function faceSvg(status, note) {
+    const title = (note || "Not started").replace(/"/g, "&quot;");
+    const svgs = {
+      upcoming: `<svg viewBox="0 0 28 28" width="28" height="28" role="img" aria-label="${title}"><title>${title}</title><circle cx="14" cy="14" r="11" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6" stroke-dasharray="3 2.5"/></svg>`,
+      attempt_1: `<svg viewBox="0 0 28 28" width="28" height="28" role="img" aria-label="${title}"><title>${title}</title><circle cx="14" cy="14" r="11.5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="10.2" cy="12" r="1.4" fill="#1d4ed8"/><circle cx="17.8" cy="12" r="1.4" fill="#1d4ed8"/><line x1="11" y1="17.5" x2="17" y2="17.5" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/></svg>`,
+      attempt_2: `<svg viewBox="0 0 28 28" width="28" height="28" role="img" aria-label="${title}"><title>${title}</title><circle cx="14" cy="14" r="11.5" fill="#eef2ff" stroke="#4338ca" stroke-width="1.8"/><path d="M8.5 9.6 L11.8 9.2" stroke="#4338ca" stroke-width="1.4" stroke-linecap="round"/><path d="M16.2 8.4 Q18 7.5 19.6 8.8" fill="none" stroke="#4338ca" stroke-width="1.4" stroke-linecap="round"/><circle cx="10.2" cy="12.5" r="1.4" fill="#4338ca"/><circle cx="17.8" cy="12.5" r="1.4" fill="#4338ca"/><path d="M10.5 18.2 L17.2 16.8" stroke="#4338ca" stroke-width="1.7" stroke-linecap="round"/></svg>`,
+      weigh_in: `<svg viewBox="0 0 28 28" width="28" height="28" role="img" aria-label="${title}"><title>${title}</title><circle cx="14" cy="14" r="11.5" fill="#fffbeb" stroke="#b45309" stroke-width="1.8"/><circle cx="10.6" cy="12" r="1.4" fill="#b45309"/><circle cx="18.2" cy="12" r="1.4" fill="#b45309"/><path d="M10.5 17.6 Q14 16.4 17.5 17.6" fill="none" stroke="#b45309" stroke-width="1.7" stroke-linecap="round"/></svg>`,
+      unaided: `<svg viewBox="0 0 28 28" width="28" height="28" role="img" aria-label="${title}"><title>${title}</title><circle cx="14" cy="14" r="11.5" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8"/><circle cx="10.2" cy="11.6" r="1.5" fill="#15803d"/><circle cx="17.8" cy="11.6" r="1.5" fill="#15803d"/><path d="M9.4 16.2 Q14 20.6 18.6 16.2" fill="none" stroke="#15803d" stroke-width="1.9" stroke-linecap="round"/></svg>`,
+      guided: `<svg viewBox="0 0 28 28" width="28" height="28" role="img" aria-label="${title}"><title>${title}</title><circle cx="14" cy="14" r="11.5" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/><circle cx="10.2" cy="11.8" r="1.4" fill="#0f766e"/><circle cx="17.8" cy="11.8" r="1.4" fill="#0f766e"/><path d="M10.2 16.6 Q14 19.2 17.8 16.6" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round"/></svg>`,
+      miss_caught: `<svg viewBox="0 0 28 28" width="28" height="28" role="img" aria-label="${title}"><title>${title}</title><circle cx="14" cy="14" r="11.5" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/><circle cx="10.2" cy="12" r="1.4" fill="#475569"/><circle cx="17.8" cy="12" r="1.4" fill="#475569"/><path d="M10.5 17.2 Q14 18.4 17.5 16.8" fill="none" stroke="#475569" stroke-width="1.7" stroke-linecap="round"/></svg>`,
+      miss: `<svg viewBox="0 0 28 28" width="28" height="28" role="img" aria-label="${title}"><title>${title}</title><circle cx="14" cy="14" r="11.5" fill="#fff7ed" stroke="#9a3412" stroke-width="1.8"/><path d="M8.5 9.2 L11.8 9.8" stroke="#9a3412" stroke-width="1.35" stroke-linecap="round"/><path d="M19.5 9.2 L16.2 9.8" stroke="#9a3412" stroke-width="1.35" stroke-linecap="round"/><circle cx="10.2" cy="12.4" r="1.4" fill="#9a3412"/><circle cx="17.8" cy="12.4" r="1.4" fill="#9a3412"/><path d="M9.6 18 Q11.8 16.4 14 18 Q16.2 19.6 18.4 18" fill="none" stroke="#9a3412" stroke-width="1.7" stroke-linecap="round"/></svg>`,
+    };
+    return svgs[status] || svgs.upcoming;
+  }
+
+  function scrollToQuestion(itemNumber) {
+    const card = document.getElementById(`question-card-${itemNumber}`);
+    if (!card) return;
+    const anchor = document.getElementById(`question-anchor-${itemNumber}`) || card;
+    scrollFeedToElement(anchor, 14);
+    card.classList.remove("flash-focus");
+    void card.offsetWidth;
+    card.classList.add("flash-focus");
+  }
+
+  function renderQuestionRail(rail, progress) {
+    const container = document.getElementById("questionRail");
+    if (!container || !Array.isArray(rail)) return;
+    const done = progress ? progress.done : 0;
+    const total = progress ? progress.total_items : rail.length;
+    document.getElementById("railCount").textContent = `${done} / ${total}`;
+    container.innerHTML = "";
+    for (const item of rail) {
+      const unlocked = item.status !== "upcoming";
+      const row = document.createElement(unlocked ? "button" : "div");
+      if (unlocked) {
+        row.type = "button";
+        row.title = `Jump to ${item.label}`;
+        row.addEventListener("click", () => scrollToQuestion(item.number));
+      } else {
+        row.setAttribute("aria-disabled", "true");
+      }
+      row.className = `rail-item status-${item.status}` + (unlocked ? " rail-link" : "") + (item.current ? " current" : "");
+
+      const textCol = document.createElement("div");
+      const lbl = document.createElement("div");
+      lbl.className = "rail-label";
+      lbl.textContent = item.label;
+      textCol.appendChild(lbl);
+      if (item.note) {
+        const sub = document.createElement("div");
+        sub.className = "rail-note";
+        sub.textContent = item.note;
+        textCol.appendChild(sub);
+      }
+
+      const face = document.createElement("div");
+      face.innerHTML = faceSvg(item.status, item.note);
+
+      row.appendChild(textCol);
+      row.appendChild(face);
+      container.appendChild(row);
+    }
+  }
+
+  function updateInspector(data) {
+    const ins = data.inspector || {};
+    document.getElementById("lessonTitle").textContent = `${data.lesson_meta.title} (${data.lesson_meta.band_label})`;
+    skillChip.textContent = data.lesson_meta.skill_name;
+    document.getElementById("lessonSub").textContent = data.lesson_meta.skill_frame;
+    document.getElementById("backendPill").textContent = `Coach: ${ins.grader_backend || appConfig.backend}`;
+    progressPill.textContent =
+      data.phase === "READY" ? "Ready" :
+      data.phase === "DONE" ? "Finished" :
+      data.phase === "STOPPED" ? "Stopped" :
+      `Question ${data.progress.item_index} / ${data.progress.total_items}`;
+    turnPill.textContent =
+      data.phase === "ATTEMPT_1" ? "Try 1 of 2" :
+      data.phase === "ATTEMPT_2" ? "Try 2 of 2 (Coached)" :
+      data.phase === "TWO_CHOICE" ? "Turn 3 of 3 (Weigh-In)" :
+      "Max 3 turns / item";
+
+    const badge = document.getElementById("costBadge");
+    if (ins.used_llm) {
+      badge.className = "badge llm";
+      badge.textContent = `LLM Coach (~${ins.est_tokens} tok, ${ins.latency_ms}ms)`;
+    } else {
+      badge.className = "badge code";
+      badge.textContent = "Pure Code ($0)";
+    }
+    document.getElementById("insPhase").textContent = ins.phase || "—";
+    document.getElementById("insTurn").textContent = `${ins.turn || 0} / ${data.max_turns || 3}`;
+    document.getElementById("insHandler").textContent = ins.handler || "—";
+    document.getElementById("insReason").textContent = (ins.verdict ? `[${ins.verdict}] ` : "") + (ins.reason || "—");
+    const c = ins.counts || { done: 0, u: 0, g: 0, x: 0, wc: 0, yc: 0, anchor: "-" };
+    document.getElementById("insLedger").textContent = `done=${c.done} | u=${c.u} g=${c.g} x=${c.x} wc=${c.wc} yc=${c.yc || 0} | an=${c.anchor}`;
+    document.getElementById("insTokens").textContent = ins.prompt_chars ? `${ins.prompt_chars} chars (~${ins.est_tokens} tokens)` : "0 chars (not called)";
+    document.getElementById("insToken").textContent = data.state_token || "—";
+    if (ins.grader_payload) {
+      document.getElementById("insPayload").textContent = JSON.stringify(ins.grader_payload, null, 2);
+    }
+  }
+
+  function positionFeedAfterResponse({ isInitial, prevQuestionNumber, firstMsgEl, lastFeedbackEl, choiceEl, summaryEl, newItemEls }) {
+    if (isInitial) {
+      feed.scrollTop = 0;
+      return;
+    }
+    if (prevQuestionNumber !== null) {
+      const qCard = document.getElementById(`question-card-${prevQuestionNumber}`);
+      const focusBottomEl = choiceEl || lastFeedbackEl || summaryEl;
+      if (qCard && focusBottomEl) {
+        const qRect = qCard.getBoundingClientRect();
+        const bRect = focusBottomEl.getBoundingClientRect();
+        if ((bRect.bottom - qRect.top) <= feed.clientHeight - 20) {
+          scrollFeedToElement(qCard, 12);
+        } else if (lastStudentMessageEl) {
+          scrollFeedToElement(lastStudentMessageEl, 12);
+        } else {
+          scrollFeedToElement(focusBottomEl, 12);
+        }
+        return;
+      }
+      if (qCard) {
+        scrollFeedToElement(qCard, 12);
+        return;
+      }
+    }
+    if (newItemEls && newItemEls.anchor) {
+      scrollFeedToElement(newItemEls.anchor, 12);
+      return;
+    }
+    if (firstMsgEl) scrollFeedToElement(firstMsgEl, 12);
+  }
+
+  function renderResponse(data, isInitial = false) {
+    const prevQuestionNumber = activeQuestionNumber;
+    stateToken = data.state_token;
+    if (data.skill_guide) populateSkillGuide(data.skill_guide);
+    populatePassageDrawer(data.revealed_passages);
+    if (isInitial && data.phase === "READY") {
+      renderBriefing(data.lesson_meta);
+    }
+    let firstMsgEl = null;
+    let lastFeedbackEl = null;
+    for (const m of data.messages || []) {
+      const el = appendMessage(m);
+      if (!firstMsgEl) firstMsgEl = el;
+      if ((m.kind || "tutor") !== "meta") lastFeedbackEl = el;
+    }
+    const newItemEls = data.item_view ? renderItemView(data.item_view) : null;
+    if (data.item_view) activeQuestionNumber = data.item_view.item_number;
+    const choiceEl = data.two_choices_view ? renderTwoChoices(data.two_choices_view) : null;
+    const summaryEl = (data.summary || data.ticket)
+      ? renderSummaryAndTicket(data.summary, data.ticket, data.next_step)
+      : null;
+    renderQuestionRail(data.question_rail, data.progress);
+    updateInspector(data);
+
+    positionFeedAfterResponse({
+      isInitial,
+      prevQuestionNumber,
+      firstMsgEl,
+      lastFeedbackEl,
+      choiceEl,
+      summaryEl,
+      newItemEls,
+    });
+
+    const done = data.phase === "DONE" || data.phase === "STOPPED";
+    input.disabled = done;
+    sendBtn.disabled = done;
+    input.placeholder =
+      data.phase === "READY" ? "Type 'read' or click Start Reading..." :
+      data.phase === "ATTEMPT_2" ? "Try again using the highlighted clue..." :
+      data.phase === "TWO_CHOICE" ? "Click Choice A or B above (or type A / B)..." :
+      done ? "Lesson complete. Copy your ticket or continue to the next reading." :
+      "Type your answer...";
+    if (!done) input.focus();
+  }
+
+  async function submitAnswer(rawValue, displayLabel = null) {
+    for (const b of feed.querySelectorAll(".choice-btn, .briefing-actions button.primary")) {
+      b.disabled = true;
+    }
+    lastStudentMessageEl = appendMessage({
+      kind: "student",
+      text: displayLabel || (rawValue.trim() === "" ? "(blank)" : rawValue),
+    });
+    feed.scrollTop = feed.scrollHeight;
+    input.value = "";
+    sendBtn.disabled = true;
+    try {
+      const data = await apiJson("/api/step", {
+        method: "POST",
+        body: JSON.stringify({ state_token: stateToken, answer: rawValue }),
+      });
+      renderResponse(data);
+    } catch (e) {
+      appendMessage({ kind: "miss", text: `Error: ${e.message}` });
+    } finally {
+      if (!input.disabled) sendBtn.disabled = false;
+    }
+  }
+
+  async function startLesson({ lessonId = null, carry = null, launchToken = null } = {}) {
+    launchErrorBanner.classList.add("hidden");
+    feed.innerHTML = "";
+    activeQuestionNumber = null;
+    lastStudentMessageEl = null;
+    guideDrawer.classList.remove("open");
+    passageDrawer.classList.remove("open");
+    document.getElementById("insPayload").textContent = "No LLM coach call yet.";
+
+    const payload = launchToken
+      ? { launch_token: launchToken }
+      : { lesson_id: lessonId, ...(carry ? { carry } : {}) };
+    const data = await apiJson("/api/start", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    });
+    currentLessonId = data.lesson_meta.lesson_id;
+    currentCarry = carry;
+    isLessonLocked = Boolean(data.lock_lesson);
+    showWorkspace();
+    renderResponse(data, true);
+  }
+
+  document.getElementById("ticketRouteForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const raw = document.getElementById("ticketInput").value.trim();
+    const box = document.getElementById("ticketRouteResult");
+    if (!raw) return;
+    try {
+      const data = await apiJson("/api/route-ticket", {
+        method: "POST",
+        body: JSON.stringify({ ticket: raw }),
+      });
+      renderRouteResult(box, data, raw);
+    } catch (err) {
+      box.className = "route-result error";
+      box.textContent = err.message;
+      box.classList.remove("hidden");
+    }
+  });
+
+  document.getElementById("composer").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    await submitAnswer(input.value);
+  });
+
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey) {
+      e.preventDefault();
+      if (!sendBtn.disabled) document.getElementById("composer").requestSubmit();
+    }
+  });
+
+  restartBtn.addEventListener("click", () => {
+    if (currentLessonId) startLesson({ lessonId: currentLessonId, carry: currentCarry });
+  });
+  lobbyBtn.addEventListener("click", showLobby);
+  guideToggleBtn.addEventListener("click", () => {
+    passageDrawer.classList.remove("open");
+    guideDrawer.classList.toggle("open");
+  });
+  document.getElementById("guideCloseBtn").addEventListener("click", () => guideDrawer.classList.remove("open"));
+  passageToggleBtn.addEventListener("click", () => {
+    guideDrawer.classList.remove("open");
+    passageDrawer.classList.toggle("open");
+  });
+  document.getElementById("passageCloseBtn").addEventListener("click", () => passageDrawer.classList.remove("open"));
+  toggleInspectorBtn.addEventListener("click", (e) => {
+    const hidden = workspace.classList.toggle("hide-inspector");
+    e.target.textContent = hidden ? "Show Inspector" : "Hide Inspector";
+  });
+
+  document.getElementById("includeLegacyCheckbox").addEventListener("change", (e) => {
+    includeLegacy = e.target.checked;
+    loadCatalog();
+  });
+
+  async function boot() {
+    appConfig = await apiJson("/api/config");
+    document.getElementById("backendPill").textContent = `Coach: ${appConfig.backend} (${appConfig.model})`;
+    if (appConfig.app_env !== "production" && appConfig.legacy_total > 0) {
+      document.getElementById("legacyToggleWrap").classList.remove("hidden");
+    }
+    await loadCatalog();
+
+    const params = new URLSearchParams(window.location.search);
+    const launch = params.get("launch");
+    if (launch) {
+      try {
+        await startLesson({ launchToken: launch });
+      } catch (err) {
+        showLobby();
+        launchErrorBanner.textContent = `Launch link error: ${err.message}`;
+        launchErrorBanner.classList.remove("hidden");
+      }
+    } else {
+      showLobby();
+    }
+  }
+
+  boot().catch((err) => {
+    launchErrorBanner.textContent = `Failed to initialize app: ${err.message}`;
+    launchErrorBanner.classList.remove("hidden");
+  });
+})();

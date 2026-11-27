@@ -1,0 +1,32 @@
+[Unit]
+Description=Guided Reading Coach (psychic-doodle) FastAPI Web Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=exec
+User=psychic-doodle
+Group=psychic-doodle
+WorkingDirectory=/opt/psychic-doodle
+EnvironmentFile=/opt/psychic-doodle/.env
+Environment=APP_ENV=production
+ExecStart=/opt/psychic-doodle/.venv/bin/gunicorn web.app:app \
+    -k uvicorn.workers.UvicornWorker \
+    --workers 2 \
+    --bind 127.0.0.1:8000 \
+    --timeout 60 \
+    --graceful-timeout 15 \
+    --access-logfile - \
+    --error-logfile -
+Restart=always
+RestartSec=3
+
+# Hardening (stateless app: zero database, read-only local lessons)
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadOnlyPaths=/opt/psychic-doodle
+
+[Install]
+WantedBy=multi-user.target

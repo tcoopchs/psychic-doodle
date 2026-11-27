@@ -1,0 +1,189 @@
+#!/usr/bin/env python3
+"""Integration tests for the FastAPI web server (skips gracefully if fastapi is not installed).
+
+Run inside .venv:
+    .venv/bin/python -m unittest tests/test_web_server.py -v
+"""
+from __future__ import annotations
+
+import os
+import sys
+import unittest
+from pathlib import Path
+from unittest import mock
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+try:
+    from fastapi.testclient import TestClient
+    from web.app import create_app
+
+    HAS_FASTAPI = True
+except ImportError:
+    HAS_FASTAPI = False
+
+
+@unittest.skipUnless(HAS_FASTAPI, "fastapi/httpx not installed in this interpreter (run via .venv)")
+class TestWebServer(unittest.TestCase):
+    def setUp(self):
+        self.app = create_app(
+            lessons_dir=REPO_ROOT / "lessons",
+            session_secret="unit-test-secret-key-at-least-32-chars",
+            teacher_pin="9876",
+            backend="local",
+            app_env="dev",
+            show_inspector=True,
+            load_env_file=False,
+        )
+        self.client = TestClient(self.app)
+
+    def tearDown(self):
+        self.client.close()
+
+    def test_pages_healthz_security_headers_and_catalog(self):
+        hz = self.client.get("/healthz")
+        self.assertEqual(hz.status_code, 200)
+        body = hz.json()
+        self.assertEqual(body["status"], "ok")
+        self.assertEqual(body["lessons_rung"], 54)
+        self.assertEqual(body["lessons_legacy"], 6)
+        self.assertEqual(body["backend"], "local")
+        self.assertEqual(hz.headers.get("x-content-type-options"), "nosniff")
+        self.assertEqual(hz.headers.get("x-frame-options"), "DENY")
+
+        student_html = self.client.get("/")
+        self.assertEqual(student_html.status_code, 200)
+        self.assertNotIn('href="/teacher"', student_html.text)
+        self.assertEqual(self.client.get("/teacher").status_code, 200)
+
+        cat = self.client.get("/api/catalog").json()
+        self.assertEqual(len(cat["lessons"]), 54)
+        cat_all = self.client.get("/api/catalog?include_legacy=1").json()
+        self.assertEqual(len(cat_all["lessons"]), 60)
+
+    def test_full_student_lesson_and_progression_routing(self):
+        start = self.client.post("/api/start", json={"lesson_id": "vocab_band_4_1_0103"}).json()
+        self.assertEqual(start["phase"], "READY")
+        self.assertEqual(start["revealed_passages"], [])
+
+        r = self.client.post("/api/step", json={"state_token": start["state_token"], "answer": "read"}).json()
+        self.assertEqual(r["phase"], "ATTEMPT_1")
+        self.assertEqual([p["key"] for p in r["revealed_passages"]], ["part_1"])
+
+        lesson = self.app.state.runtime.catalog.get("vocab_band_4_1_0103")
+        from coach.engine import is_passage_copy
+
+        full_passage = "\n\n".join(lesson["passage"].values())
+        for item in lesson["items"]:
+            ans = item["grading"]["core_idea"]
+            if is_passage_copy(ans, full_passage)[0]:
+                ans = item["grading"]["accept_ideas"][0]
+            r = self.client.post(
+                "/api/step",
+                json={"state_token": r["state_token"], "answer": ans},
+            ).json()
+
+        self.assertEqual(r["phase"], "DONE")
+        self.assertEqual(r["summary"]["unaided"], 5)
+        self.assertTrue(r["ticket"].startswith("v5|from=vocab_band_4_1_0103|"))
+        self.assertIsNotNone(r["next_step"])
+        self.assertEqual(r["next_step"]["progression"]["decision"], "STAY")
+        self.assertEqual(r["next_step"]["progression"]["next_band"], 4)
+        self.assertEqual(r["next_step"]["progression"]["next_seq"], 2)
+        self.assertTrue(r["next_step"]["next_launch_token"])
+
+        # Route ticket directly via /api/route-ticket
+        routed = self.client.post("/api/route-ticket", json={"ticket": r["ticket"]}).json()
+        self.assertEqual(routed["progression"]["next_seq"], 2)
+        self.assertEqual(routed["next_lesson"]["rung_seq"], 2)
+
+    def test_teacher_auth_decode_mint_launch_override_and_backend_switch(self):
+        # Unauthenticated teacher endpoints reject with 401
+        self.assertEqual(self.client.get("/api/teacher/catalog").status_code, 401)
+        self.assertEqual(self.client.post("/api/teacher/login", json={"pin": "0000"}).status_code, 401)
+
+        # Valid PIN sets HttpOnly cookie
+        login = self.client.post("/api/teacher/login", json={"pin": "9876"})
+        self.assertEqual(login.status_code, 200)
+        self.assertTrue(login.json()["authenticated"])
+
+        # Mint locked launch link
+        minted = self.client.post(
+            "/api/teacher/mint-link",
+            json={"lesson_id": "main_idea_band_7_1_0105", "lock_lesson": True, "expires_days": 7},
+        )
+        self.assertEqual(minted.status_code, 200)
+        tok = minted.json()["launch_token"]
+
+        # Student launches from signed link
+        started = self.client.post("/api/start", json={"launch_token": tok}).json()
+        self.assertEqual(started["lesson_meta"]["lesson_id"], "main_idea_band_7_1_0105")
+        self.assertTrue(started["lock_lesson"])
+
+        # Craft a held ticket (2nd consecutive down -> hold='2d') and verify decode + over-the-shoulder override
+        rt = self.app.state.runtime
+        from coach.engine import SessionState
+
+        st = SessionState(
+            lesson_id="vocab_band_8_1_0102",
+            phase="DONE",
+            results=["miss", "miss", "miss", "miss", "miss"],
+            carry="s2,w0,d1,m0,wc0,yc0,ld20261101,h-",
+        )
+        held_ticket = rt.signer.sign_ticket(st)
+
+        decoded = self.client.post("/api/teacher/decode", json={"ticket": held_ticket}).json()
+        self.assertEqual(len(decoded["results"]), 1)
+        self.assertTrue(decoded["results"][0]["progression"]["held"])
+        self.assertEqual(decoded["results"][0]["progression"]["hold_code"], "2d")
+        self.assertIn("clear_hold_preview", decoded["results"][0])
+
+        # Over-the-shoulder override clears hold on a fresh client (no teacher cookie!)
+        student_client = TestClient(self.app)
+        try:
+            ov = student_client.post(
+                "/api/teacher/override",
+                json={"pin": "9876", "ticket": held_ticket, "target_band": 7},
+            )
+            self.assertEqual(ov.status_code, 200)
+            self.assertTrue(ov.json()["cleared"])
+            self.assertEqual(ov.json()["target_band"], 7)
+            # Confirm student client did NOT receive a teacher session cookie
+            self.assertFalse(student_client.get("/api/teacher/session").json()["authenticated"])
+        finally:
+            student_client.close()
+
+        # Backend switcher reports configured providers and rejects missing keys cleanly
+        b_info = self.client.get("/api/teacher/backends").json()
+        self.assertEqual(b_info["active"]["backend"], "local")
+        with mock.patch.dict(os.environ, {}, clear=True):
+            bad_sw = self.client.post("/api/teacher/backend", json={"backend": "openrouter"})
+            self.assertEqual(bad_sw.status_code, 400)
+            self.assertIn("OPENROUTER_API_KEY", bad_sw.json()["detail"])
+
+        with mock.patch.dict(os.environ, {"OPENROUTER_API_KEY": "or-dummy-key"}, clear=True):
+            ok_sw = self.client.post(
+                "/api/teacher/backend",
+                json={"backend": "openrouter", "model": "google/gemini-2.5-flash"},
+            )
+            self.assertEqual(ok_sw.status_code, 200)
+            self.assertEqual(ok_sw.json()["active"]["backend"], "openrouter")
+            self.assertEqual(ok_sw.json()["active"]["model"], "google/gemini-2.5-flash")
+
+    def test_oversized_body_rejected_and_production_secret_guard(self):
+        big = self.client.post("/api/verify", content="x" * 40000, headers={"Content-Type": "application/json"})
+        self.assertEqual(big.status_code, 413)
+
+        with self.assertRaises(RuntimeError):
+            create_app(
+                lessons_dir=REPO_ROOT / "lessons",
+                session_secret="dev-local-secret-change-me",
+                app_env="production",
+                load_env_file=False,
+            )
+
+
+if __name__ == "__main__":
+    unittest.main()

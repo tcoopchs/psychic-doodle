@@ -1465,7 +1465,7 @@ def run_cli(engine: LessonEngine) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser(description="Stateless guided reading coach prototype server")
     ap.add_argument("--lesson", default=str(DEFAULT_LESSON), help="Path to lesson JSON")
-    ap.add_argument("--backend", default="auto", choices=["auto", "local", "xai", "gemini", "openai", "deepseek", "anthropic"])
+    ap.add_argument("--backend", default="auto", choices=["auto", "local", "local-llm", "xai", "gemini", "openrouter", "openai", "deepseek", "anthropic"])
     ap.add_argument("--host", default="127.0.0.1")
     ap.add_argument("--port", type=int, default=8000)
     ap.add_argument("--cli", action="store_true", help="Run interactively in the terminal instead of HTTP")

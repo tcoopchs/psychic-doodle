@@ -33,7 +33,7 @@ Locked v2 Pedagogy Rules (5-item lesson, u + g + x == 5):
 """
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date
 from typing import Any
 
@@ -42,6 +42,7 @@ VALID_ANCHORS = ("u", "g", "x", "-")
 VALID_BUCKETS = ("1", "m", "0")
 VALID_HOLDS = ("", "2d", "rx")
 RUNG_LENGTH = 6
+MAX_RUNG_LENGTH = 12
 WINDOW_SIZE = 3
 
 
@@ -77,10 +78,12 @@ class CarryState:
     yc_streak: int = 0
     last_move_day: str = ""
     hold: str = ""
+    max_seq: int = field(default=RUNG_LENGTH, repr=False, compare=False)
 
     def __post_init__(self) -> None:
-        if not (1 <= self.seq <= RUNG_LENGTH):
-            raise ValueError(f"seq must be 1..{RUNG_LENGTH}, got {self.seq}")
+        limit = max(1, min(MAX_RUNG_LENGTH, int(self.max_seq)))
+        if not (1 <= self.seq <= limit):
+            raise ValueError(f"seq must be 1..{limit}, got {self.seq}")
         if len(self.window) > WINDOW_SIZE or any(ch not in VALID_BUCKETS for ch in self.window):
             raise ValueError(f"Invalid window: {self.window!r}")
         if self.downs < 0 or self.m_streak < 0 or self.wc_streak < 0 or self.yc_streak < 0:
@@ -91,8 +94,8 @@ class CarryState:
             raise ValueError(f"Invalid hold code: {self.hold!r}")
 
     @classmethod
-    def initial(cls) -> "CarryState":
-        return cls()
+    def initial(cls, *, max_seq: int = RUNG_LENGTH) -> "CarryState":
+        return cls(max_seq=max_seq)
 
     def serialize(self) -> str:
         w = self.window if self.window else "-"
@@ -104,9 +107,9 @@ class CarryState:
         )
 
     @classmethod
-    def parse(cls, raw: str | None) -> "CarryState":
+    def parse(cls, raw: str | None, *, max_seq: int = RUNG_LENGTH) -> "CarryState":
         if not raw or raw.strip() in ("", "1.0..0"):
-            return cls.initial()
+            return cls.initial(max_seq=max_seq)
         parts = raw.strip().split(",")
         if len(parts) != 8:
             raise ValueError(f"Malformed carry string: {raw!r}")
@@ -116,8 +119,10 @@ class CarryState:
             if not part.startswith(pref):
                 raise ValueError(f"Expected prefix {pref!r} in carry part {part!r}")
             vals[pref] = part[len(pref):]
+        seq_val = int(vals["s"])
+        eff_max = max(max_seq, MAX_RUNG_LENGTH if seq_val > RUNG_LENGTH else RUNG_LENGTH)
         return cls(
-            seq=int(vals["s"]),
+            seq=seq_val,
             window="" if vals["w"] == "-" else vals["w"],
             downs=int(vals["d"]),
             m_streak=int(vals["m"]),
@@ -125,6 +130,7 @@ class CarryState:
             yc_streak=int(vals["yc"]),
             last_move_day="" if vals["ld"] == "-" else vals["ld"],
             hold="" if vals["h"] == "-" else vals["h"],
+            max_seq=eff_max,
         )
 
     def clear_hold(self, reset_seq: bool = True) -> "CarryState":
@@ -138,6 +144,7 @@ class CarryState:
             yc_streak=self.yc_streak,
             last_move_day=self.last_move_day,
             hold="",
+            max_seq=self.max_seq,
         )
 
 
@@ -302,14 +309,16 @@ def evaluate_progression(
     current_band: int,
     min_band: int = 4,
     max_band: int = 12,
+    rung_length: int = RUNG_LENGTH,
     today: date | str | None = None,
     carry_override: CarryState | None = None,
 ) -> ProgressionResult:
     """Evaluate a completed lesson outcome and return the next band, sequence, carry, and teacher flags."""
     if not (min_band <= current_band <= max_band):
         raise ValueError(f"current_band ({current_band}) must be within [{min_band}, {max_band}]")
+    eff_rung = max(1, min(MAX_RUNG_LENGTH, int(rung_length)))
 
-    carry = carry_override if carry_override is not None else CarryState.parse(outcome.carry)
+    carry = carry_override if carry_override is not None else CarryState.parse(outcome.carry, max_seq=eff_rung)
     today_str = _normalize_day(today)
     flags: list[str] = []
 
@@ -385,7 +394,7 @@ def evaluate_progression(
     # Max 1 band move per calendar day
     if proposed in ("UP", "DOWN") and today_str and carry.last_move_day == today_str:
         flags.append("daily_move_cap_deferred")
-        next_seq = carry.seq + 1 if carry.seq < RUNG_LENGTH else RUNG_LENGTH
+        next_seq = carry.seq + 1 if carry.seq < eff_rung else eff_rung
         next_carry = CarryState(
             seq=next_seq,
             window=next_window,
@@ -395,6 +404,7 @@ def evaluate_progression(
             yc_streak=next_yc_streak,
             last_move_day=carry.last_move_day,
             hold="",
+            max_seq=eff_rung,
         )
         return ProgressionResult(
             bucket=bucket,
@@ -411,7 +421,7 @@ def evaluate_progression(
     if proposed == "UP":
         if current_band >= max_band:
             flags.append("at_top_band")
-            next_seq = (carry.seq % RUNG_LENGTH) + 1
+            next_seq = (carry.seq % eff_rung) + 1
             next_carry = CarryState(
                 seq=next_seq,
                 window="",
@@ -421,6 +431,7 @@ def evaluate_progression(
                 yc_streak=next_yc_streak,
                 last_move_day=today_str or carry.last_move_day,
                 hold="",
+                max_seq=eff_rung,
             )
             return ProgressionResult(
                 bucket=bucket,
@@ -443,6 +454,7 @@ def evaluate_progression(
             yc_streak=next_yc_streak,
             last_move_day=today_str or carry.last_move_day,
             hold="",
+            max_seq=eff_rung,
         )
         return ProgressionResult(
             bucket=bucket,
@@ -477,6 +489,7 @@ def evaluate_progression(
                 yc_streak=next_yc_streak,
                 last_move_day=today_str or carry.last_move_day,
                 hold="2d",
+                max_seq=eff_rung,
             )
             return ProgressionResult(
                 bucket=bucket,
@@ -501,6 +514,7 @@ def evaluate_progression(
             yc_streak=next_yc_streak,
             last_move_day=today_str or carry.last_move_day,
             hold="",
+            max_seq=eff_rung,
         )
         decision = "STAY" if at_bottom else "DOWN"
         return ProgressionResult(
@@ -517,11 +531,11 @@ def evaluate_progression(
             ),
         )
 
-    # Handle STAY (check 6-lesson rung exhaustion, including 6 straight 'm')
-    if carry.seq >= RUNG_LENGTH or next_m_streak >= RUNG_LENGTH:
+    # Handle STAY (dynamic rung exhaustion: 6 in Wave 1 -> 12 in Wave 2)
+    if carry.seq >= eff_rung or next_m_streak >= eff_rung:
         flags.append("teacher_hold_rung_exhausted")
         next_carry = CarryState(
-            seq=RUNG_LENGTH,
+            seq=eff_rung,
             window=next_window,
             downs=carry.downs,
             m_streak=next_m_streak,
@@ -529,20 +543,25 @@ def evaluate_progression(
             yc_streak=next_yc_streak,
             last_move_day=carry.last_move_day,
             hold="rx",
+            max_seq=eff_rung,
         )
         return ProgressionResult(
             bucket=bucket,
             decision="HOLD",
             prev_band=current_band,
             next_band=current_band,
-            next_seq=RUNG_LENGTH,
+            next_seq=eff_rung,
             next_carry=next_carry,
             flags=tuple(flags),
             rationale=(
-                f"{bucket_reason} Exhausted {RUNG_LENGTH}-lesson rung in Band {current_band} "
+                f"{bucket_reason} Exhausted {eff_rung}-lesson rung in Band {current_band} "
                 f"(m_streak={next_m_streak}) -> teacher check-in hold."
             ),
         )
+
+    # Non-blocking teacher check-in flag after Rung 1 (Lesson 6) when Wave 2 (12 lessons/band) is active
+    if eff_rung > RUNG_LENGTH and carry.seq == RUNG_LENGTH:
+        flags.append("rung_1_complete")
 
     next_seq = carry.seq + 1
     next_carry = CarryState(
@@ -554,6 +573,7 @@ def evaluate_progression(
         yc_streak=next_yc_streak,
         last_move_day=carry.last_move_day,
         hold="",
+        max_seq=eff_rung,
     )
     return ProgressionResult(
         bucket=bucket,

@@ -25,6 +25,7 @@ import hashlib
 import hmac
 import json
 import re
+import time
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
@@ -261,6 +262,59 @@ class TokenSigner:
             k, v = part.split("=", 1)
             fields[k] = v
         return fields
+
+    def sign_launch(self, payload: dict[str, Any], *, ttl_seconds: int | None = None) -> str:
+        """Sign a stateless HMAC-SHA256 teacher/progression launch token (zero DB, zero PII)."""
+        body = dict(payload)
+        if ttl_seconds is not None and ttl_seconds > 0:
+            body["exp"] = int(time.time()) + int(ttl_seconds)
+        raw = json.dumps(body, separators=(",", ":"), sort_keys=True).encode("utf-8")
+        b64 = base64.urlsafe_b64encode(raw).decode("ascii")
+        sig = hmac.new(self._secret, f"launch:{b64}".encode("ascii"), hashlib.sha256).hexdigest()[:24]
+        return f"l1.{b64}.{sig}"
+
+    def verify_launch(self, token: str, *, now: int | None = None) -> dict[str, Any]:
+        """Verify a signed launch token and enforce optional expiry."""
+        parts = token.strip().split(".")
+        if len(parts) != 3 or parts[0] != "l1":
+            raise ValueError("Malformed launch token.")
+        _, b64, sig = parts
+        expected = hmac.new(self._secret, f"launch:{b64}".encode("ascii"), hashlib.sha256).hexdigest()[:24]
+        if not hmac.compare_digest(sig, expected):
+            raise ValueError("Invalid launch token signature.")
+        data = json.loads(base64.urlsafe_b64decode(b64.encode("ascii")).decode("utf-8"))
+        if not isinstance(data, dict):
+            raise ValueError("Invalid launch payload.")
+        exp = data.get("exp")
+        if exp is not None:
+            current_ts = int(time.time()) if now is None else int(now)
+            if current_ts > int(exp):
+                raise ValueError("Launch link has expired.")
+        return data
+
+    def sign_teacher_cookie(self, *, ttl_seconds: int = 8 * 3600) -> str:
+        """Sign a stateless HttpOnly cookie proving teacher PIN login."""
+        exp = int(time.time()) + max(60, int(ttl_seconds))
+        body = f"t1.{exp}"
+        sig = hmac.new(self._secret, f"teacher:{body}".encode("ascii"), hashlib.sha256).hexdigest()[:24]
+        return f"{body}.{sig}"
+
+    def verify_teacher_cookie(self, cookie: str | None, *, now: int | None = None) -> bool:
+        if not cookie:
+            return False
+        parts = cookie.strip().split(".")
+        if len(parts) != 3 or parts[0] != "t1":
+            return False
+        body = f"{parts[0]}.{parts[1]}"
+        expected = hmac.new(self._secret, f"teacher:{body}".encode("ascii"), hashlib.sha256).hexdigest()[:24]
+        if not hmac.compare_digest(parts[2], expected):
+            return False
+        try:
+            exp = int(parts[1])
+        except ValueError:
+            return False
+        current_ts = int(time.time()) if now is None else int(now)
+        return current_ts <= exp
 
 
 def format_source_notice(meta: dict[str, Any]) -> str:
@@ -1003,6 +1057,26 @@ class LessonEngine:
             })
         return rail
 
+    def _revealed_passages(self, state: SessionState) -> list[dict[str, str]]:
+        """Return passage chunks revealed so far in reading order (never exposes unread parts)."""
+        passage = self.lesson["passage"]
+        ordered_keys = sorted(
+            passage.keys(),
+            key=lambda k: (int(m.group(1)), k) if (m := re.match(r"^part_(\d+)$", k)) else (9999, k),
+        )
+        if "all" in state.shown_parts:
+            visible = ordered_keys
+        else:
+            visible = [k for k in ordered_keys if k in state.shown_parts]
+        return [
+            {
+                "key": k,
+                "label": k.replace("_", " ").title(),
+                "text": passage[k],
+            }
+            for k in visible
+        ]
+
     def _response(
         self,
         state: SessionState,
@@ -1032,6 +1106,7 @@ class LessonEngine:
             "turn": self._turn_number(state.phase),
             "max_turns": 3,
             "lesson_meta": {
+                "lesson_id": self.lesson["lesson_id"],
                 "title": self.lesson["meta"]["title"],
                 "band_label": self.lesson["meta"]["band_label"],
                 "skill": self.lesson["meta"]["skill"],
@@ -1040,6 +1115,7 @@ class LessonEngine:
                 "skill_frame": self.lesson["meta"]["skill_frame"],
             },
             "skill_guide": resolve_skill_guide(self.lesson),
+            "revealed_passages": self._revealed_passages(state),
             "progress": {
                 "item_index": min(state.item_index + 1, len(self.items)),
                 "total_items": len(self.items),
