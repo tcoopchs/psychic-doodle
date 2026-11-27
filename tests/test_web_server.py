@@ -56,6 +56,8 @@ class TestWebServer(unittest.TestCase):
         student_html = self.client.get("/")
         self.assertEqual(student_html.status_code, 200)
         self.assertNotIn('href="/teacher"', student_html.text)
+        self.assertNotIn("inspectorPanel", student_html.text)
+        self.assertNotIn("Engine Inspector", student_html.text)
         self.assertEqual(self.client.get("/teacher").status_code, 200)
 
         cat = self.client.get("/api/catalog").json()
@@ -67,10 +69,12 @@ class TestWebServer(unittest.TestCase):
         start = self.client.post("/api/start", json={"lesson_id": "vocab_band_4_1_0103"}).json()
         self.assertEqual(start["phase"], "READY")
         self.assertEqual(start["revealed_passages"], [])
+        self.assertNotIn("inspector", start)
 
         r = self.client.post("/api/step", json={"state_token": start["state_token"], "answer": "read"}).json()
         self.assertEqual(r["phase"], "ATTEMPT_1")
         self.assertEqual([p["key"] for p in r["revealed_passages"]], ["part_1"])
+        self.assertNotIn("inspector", r)
 
         lesson = self.app.state.runtime.catalog.get("vocab_band_4_1_0103")
         from coach.engine import is_passage_copy

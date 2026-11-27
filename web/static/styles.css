@@ -364,31 +364,18 @@ input:focus, select:focus, textarea:focus {
 
 /* Active Lesson Workspace */
 main.workspace {
-  max-width: 1360px;
+  max-width: 1120px;
   margin: 16px auto;
   padding: 0 16px 32px;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 225px 340px;
+  grid-template-columns: minmax(0, 820px) 225px;
+  justify-content: center;
   gap: 16px;
   align-items: start;
 }
 
-main.workspace.hide-inspector {
-  grid-template-columns: minmax(0, 780px) 225px;
-  justify-content: center;
-}
-
-main.workspace.hide-inspector #inspectorPanel {
-  display: none;
-}
-
-@media (max-width: 1120px) {
-  main.workspace { grid-template-columns: minmax(0, 1fr) 225px; }
-  #inspectorPanel { grid-column: 1 / -1; }
-}
-
 @media (max-width: 760px) {
-  main.workspace, main.workspace.hide-inspector { grid-template-columns: 1fr; }
+  main.workspace { grid-template-columns: 1fr; }
   #railPanel { order: -1; }
   .rail-list { flex-direction: row; flex-wrap: wrap; }
   .rail-item { flex: 1 1 135px; }

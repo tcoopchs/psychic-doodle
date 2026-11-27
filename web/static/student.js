@@ -10,7 +10,6 @@
   const guideToggleBtn = document.getElementById("guideToggleBtn");
   const lobbyBtn = document.getElementById("lobbyBtn");
   const restartBtn = document.getElementById("restartBtn");
-  const toggleInspectorBtn = document.getElementById("toggleInspectorBtn");
   const progressPill = document.getElementById("progressPill");
   const turnPill = document.getElementById("turnPill");
   const skillChip = document.getElementById("skillChip");
@@ -89,7 +88,6 @@
     guideToggleBtn.classList.add("hidden");
     lobbyBtn.classList.add("hidden");
     restartBtn.classList.add("hidden");
-    toggleInspectorBtn.classList.add("hidden");
     document.getElementById("lessonTitle").textContent = "Guided Reading Coach";
     document.getElementById("lessonSub").textContent = "Choose a reading or paste your previous exit ticket to continue.";
     if (window.location.search.includes("launch=")) {
@@ -107,14 +105,6 @@
     guideToggleBtn.classList.remove("hidden");
     restartBtn.classList.remove("hidden");
     lobbyBtn.classList.toggle("hidden", isLessonLocked);
-    if (appConfig.show_inspector) {
-      toggleInspectorBtn.classList.remove("hidden");
-      workspace.classList.remove("hide-inspector");
-      toggleInspectorBtn.textContent = "Hide Inspector";
-    } else {
-      toggleInspectorBtn.classList.add("hidden");
-      workspace.classList.add("hide-inspector");
-    }
   }
 
   function renderBandAndSkillFilters() {
@@ -737,12 +727,10 @@
     }
   }
 
-  function updateInspector(data) {
-    const ins = data.inspector || {};
+  function updateHeader(data) {
     document.getElementById("lessonTitle").textContent = `${data.lesson_meta.title} (${data.lesson_meta.band_label})`;
     skillChip.textContent = data.lesson_meta.skill_name;
     document.getElementById("lessonSub").textContent = data.lesson_meta.skill_frame;
-    document.getElementById("backendPill").textContent = `Coach: ${ins.grader_backend || appConfig.backend}`;
     progressPill.textContent =
       data.phase === "READY" ? "Ready" :
       data.phase === "DONE" ? "Finished" :
@@ -753,26 +741,6 @@
       data.phase === "ATTEMPT_2" ? "Try 2 of 2 (Coached)" :
       data.phase === "TWO_CHOICE" ? "Turn 3 of 3 (Weigh-In)" :
       "Max 3 turns / item";
-
-    const badge = document.getElementById("costBadge");
-    if (ins.used_llm) {
-      badge.className = "badge llm";
-      badge.textContent = `LLM Coach (~${ins.est_tokens} tok, ${ins.latency_ms}ms)`;
-    } else {
-      badge.className = "badge code";
-      badge.textContent = "Pure Code ($0)";
-    }
-    document.getElementById("insPhase").textContent = ins.phase || "—";
-    document.getElementById("insTurn").textContent = `${ins.turn || 0} / ${data.max_turns || 3}`;
-    document.getElementById("insHandler").textContent = ins.handler || "—";
-    document.getElementById("insReason").textContent = (ins.verdict ? `[${ins.verdict}] ` : "") + (ins.reason || "—");
-    const c = ins.counts || { done: 0, u: 0, g: 0, x: 0, wc: 0, yc: 0, anchor: "-" };
-    document.getElementById("insLedger").textContent = `done=${c.done} | u=${c.u} g=${c.g} x=${c.x} wc=${c.wc} yc=${c.yc || 0} | an=${c.anchor}`;
-    document.getElementById("insTokens").textContent = ins.prompt_chars ? `${ins.prompt_chars} chars (~${ins.est_tokens} tokens)` : "0 chars (not called)";
-    document.getElementById("insToken").textContent = data.state_token || "—";
-    if (ins.grader_payload) {
-      document.getElementById("insPayload").textContent = JSON.stringify(ins.grader_payload, null, 2);
-    }
   }
 
   function positionFeedAfterResponse({ isInitial, prevQuestionNumber, firstMsgEl, lastFeedbackEl, choiceEl, summaryEl, newItemEls }) {
@@ -829,7 +797,7 @@
       ? renderSummaryAndTicket(data.summary, data.ticket, data.next_step)
       : null;
     renderQuestionRail(data.question_rail, data.progress);
-    updateInspector(data);
+    updateHeader(data);
 
     positionFeedAfterResponse({
       isInitial,
@@ -884,7 +852,6 @@
     lastStudentMessageEl = null;
     guideDrawer.classList.remove("open");
     passageDrawer.classList.remove("open");
-    document.getElementById("insPayload").textContent = "No LLM coach call yet.";
 
     const payload = launchToken
       ? { launch_token: launchToken }
@@ -944,10 +911,6 @@
     passageDrawer.classList.toggle("open");
   });
   document.getElementById("passageCloseBtn").addEventListener("click", () => passageDrawer.classList.remove("open"));
-  toggleInspectorBtn.addEventListener("click", (e) => {
-    const hidden = workspace.classList.toggle("hide-inspector");
-    e.target.textContent = hidden ? "Show Inspector" : "Hide Inspector";
-  });
 
   document.getElementById("includeLegacyCheckbox").addEventListener("change", (e) => {
     includeLegacy = e.target.checked;

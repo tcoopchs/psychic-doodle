@@ -23,7 +23,6 @@
       <button id="guideToggleBtn" type="button" class="link-btn hidden">Skill Guide</button>
       <button id="lobbyBtn" type="button" class="hidden">All Lessons</button>
       <button id="restartBtn" type="button" class="hidden">Restart</button>
-      <button id="toggleInspectorBtn" type="button" class="hidden">Hide Inspector</button>
     </div>
   </header>
 
@@ -98,29 +97,6 @@
         <span id="railCount" class="rail-count">0 / 5</span>
       </div>
       <div id="questionRail" class="rail-list"></div>
-    </aside>
-
-    <aside id="inspectorPanel" class="panel" aria-label="Engine Inspector">
-      <div class="ins-head">
-        <strong>Engine Inspector</strong>
-        <span id="costBadge" class="badge code">Pure Code ($0)</span>
-      </div>
-      <div class="ins-body">
-        <div class="ins-row"><span class="ins-k">Phase</span><span id="insPhase" class="ins-v">—</span></div>
-        <div class="ins-row"><span class="ins-k">Turn</span><span id="insTurn" class="ins-v">0 / 3</span></div>
-        <div class="ins-row"><span class="ins-k">Handler</span><span id="insHandler" class="ins-v">—</span></div>
-        <div class="ins-row"><span class="ins-k">Verdict / Note</span><span id="insReason" class="ins-v">—</span></div>
-        <div class="ins-row"><span class="ins-k">Ledger</span><span id="insLedger" class="ins-v">—</span></div>
-        <div class="ins-row"><span class="ins-k">Prompt Size</span><span id="insTokens" class="ins-v">0 chars</span></div>
-        <div>
-          <div class="ins-k" style="margin-bottom:4px;">Signed State Token</div>
-          <pre id="insToken" class="code-block">—</pre>
-        </div>
-        <div>
-          <div class="ins-k" style="margin-bottom:4px;">Last Grader Payload</div>
-          <pre id="insPayload" class="code-block">No LLM coach call yet.</pre>
-        </div>
-      </div>
     </aside>
   </main>
 

@@ -540,6 +540,7 @@ def create_app(
 
         engine = LessonEngine(lesson, _current_grader(), rt.signer)
         res = engine.start(carry=carry)
+        res.pop("inspector", None)
         res["lock_lesson"] = lock_lesson
         return res
 
@@ -560,6 +561,7 @@ def create_app(
 
         engine = LessonEngine(lesson, _current_grader(), rt.signer)
         res = await run_in_threadpool(engine.step, state_token, answer)
+        res.pop("inspector", None)
 
         # Attach stateless progression outcome + one-click next lesson launch token upon completion
         if res.get("phase") == "DONE" and res.get("ticket"):
