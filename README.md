@@ -8,27 +8,32 @@ Zero third-party dependencies for the core engine, progression engine, simulator
 
 ```text
 psychic-doodle/
+├── .env.example               # Template for XAI_API_KEY, GEMINI_API_KEY, SESSION_SECRET, etc.
 ├── coach/
 │   ├── __init__.py
-│   ├── benchmark.py      # A/B LLM coach benchmark (gemini vs xai, plus offline local dry-run)
-│   ├── catalog_audit.py  # $0 pre-flight audit for legacy v3 source lessons
-│   ├── engine.py         # Deterministic 3-turn FSM, copy-paste Yellow Cards, HMAC v5 tokens
-│   ├── grader.py         # Stateless bounded LLM coach (LearnLM PARTS prompt + schema ordering)
-│   ├── progression.py    # Stateless v2 band progression engine & orthogonal teacher flags
-│   ├── schema.py         # Canonical 6-skill registry, band word-count targets, v5 validator
-│   ├── simulator.py      # $0 multi-persona ladder simulator
-│   └── server.py         # Dev web UI + question progress rail + Engine Inspector + --cli mode
-├── lessons/
-│   ├── argument_evidence_band_10_1_demo.json
-│   ├── craft_and_perspective_band_12_1_0001.json
-│   ├── inference_band_5_1_0001.json
-│   ├── main_idea_band_4_1_0001.json
-│   ├── text_structure_band_10_1_0001.json
-│   └── vocab_band_4_1_0001.json
+│   ├── benchmark.py           # A/B LLM coach benchmark (gemini vs xai, plus offline local dry-run)
+│   ├── catalog_audit.py       # $0 pre-flight audit for legacy v3 source lessons
+│   ├── engine.py              # Deterministic 3-turn FSM, copy-paste Yellow Cards, sandboxed Tutor Asides & off-task caps, HMAC v5 tokens
+│   ├── grader.py              # Stateless bounded LLM coach (LearnLM PARTS prompt, prompt-injection fence, hard max_tokens caps, .env loader)
+│   ├── progression.py         # Stateless v2 band progression engine (Band 4 floor, 3-lesson window, orthogonal teacher flags)
+│   ├── schema.py              # Canonical 6-skill registry, band word-count/FK targets, v5 validator
+│   ├── simulator.py           # $0 multi-persona ladder simulator
+│   ├── skill_guides.json      # Centralized canonical 6-skill student guides
+│   └── server.py              # Dev web UI + question progress rail + question-top scroll + 32 KB body cap + --cli mode
+├── lessons/                   # Promoted v5 lessons
+├── tools/
+│   ├── human_pilot_sources.json # 4-passage verbatim human pilot manifest
+│   ├── wave1_sources.json     # Approved 54-passage Wave 1 verbatim human manifest (Bands 4-12 x 6 skills)
+│   ├── source_harvester.py    # Zero-dependency verbatim harvester (NASA, NOAA, Frontiers CC BY, Wikisource PD classics & translations)
+│   ├── source_ranker.py       # $0 screener + resumable xAI (grok-4.3) ranker + Wave 1/2 manifest exporter
+│   └── lesson_factory.py      # Human-text-only Pass B coaching factory (Runpod vLLM / xAI / Gemini / mock) + Stage 3 judge
 └── tests/
     ├── test_engine.py
+    ├── test_factory_and_linters.py
     ├── test_grader_and_lessons.py
-    └── test_progression.py
+    ├── test_progression.py
+    ├── test_source_harvester.py
+    └── test_source_ranker.py
 ```
 
 ## Quick Start
@@ -59,15 +64,11 @@ python3 -m coach.server --lesson lessons/inference_band_5_1_0001.json
 # Open http://127.0.0.1:8000
 ```
 
-Or enable a live LLM coach by exporting one of the supported API keys:
+Or enable a live LLM coach by putting your key in `.env` (auto-loaded by `coach.server`, `coach.benchmark`, `tools/source_ranker.py`, and `tools/lesson_factory.py` — see `.env.example`) or exporting it in your shell:
 
 ```bash
-export XAI_KEY="your-key"        # or XAI_API_KEY (default: grok-4.3)
-# export GEMINI_API_KEY="..."    # default: gemini-2.5-flash
-# export OPENAI_API_KEY="..."    # default: gpt-4o-mini
-# export DEEPSEEK_API_KEY="..."  # default: deepseek-chat
-# export ANTHROPIC_API_KEY="..." # default: claude-3-5-haiku-latest
-
+cp .env.example .env
+# Set XAI_API_KEY (default: grok-4.3) or GEMINI_API_KEY / OPENAI_API_KEY / DEEPSEEK_API_KEY / ANTHROPIC_API_KEY
 python3 -m coach.server --port 8000
 ```
 
@@ -75,6 +76,22 @@ python3 -m coach.server --port 8000
 
 ```bash
 python3 -m coach.server --cli
+```
+
+### 5. Human-Text Content Pipeline (`tools/`)
+
+Every reading passage is **100% verbatim human-written prose** (U.S. Gov Public Domain, pre-1930 Public Domain literature/speeches/classic translations, or CC BY open science) with full attribution and license notices preserved and displayed when a lesson opens.
+
+```bash
+# 1. Harvest verbatim candidates across verified open connectors
+python3 tools/source_harvester.py --out staging/harvested_candidates.json
+
+# 2. Screen ($0) and rank candidates via xAI (grok-4.3), then export a 54-slot Wave 1 manifest (Bands 4-12)
+python3 tools/source_ranker.py --candidates staging/harvested_candidates.json --cache staging/ranked_sources.jsonl --backend xai --bands 4-12 --export-manifest staging/wave1_sources.json --wave 1
+
+# 3. Screen manifest ($0) and generate Pass B coaching items on Runpod vLLM (openai/gpt-oss-120b)
+python3 tools/lesson_factory.py --screen-only --seeds staging/wave1_sources.json
+python3 tools/lesson_factory.py --print-runpod-guide
 ```
 
 ## Core v2 Pedagogy Rails
@@ -87,8 +104,13 @@ python3 -m coach.server --cli
   3. `TWO_CHOICE` — Deterministic `$0` A-vs-B weigh-in → explains the evidence and advances immediately (right weigh-ins tracked separately as `wc`).
 - **`true_off_target` ("both right and wrong"):** First-class verdict validating real passage facts before redirecting to `target_clue`.
 - **Copy-paste Yellow Card system:** Instant `$0` passage copy detector + LLM backup. First copy-paste warns without burning the try; second copy-paste on the same item counts as a foul and advances the turn cap.
+- **Sandboxed Tutor Asides (`side_question`, Hard Turn Nudge) & Off-Task Redirects (`off_task`):**
+  - Honest on-target questions (*"I don't understand the question"*, *"What does 'chattel' mean?"*) are answered directly inside a visually distinct **Tutor Aside** card without spoiling `core_idea`, count as a Hard Turn Nudge (`ATTEMPT_1 → ATTEMPT_2`), and are **strictly sandboxed** (`attempt_1_text` stays empty so side Q&A never pollutes grading).
+  - Off-topic comments or prompt-injection attempts receive a calm 1-sentence redirect (capped at 2 per item before burning a turn).
+- **4-layer API cost & prompt-injection guardrails:** `1,200`-character student input limit (browser `maxlength` + `$0` engine gate), `32 KB` HTTP POST cap (`413`), strict `max_tokens` / `maxOutputTokens` (`350`, hard ceiling `600`) on every LLM backend, and per-item turn/redirect caps.
+- **Legal source attribution & license notices:** Opening each lesson displays both `attribution` and `license` (`format_source_notice`) cleanly.
 - **Unambiguous `v5` signed ticket:** Records `u`, `g`, `x`, `wc`, `yc`, exact anchor outcome (`an=u|g|x|-`), full per-question sequence (`items=uugxu`), and structured `carry` (`s1,w-,d0,m0,wc0,yc0,ld-,h-`).
-- **v2 Band Progression (5-item lesson, 3-lesson carry window):**
+- **v2 Band Progression (Band 4 floor, 5-item lesson, 3-lesson carry window):**
   - **Clear (`1`):** `u >= 4` (covers `5u`, `4u+1g`, `4u+1x`).
   - **Frustration (`0`):** `x >= 3`, or `u + g == 3` (`x == 2`) with Q1 anchor miss (`an=x`) as the tie-breaker.
   - **Instructional (`m`):** Everything else (ZPD sweet spot).
@@ -98,16 +120,16 @@ python3 -m coach.server --cli
 
 All future lessons follow the 6 canonical skills (`vocab`, `main_idea`, `inference`, `text_structure` [absorbing `process`], `argument_evidence`, and `craft_and_perspective` [merging `literary_text` + `authors_craft`]) and must meet band-scaled word-count targets so middle- and high-school readers build real stamina:
 
-| Band | Word Target (Range) | Recommended Parts |
+| Band | Word Target (Flexible Range) | Recommended Parts |
 | --- | --- | --- |
-| 3 | ~200 (`150–260`) | 2–3 |
-| 4 | ~290 (`220–360`) | 2–3 |
-| 5 | ~360 (`280–450`) | 3 |
-| 6 | ~420 (`340–500`) | 3 |
-| 7 | ~500 (`420–600`) | 3–4 |
-| 8 | ~560 (`480–650`) | 3–4 |
-| 9 | ~650 (`550–750`) | 3–4 |
-| 10 | ~700 (`600–800`) | 3–4 |
-| 11 | ~780 (`680–900`) | 4–5 |
-| 12 | ~800 (`650–950`) | 4–5 |
+| 3 | ~200 (`130–320`) | 2–4 |
+| 4 | ~290 (`180–420`) | 2–4 |
+| 5 | ~360 (`220–520`) | 2–4 |
+| 6 | ~420 (`260–600`) | 2–4 |
+| 7 | ~500 (`320–720`) | 2–5 |
+| 8 | ~560 (`380–820`) | 3–5 |
+| 9 | ~650 (`440–920`) | 3–5 |
+| 10 | ~700 (`480–1000`) | 3–5 |
+| 11 | ~780 (`520–1100`) | 3–5 |
+| 12 | ~800 (`520–1200`) | 3–6 |
 

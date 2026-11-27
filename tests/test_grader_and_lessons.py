@@ -7,7 +7,9 @@ Run:
 from __future__ import annotations
 
 import json
+import os
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -24,9 +26,13 @@ from coach.benchmark import (
 from coach.engine import LessonEngine, TokenSigner
 from coach.grader import (
     GEMINI_RESPONSE_SCHEMA,
+    HARD_MAX_OUTPUT_TOKENS,
     SYSTEM_PROMPT,
+    VALID_VERDICTS,
     SemanticGrader,
     build_grading_payload,
+    get_max_output_tokens,
+    load_dotenv,
 )
 from coach.progression import LessonOutcome, evaluate_progression
 from coach.schema import (
@@ -57,6 +63,21 @@ class TestLearnLMGraderConfig(unittest.TestCase):
             GEMINI_RESPONSE_SCHEMA["required"],
             ["reason", "verdict", "student_feedback"],
         )
+        self.assertIn("side_question", VALID_VERDICTS)
+        self.assertIn("off_task", VALID_VERDICTS)
+        self.assertIn("prompt-injection", SYSTEM_PROMPT.lower())
+        # Verify strict output token cap is bounded even if env var is set huge
+        prev = os.environ.get("GRADER_MAX_TOKENS")
+        try:
+            os.environ["GRADER_MAX_TOKENS"] = "2000000"
+            self.assertEqual(get_max_output_tokens(), HARD_MAX_OUTPUT_TOKENS)
+            os.environ["GRADER_MAX_TOKENS"] = "350"
+            self.assertEqual(get_max_output_tokens(), 350)
+        finally:
+            if prev is None:
+                os.environ.pop("GRADER_MAX_TOKENS", None)
+            else:
+                os.environ["GRADER_MAX_TOKENS"] = prev
 
     def test_target_grade_passed_internally_never_student_facing(self):
         payload = build_grading_payload(
@@ -81,6 +102,28 @@ class TestLearnLMGraderConfig(unittest.TestCase):
         r = engine.step(r["state_token"], "read")
         r = engine.step(r["state_token"], "The milk is warm and the ice cream is soft.")
         self.assertEqual(r["inspector"]["grader_payload"]["target_grade"], 5)
+
+    def test_load_dotenv_sets_missing_vars_without_overriding_existing(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            env_file = Path(tmp) / ".env"
+            env_file.write_text(
+                "# comment\n"
+                "TEST_COACH_NEW_VAR=from_dotenv\n"
+                "export TEST_COACH_QUOTED='quoted_val'\n"
+                "TEST_COACH_EXISTING=from_dotenv\n",
+                encoding="utf-8",
+            )
+            os.environ["TEST_COACH_EXISTING"] = "from_shell"
+            os.environ.pop("TEST_COACH_NEW_VAR", None)
+            os.environ.pop("TEST_COACH_QUOTED", None)
+            try:
+                load_dotenv(env_file)
+                self.assertEqual(os.environ.get("TEST_COACH_NEW_VAR"), "from_dotenv")
+                self.assertEqual(os.environ.get("TEST_COACH_QUOTED"), "quoted_val")
+                self.assertEqual(os.environ.get("TEST_COACH_EXISTING"), "from_shell")
+            finally:
+                for k in ("TEST_COACH_NEW_VAR", "TEST_COACH_QUOTED", "TEST_COACH_EXISTING"):
+                    os.environ.pop(k, None)
 
 
 class TestInferenceLessonConversion(unittest.TestCase):
@@ -227,7 +270,7 @@ class TestSixSkillCatalogAndLengthSpec(unittest.TestCase):
         report = validate_v5_lesson(lesson, strict_length=True)
         self.assertFalse(report.ok)
         self.assertEqual(report.length_status, "too_short")
-        self.assertTrue(any("600-800w" in e for e in report.errors))
+        self.assertTrue(any("480-1000w" in e for e in report.errors))
 
     def test_band_word_targets_cover_bands_3_through_12_monotonically(self):
         self.assertEqual(sorted(BAND_WORD_TARGETS.keys()), list(range(3, 13)))

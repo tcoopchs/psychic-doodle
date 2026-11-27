@@ -1,0 +1,80 @@
+{
+  "vocab": {
+    "heading": "How to Work Out Word Meaning from Context",
+    "summary": "Everyday words often take on a specific meaning inside a trade or subject. Instead of guessing from memory, look at what people do with the thing right before and right after the word appears.",
+    "checks": [
+      "1. Read the full sentence and the next sentence: Writers often explain a trade word right after using it.",
+      "2. Watch the hands and actions: What does someone actually do with the object or term?",
+      "3. Test your meaning back in the sentence: Does your plain-English definition fit everything the paragraph says?"
+    ],
+    "worked_example": {
+      "claim": "In a kitchen, a line cook 'plates' the salmon, sliding the fillet beside the greens and wiping the rim before calling the server.",
+      "flaw": "Even if you only know 'plate' as a noun, the actions right after it show that 'to plate' means arranging the cooked food neatly on a dish so it is ready to serve."
+    }
+  },
+  "main_idea": {
+    "heading": "How to Find the Central Idea (Not Just One Detail)",
+    "summary": "A single striking detail—like one vivid example or statistic—is easy to remember, but the main idea has to be wide enough to cover the whole section or passage.",
+    "checks": [
+      "1. Check the opening and closing lines: Writers often state the point up front and reinforce why it matters at the end.",
+      "2. Run the umbrella test: Does your idea cover most of the sentences in the paragraph, or just one example?",
+      "3. Combine across sections: For a whole-passage question, make sure every part fits under your summary."
+    ],
+    "worked_example": {
+      "claim": "An article describes a community bike kitchen that lends wrenches, salvages donated frames, and teaches riders to patch their own tires.",
+      "flaw": "Saying it is 'about patching tires' grabs one detail; the central idea covers all three parts—a community shop that gives people tools and skills to repair bikes themselves."
+    }
+  },
+  "inference": {
+    "heading": "How to Make a Text-Backed Inference",
+    "summary": "Writers often leave key conclusions unstated and expect readers to connect the facts. A solid inference starts with exact details on the page and takes one clear, logical step—never a wild guess.",
+    "checks": [
+      "1. Spot the exact facts: What did a character actually see, feel, or do in the text?",
+      "2. Connect two facts together: Put what changed next to how someone reacts.",
+      "3. Test your conclusion: Can you point to a line in the passage that backs it up without inventing extra drama?"
+    ],
+    "worked_example": {
+      "claim": "A mechanic opens a car hood, checks the battery cables, and then tells the driver the car will not start until they replace the battery.",
+      "flaw": "The text never says the word 'dead,' but the facts (checking the cables and needing a replacement before the car can start) point straight to a dead or failed battery."
+    }
+  },
+  "text_structure": {
+    "heading": "How to Read a Multi-Stage Sequence & Cause-Effect Chain",
+    "summary": "In technical and scientific writing, order is rarely accidental. Each stage solves one specific problem so the next stage can work—and breaking an early link ripples downstream.",
+    "checks": [
+      "1. Map the stages in order: Watch sequence signals like 'First,' 'Next,' 'Then,' and 'The last stage.'",
+      "2. Pin down what each stage removes or changes: Don't mix up what Stage 1 does with what Stage 4 does.",
+      "3. Trace failure paths: Ask 'If this step fails or moves too fast, what breaks downstream?'"
+    ],
+    "worked_example": {
+      "claim": "In a coffee roaster, a destoner pulls pebbles out of raw beans before they enter the grinder; if the destoner clogs, rocks reach the steel burrs and chip them.",
+      "flaw": "The sequence is a dependency chain: Stage 1 (destoner) doesn't flavor the coffee—it protects Stage 2 (grinder) from damage."
+    }
+  },
+  "argument_evidence": {
+    "heading": "How to Test a Number-Backed Claim",
+    "summary": "Numbers look objective, so writers often let a big percentage carry an entire argument. Strong readers pause and ask whether the evidence actually isolates the cause being claimed.",
+    "checks": [
+      "1. Pin down the claim: What exact action is the writer pushing, and what number are they using to sell it?",
+      "2. Hunt for outside changes (confounding variables): Did anything else shift at the same time that could also explain the result?",
+      "3. Check the starting baseline: Was the 'before' number normal, or an unusual spike that would have dropped anyway?"
+    ],
+    "worked_example": {
+      "claim": "A gym claims its new locker-room playlist boosted attendance by 40% in January compared with December.",
+      "flaw": "Two things shifted at once: January always brings New Year's resolutions (confounding variable), and December attendance is unusually low because of holiday travel (shaky baseline). The playlist might have done nothing at all."
+    }
+  },
+  "craft_and_perspective": {
+    "heading": "How to Analyze Author's Craft & Deliberate Choices",
+    "summary": "Writers rarely land on a memorable phrase, rhythm, or speaker by accident. Reading for craft means treating a text like a blueprint—asking what problem a choice solves and what effect it creates.",
+    "checks": [
+      "1. Spot the craft decision: What exact move (word choice, sound, repetition, speaker, or contrast) did the author make?",
+      "2. Ask what problem it solves: Why did the author reject the obvious or conventional alternative?",
+      "3. Connect choice to effect: How does that decision change what the reader hears, feels, or notices?"
+    ],
+    "worked_example": {
+      "claim": "A filmmaker scores a tense courtroom cross-examination with nothing but a quiet ticking clock instead of dramatic orchestral strings.",
+      "flaw": "The craft choice (minimal ticking sound) avoids melodrama and makes every pause in the witness's answer feel pressurized and exposed."
+    }
+  }
+}

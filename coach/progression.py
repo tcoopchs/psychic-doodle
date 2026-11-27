@@ -300,7 +300,7 @@ def evaluate_progression(
     outcome: LessonOutcome,
     *,
     current_band: int,
-    min_band: int = 5,
+    min_band: int = 4,
     max_band: int = 12,
     today: date | str | None = None,
     carry_override: CarryState | None = None,

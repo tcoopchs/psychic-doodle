@@ -30,7 +30,7 @@ if not __package__:
     sys.path.insert(0, str(REPO_ROOT))
 
 from coach.engine import LessonEngine, TokenSigner
-from coach.grader import SemanticGrader
+from coach.grader import SemanticGrader, load_dotenv
 from coach.progression import DEFAULT_CARRY
 
 DEFAULT_LESSON = REPO_ROOT / "lessons" / "argument_evidence_band_10_1_demo.json"
@@ -379,6 +379,48 @@ HTML_PAGE = """<!DOCTYPE html>
     border-left: 5px solid #eab308;
     color: #713f12;
   }
+  .msg.aside {
+    align-self: flex-start;
+    background: #f0fdfa;
+    border: 1px solid #99f6e4;
+    border-left: 5px solid #0f766e;
+    color: #134e4a;
+  }
+  .msg.redirect {
+    align-self: flex-start;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-left: 5px solid #64748b;
+    color: #334155;
+  }
+  .aside-head {
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #0f766e;
+    margin-bottom: 5px;
+  }
+  .msg.redirect .aside-head {
+    color: #475569;
+  }
+  .reanchor-callout {
+    margin-top: 9px;
+    padding: 7px 10px;
+    background: rgba(255, 255, 255, 0.85);
+    border-top: 1px dashed #94a3b8;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    color: #1e293b;
+  }
+  .reanchor-label {
+    font-size: 0.69rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 2px;
+  }
   .yellow-card-head {
     display: flex;
     align-items: center;
@@ -691,7 +733,7 @@ HTML_PAGE = """<!DOCTYPE html>
   <section class="card">
     <div id="feed" class="chat-feed"></div>
     <form id="composer" class="composer">
-      <textarea id="answerInput" rows="2" placeholder="Type 'read' or click Start Reading... (Enter to send, Shift+Enter for new line)" autocomplete="off"></textarea>
+      <textarea id="answerInput" rows="2" maxlength="1200" placeholder="Type 'read' or click Start Reading... (Enter to send, Shift+Enter for new line)" autocomplete="off"></textarea>
       <button id="sendBtn" class="primary" type="submit">Send</button>
     </form>
     <div class="hint-bar">
@@ -735,10 +777,20 @@ HTML_PAGE = """<!DOCTYPE html>
 
 <script>
 let stateToken = null;
+let activeQuestionNumber = null;
+let lastStudentMessageEl = null;
 const feed = document.getElementById("feed");
 const input = document.getElementById("answerInput");
 const sendBtn = document.getElementById("sendBtn");
 const guideDrawer = document.getElementById("guideDrawer");
+
+function scrollFeedToElement(el, offset = 12, behavior = "smooth") {
+  if (!el) return;
+  const feedRect = feed.getBoundingClientRect();
+  const elRect = el.getBoundingClientRect();
+  const targetTop = feed.scrollTop + (elRect.top - feedRect.top) - offset;
+  feed.scrollTo({ top: Math.max(0, targetTop), behavior });
+}
 
 function populateSkillGuide(guide) {
   if (!guide) return;
@@ -770,7 +822,7 @@ function populateSkillGuide(guide) {
 function appendMessage(m) {
   const kind = m.kind || "tutor";
   const div = document.createElement("div");
-  div.className = "msg " + (["meta", "ok", "coach", "miss", "yellow_card", "student"].includes(kind) ? kind : "tutor");
+  div.className = "msg " + (["meta", "ok", "coach", "miss", "yellow_card", "aside", "redirect", "student"].includes(kind) ? kind : "tutor");
   if (kind === "yellow_card") {
     const head = document.createElement("div");
     head.className = "yellow-card-head";
@@ -779,8 +831,26 @@ function appendMessage(m) {
     head.appendChild(icon);
     head.appendChild(document.createTextNode(m.badge || "YELLOW CARD — Copy-Paste Detected"));
     div.appendChild(head);
+  } else if (kind === "aside" || kind === "redirect") {
+    const head = document.createElement("div");
+    head.className = "aside-head";
+    head.textContent = m.badge || (kind === "aside" ? "Tutor Aside" : "Back to the Reading");
+    div.appendChild(head);
   }
   div.appendChild(document.createTextNode(m.text));
+
+  if (m.reanchor) {
+    const ra = document.createElement("div");
+    ra.className = "reanchor-callout";
+    const rlbl = document.createElement("div");
+    rlbl.className = "reanchor-label";
+    rlbl.textContent = "Back to the question";
+    const rbody = document.createElement("div");
+    rbody.textContent = m.reanchor;
+    ra.appendChild(rlbl);
+    ra.appendChild(rbody);
+    div.appendChild(ra);
+  }
 
   if (m.clue) {
     const callout = document.createElement("div");
@@ -795,7 +865,7 @@ function appendMessage(m) {
     div.appendChild(callout);
   }
   feed.appendChild(div);
-  feed.scrollTop = feed.scrollHeight;
+  return div;
 }
 
 function renderBriefing(meta) {
@@ -842,13 +912,13 @@ function renderBriefing(meta) {
 }
 
 function renderItemView(view) {
-  if (!view) return;
-  let hasPassageAnchor = false;
+  if (!view) return null;
+  let anchorEl = null;
   if (view.passage_text) {
     const box = document.createElement("div");
     box.className = "passage-box";
     box.id = `question-anchor-${view.item_number}`;
-    hasPassageAnchor = true;
+    anchorEl = box;
     const lbl = document.createElement("div");
     lbl.className = "passage-label";
     lbl.textContent = view.passage_label;
@@ -861,8 +931,9 @@ function renderItemView(view) {
   const q = document.createElement("div");
   q.className = "question-box";
   q.id = `question-card-${view.item_number}`;
-  if (!hasPassageAnchor) {
+  if (!anchorEl) {
     q.dataset.anchorFallback = "true";
+    anchorEl = q;
   }
 
   const top = document.createElement("div");
@@ -890,11 +961,11 @@ function renderItemView(view) {
   }
 
   feed.appendChild(q);
-  feed.scrollTop = feed.scrollHeight;
+  return { anchor: anchorEl, card: q };
 }
 
 function renderTwoChoices(tc) {
-  if (!tc) return;
+  if (!tc) return null;
   const box = document.createElement("div");
   box.className = "choice-box";
 
@@ -926,7 +997,7 @@ function renderTwoChoices(tc) {
     box.appendChild(btn);
   }
   feed.appendChild(box);
-  feed.scrollTop = feed.scrollHeight;
+  return box;
 }
 
 function renderSummaryAndTicket(summary, ticket) {
@@ -1021,7 +1092,7 @@ function renderSummaryAndTicket(summary, ticket) {
     box.appendChild(row);
   }
   feed.appendChild(box);
-  feed.scrollTop = feed.scrollHeight;
+  return box;
 }
 
 function faceSvg(status, note) {
@@ -1142,20 +1213,82 @@ function updateInspector(data) {
   }
 }
 
+function positionFeedAfterResponse({
+  isInitial,
+  prevQuestionNumber,
+  firstMsgEl,
+  lastFeedbackEl,
+  choiceEl,
+  summaryEl,
+  newItemEls,
+}) {
+  if (isInitial) {
+    feed.scrollTop = 0;
+    return;
+  }
+  if (prevQuestionNumber !== null) {
+    const qCard = document.getElementById(`question-card-${prevQuestionNumber}`);
+    const focusBottomEl = choiceEl || lastFeedbackEl || summaryEl;
+    if (qCard && focusBottomEl) {
+      const qRect = qCard.getBoundingClientRect();
+      const bRect = focusBottomEl.getBoundingClientRect();
+      if ((bRect.bottom - qRect.top) <= feed.clientHeight - 20) {
+        scrollFeedToElement(qCard, 12);
+      } else if (lastStudentMessageEl) {
+        scrollFeedToElement(lastStudentMessageEl, 12);
+      } else {
+        scrollFeedToElement(focusBottomEl, 12);
+      }
+      return;
+    }
+    if (qCard) {
+      scrollFeedToElement(qCard, 12);
+      return;
+    }
+  }
+  if (newItemEls && newItemEls.anchor) {
+    scrollFeedToElement(newItemEls.anchor, 12);
+    return;
+  }
+  if (firstMsgEl) {
+    scrollFeedToElement(firstMsgEl, 12);
+  }
+}
+
 function renderResponse(data, isInitial = false) {
+  const prevQuestionNumber = activeQuestionNumber;
   stateToken = data.state_token;
   if (data.skill_guide) populateSkillGuide(data.skill_guide);
   if (isInitial && data.phase === "READY") {
     renderBriefing(data.lesson_meta);
   }
+  let firstMsgEl = null;
+  let lastFeedbackEl = null;
   for (const m of data.messages || []) {
-    appendMessage(m);
+    const el = appendMessage(m);
+    if (!firstMsgEl) firstMsgEl = el;
+    if ((m.kind || "tutor") !== "meta") {
+      lastFeedbackEl = el;
+    }
   }
-  if (data.item_view) renderItemView(data.item_view);
-  if (data.two_choices_view) renderTwoChoices(data.two_choices_view);
-  if (data.summary || data.ticket) renderSummaryAndTicket(data.summary, data.ticket);
+  const newItemEls = data.item_view ? renderItemView(data.item_view) : null;
+  if (data.item_view) {
+    activeQuestionNumber = data.item_view.item_number;
+  }
+  const choiceEl = data.two_choices_view ? renderTwoChoices(data.two_choices_view) : null;
+  const summaryEl = (data.summary || data.ticket) ? renderSummaryAndTicket(data.summary, data.ticket) : null;
   renderQuestionRail(data.question_rail, data.progress);
   updateInspector(data);
+
+  positionFeedAfterResponse({
+    isInitial,
+    prevQuestionNumber,
+    firstMsgEl,
+    lastFeedbackEl,
+    choiceEl,
+    summaryEl,
+    newItemEls,
+  });
 
   const done = data.phase === "DONE" || data.phase === "STOPPED";
   input.disabled = done;
@@ -1173,7 +1306,8 @@ async function submitAnswer(rawValue, displayLabel = null) {
   for (const b of feed.querySelectorAll(".choice-btn, .briefing-actions button.primary")) {
     b.disabled = true;
   }
-  appendMessage({ kind: "student", text: displayLabel || (rawValue.trim() === "" ? "(blank)" : rawValue) });
+  lastStudentMessageEl = appendMessage({ kind: "student", text: displayLabel || (rawValue.trim() === "" ? "(blank)" : rawValue) });
+  feed.scrollTop = feed.scrollHeight;
   input.value = "";
   sendBtn.disabled = true;
   try {
@@ -1190,6 +1324,8 @@ async function submitAnswer(rawValue, displayLabel = null) {
 
 async function startLesson() {
   feed.innerHTML = "";
+  activeQuestionNumber = null;
+  lastStudentMessageEl = null;
   guideDrawer.classList.remove("open");
   document.getElementById("insPayload").textContent = "No LLM coach call yet.";
   const res = await fetch("/api/start", { method: "POST" });
@@ -1230,6 +1366,9 @@ startLesson();
 """
 
 
+MAX_REQUEST_BODY_BYTES = 32768
+
+
 def make_handler(engine: LessonEngine):
     class Handler(BaseHTTPRequestHandler):
         def _send_json(self, obj: dict[str, Any], status: int = 200) -> None:
@@ -1253,6 +1392,9 @@ def make_handler(engine: LessonEngine):
 
         def do_POST(self) -> None:
             length = int(self.headers.get("Content-Length", "0"))
+            if length > MAX_REQUEST_BODY_BYTES:
+                self._send_json({"error": f"Request body too large (max {MAX_REQUEST_BODY_BYTES} bytes)."}, status=413)
+                return
             body = json.loads(self.rfile.read(length).decode("utf-8")) if length else {}
             try:
                 if self.path == "/api/start":
@@ -1329,6 +1471,7 @@ def main() -> None:
     ap.add_argument("--cli", action="store_true", help="Run interactively in the terminal instead of HTTP")
     args = ap.parse_args()
 
+    load_dotenv()
     secret = os.environ.get("SESSION_SECRET") or secrets.token_hex(32)
     grader = SemanticGrader(backend=args.backend)
     signer = TokenSigner(secret=secret)

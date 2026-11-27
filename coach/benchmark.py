@@ -23,7 +23,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-from .grader import GradeResult, SemanticGrader
+from .grader import GradeResult, SemanticGrader, load_dotenv
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 LESSONS_DIR = REPO_ROOT / "lessons"
@@ -298,6 +298,7 @@ def main() -> None:
         help="Comma-separated backends to compare (e.g., local or gemini,xai)",
     )
     args = ap.parse_args()
+    load_dotenv()
     backends = [b.strip() for b in args.backends.split(",") if b.strip()]
     summary = run_benchmark(backends=backends)
     print(format_benchmark(summary))

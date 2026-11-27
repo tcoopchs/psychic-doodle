@@ -28,3 +28,6 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+
+# Lesson factory staging outputs (promote vetted lessons to lessons/)
+staging/

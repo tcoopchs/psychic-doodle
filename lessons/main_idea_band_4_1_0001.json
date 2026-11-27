@@ -64,7 +64,7 @@
         "key_concepts": [
           {
             "label": "the main service the library added",
-            "terms": ["tool", "tools", "shed", "borrow", "lends", "lend", "library"]
+            "terms": ["tool", "tools", "shed", "borrow", "lends", "lend"]
           }
         ],
         "true_off_target_examples": [
@@ -169,7 +169,7 @@
         "key_concepts": [
           {
             "label": "what happens at the volunteer table",
-            "terms": ["teach", "teaches", "show", "shows", "learn", "safely", "themselves", "own", "do the work", "tradespeople", "volunteers"]
+            "terms": ["teach", "teaches", "show", "shows", "learn", "safely", "themselves", "own", "do the work", "volunteers"]
           }
         ],
         "true_off_target_examples": [

@@ -31,6 +31,7 @@ from typing import Any
 
 from .grader import GradeResult, SemanticGrader
 from .progression import DEFAULT_CARRY
+from .schema import resolve_skill_guide
 
 
 ANCHOR_CODES = {"unaided": "u", "guided": "g", "miss": "x"}
@@ -61,6 +62,9 @@ DECLINE_WORDS = {"no", "nope", "not yet", "cancel"}
 REFUSAL_WORDS = {"", "idk", "i don't know", "i dont know", "dont know", "don't know", "no", "nope", "huh", "?", "pass", "skip"}
 STOP_COMMANDS = {"stop", "quit", "end", "i want to stop", "stop lesson", "end lesson"}
 YES_WORDS = {"yes", "y", "yeah", "yep", "ok", "okay", "sure"}
+
+MAX_STUDENT_INPUT_CHARS = 1200
+MAX_OFF_TASK_REDIRECTS_PER_ITEM = 2
 
 
 def _tokens(text: str) -> list[str]:
@@ -170,6 +174,7 @@ class SessionState:
     two_choice_reminded: bool = False
     yellow_card_used: bool = False
     yellow_cards: int = 0
+    off_task_count: int = 0
     results: list[str] = field(default_factory=list)  # "unaided" | "guided" | "miss"
     weigh_in_caught: int = 0
     weigh_in_items: list[int] = field(default_factory=list)  # 0-based indices caught on Turn 3
@@ -187,6 +192,7 @@ class SessionState:
             "two_choice_reminded": self.two_choice_reminded,
             "yellow_card_used": self.yellow_card_used,
             "yellow_cards": self.yellow_cards,
+            "off_task_count": self.off_task_count,
             "results": self.results,
             "weigh_in_caught": self.weigh_in_caught,
             "weigh_in_items": self.weigh_in_items,
@@ -197,7 +203,9 @@ class SessionState:
 
     @classmethod
     def from_dict(cls, data: dict[str, Any]) -> "SessionState":
-        return cls(**data)
+        payload = dict(data)
+        payload.setdefault("off_task_count", 0)
+        return cls(**payload)
 
 
 class TokenSigner:
@@ -253,6 +261,17 @@ class TokenSigner:
             k, v = part.split("=", 1)
             fields[k] = v
         return fields
+
+
+def format_source_notice(meta: dict[str, Any]) -> str:
+    """Format the student-facing source attribution & license notice cleanly."""
+    attribution = str(meta.get("attribution", "")).strip()
+    lic = str(meta.get("license", "")).strip()
+    if lic and lic.lower() not in attribution.lower():
+        # Avoid duplicating "public domain" when already stated in attribution
+        if not ("public domain" in lic.lower() and "public domain" in attribution.lower()):
+            return f"Source note: {attribution} | License: {lic}"
+    return f"Source note: {attribution}"
 
 
 class LessonEngine:
@@ -337,7 +356,7 @@ class LessonEngine:
             item_view = self._build_item_display(state)
             return self._response(
                 state=state,
-                messages=[{"role": "tutor", "kind": "meta", "text": f"Source note: {self.lesson['meta']['attribution']}"}],
+                messages=[{"role": "tutor", "kind": "meta", "text": format_source_notice(self.lesson["meta"])}],
                 item_view=item_view,
                 debug={"handler": "deterministic:open_lesson", "used_llm": False, "reason": "Opened item 1."},
             )
@@ -374,6 +393,27 @@ class LessonEngine:
                 state=state,
                 messages=[{"role": "tutor", "kind": "tutor", "text": SCRIPT["stop_confirm"]}],
                 debug={"handler": "deterministic:stop_prompt", "used_llm": False},
+            )
+
+        # Hard deterministic input cap ($0) before any LLM grading call
+        if len(text) > MAX_STUDENT_INPUT_CHARS:
+            return self._response(
+                state=state,
+                messages=[{
+                    "role": "tutor",
+                    "kind": "redirect",
+                    "badge": "Input Too Long",
+                    "text": (
+                        f"Your response is over the {MAX_STUDENT_INPUT_CHARS:,}-character limit for short answers. "
+                        "Trim it down to your main point in 2–4 concise sentences and send it again."
+                    ),
+                }],
+                debug={
+                    "handler": "deterministic:input_too_long",
+                    "used_llm": False,
+                    "verdict": "off_task",
+                    "reason": f"Student input ({len(text)} chars) exceeded MAX_STUDENT_INPUT_CHARS ({MAX_STUDENT_INPUT_CHARS}).",
+                },
             )
 
         item = self.items[state.item_index]
@@ -493,6 +533,7 @@ class LessonEngine:
         state.attempt_1_verdict = ""
         state.two_choice_reminded = False
         state.yellow_card_used = False
+        state.off_task_count = 0
 
         if state.item_index >= len(self.items):
             state.phase = "DONE"
@@ -504,6 +545,117 @@ class LessonEngine:
         messages.append({"role": "tutor", "kind": "meta", "text": SCRIPT["bridge"]})
         item_view = self._build_item_display(state)
         return self._response(state=state, messages=messages, item_view=item_view, debug=debug)
+
+    def _handle_off_task(
+        self,
+        state: SessionState,
+        item: dict[str, Any],
+        attempt_number: int,
+        feedback: str,
+        debug: dict[str, Any],
+    ) -> dict[str, Any]:
+        """Sandboxed off-task / prompt-injection redirect with a hard per-item cap.
+
+        Never writes off-task text into attempt_1_text so grading stays clean.
+        """
+        state.off_task_count += 1
+        redirect_text = feedback or "Let's stay focused on the reading — give your best answer to the question using the passage."
+        if state.off_task_count <= MAX_OFF_TASK_REDIRECTS_PER_ITEM:
+            return self._response(
+                state=state,
+                messages=[{
+                    "role": "tutor",
+                    "kind": "redirect",
+                    "badge": "Back to the Reading",
+                    "text": redirect_text,
+                    "reanchor": item["prompt"],
+                }],
+                debug=debug,
+            )
+
+        # Repeated off-task spam exhausts the free redirect cap and counts as a turn
+        if attempt_number == 1:
+            state.phase = "ATTEMPT_2"
+            state.attempt_1_text = ""
+            state.attempt_1_verdict = "off_task"
+            return self._response(
+                state=state,
+                messages=[{
+                    "role": "tutor",
+                    "kind": "redirect",
+                    "badge": "Try 1 Used — Back to the Reading",
+                    "text": f"{redirect_text} Since we've had several off-task messages, this counts as your first try — use the highlighted line below to answer.",
+                    "reanchor": item["prompt"],
+                    "clue": item["target_clue"],
+                }],
+                debug=debug,
+            )
+
+        miss_msg = (
+            f"{redirect_text} Since we've stayed off-task on your second try, we'll record this one as a miss — "
+            "pick Choice A or B below so we can keep moving."
+        )
+        return self._enter_two_choice(state, item, miss_message=miss_msg, debug=debug)
+
+    def _handle_side_question(
+        self,
+        state: SessionState,
+        item: dict[str, Any],
+        attempt_number: int,
+        feedback: str,
+        debug: dict[str, Any],
+    ) -> dict[str, Any]:
+        """Sandboxed Tutor Aside for honest on-target questions (Hard Turn Nudge).
+
+        Answers the student's question directly in a sandboxed aside without mixing
+        it into `attempt_1_text` / `previous_attempt`, counts as a coaching nudge
+        (Hard Turn Nudge), and gently re-anchors back into the main reading thread.
+        """
+        aside_text = feedback or "Good question — take a look at the highlighted line below and focus on what the author shows directly in that part."
+        if attempt_number == 1:
+            state.phase = "ATTEMPT_2"
+            # Intentionally keep attempt_1_text empty so the side question NEVER mixes into Try 2 grading!
+            state.attempt_1_text = ""
+            state.attempt_1_verdict = "side_question"
+            return self._response(
+                state=state,
+                messages=[{
+                    "role": "tutor",
+                    "kind": "aside",
+                    "badge": "Tutor Aside — Counts as Nudge (Try 1)",
+                    "text": aside_text,
+                    "reanchor": item["prompt"],
+                    "clue": item["target_clue"],
+                }],
+                debug=debug,
+            )
+
+        # On Try 2, answer their honest question directly in the sandboxed aside,
+        # then close the 2-attempt open window cleanly into Turn 3 (Two-Choice weigh-in).
+        state.results.append("miss")
+        state.phase = "TWO_CHOICE"
+        state.two_choice_reminded = False
+        return self._response(
+            state=state,
+            messages=[
+                {
+                    "role": "tutor",
+                    "kind": "aside",
+                    "badge": "Tutor Aside",
+                    "text": aside_text,
+                },
+                {
+                    "role": "tutor",
+                    "kind": "miss",
+                    "text": (
+                        "Since that used your second turn on this question, we'll record this one as a miss. "
+                        "Weigh the two choices below to lock in the passage evidence and move on."
+                    ),
+                },
+            ],
+            two_choices_view=self._build_two_choices_view(item),
+            debug=debug,
+        )
 
     def _enter_two_choice(
         self,
@@ -602,6 +754,12 @@ class LessonEngine:
                     "grader_payload": res.raw_payload,
                 },
             )
+
+        # Sandboxed off-task redirect & on-target Tutor Aside (never pollute grading flow)
+        if res.verdict == "off_task":
+            return self._handle_off_task(state, item, 1, res.student_feedback, debug)
+        if res.verdict == "side_question":
+            return self._handle_side_question(state, item, 1, res.student_feedback, debug)
 
         if res.verdict == "correct":
             return self._advance_or_finish(
@@ -704,6 +862,12 @@ class LessonEngine:
                     "grader_payload": res.raw_payload,
                 },
             )
+
+        # Sandboxed off-task redirect & on-target Tutor Aside on Try 2
+        if res.verdict == "off_task":
+            return self._handle_off_task(state, item, 2, res.student_feedback, debug)
+        if res.verdict == "side_question":
+            return self._handle_side_question(state, item, 2, res.student_feedback, debug)
 
         if res.verdict == "correct":
             return self._advance_or_finish(
@@ -875,7 +1039,7 @@ class LessonEngine:
                 "learning_goal": self.lesson["meta"]["learning_goal"],
                 "skill_frame": self.lesson["meta"]["skill_frame"],
             },
-            "skill_guide": self.lesson.get("skill_guide"),
+            "skill_guide": resolve_skill_guide(self.lesson),
             "progress": {
                 "item_index": min(state.item_index + 1, len(self.items)),
                 "total_items": len(self.items),
