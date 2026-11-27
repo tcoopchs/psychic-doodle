@@ -96,6 +96,7 @@ class _RateLimiter:
 class AppRuntime:
     app_env: str
     show_inspector: bool
+    cookie_secure: str  # "auto" | "true" | "false"
     catalog: LessonCatalog
     signer: TokenSigner
     teacher_pin: str
@@ -103,6 +104,17 @@ class AppRuntime:
     http_client: httpx.Client
     rate_limiter: _RateLimiter
     grader_lock: threading.Lock
+
+
+def _is_cookie_secure(request: Request, rt: AppRuntime) -> bool:
+    if rt.cookie_secure == "true":
+        return True
+    if rt.cookie_secure == "false":
+        return False
+    forwarded_proto = request.headers.get("x-forwarded-proto", "").split(",")[0].strip().lower()
+    if forwarded_proto:
+        return forwarded_proto == "https"
+    return request.url.scheme == "https"
 
 
 def _make_pooled_http_post(client: httpx.Client):
@@ -287,6 +299,7 @@ def create_app(
     base_url: str | None = None,
     app_env: str | None = None,
     show_inspector: bool | None = None,
+    cookie_secure: str | None = None,
     load_env_file: bool = True,
 ) -> FastAPI:
     if load_env_file:
@@ -314,6 +327,14 @@ def create_app(
     else:
         resolved_inspector = bool(show_inspector)
 
+    raw_cs = (cookie_secure if cookie_secure is not None else os.environ.get("COOKIE_SECURE", "auto")).strip().lower()
+    if raw_cs in ("1", "true", "yes", "on"):
+        resolved_cookie_secure = "true"
+    elif raw_cs in ("0", "false", "no", "off"):
+        resolved_cookie_secure = "false"
+    else:
+        resolved_cookie_secure = "auto"
+
     catalog = LessonCatalog.from_dir(
         lessons_dir if lessons_dir is not None else default_lessons_dir(),
         validate=True,
@@ -334,6 +355,7 @@ def create_app(
     rt = AppRuntime(
         app_env="production" if is_prod else "dev",
         show_inspector=resolved_inspector,
+        cookie_secure=resolved_cookie_secure,
         catalog=catalog,
         signer=signer,
         teacher_pin=resolved_pin,
@@ -588,7 +610,7 @@ def create_app(
             value=cookie_val,
             httponly=True,
             samesite="lax",
-            secure=(rt.app_env == "production"),
+            secure=_is_cookie_secure(request, rt),
             max_age=8 * 3600,
             path="/",
         )

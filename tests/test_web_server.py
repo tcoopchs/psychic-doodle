@@ -184,6 +184,39 @@ class TestWebServer(unittest.TestCase):
                 load_env_file=False,
             )
 
+    def test_production_plain_http_behind_firewall_teacher_cookie_works(self):
+        prod_app = create_app(
+            lessons_dir=REPO_ROOT / "lessons",
+            session_secret="prod-strong-random-secret-at-least-32-chars",
+            teacher_pin="4321",
+            backend="local",
+            app_env="production",
+            cookie_secure="auto",
+            load_env_file=False,
+        )
+        c = TestClient(prod_app)
+        try:
+            # Plain HTTP behind Nginx (X-Forwarded-Proto: http) -> cookie has no Secure flag, works on LAN
+            login_http = c.post(
+                "/api/teacher/login",
+                json={"pin": "4321"},
+                headers={"X-Forwarded-Proto": "http"},
+            )
+            self.assertEqual(login_http.status_code, 200)
+            self.assertNotIn("; secure", login_http.headers.get("set-cookie", "").lower())
+            self.assertEqual(c.get("/api/teacher/catalog").status_code, 200)
+
+            # Over HTTPS (X-Forwarded-Proto: https) -> automatically sets Secure flag
+            login_https = c.post(
+                "/api/teacher/login",
+                json={"pin": "4321"},
+                headers={"X-Forwarded-Proto": "https"},
+            )
+            self.assertEqual(login_https.status_code, 200)
+            self.assertIn("; secure", login_https.headers.get("set-cookie", "").lower())
+        finally:
+            c.close()
+
 
 if __name__ == "__main__":
     unittest.main()
