@@ -571,6 +571,32 @@ def create_app(
                 res["next_step"] = None
         return res
 
+    @app.post("/api/challenge")
+    async def challenge_call(request: Request):
+        if not rt.rate_limiter.allow("step", _client_ip(request), limit=120, window_sec=60.0):
+            raise HTTPException(status_code=429, detail="Too many requests. Wait a few seconds and try again.")
+        body = await _read_json(request)
+        state_token = str(body.get("state_token", "")).strip()
+        defense = str(body.get("defense", ""))
+        if not state_token:
+            raise HTTPException(status_code=400, detail="Missing state_token.")
+        try:
+            state = rt.signer.verify_state(state_token)
+            lesson = rt.catalog.get(state.lesson_id)
+        except (ValueError, KeyError) as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+        engine = LessonEngine(lesson, _current_grader(), rt.signer)
+        res = await run_in_threadpool(engine.challenge, state_token, defense)
+        res.pop("inspector", None)
+
+        if res.get("phase") == "DONE" and res.get("ticket"):
+            try:
+                res["next_step"] = _build_route_payload(rt, res["ticket"])
+            except Exception:
+                res["next_step"] = None
+        return res
+
     @app.post("/api/verify")
     async def verify_ticket(request: Request):
         body = await _read_json(request)

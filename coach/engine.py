@@ -30,7 +30,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
-from .grader import GradeResult, SemanticGrader
+from .grader import ChallengeResult, GradeResult, SemanticGrader
 from .progression import DEFAULT_CARRY
 from .schema import resolve_skill_guide
 
@@ -66,6 +66,8 @@ YES_WORDS = {"yes", "y", "yeah", "yep", "ok", "okay", "sure"}
 
 MAX_STUDENT_INPUT_CHARS = 1200
 MAX_OFF_TASK_REDIRECTS_PER_ITEM = 2
+MAX_CHALLENGES_PER_LESSON = 2
+MAX_CHALLENGE_DEFENSE_CHARS = 600
 
 
 def _tokens(text: str) -> list[str]:
@@ -173,10 +175,15 @@ class SessionState:
     attempt_1_text: str = ""
     attempt_1_verdict: str = ""
     attempt_1_feedback: str = ""
+    attempt_2_text: str = ""
+    attempt_2_feedback: str = ""
     two_choice_reminded: bool = False
     yellow_card_used: bool = False
     yellow_cards: int = 0
     off_task_count: int = 0
+    challenges_used: int = 0
+    challenges_upheld: int = 0
+    challenge_used_on_item: bool = False
     results: list[str] = field(default_factory=list)  # "unaided" | "guided" | "miss"
     weigh_in_caught: int = 0
     weigh_in_items: list[int] = field(default_factory=list)  # 0-based indices caught on Turn 3
@@ -192,10 +199,15 @@ class SessionState:
             "attempt_1_text": self.attempt_1_text,
             "attempt_1_verdict": self.attempt_1_verdict,
             "attempt_1_feedback": self.attempt_1_feedback,
+            "attempt_2_text": self.attempt_2_text,
+            "attempt_2_feedback": self.attempt_2_feedback,
             "two_choice_reminded": self.two_choice_reminded,
             "yellow_card_used": self.yellow_card_used,
             "yellow_cards": self.yellow_cards,
             "off_task_count": self.off_task_count,
+            "challenges_used": self.challenges_used,
+            "challenges_upheld": self.challenges_upheld,
+            "challenge_used_on_item": self.challenge_used_on_item,
             "results": self.results,
             "weigh_in_caught": self.weigh_in_caught,
             "weigh_in_items": self.weigh_in_items,
@@ -209,6 +221,11 @@ class SessionState:
         payload = dict(data)
         payload.setdefault("off_task_count", 0)
         payload.setdefault("attempt_1_feedback", "")
+        payload.setdefault("attempt_2_text", "")
+        payload.setdefault("attempt_2_feedback", "")
+        payload.setdefault("challenges_used", 0)
+        payload.setdefault("challenges_upheld", 0)
+        payload.setdefault("challenge_used_on_item", False)
         return cls(**payload)
 
 
@@ -590,9 +607,12 @@ class LessonEngine:
         state.attempt_1_text = ""
         state.attempt_1_verdict = ""
         state.attempt_1_feedback = ""
+        state.attempt_2_text = ""
+        state.attempt_2_feedback = ""
         state.two_choice_reminded = False
         state.yellow_card_used = False
         state.off_task_count = 0
+        state.challenge_used_on_item = False
 
         if state.item_index >= len(self.items):
             state.phase = "DONE"
@@ -945,6 +965,8 @@ class LessonEngine:
         miss_msg = res.student_feedback
         if "miss" not in miss_msg.lower():
             miss_msg = f"Recorded as a miss — {miss_msg}"
+        state.attempt_2_text = student_text
+        state.attempt_2_feedback = miss_msg
         return self._enter_two_choice(state, item, miss_message=miss_msg, debug=debug)
 
     def _handle_two_choice(
@@ -1087,6 +1109,181 @@ class LessonEngine:
             for k in visible
         ]
 
+    def _has_defensible_attempt(self, state: SessionState) -> bool:
+        """True if the student submitted at least one real open answer (not blank/refusal/copy-paste)."""
+        for txt in (state.attempt_1_text, state.attempt_2_text):
+            cleaned = txt.strip()
+            if cleaned and cleaned != "(copied from passage)" and not is_refusal(cleaned):
+                return True
+        return False
+
+    def _challenge_info(self, state: SessionState) -> dict[str, Any]:
+        remaining = max(0, MAX_CHALLENGES_PER_LESSON - state.challenges_used)
+        allowed = (
+            state.phase == "TWO_CHOICE"
+            and remaining > 0
+            and not state.challenge_used_on_item
+            and self._has_defensible_attempt(state)
+        )
+        return {
+            "allowed": allowed,
+            "used": state.challenges_used,
+            "remaining": remaining,
+            "max_per_lesson": MAX_CHALLENGES_PER_LESSON,
+            "used_on_item": state.challenge_used_on_item,
+            "max_chars": MAX_CHALLENGE_DEFENSE_CHARS,
+        }
+
+    def challenge(self, state_token: str, defense_text: str) -> dict[str, Any]:
+        """Single-shot Replay Official review of a recorded miss (max 2 per lesson, max 1 per item).
+
+        Strictly audits what the student already wrote on Try 1 + Try 2 before the two choices appeared.
+        Upheld -> flips the miss to 'guided' and advances immediately.
+        Denied -> call stands; student finishes the A/B weigh-in.
+        """
+        state = self.signer.verify_state(state_token)
+        text = defense_text.strip()
+
+        if state.phase != "TWO_CHOICE":
+            return self._response(
+                state=state,
+                messages=[{
+                    "role": "tutor",
+                    "kind": "redirect",
+                    "badge": "Challenge Unavailable",
+                    "text": "You can only challenge a call right after a question is recorded as a miss.",
+                }],
+                debug={"handler": "deterministic:challenge_wrong_phase", "used_llm": False},
+            )
+
+        item = self.items[state.item_index]
+        tc_view = self._build_two_choices_view(item)
+
+        if state.challenge_used_on_item:
+            return self._response(
+                state=state,
+                messages=[{
+                    "role": "tutor",
+                    "kind": "redirect",
+                    "badge": "Challenge Already Used",
+                    "text": "You already used a challenge on this question — the ruling is final. Pick Choice A or B below to move on.",
+                }],
+                two_choices_view=tc_view,
+                debug={"handler": "deterministic:challenge_already_used_on_item", "used_llm": False},
+            )
+
+        if state.challenges_used >= MAX_CHALLENGES_PER_LESSON:
+            return self._response(
+                state=state,
+                messages=[{
+                    "role": "tutor",
+                    "kind": "redirect",
+                    "badge": "No Challenges Left",
+                    "text": f"You've used all {MAX_CHALLENGES_PER_LESSON} challenges for this lesson. Pick Choice A or B below to move on.",
+                }],
+                two_choices_view=tc_view,
+                debug={"handler": "deterministic:challenge_cap_reached", "used_llm": False},
+            )
+
+        if not self._has_defensible_attempt(state):
+            return self._response(
+                state=state,
+                messages=[{
+                    "role": "tutor",
+                    "kind": "redirect",
+                    "badge": "Nothing to Defend",
+                    "text": "A challenge only reviews an answer you already wrote on Try 1 or Try 2. Pick Choice A or B below to move on.",
+                }],
+                two_choices_view=tc_view,
+                debug={"handler": "deterministic:challenge_no_defensible_attempt", "used_llm": False},
+            )
+
+        if is_refusal(text) or len(text) < 8:
+            return self._response(
+                state=state,
+                messages=[{
+                    "role": "tutor",
+                    "kind": "redirect",
+                    "badge": "Explain Your Case",
+                    "text": "To challenge the call, briefly explain which part of your Try 1 or Try 2 answer matched the passage (no challenge was used yet).",
+                }],
+                two_choices_view=tc_view,
+                debug={"handler": "deterministic:challenge_too_short", "used_llm": False},
+            )
+
+        if len(text) > MAX_CHALLENGE_DEFENSE_CHARS:
+            return self._response(
+                state=state,
+                messages=[{
+                    "role": "tutor",
+                    "kind": "redirect",
+                    "badge": "Defense Too Long",
+                    "text": f"Keep your challenge under {MAX_CHALLENGE_DEFENSE_CHARS:,} characters and point directly to what you already wrote (no challenge was used yet).",
+                }],
+                two_choices_view=tc_view,
+                debug={"handler": "deterministic:challenge_too_long", "used_llm": False},
+            )
+
+        # Spend the challenge slot (max 1 per item, max 2 per lesson)
+        state.challenges_used += 1
+        state.challenge_used_on_item = True
+
+        passage_excerpt = self._shown_passage_text(state, item)
+        res: ChallengeResult = self.grader.review_challenge(
+            skill_name=self.lesson["meta"]["skill_name"],
+            learning_goal=self.lesson["meta"]["learning_goal"],
+            passage_excerpt=passage_excerpt,
+            prompt=item["prompt"],
+            target_clue=item["target_clue"],
+            coaching_guidance=item.get("coaching_guidance", ""),
+            grading_rubric=item["grading"],
+            attempt_1=state.attempt_1_text,
+            attempt_1_coaching=state.attempt_1_feedback,
+            attempt_2=state.attempt_2_text,
+            miss_reason_given=state.attempt_2_feedback,
+            two_choices_options=item["two_choices"]["options"],
+            student_defense=text,
+            target_grade=self.lesson["meta"].get("target_grade"),
+        )
+        debug = {
+            "handler": f"challenge_judge:{res.backend}",
+            "used_llm": res.used_llm,
+            "verdict": f"challenge_{res.ruling}",
+            "reason": res.reason,
+            "latency_ms": res.latency_ms,
+            "prompt_chars": res.prompt_chars,
+            "est_tokens": round(res.prompt_chars / 4),
+            "grader_payload": res.raw_payload,
+        }
+
+        if res.ruling == "upheld":
+            state.challenges_upheld += 1
+            if state.item_index < len(state.results) and state.results[state.item_index] == "miss":
+                state.results[state.item_index] = "guided"
+            return self._advance_or_finish(
+                state,
+                outcome=None,
+                messages=[{
+                    "role": "tutor",
+                    "kind": "ok",
+                    "badge": "CHALLENGE UPHELD — Call Overturned",
+                    "text": res.student_feedback,
+                }],
+                debug=debug,
+            )
+
+        return self._response(
+            state=state,
+            messages=[{
+                "role": "tutor",
+                "kind": "challenge_denied",
+                "badge": "CHALLENGE DENIED — Call Stands",
+                "text": res.student_feedback,
+            }],
+            two_choices_view=tc_view,
+            debug=debug,
+        )
+
     def _response(
         self,
         state: SessionState,
@@ -1109,6 +1306,8 @@ class LessonEngine:
                 "missed": x,
                 "weigh_in_caught": state.weigh_in_caught,
                 "yellow_cards": state.yellow_cards,
+                "challenges_used": state.challenges_used,
+                "challenges_upheld": state.challenges_upheld,
             }
         return {
             "state_token": self.signer.sign_state(state),
@@ -1131,6 +1330,7 @@ class LessonEngine:
                 "total_items": len(self.items),
                 "done": len(state.results),
             },
+            "challenge": self._challenge_info(state),
             "question_rail": self._build_question_rail(state),
             "messages": messages,
             "item_view": item_view,
@@ -1148,6 +1348,8 @@ class LessonEngine:
                     "x": x,
                     "wc": state.weigh_in_caught,
                     "yc": state.yellow_cards,
+                    "ch": state.challenges_used,
+                    "chu": state.challenges_upheld,
                     "anchor": anchor_code(state.results),
                 },
                 "grader_backend": self.grader.backend,

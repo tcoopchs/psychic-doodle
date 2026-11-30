@@ -419,7 +419,7 @@
   function appendMessage(m) {
     const kind = m.kind || "tutor";
     const div = document.createElement("div");
-    div.className = "msg " + (["meta", "ok", "coach", "miss", "yellow_card", "aside", "redirect", "student"].includes(kind) ? kind : "tutor");
+    div.className = "msg " + (["meta", "ok", "coach", "miss", "yellow_card", "aside", "redirect", "challenge_denied", "student"].includes(kind) ? kind : "tutor");
     if (kind === "yellow_card") {
       const head = document.createElement("div");
       head.className = "yellow-card-head";
@@ -428,10 +428,15 @@
       head.appendChild(icon);
       head.appendChild(document.createTextNode(m.badge || "YELLOW CARD — Copy-Paste Detected"));
       div.appendChild(head);
-    } else if (kind === "aside" || kind === "redirect") {
+    } else if (kind === "aside" || kind === "redirect" || kind === "challenge_denied") {
       const head = document.createElement("div");
       head.className = "aside-head";
-      head.textContent = m.badge || (kind === "aside" ? "Tutor Aside" : "Back to the Reading");
+      head.textContent = m.badge || (kind === "aside" ? "Tutor Aside" : kind === "challenge_denied" ? "Challenge Denied" : "Back to the Reading");
+      div.appendChild(head);
+    } else if (m.badge) {
+      const head = document.createElement("div");
+      head.className = "aside-head";
+      head.textContent = m.badge;
       div.appendChild(head);
     }
     div.appendChild(document.createTextNode(m.text));
@@ -555,7 +560,7 @@
     return { anchor: anchorEl, card: q };
   }
 
-  function renderTwoChoices(tc) {
+  function renderTwoChoices(tc, challengeInfo) {
     if (!tc) return null;
     const box = document.createElement("div");
     box.className = "choice-box";
@@ -587,6 +592,107 @@
       buttons.push(btn);
       box.appendChild(btn);
     }
+
+    if (challengeInfo && challengeInfo.allowed) {
+      const maxChars = challengeInfo.max_chars || 600;
+      const footer = document.createElement("div");
+      footer.className = "challenge-footer";
+
+      const hint = document.createElement("span");
+      hint.className = "challenge-hint";
+      hint.textContent = "Think your Try 1 / Try 2 answer already covered the core idea?";
+
+      const toggleBtn = document.createElement("button");
+      toggleBtn.type = "button";
+      toggleBtn.className = "challenge-toggle-btn";
+      toggleBtn.textContent = `Challenge the Call (${challengeInfo.remaining} left)`;
+
+      footer.appendChild(hint);
+      footer.appendChild(toggleBtn);
+      box.appendChild(footer);
+
+      const panel = document.createElement("div");
+      panel.className = "challenge-panel hidden";
+
+      const title = document.createElement("div");
+      title.className = "challenge-title";
+      title.textContent = `Replay Challenge Rules (${challengeInfo.remaining} of ${challengeInfo.max_per_lesson} left in this lesson)`;
+      panel.appendChild(title);
+
+      const rules = document.createElement("ul");
+      rules.className = "challenge-rules";
+      for (const ruleText of [
+        "Defend ONLY what you already wrote on Try 1 and Try 2 — adding new facts from Choice A or B will not overturn the call.",
+        "Point directly to how your earlier wording matched the passage evidence.",
+        "One review per question and the ruling is final. If upheld, the miss flips to Guided.",
+      ]) {
+        const li = document.createElement("li");
+        li.textContent = ruleText;
+        rules.appendChild(li);
+      }
+      panel.appendChild(rules);
+
+      const textarea = document.createElement("textarea");
+      textarea.className = "challenge-input";
+      textarea.rows = 3;
+      textarea.maxLength = maxChars;
+      textarea.placeholder = "Explain how your Try 1 / Try 2 answer already answered the question using the passage...";
+      panel.appendChild(textarea);
+
+      const actions = document.createElement("div");
+      actions.className = "challenge-actions";
+
+      const countLbl = document.createElement("span");
+      countLbl.className = "challenge-count";
+      countLbl.textContent = `0 / ${maxChars}`;
+      textarea.addEventListener("input", () => {
+        countLbl.textContent = `${textarea.value.length} / ${maxChars}`;
+      });
+
+      const btnGroup = document.createElement("div");
+      btnGroup.className = "challenge-btn-group";
+
+      const cancelBtn = document.createElement("button");
+      cancelBtn.type = "button";
+      cancelBtn.textContent = "Cancel";
+      cancelBtn.addEventListener("click", () => {
+        panel.classList.add("hidden");
+        toggleBtn.classList.remove("hidden");
+      });
+
+      const submitBtn = document.createElement("button");
+      submitBtn.type = "button";
+      submitBtn.className = "primary challenge-submit-btn";
+      submitBtn.textContent = "Submit Challenge";
+      submitBtn.addEventListener("click", () => {
+        const defense = textarea.value.trim();
+        if (!defense) {
+          textarea.focus();
+          return;
+        }
+        submitChallenge(defense);
+      });
+
+      btnGroup.appendChild(cancelBtn);
+      btnGroup.appendChild(submitBtn);
+      actions.appendChild(countLbl);
+      actions.appendChild(btnGroup);
+      panel.appendChild(actions);
+      box.appendChild(panel);
+
+      toggleBtn.addEventListener("click", () => {
+        toggleBtn.classList.add("hidden");
+        panel.classList.remove("hidden");
+        textarea.focus();
+        scrollFeedToElement(panel, 16);
+      });
+    } else if (challengeInfo && challengeInfo.used_on_item) {
+      const note = document.createElement("div");
+      note.className = "challenge-used-note";
+      note.textContent = "Replay challenge already used on this question — pick Choice A or B above to continue.";
+      box.appendChild(note);
+    }
+
     feed.appendChild(box);
     return box;
   }
@@ -629,6 +735,14 @@
         ycNote.style.marginBottom = "8px";
         ycNote.textContent = `Yellow cards issued for copy-pasting: ${summary.yellow_cards}`;
         box.appendChild(ycNote);
+      }
+      if (summary.challenges_used > 0) {
+        const chNote = document.createElement("div");
+        chNote.style.fontSize = "0.82rem";
+        chNote.style.color = "#475569";
+        chNote.style.marginBottom = "8px";
+        chNote.textContent = `Replay challenges used: ${summary.challenges_used} (${summary.challenges_upheld || 0} upheld)`;
+        box.appendChild(chNote);
       }
     }
 
@@ -792,7 +906,7 @@
     }
     const newItemEls = data.item_view ? renderItemView(data.item_view) : null;
     if (data.item_view) activeQuestionNumber = data.item_view.item_number;
-    const choiceEl = data.two_choices_view ? renderTwoChoices(data.two_choices_view) : null;
+    const choiceEl = data.two_choices_view ? renderTwoChoices(data.two_choices_view, data.challenge) : null;
     const summaryEl = (data.summary || data.ticket)
       ? renderSummaryAndTicket(data.summary, data.ticket, data.next_step)
       : null;
@@ -822,7 +936,7 @@
   }
 
   async function submitAnswer(rawValue, displayLabel = null) {
-    for (const b of feed.querySelectorAll(".choice-btn, .briefing-actions button.primary")) {
+    for (const b of feed.querySelectorAll(".choice-btn, .briefing-actions button.primary, .challenge-toggle-btn, .challenge-submit-btn")) {
       b.disabled = true;
     }
     lastStudentMessageEl = appendMessage({
@@ -836,6 +950,32 @@
       const data = await apiJson("/api/step", {
         method: "POST",
         body: JSON.stringify({ state_token: stateToken, answer: rawValue }),
+      });
+      renderResponse(data);
+    } catch (e) {
+      appendMessage({ kind: "miss", text: `Error: ${e.message}` });
+    } finally {
+      if (!input.disabled) sendBtn.disabled = false;
+    }
+  }
+
+  async function submitChallenge(defenseText) {
+    for (const b of feed.querySelectorAll(".choice-btn, .challenge-toggle-btn, .challenge-submit-btn")) {
+      b.disabled = true;
+    }
+    for (const ta of feed.querySelectorAll(".challenge-input")) {
+      ta.disabled = true;
+    }
+    lastStudentMessageEl = appendMessage({
+      kind: "student",
+      text: `Challenge: ${defenseText}`,
+    });
+    feed.scrollTop = feed.scrollHeight;
+    sendBtn.disabled = true;
+    try {
+      const data = await apiJson("/api/challenge", {
+        method: "POST",
+        body: JSON.stringify({ state_token: stateToken, defense: defenseText }),
       });
       renderResponse(data);
     } catch (e) {

@@ -103,6 +103,31 @@ class TestWebServer(unittest.TestCase):
         self.assertEqual(routed["progression"]["next_seq"], 2)
         self.assertEqual(routed["next_lesson"]["rung_seq"], 2)
 
+    def test_challenge_endpoint_enforces_rules_and_strips_inspector(self):
+        start = self.client.post("/api/start", json={"lesson_id": "vocab_band_4_1_0103"}).json()
+        r = self.client.post("/api/step", json={"state_token": start["state_token"], "answer": "read"}).json()
+        r = self.client.post("/api/step", json={"state_token": r["state_token"], "answer": "Completely wrong guess one."}).json()
+        r = self.client.post("/api/step", json={"state_token": r["state_token"], "answer": "Completely wrong guess two."}).json()
+        self.assertEqual(r["phase"], "TWO_CHOICE")
+        self.assertTrue(r["challenge"]["allowed"])
+        self.assertEqual(r["challenge"]["remaining"], 2)
+
+        ch = self.client.post(
+            "/api/challenge",
+            json={
+                "state_token": r["state_token"],
+                "defense": "My earlier answer explained the exact meaning from the passage.",
+            },
+        )
+        self.assertEqual(ch.status_code, 200)
+        body = ch.json()
+        self.assertNotIn("inspector", body)
+        self.assertEqual(body["phase"], "TWO_CHOICE")
+        self.assertEqual(body["messages"][0]["kind"], "challenge_denied")
+        self.assertEqual(body["challenge"]["used"], 1)
+        self.assertEqual(body["challenge"]["remaining"], 1)
+        self.assertFalse(body["challenge"]["allowed"])
+
     def test_teacher_auth_decode_mint_launch_override_and_backend_switch(self):
         # Unauthenticated teacher endpoints reject with 401
         self.assertEqual(self.client.get("/api/teacher/catalog").status_code, 401)
