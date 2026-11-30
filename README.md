@@ -26,6 +26,8 @@ psychic-doodle/
 │   └── static/                # Student app (lobby, Full Passage drawer, hold override) & Teacher console UI
 ├── deploy/
 │   ├── Caddyfile              # Reverse-proxy config for Linux behind school firewall
+│   ├── RASPBERRY_PI.md        # Step-by-step Raspberry Pi 4B classroom deploy guide
+│   ├── nginx/                 # Plain-HTTP Nginx template for school LAN deploys
 │   └── systemd/               # Hardened systemd unit (Gunicorn + Uvicorn workers)
 ├── requirements-server.txt    # Optional ASGI server dependencies (core coach/ remains pure stdlib)
 ├── lessons/                   # Promoted v5 lessons (54 Wave 1 across Bands 4-12 x 6 skills + 6 legacy exemplars)
