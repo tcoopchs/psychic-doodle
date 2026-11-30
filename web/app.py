@@ -414,6 +414,8 @@ def create_app(
             "form-action 'self'; "
             "frame-ancestors 'none'"
         )
+        if request.url.path in ("/", "/teacher") or request.url.path.startswith("/static/"):
+            response.headers["Cache-Control"] = "no-cache"
         return response
 
     if STATIC_DIR.is_dir():

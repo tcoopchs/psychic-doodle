@@ -55,9 +55,13 @@ class TestWebServer(unittest.TestCase):
 
         student_html = self.client.get("/")
         self.assertEqual(student_html.status_code, 200)
+        self.assertEqual(student_html.headers.get("cache-control"), "no-cache")
         self.assertNotIn('href="/teacher"', student_html.text)
         self.assertNotIn("inspectorPanel", student_html.text)
         self.assertNotIn("Engine Inspector", student_html.text)
+        student_js = self.client.get("/static/student.js")
+        self.assertEqual(student_js.status_code, 200)
+        self.assertEqual(student_js.headers.get("cache-control"), "no-cache")
         self.assertEqual(self.client.get("/teacher").status_code, 200)
 
         cat = self.client.get("/api/catalog").json()
