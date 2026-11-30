@@ -53,6 +53,8 @@ class TestLearnLMGraderConfig(unittest.TestCase):
         self.assertIn("middle-school and high-school", lower)
         self.assertIn("elementary/grade-school", lower)
         self.assertIn("target_grade", SYSTEM_PROMPT)
+        self.assertIn("previous_attempt", SYSTEM_PROMPT)
+        self.assertIn("previous_coaching", SYSTEM_PROMPT)
 
     def test_gemini_schema_orders_reason_before_verdict_and_feedback(self):
         self.assertEqual(
@@ -232,12 +234,13 @@ class TestBenchmarkHarness(unittest.TestCase):
         summary = run_benchmark(backends=["local"])
         self.assertIn("local", summary)
         stats = summary["local"]
-        self.assertEqual(stats["total"], 10)
-        self.assertEqual(stats["exact_matches"], 10)
+        self.assertEqual(stats["total"], 11)
+        self.assertEqual(stats["exact_matches"], 11)
         self.assertEqual(stats["attempt_1_leaks"], 0)
         self.assertEqual(stats["tone_flags"], 0)
         rendered = format_benchmark(summary)
         self.assertIn("arg10_q1_correct", rendered)
+        self.assertIn("arg10_q2_cumulative_try2_correct", rendered)
         self.assertIn("inf5_q4_correct_misspelled_freezer", rendered)
 
 

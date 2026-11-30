@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """A/B benchmark harness for evaluating Guided Reading Coach LLM backends.
 
-Compares backends (e.g. `gemini` / gemini-2.5-flash vs. `xai` / grok-4.3, plus offline
+Compares backends (e.g. `gemini` / gemini-2.5-flash vs. `xai` / grok-4.20-0309-non-reasoning, plus offline
 `local` heuristic dry-run) across both Grade 10 `argument_evidence` and Grade 5
 `inference` lessons on:
 - Verdict accuracy (`correct`, `true_off_target`, `partial`, `miss`)
@@ -54,6 +54,7 @@ class BenchmarkCase:
     student_answer: str
     expected_verdict: str
     previous_attempt: str | None = None
+    previous_coaching: str | None = None
     notes: str = ""
 
 
@@ -103,9 +104,21 @@ def default_cases() -> list[BenchmarkCase]:
             item_id="q2",
             attempt_number=2,
             previous_attempt="Utility crews closed two lanes to replace a water main in September.",
+            previous_coaching="You caught the lane closure for water-main work. Check the highlighted line—what did that do to daily traffic volume?",
             student_answer="They had road work closing two lanes on Mercer Avenue.",
             expected_verdict="partial",
             notes="Still missing traffic drop on Try 2 -> engine records miss & opens weigh-in.",
+        ),
+        BenchmarkCase(
+            case_id="arg10_q2_cumulative_try2_correct",
+            lesson_file="argument_evidence_band_10_1_demo.json",
+            item_id="q2",
+            attempt_number=2,
+            previous_attempt="Utility crews closed two lanes to replace a water main in September.",
+            previous_coaching="You caught the lane closure for water-main work. Check the highlighted line—what did that do to daily traffic volume?",
+            student_answer="It pushed about a third of drivers onto side streets and cut traffic volume by 34%.",
+            expected_verdict="correct",
+            notes="Adds the missing Part 2 in conversation with Try 1 -> cumulative guided credit.",
         ),
         BenchmarkCase(
             case_id="arg10_q3_miss",
@@ -236,6 +249,7 @@ def run_benchmark(
                 grading_rubric=item["grading"],
                 student_answer=case.student_answer,
                 previous_attempt=case.previous_attempt,
+                previous_coaching=case.previous_coaching,
                 target_grade=lesson["meta"].get("target_grade"),
             )
             latencies.append(res.latency_ms)

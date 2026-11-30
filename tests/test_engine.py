@@ -428,6 +428,7 @@ class TestSandboxedAsideOffTaskAndInputCaps(unittest.TestCase):
             "Officials want to spend $4 million on permanent cameras across six corridors because crashes fell 42% from 12 to 7.",
         )
         self.assertNotIn("previous_attempt", r["inspector"]["grader_payload"])
+        self.assertNotIn("previous_coaching", r["inspector"]["grader_payload"])
         self.assertEqual(r["inspector"]["counts"]["g"], 1)  # Counted as guided (not unaided) due to Hard Turn Nudge
         self.assertEqual(r["inspector"]["counts"]["u"], 0)
 
@@ -463,7 +464,40 @@ class TestSandboxedAsideOffTaskAndInputCaps(unittest.TestCase):
             "Officials want to spend $4 million on permanent cameras across six corridors because crashes fell 42% from 12 to 7.",
         )
         self.assertNotIn("previous_attempt", r["inspector"]["grader_payload"])
+        self.assertNotIn("previous_coaching", r["inspector"]["grader_payload"])
         self.assertEqual(r["inspector"]["counts"]["g"], 1)
+
+    def test_attempt_2_forwards_previous_coaching_and_credits_split_two_part_answer(self):
+        r = self.engine.start()
+        r = self.engine.step(r["state_token"], "read")
+        # Q1 Try 1: gives Part 1 only (policy recommendation, no 42% crash stat) -> partial
+        r = self.engine.step(
+            r["state_token"],
+            "They recommend spending $4 million to install permanent cameras along six corridors.",
+        )
+        self.assertEqual(r["phase"], "ATTEMPT_2")
+        self.assertEqual(r["inspector"]["verdict"], "partial")
+        coaching_nudge_1 = r["messages"][0]["text"]
+        self.assertTrue(coaching_nudge_1)
+
+        # Q1 Try 2: student answers conversationally with ONLY the missing Part 2 -> cumulative guided credit!
+        r = self.engine.step(r["state_token"], "Because crashes fell 42% from 12 down to 7.")
+        payload = r["inspector"]["grader_payload"]
+        self.assertEqual(payload["previous_attempt"], "They recommend spending $4 million to install permanent cameras along six corridors.")
+        self.assertEqual(payload["previous_coaching"], coaching_nudge_1)
+        self.assertEqual(r["inspector"]["verdict"], "correct")
+        self.assertEqual(r["inspector"]["counts"]["g"], 1)
+        self.assertEqual(r["phase"], "ATTEMPT_1")  # Advanced cleanly to Q2
+
+        # Q2 Try 1: verify previous_coaching was cleared when advancing to Q2
+        r = self.engine.step(r["state_token"], "Utility crews closed two lanes to replace a water main.")
+        self.assertEqual(r["phase"], "ATTEMPT_2")
+        self.assertNotIn("previous_coaching", r["inspector"]["grader_payload"])
+
+        # Q2 Try 2: student gives an unrelated wrong answer -> should NOT earn cumulative credit
+        r = self.engine.step(r["state_token"], "The cameras were turned off all month.")
+        self.assertEqual(r["phase"], "TWO_CHOICE")
+        self.assertEqual(r["inspector"]["counts"]["x"], 1)
         self.assertIn("copy-ticket-btn", coach_server.HTML_PAGE)
         self.assertIn("navigator.clipboard.writeText", coach_server.HTML_PAGE)
         server_src = Path(coach_server.__file__).read_text(encoding="utf-8")

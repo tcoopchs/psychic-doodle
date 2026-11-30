@@ -172,6 +172,7 @@ class SessionState:
     item_index: int = 0
     attempt_1_text: str = ""
     attempt_1_verdict: str = ""
+    attempt_1_feedback: str = ""
     two_choice_reminded: bool = False
     yellow_card_used: bool = False
     yellow_cards: int = 0
@@ -190,6 +191,7 @@ class SessionState:
             "item_index": self.item_index,
             "attempt_1_text": self.attempt_1_text,
             "attempt_1_verdict": self.attempt_1_verdict,
+            "attempt_1_feedback": self.attempt_1_feedback,
             "two_choice_reminded": self.two_choice_reminded,
             "yellow_card_used": self.yellow_card_used,
             "yellow_cards": self.yellow_cards,
@@ -206,6 +208,7 @@ class SessionState:
     def from_dict(cls, data: dict[str, Any]) -> "SessionState":
         payload = dict(data)
         payload.setdefault("off_task_count", 0)
+        payload.setdefault("attempt_1_feedback", "")
         return cls(**payload)
 
 
@@ -550,6 +553,7 @@ class LessonEngine:
             state.phase = "ATTEMPT_2"
             state.attempt_1_text = "(copied from passage)"
             state.attempt_1_verdict = "copy_paste"
+            state.attempt_1_feedback = ""
             msg = (
                 "That's a second copy-paste on this question, so this counts as your first try. "
                 "Look at the highlighted line below and explain what it means in your own words — keep it short and natural."
@@ -585,6 +589,7 @@ class LessonEngine:
         state.item_index += 1
         state.attempt_1_text = ""
         state.attempt_1_verdict = ""
+        state.attempt_1_feedback = ""
         state.two_choice_reminded = False
         state.yellow_card_used = False
         state.off_task_count = 0
@@ -632,6 +637,7 @@ class LessonEngine:
             state.phase = "ATTEMPT_2"
             state.attempt_1_text = ""
             state.attempt_1_verdict = "off_task"
+            state.attempt_1_feedback = ""
             return self._response(
                 state=state,
                 messages=[{
@@ -671,6 +677,7 @@ class LessonEngine:
             # Intentionally keep attempt_1_text empty so the side question NEVER mixes into Try 2 grading!
             state.attempt_1_text = ""
             state.attempt_1_verdict = "side_question"
+            state.attempt_1_feedback = ""
             return self._response(
                 state=state,
                 messages=[{
@@ -741,6 +748,7 @@ class LessonEngine:
             state.phase = "ATTEMPT_2"
             state.attempt_1_text = student_text
             state.attempt_1_verdict = "miss"
+            state.attempt_1_feedback = ""
             nudge = (
                 "No problem — let's zero in on one part of the text together. "
                 "Re-read the line highlighted below and give it a try in your own words."
@@ -827,6 +835,7 @@ class LessonEngine:
         state.phase = "ATTEMPT_2"
         state.attempt_1_text = student_text
         state.attempt_1_verdict = res.verdict
+        state.attempt_1_feedback = res.student_feedback
         return self._response(
             state=state,
             messages=[{
@@ -887,6 +896,7 @@ class LessonEngine:
             grading_rubric=item["grading"],
             student_answer=student_text,
             previous_attempt=state.attempt_1_text,
+            previous_coaching=state.attempt_1_feedback or None,
             target_grade=self.lesson["meta"].get("target_grade"),
         )
         debug = {
