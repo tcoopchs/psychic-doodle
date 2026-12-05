@@ -30,10 +30,11 @@ psychic-doodle/
 │   ├── nginx/                 # Plain-HTTP Nginx template for school LAN deploys
 │   └── systemd/               # Hardened systemd unit (Gunicorn + Uvicorn workers)
 ├── requirements-server.txt    # Optional ASGI server dependencies (core coach/ remains pure stdlib)
-├── lessons/                   # Promoted v5 lessons (54 Wave 1 across Bands 4-12 x 6 skills + 6 legacy exemplars)
+├── lessons/                   # Promoted v5 lessons (108 Wave 1+2 across Bands 4-12 x 12 lessons + 6 legacy exemplars)
 ├── tools/
 │   ├── human_pilot_sources.json # 4-passage verbatim human pilot manifest
 │   ├── wave1_sources.json     # Approved 54-passage Wave 1 verbatim human manifest (Bands 4-12 x 6 skills)
+│   ├── wave2_sources.json     # Approved 54-passage Wave 2 verbatim human manifest (Bands 4-12 x 6 skills, incl. WWI/WWII & classics)
 │   ├── source_harvester.py    # Zero-dependency verbatim harvester (NASA, NOAA, Frontiers CC BY, Wikisource PD classics & translations)
 │   ├── source_ranker.py       # $0 screener + resumable xAI (grok-4.3) ranker + Wave 1/2 manifest exporter
 │   └── lesson_factory.py      # Human-text-only Pass B coaching factory (Runpod vLLM / xAI / Gemini / mock) + Stage 3 judge

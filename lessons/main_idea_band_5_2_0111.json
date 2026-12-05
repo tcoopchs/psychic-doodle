@@ -1,0 +1,319 @@
+{
+  "schema_version": 5,
+  "lesson_id": "main_idea_band_5_2_0111",
+  "meta": {
+    "title": "What Is a Volcano?",
+    "skill": "main_idea",
+    "skill_name": "Central Idea & Summarizing",
+    "target_grade": 5,
+    "band_label": "Band 5.2",
+    "learning_goal": "Identify the main ideas about how magma reaches the surface and how volcanoes are classified, using evidence from the passage.",
+    "skill_frame": "Main idea identification: locate the central claim and summarize it with supporting details.",
+    "attribution": "NASA Space Place. \"What Is a Volcano?.\" NASA Jet Propulsion Laboratory / NASA Science. U.S. Government work (public domain).",
+    "source_url": "https://spaceplace.nasa.gov/volcanoes2/en/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "A volcano is an opening on the surface of a planet or moon that allows material warmer than its surroundings to escape from its interior. When this material escapes, it causes an eruption. An eruption can be explosive, sending material high into the sky. Or it can be calmer, with gentle flows of material.\n\nThese volcanic areas usually form mountains built from the many layers of rock, ash or other material that collect around them. Volcanoes can be active, dormant, or extinct. Active volcanoes are volcanoes that have had recent eruptions or are expected to have eruptions in the near future. Dormant volcanoes no longer produce eruptions, but might again sometime in the future. Extinct volcanoes will likely never erupt again.\n\nVolcanoes occur when material significantly warmer than its surroundings is erupted onto the surface of a planet or moon from its interior. On Earth, the erupted material can be liquid rock (\"lava\" when it's on the surface, \"magma\" when it's underground), ash, cinders, and/or gas. There are three reasons why magma might rise and cause eruptions onto Earth’s surface.",
+    "part_2": "Magma can rise when pieces of Earth's crust called tectonic plates slowly move away from each other. The magma rises up to fill in the space. When this happens underwater volcanoes can form.\n\nMagma also rises when these tectonic plates move toward each other. When this happens, part of Earth's crust can be forced deep into its interior. The high heat and pressure cause the crust to melt and rise as magma. A final way that magma rises is over hot spots. Hot spots are exactly what they sound like--hot areas inside of Earth. These areas heat up magma. The magma becomes less dense. When it is less dense it rises. Each of the reasons for rising magma are a bit different, but each can form volcanoes.\n\nYes! There have been a lot of volcanoes on other planets in the past. Some places in our solar system have active volcanoes erupting right now! Venus and Mars are covered with extinct volcanoes. Some of the moons of Jupiter, Saturn, and Neptune actually have eruptions happening right now. We have taken pictures of these with many different NASA spacecraft!"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the passage define a volcano, and what two kinds of eruptions does it describe?",
+      "watch_for": "Notice the description of the opening and the two ways an eruption can appear.",
+      "target_clue": "A volcano is an opening on the surface of a planet or moon that allows material warmer than its surroundings to escape from its interior. When this material escapes, it causes an eruption. An eruption can be explosive, sending material high into the sky. Or it can be calmer, with gentle flows of material.",
+      "coaching_guidance": "Accept any concise answer that mentions the volcano as an opening that lets hotter material out, and that eruptions may be explosive or calm. Details about the material’s temperature or the shape of the volcano are off-target.",
+      "grading": {
+        "core_idea": "A volcano is an opening that releases hotter material, and eruptions can be either explosive or gentle.",
+        "accept_ideas": [
+          "volcano = opening that lets hot material escape",
+          "eruption may be explosive or calm",
+          "hot material escapes, causing eruptions of two types"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "volcano definition and eruption styles",
+            "terms": [
+              "opening",
+              "hotter",
+              "gentle",
+              "calm"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "material warmer than its surroundings",
+              "gentle flows of material"
+            ],
+            "note": "These are factual details but do not capture the core idea of definition plus two eruption styles."
+          }
+        ],
+        "not_required": [
+          "the mention of planet or moon"
+        ],
+        "confirm": "Correct. The passage defines a volcano as an opening that lets hotter material out and notes that eruptions can be explosive or gentle.",
+        "miss_explanation": "The main idea is the definition of a volcano and the two contrasting eruption styles, not the surrounding planetary context."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures what Part 1 explains about volcanoes?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A volcano is an opening that releases hotter material, and eruptions may be explosive or calm."
+          },
+          {
+            "key": "B",
+            "text": "Volcanoes exist only on Earth and always erupt explosively."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A matches the definition and the two eruption styles given in the excerpt.",
+        "why_wrong": "Option B adds unsupported claims about location and eruption uniformity that are not in the text."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Explain how magma movement is linked to tectonic plates moving apart, according to the passage.",
+      "watch_for": "Look for the description of plates separating and the space they create.",
+      "target_clue": "Magma can rise when pieces of Earth's crust called tectonic plates slowly move away from each other. The magma rises up to fill in the space. When this happens underwater volcanoes can form.",
+      "coaching_guidance": "Accept any answer that states magma rises because diverging plates create a gap that magma fills, sometimes forming underwater volcanoes. Mentioning hot spots or converging plates is off-target for this question.",
+      "grading": {
+        "core_idea": "Magma rises when tectonic plates move away, filling the gap and can create underwater volcanoes.",
+        "accept_ideas": [
+          "plates diverge, magma fills the space",
+          "separating plates let magma rise and form underwater volcanoes",
+          "magma moves upward into the void created by plates moving apart"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "divergent plate movement and magma rise",
+            "terms": [
+              "move away",
+              "space",
+              "underwater"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "slowly move away",
+              "pieces of Earth's crust"
+            ],
+            "note": "These are true details but do not alone express the cause-effect relationship needed."
+          }
+        ],
+        "not_required": [
+          "the adjective 'slowly'"
+        ],
+        "confirm": "Right. The passage links magma rise to plates pulling apart, creating space that magma fills, sometimes producing underwater volcanoes.",
+        "miss_explanation": "The essential point is the cause-effect chain of divergent plates → space → magma rise, not the speed of movement or other mechanisms."
+      },
+      "two_choices": {
+        "prompt": "Which statement accurately reflects the passage’s explanation of magma rise in this scenario?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Magma rises when tectonic plates collide, forcing crust deep into the mantle."
+          },
+          {
+            "key": "B",
+            "text": "Magma rises when tectonic plates move away from each other, filling the gap and sometimes forming underwater volcanoes."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B directly mirrors the excerpt about plates moving away and magma filling the space.",
+        "why_wrong": "Option A describes the convergent process, which belongs to a different part of the passage."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Summarize the passage’s description of magma rise when tectonic plates move toward each other.",
+      "watch_for": "Identify the chain from plate collision to crust melting and magma ascent.",
+      "target_clue": "Magma also rises when these tectonic plates move toward each other. When this happens, part of Earth's crust can be forced deep into its interior. The high heat and pressure cause the crust to melt and rise as magma.",
+      "coaching_guidance": "Accept any concise answer that notes magma rises because converging plates push crust down, where heat and pressure melt it and the melt rises. References to hot spots or underwater volcanoes are off-target.",
+      "grading": {
+        "core_idea": "When plates converge, crust is forced downward, melts under heat and pressure, and the resulting magma rises.",
+        "accept_ideas": [
+          "converging plates push crust deep, melt, and magma rises",
+          "plate collision causes melting and upward magma movement",
+          "magma ascent follows crust being driven into hot, high-pressure zones"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "convergent plate movement and melting",
+            "terms": [
+              "converge",
+              "forced deep",
+              "melt"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "high heat and pressure"
+            ],
+            "note": "While accurate, mentioning heat and pressure alone does not explain the full cause-effect chain."
+          }
+        ],
+        "not_required": [
+          "the phrase 'part of Earth's crust'"
+        ],
+        "confirm": "Correct. The passage explains that converging plates drive crust deep, where it melts and the magma then rises.",
+        "miss_explanation": "The main idea is the sequence: plate convergence → crust forced down → melt → magma rise, not just the presence of heat."
+      },
+      "two_choices": {
+        "prompt": "Which summary matches the passage’s account of magma rise due to plates moving toward each other?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Magma rises when plates converge, forcing crust deep, where heat and pressure melt it and the melt ascends."
+          },
+          {
+            "key": "B",
+            "text": "Magma rises because earthquakes shake the crust, releasing trapped magma."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A captures the convergent-plate process described in the excerpt.",
+        "why_wrong": "Option B introduces a mechanism not mentioned in the passage."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Describe how a hot spot causes magma to rise, as explained in the passage.",
+      "watch_for": "Focus on the description of hot areas heating magma and changing its density.",
+      "target_clue": "A final way that magma rises is over hot spots. Hot spots are exactly what they sound like--hot areas inside of Earth. These areas heat up magma. The magma becomes less dense. When it is less dense it rises.",
+      "coaching_guidance": "Accept any answer that notes hot spots are interior hot areas that heat magma, making it less dense so it rises. References to plate movement are off-target.",
+      "grading": {
+        "core_idea": "Hot spots are interior hot areas that heat magma, reduce its density, and cause it to rise.",
+        "accept_ideas": [
+          "hot spots heat magma, lowering density and prompting ascent",
+          "interior hot areas make magma less dense, so it rises",
+          "heat from hot spots causes magma to become buoyant and rise"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "hot-spot mechanism",
+            "terms": [
+              "hot spots",
+              "less dense",
+              "buoyant"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "exactly what they sound like"
+            ],
+            "note": "A stylistic comment that does not explain the mechanism."
+          }
+        ],
+        "not_required": [
+          "the phrase 'final way that magma rises'"
+        ],
+        "confirm": "Right. The passage says hot spots heat magma, making it less dense, which leads to its rise.",
+        "miss_explanation": "The essential point is the heating and density change, not the wording about how hot spots sound."
+      },
+      "two_choices": {
+        "prompt": "Which option correctly reflects the passage’s explanation of magma rise via hot spots?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Magma rises when tectonic plates pull apart, creating space that magma fills."
+          },
+          {
+            "key": "B",
+            "text": "Magma rises because hot spots heat it, making it less dense, so it ascends."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B directly matches the excerpt about hot spots heating magma and reducing its density.",
+        "why_wrong": "Option A describes a different mechanism (divergent plates) not relevant here."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the overall central idea of the passage, covering both how magma reaches the surface and how volcanoes are classified.",
+      "watch_for": "Connect the three magma-rise processes with the active/dormant/extinct categories.",
+      "target_clue": "A volcano is an opening on the surface of a planet or moon that allows material warmer than its surroundings to escape from its interior. ... Volcanoes can be active, dormant, or extinct. Active volcanoes are volcanoes that have had recent eruptions or are expected to have eruptions in the near future. Dormant volcanoes no longer produce eruptions, but might again sometime in the future. Extinct volcanoes will likely never erupt again. ... Magma can rise when pieces of Earth's crust called tectonic plates slowly move away from each other. ... The magma rises up to fill in the space. ... When this happens underwater volcanoes can form. ... Magma also rises when these tectonic plates move toward each other. ... When this happens, part of Earth's crust can be forced deep into its interior. ... The high heat and pressure cause the crust to melt and rise as magma. ... A final way that magma rises is over hot spots. ... Hot spots are exactly what they sound like--hot areas inside of Earth. ... These areas heat up magma. ... The magma becomes less dense. ... When it is less dense it rises.",
+      "coaching_guidance": "Accept any concise synthesis that states: volcanoes are openings that let hot material out; magma reaches the surface by three distinct processes (divergent plates, convergent plates, hot spots); and volcanoes are categorized as active, dormant, or extinct. Missing any of these components should be noted as incomplete.",
+      "grading": {
+        "core_idea": "Volcanoes are openings that release hotter material, magma reaches the surface through divergent plate movement, convergent plate movement, or hot spots, and volcanoes are classified as active, dormant, or extinct.",
+        "accept_ideas": [
+          "volcanoes let hot material out; magma rises by plates pulling apart, plates colliding, or hot spots; volcanoes are active, dormant, or extinct",
+          "the passage explains three ways magma ascends and three status categories for volcanoes",
+          "magma ascent mechanisms (divergent, convergent, hot spots) and volcano activity types (active, dormant, extinct) form the central idea"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "magma-rise mechanisms",
+            "terms": [
+              "diverge",
+              "converge",
+              "hot spots"
+            ]
+          },
+          {
+            "label": "volcano classification",
+            "terms": [
+              "active",
+              "dormant",
+              "extinct"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "gentle flows of material",
+              "underwater volcanoes can form"
+            ],
+            "note": "These are accurate details but do not capture the full central idea that includes both mechanisms and classification."
+          }
+        ],
+        "not_required": [
+          "the distinction between lava on the surface and magma underground"
+        ],
+        "confirm": "Exactly. The passage ties together how magma gets to the surface via three processes and how volcanoes are labeled active, dormant, or extinct.",
+        "miss_explanation": "A complete answer must mention both the three magma-rise processes and the three volcano status categories; omitting either part leaves the central idea incomplete."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the passage’s overall central claim?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Volcanoes are openings that let hotter material out; magma reaches the surface by plates pulling apart, plates colliding, or hot spots, and volcanoes are classified as active, dormant, or extinct."
+          },
+          {
+            "key": "B",
+            "text": "The passage only explains that magma rises through hot spots and that all volcanoes are currently active."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A includes both the three magma-rise mechanisms and the three activity classifications, matching the full excerpt.",
+        "why_wrong": "Option B omits two mechanisms and misstates the classification, contradicting the passage."
+      }
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "schema_version": 5,
+  "lesson_id": "inference_band_5_2_0109",
+  "meta": {
+    "title": "From \"The Red Badge of Courage\": Waiting for Battle",
+    "skill": "inference",
+    "skill_name": "Making Inferences",
+    "target_grade": 5,
+    "band_label": "Band 5.2",
+    "learning_goal": "Use textual evidence to infer characters’ attitudes, doubts, and the narrator’s ironic tone in the passage.",
+    "skill_frame": "Infer meaning from explicit textual evidence",
+    "attribution": "Crane, Stephen. The Red Badge of Courage (1895), Chapter 1. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/Red_Badge_of_Courage_(1895)/Chapter_1",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "Once a certain tall soldier developed virtues and went resolutely to wash a shirt. He came flying back from a brook waving his garment bannerlike. He was swelled with a tale he had heard from a reliable friend, who had heard it from a truthful cavalryman, who had heard it from his trustworthy brother, one of the orderlies at division headquarters. He adopted the important air of a herald in red and gold.\n\n\"We're goin' t' move t' morrah—sure,\" he said pompously to a group in the company street. \"We're goin' 'way up the river, cut across, an' come around in behint 'em.\"",
+    "part_2": "To his attentive audience he drew a loud and elaborate plan of a very brilliant campaign. When he had finished, the blue-clothed men scattered into small arguing groups between the rows of squat brown huts. A negro teamster who had been dancing upon a cracker box with the hilarious encouragement of twoscore soldiers was deserted. He sat mournfully down. Smoke drifted lazily from a multitude of quaint chimneys.\n\n\"It's a lie! that's all it is—a thunderin' lie!\" said another private loudly. His smooth face was flushed, and his hands were thrust sulkily into his trousers' pockets. He took the matter as an affront to him. \"I don't believe the derned old army's ever going to move. We're set. I've got ready to move eight times in the last two weeks, and we ain't moved yet.\"\n\nThe tall soldier felt called upon to defend the truth of a rumor he himself had introduced. He and the loud one came near to fighting over it.",
+    "part_3": "A corporal began to swear before the assemblage. He had just put a costly board floor in his house, he said. During the early spring he had refrained from adding extensively to the comfort of his environment because he had felt that the army might start on the march at any moment. Of late, however, he had been impressed that they were in a sort of eternal camp.\n\nMany of the men engaged in a spirited debate. One outlined in a peculiarly lucid manner all the plans of the commanding general. He was opposed by men who advocated that there were other plans of campaign. They clamored at each other, numbers making futile bids for the popular attention. Meanwhile, the soldier who had fetched the rumor bustled about with much importance. He was continually assailed by questions."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What can you infer about the tall soldier’s purpose in adopting a “herald” demeanor?",
+      "watch_for": "Notice the language that describes his appearance and the way he speaks to the crowd.",
+      "target_clue": "He adopted the important air of a herald in red and gold.\n\n\"We're goin' t' move t' morrah—sure,\" he said pompously to a group in the company street. \"We're goin' 'way up the river, cut across, an' come around in behint 'em.\"",
+      "coaching_guidance": "Point the student to the description of the soldier’s “important air” and his pompous speech. If they focus only on the content of the plan, ask how the wording shows a desire to impress.",
+      "grading": {
+        "core_idea": "The soldier is trying to appear authoritative and impressive, using flamboyant language to persuade his listeners.",
+        "accept_ideas": [
+          "He wants to look like a commanding herald and impress the others.",
+          "His pompous tone shows he is eager to seem important.",
+          "He adopts a showy demeanor to give weight to his rumor."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "soldier’s self-presentation",
+            "terms": [
+              "herald",
+              "important",
+              "pompously",
+              "air",
+              "flamboyant",
+              "authoritative",
+              "impressive",
+              "boastful"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "tall soldier",
+              "washed a shirt",
+              "brook",
+              "bannerlike"
+            ],
+            "note": "These details appear in Part 1 but do not answer the question about his purpose in adopting a herald’s air."
+          }
+        ],
+        "not_required": [
+          "the exact wording of the planned route",
+          "the colors red and gold"
+        ],
+        "confirm": "Exactly, he is putting on a showy, authoritative front to convince the others.",
+        "miss_explanation": "He isn’t simply describing the route; the passage highlights his desire to look important."
+      },
+      "two_choices": {
+        "prompt": "Which reading matches what the passage says about the tall soldier’s behavior?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He adopts a flamboyant, authoritative stance to impress his listeners."
+          },
+          {
+            "key": "B",
+            "text": "He quietly shares factual information without trying to influence anyone."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The quoted lines describe a “important air” and a pompous declaration, showing he wants to impress.",
+        "why_wrong": "The passage does not portray him as quiet or purely factual; it emphasizes his showy demeanor."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does the private’s reaction reveal the soldiers’ overall attitude toward the rumored march?",
+      "watch_for": "Look at the language the private uses when he speaks about the plan.",
+      "target_clue": "It's a lie! that's all it is—a thunderin' lie!\" said another private loudly. His smooth face was flushed, and his hands were thrust sulkily into his trousers' pockets. He took the matter as an affront to him. \"I don't believe the derned old army's ever going to move. We're set. I've got ready to move eight times in the last two weeks, and we ain't moved yet.",
+      "coaching_guidance": "Ask the student to explain what the private’s repeated denial and mention of “ready to move eight times” suggest about his confidence in the rumor.",
+      "grading": {
+        "core_idea": "The private is openly skeptical, dismissing the rumor as a lie and expressing doubt that the army will actually move.",
+        "accept_ideas": [
+          "He calls the plan a thunderous lie and says the army never moves.",
+          "His frustration shows he doesn’t trust the rumor.",
+          "He doubts any march will happen despite repeated preparations."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "skepticism about movement",
+            "terms": [
+              "lie",
+              "never going to move",
+              "ready to move",
+              "affront",
+              "skeptical",
+              "doubt"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "blue-clothed men",
+              "squat brown huts",
+              "negro teamster",
+              "quaint chimneys"
+            ],
+            "note": "These details set the scene but do not explain the private’s attitude."
+          }
+        ],
+        "not_required": [
+          "the exact number of weeks mentioned",
+          "the description of the private’s flushed face"
+        ],
+        "confirm": "Exactly, his language shows clear disbelief and frustration with the rumor.",
+        "miss_explanation": "He isn’t simply describing the plan; he is actively rejecting it as a lie."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best fits the private’s words?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He is confident the army will march soon."
+          },
+          {
+            "key": "B",
+            "text": "He doubts the rumor and thinks the army will not move."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "He calls the story a “thunderin’ lie” and says the army never moves.",
+        "why_wrong": "The passage shows his doubt, not confidence."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What does the corporal’s description of his house improvements suggest about his expectations for the army’s actions?",
+      "watch_for": "Notice why he mentions a costly board floor and his feelings about the army’s possible march.",
+      "target_clue": "He had just put a costly board floor in his house, he said. During the early spring he had refrained from adding extensively to the comfort of his environment because he had felt that the army might start on the march at any moment. Of late, however, he had been impressed that they were in a sort of eternal camp.",
+      "coaching_guidance": "Encourage the student to connect the investment in a new floor with the belief that a march was imminent, then note the shift to “eternal camp.”",
+      "grading": {
+        "core_idea": "The corporal invested in his home expecting the army to march soon, but now sees the camp as permanent, indicating a shift from anticipation to resignation.",
+        "accept_ideas": [
+          "He prepared his house for a departure that never came.",
+          "His costly floor shows he thought the army would move, yet he now sees the camp as endless.",
+          "He went from hopeful preparation to recognizing the camp’s permanence."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "anticipation turned resignation",
+            "terms": [
+              "costly",
+              "board floor",
+              "might start",
+              "eternal camp",
+              "anticipation",
+              "resignation",
+              "expectation",
+              "march"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "swear before the assemblage",
+              "costly board floor",
+              "early spring"
+            ],
+            "note": "These are factual details; only the shift in expectation is needed for the inference."
+          }
+        ],
+        "not_required": [
+          "the exact wording of his swear",
+          "the mention of other men’s debate"
+        ],
+        "confirm": "Exactly, his house improvement reflects an expectation of movement that has been replaced by a sense of endless waiting.",
+        "miss_explanation": "He isn’t simply describing his floor; he is showing how his hopes changed."
+      },
+      "two_choices": {
+        "prompt": "Which reading captures the inference about the corporal’s mindset?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He upgraded his home expecting a march, then realized the camp would likely last indefinitely."
+          },
+          {
+            "key": "B",
+            "text": "He built a new floor because he planned to stay in the camp forever."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage links the costly floor to an anticipated march, then notes the “eternal camp.”",
+        "why_wrong": "The text shows a change of expectation, not that he built the floor for permanent camp life."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How does the passage portray the overall atmosphere among the soldiers during the debate?",
+      "watch_for": "Observe the verbs describing how the men interact and the reactions toward the rumor-carrier.",
+      "target_clue": "Many of the men engaged in a spirited debate. One outlined in a peculiarly lucid manner all the plans of the commanding general. He was opposed by men who advocated that there were other plans of campaign. They clamored at each other, numbers making futile bids for the popular attention. Meanwhile, the soldier who had fetched the rumor bustled about with much importance. He was continually assailed by questions.",
+      "coaching_guidance": "Ask the student to describe the tone of the debate and what the constant questioning of the rumor-seller indicates about group dynamics.",
+      "grading": {
+        "core_idea": "The camp is filled with noisy, conflicting opinions, and the rumor-carrier is repeatedly challenged, showing a climate of uncertainty and rivalry.",
+        "accept_ideas": [
+          "Men argue loudly, each pushing their own plan.",
+          "The rumor-seller is bombarded with questions, indicating doubt.",
+          "The atmosphere is chaotic, with many voices competing for attention."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "conflicting opinions",
+            "terms": [
+              "debate",
+              "clamored",
+              "futile bids",
+              "popular attention"
+            ]
+          },
+          {
+            "label": "questioning of rumor-carrier",
+            "terms": [
+              "assailed",
+              "questions",
+              "importance",
+              "rumor"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "costly board floor",
+              "early spring",
+              "eternal camp"
+            ],
+            "note": "These details belong to the corporal’s story, not the overall debate atmosphere."
+          }
+        ],
+        "not_required": [
+          "the exact phrasing of the “peculiarly lucid manner”",
+          "the number of men involved"
+        ],
+        "confirm": "Exactly, the passage shows a noisy, contested environment with the rumor-seller under constant scrutiny.",
+        "miss_explanation": "It isn’t just a calm discussion; the language signals rivalry and persistent questioning."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best reflects the mood of the soldiers in this part of the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The soldiers are calmly agreeing on a single plan."
+          },
+          {
+            "key": "B",
+            "text": "The soldiers are loudly arguing, each pushing different ideas while questioning the rumor-carrier."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Words like “spirited debate,” “clamored,” and “assailed by questions” show a noisy, contested mood.",
+        "why_wrong": "The passage describes conflict, not calm agreement."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the whole passage, what inference can you draw about the narrator’s use of irony in describing the soldiers’ expectations versus their reality?",
+      "watch_for": "Connect the tall soldier’s grand proclamation with the private’s denial and the corporal’s resigned observation.",
+      "target_clue": "He adopted the important air of a herald in red and gold.\n\n\"We're goin' t' move t' morrah—sure,\" he said pompously to a group in the company street. \"We're goin' 'way up the river, cut across, an' come around in behint 'em.\" ... \"It's a lie! that's all it is—a thunderin' lie!\" said another private loudly. ... He had just put a costly board floor in his house, he said. ... Of late, however, he had been impressed that they were in a sort of eternal camp.",
+      "coaching_guidance": "Prompt the student to explain how the narrator’s tone contrasts the soldier’s boastful language with the skeptical and resigned reactions of the others, revealing an underlying doubt about any upcoming battle.",
+      "grading": {
+        "core_idea": "The narrator’s ironic tone highlights the gap between the tall soldier’s flamboyant promise of movement and the other soldiers’ skepticism and resignation, suggesting that the anticipated battle may never occur.",
+        "accept_ideas": [
+          "The boastful herald is undercut by the private’s claim it’s a lie and the corporal’s view of an eternal camp.",
+          "Irony shows that while one soldier talks up a march, the others doubt it and see the camp as permanent.",
+          "The contrast between grand talk and cynical reality reveals the narrator’s doubt about any real battle."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "boastful proclamation",
+            "terms": [
+              "herald",
+              "important air",
+              "pompously",
+              "move",
+              "boastful",
+              "promise",
+              "flamboyant"
+            ]
+          },
+          {
+            "label": "skepticism and resignation",
+            "terms": [
+              "lie",
+              "never going to move",
+              "eternal camp",
+              "questions",
+              "skepticism",
+              "resignation",
+              "irony"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "negro teamster",
+              "smoke drifted lazily",
+              "squat brown huts"
+            ],
+            "note": "These scene-setting details are true but do not address the narrator’s ironic contrast."
+          }
+        ],
+        "not_required": [
+          "the exact wording of the rumor’s route",
+          "the color of the soldier’s banner"
+        ],
+        "confirm": "Exactly, the narrator uses irony to expose the disconnect between the soldier’s bragging and the others’ doubt, suggesting the battle may never happen.",
+        "miss_explanation": "The passage isn’t simply describing a plan; it juxtaposes boastful talk with skeptical and resigned reactions to create irony."
+      },
+      "two_choices": {
+        "prompt": "Which reading captures the overall ironic implication of the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The narrator contrasts a flamboyant promise of movement with widespread doubt, implying the battle may never happen."
+          },
+          {
+            "key": "B",
+            "text": "The narrator shows that all soldiers eagerly anticipate a swift victory."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage pairs the herald’s boast with the private’s “lie” and the corporal’s “eternal camp,” creating irony.",
+        "why_wrong": "The text does not depict universal eagerness; it highlights skepticism."
+      }
+    }
+  ]
+}

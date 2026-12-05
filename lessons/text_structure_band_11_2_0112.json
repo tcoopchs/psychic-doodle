@@ -1,0 +1,342 @@
+{
+  "schema_version": 5,
+  "lesson_id": "text_structure_band_11_2_0112",
+  "meta": {
+    "title": "NASA Data Clinches First-of-Its-Kind Stellar Merger",
+    "skill": "text_structure",
+    "skill_name": "Text Structure, Sequence & Cause-Effect",
+    "target_grade": 11,
+    "band_label": "Band 11.2",
+    "learning_goal": "Identify the ordered stages of the stellar merger and explain how observations and models confirm each stage.",
+    "skill_frame": "Track a multi-stage astronomical process and link cause-effect evidence to each step.",
+    "attribution": "NASA Science. \"NASA Data Clinches First-of-Its-Kind Stellar Merger\" (2026-11-18). U.S. Government work (public domain).",
+    "source_url": "https://science.nasa.gov/missions/webb/nasa-data-clinches-first-of-its-kind-stellar-merger/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "Researchers recently identified a first of its kind: A star slightly less massive than the Sun spiraled into and merged with a puffy supergiant star at the outskirts of our neighboring Andromeda galaxy. They nicknamed the newly single, potentially “rejuvenated” star Bao. Their NASA-funded discovery was then bolstered by quick-turn observations from NASA’s James Webb Space Telescope that were carefully cross-referenced with extensive data from telescopes in space and on the ground.\n\n“Stellar mergers are very, very difficult to observe in real time because they are hard to predict,” said Viraj Karambelkar, the first author of a new paper in Nature published Wednesday and a NASA Hubble Fellow at Columbia University in New York. “However, we noticed something unusual was going on in 2023 and continued to monitor the system to see what it would do. Then, in 2025, it erupted! Webb observed Bao only 47 days after the stars’ eruption peaked, the earliest ever follow-up of an event like this. The telescope’s data helped us characterize what the system looked like before, during, and immediately after the merger, which is absolutely mind-blowing.”\n\nBefore their transformation, the two stars spent millennia placidly orbiting one another as a binary pair. But once the smaller star came into contact with the surface of the giant star, their “unification” happened after only seven orbits (about seven years). Other known binary star mergers, featuring two smaller stars, occurred after thousands of orbits.",
+    "part_2": "“We thought an outburst from a such an extended star would take years,” said co-author Nadia Blagorodnova, an associate professor at the University of Barcelona in Spain. “One day, its brightness started rising and within a week, it peaked!”\n\n“When a companion star begins to interact with the outer surface of the primary star, it produces a subtle effect — a slow brightening, which we clearly saw in Bao’s data,” said co-author Kishalay De, an assistant professor at Columbia University in New York. “As the companion continues its orbit, it keeps peeling off the primary star’s outer layers, and that gas flows away into the surrounding space.”\n\nThis is the beginning of a high-stakes showdown some binary stars go through, known as a common envelope evolution. The gas between the stars at this stage is known as a common envelope because its outer layer is shared between them. In this system, the primary star engulfed the smaller star and the companion plummeted, spiraling through the envelope as it was robbed of orbital energy by drag. While Webb’s data proved the stars merged, a merger wasn’t the only possible outcome for this system.\n\nIn other systems, both stars survive the process — shedding a lot of mass along the way, but remaining independent in tight orbits. Over time, such surviving pairs can transform into neutron stars and black holes, explode as supernovae, produce ripples in space-time known as gravitational waves, and create millisecond pulsars.",
+    "part_3": "The team reconstructed what happened to Bao by updating their ongoing simulations. They found the model that matched Webb’s mid-infrared observations, which detailed the dust shed by the more massive primary star over centuries.\n\nThe team concluded that prior to the eruption, Bao’s primary star dwarfed the Sun: It was seven times as massive, 350 times the radius, and 18,000 times brighter — making “Big Bao” an appropriate nickname.\n\n“It was an absolute beast of a star, completely outshining its companion in the data,” said co-author Karel Temmink, a Ph.D. student at Radboud University in Nijmegen, Netherlands, who led the simulations.\n\nTheir modeling resulted in the first mass estimate for the smaller, now demolished, companion. Compared to our Sun, they found that “Little Bao” was likely less massive (about 0.7 solar masses), with a slightly smaller radius and fainter.\n\nAfter revealing the masses of the pair, the model showed there might be leftover energy for Little Bao to “flee” the scene. However, further analysis determined that Little Bao was dragged into Big Bao’s core. Their encounter was “almost like a bomb exploding inside a living star,” De said.\n\nWhat does the new star — now simply Bao — look like today? Only future observations will identify how its “heft” settles."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How did the timing of the Webb observation make this merger especially valuable for scientists?",
+      "watch_for": "Notice the specific number of days after the eruption peak and why being the earliest follow-up matters.",
+      "target_clue": "Webb observed Bao only 47 days after the stars’ eruption peaked, the earliest ever follow-up of an event like this. The telescope’s data helped us characterize what the system looked like before, during, and immediately after the merger, which is absolutely mind-blowing.",
+      "coaching_guidance": "Accept answers that mention the 47-day interval and that it was the earliest follow-up, allowing researchers to see the system before, during, and right after the merger. If a student focuses only on the brightness or the fact that Webb was used, redirect to the timing and its uniqueness.",
+      "grading": {
+        "core_idea": "Webb’s observation 47 days after peak was the earliest follow-up, letting scientists capture the system before, during, and immediately after the merger.",
+        "accept_ideas": [
+          "The 47-day gap made it the first ever early follow-up, so they could see the merger’s stages.",
+          "Because it was only 47 days after the eruption peak, the data recorded the pre-, during-, and post-merger state.",
+          "The earliest follow-up (47 days) let them characterize the system at all three critical moments."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "timing that made the observation unique",
+            "terms": [
+              "47 days",
+              "earliest"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "James Webb Space Telescope",
+              "NASA-funded",
+              "cross-referenced"
+            ],
+            "note": "These details are true but do not answer why the timing mattered."
+          }
+        ],
+        "not_required": [
+          "the name Webb",
+          "the fact that it was NASA-funded"
+        ],
+        "confirm": "Exactly—observing only 47 days after the peak gave the earliest look at the merger’s before, during, and after phases.",
+        "miss_explanation": "The 47-day interval made the Webb data the earliest follow-up, which let scientists capture the system at each critical stage of the merger."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two explanations for why the Webb observation was so important:",
+        "options": [
+          {
+            "key": "A",
+            "text": "Because it was taken just 47 days after the eruption peak, the earliest follow-up, allowing scientists to see the system before, during, and immediately after the merger."
+          },
+          {
+            "key": "B",
+            "text": "Because Webb can see in infrared, which alone makes any observation of a merger valuable regardless of timing."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage stresses the 47-day interval as the earliest follow-up that let researchers characterize all three stages.",
+        "why_wrong": "While infrared capability is useful, the passage highlights timing—not wavelength—as the key reason the observation was groundbreaking."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What does the passage describe as happening to the companion star during the common-envelope phase?",
+      "watch_for": "Look for verbs that show the companion’s motion and the physical process that drains its orbital energy.",
+      "target_clue": "In this system, the primary star engulfed the smaller star and the companion plummeted, spiraling through the envelope as it was robbed of orbital energy by drag.",
+      "coaching_guidance": "Accept answers that mention the companion being engulfed, plummeting, spiraling, and losing orbital energy to drag. If a student only says the stars share an envelope, prompt them to include the motion and energy loss.",
+      "grading": {
+        "core_idea": "The companion was engulfed, plummeted, and spiraled through the common envelope while drag robbed it of orbital energy.",
+        "accept_ideas": [
+          "It was engulfed and then plummeted, spiraling inward as drag removed its orbital energy.",
+          "The smaller star was swallowed, fell inward, and lost orbital energy due to drag while spiraling.",
+          "During the common envelope, the companion spiraled through the shared gas and was robbed of energy by drag."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "companion’s motion and energy loss",
+            "terms": [
+              "engulfed",
+              "plummeted",
+              "spiraling",
+              "drag",
+              "orbital energy",
+              "robbed"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "slow brightening",
+              "peeling off the primary’s outer layers",
+              "gas flows away"
+            ],
+            "note": "These describe earlier effects but do not capture the companion’s plunge and energy loss."
+          }
+        ],
+        "not_required": [
+          "the phrase \"common envelope\" itself",
+          "the term \"primary star\""
+        ],
+        "confirm": "Right—the companion was engulfed, plummeted, and spiraled while drag stripped its orbital energy.",
+        "miss_explanation": "During the common-envelope stage the companion falls into the shared gas, spirals inward, and loses orbital energy because of drag."
+      },
+      "two_choices": {
+        "prompt": "Choose the description that best matches the companion’s fate in the common-envelope stage:",
+        "options": [
+          {
+            "key": "A",
+            "text": "It stayed in a stable orbit while the two stars exchanged mass gently."
+          },
+          {
+            "key": "B",
+            "text": "It was engulfed, plummeted, and spiraled through the envelope, losing orbital energy to drag."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly says the companion plummeted, spiraled, and was robbed of orbital energy by drag.",
+        "why_wrong": "The passage does not describe a stable, gentle mass-exchange orbit during the common-envelope phase."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "According to the text, what are some possible long-term outcomes for binary systems that survive the common-envelope process?",
+      "watch_for": "Identify the list of stellar remnants and phenomena mentioned after the phrase “In other systems”.",
+      "target_clue": "In other systems, both stars survive the process — shedding a lot of mass along the way, but remaining independent in tight orbits. Over time, such surviving pairs can transform into neutron stars and black holes, explode as supernovae, produce ripples in space-time known as gravitational waves, and create millisecond pulsars.",
+      "coaching_guidance": "Accept any combination of the listed outcomes—neutron stars, black holes, supernovae, gravitational waves, millisecond pulsars. If a student mentions only one, note that the passage lists several distinct possibilities.",
+      "grading": {
+        "core_idea": "Surviving binaries can later become neutron stars or black holes, explode as supernovae, generate gravitational waves, and form millisecond pulsars.",
+        "accept_ideas": [
+          "They may turn into neutron stars or black holes and later explode as supernovae.",
+          "Such pairs can produce gravitational waves and become millisecond pulsars.",
+          "The surviving stars can evolve into neutron stars, black holes, supernovae, emit gravitational waves, and create millisecond pulsars."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "future stellar remnants and phenomena",
+            "terms": [
+              "neutron stars",
+              "black holes",
+              "supernovae",
+              "gravitational waves",
+              "millisecond pulsars",
+              "transform",
+              "explode"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "shedding a lot of mass",
+              "tight orbits"
+            ],
+            "note": "These describe intermediate steps but not the long-term outcomes asked for."
+          }
+        ],
+        "not_required": [
+          "the phrase \"tight orbits\"",
+          "the word \"shedding\""
+        ],
+        "confirm": "Correct—surviving binaries may become neutron stars, black holes, supernovae, emit gravitational waves, or turn into millisecond pulsars.",
+        "miss_explanation": "The passage lists neutron stars, black holes, supernovae, gravitational waves, and millisecond pulsars as possible end states for binaries that survive the common-envelope phase."
+      },
+      "two_choices": {
+        "prompt": "Which set of outcomes matches what the passage says about surviving binary pairs?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They can later become neutron stars or black holes, explode as supernovae, generate gravitational waves, and form millisecond pulsars."
+          },
+          {
+            "key": "B",
+            "text": "They settle into stable, low-mass main-sequence stars that never change again."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly lists those five outcomes for surviving systems.",
+        "why_wrong": "The passage does not describe surviving binaries as remaining unchanged low-mass stars."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What quantitative properties did the team infer for the primary star, “Big Bao,”?",
+      "watch_for": "Find the three comparative figures that relate its mass, radius, and brightness to the Sun.",
+      "target_clue": "It was seven times as massive, 350 times the radius, and 18,000 times brighter — making “Big Bao” an appropriate nickname.",
+      "coaching_guidance": "Accept any answer that includes the three numbers (seven times mass, 350 times radius, 18,000 times brighter). If a student mentions only one or two, prompt them to recall the missing figures.",
+      "grading": {
+        "core_idea": "The primary star was about seven times the Sun’s mass, 350 times its radius, and 18,000 times brighter.",
+        "accept_ideas": [
+          "Seven-fold solar mass, 350-fold solar radius, and 18,000-fold solar brightness.",
+          "It was roughly seven times as massive, 350 times larger in radius, and 18,000 times brighter than the Sun.",
+          "Big Bao’s mass, radius, and luminosity were 7 × M☉, 350 × R☉, and 18,000 × L☉."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "quantitative size and brightness",
+            "terms": [
+              "seven",
+              "350",
+              "18000"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "dust shed over centuries",
+              "mid-infrared observations"
+            ],
+            "note": "These describe evidence used, not the inferred properties of the primary star."
+          }
+        ],
+        "not_required": [
+          "the nickname \"Big Bao\"",
+          "the phrase \"appropriate nickname\""
+        ],
+        "confirm": "Exactly—the primary was about seven times the Sun’s mass, 350 times its radius, and 18,000 times brighter.",
+        "miss_explanation": "The modeling showed the primary star was seven times as massive, 350 times larger in radius, and 18,000 times more luminous than the Sun."
+      },
+      "two_choices": {
+        "prompt": "Select the set of figures that correctly describes Big Bao’s inferred properties:",
+        "options": [
+          {
+            "key": "A",
+            "text": "Seven times the Sun’s mass, 350 times its radius, and 18,000 times its brightness."
+          },
+          {
+            "key": "B",
+            "text": "Half the Sun’s mass, twice its radius, and ten times its brightness."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage gives those exact comparative numbers for mass, radius, and brightness.",
+        "why_wrong": "Those numbers contradict the passage’s quantitative description of Big Bao."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the chain of events—from the long-term binary orbit to the final merged star—that the researchers documented, and explain how observations and modeling together confirmed this sequence.",
+      "watch_for": "Connect the early monitoring, the 2025 eruption, the common-envelope plunge, and the later simulations that matched mid-infrared dust data and yielded mass estimates.",
+      "target_clue": "we noticed something unusual was going on in 2023 and continued to monitor the system to see what it would do. Then, in 2025, it erupted! Webb observed Bao only 47 days after the stars’ eruption peaked, the earliest ever follow-up of an event like this ... In this system, the primary star engulfed the smaller star and the companion plummeted, spiraling through the envelope as it was robbed of orbital energy by drag ... The team reconstructed what happened to Bao by updating their ongoing simulations. They found the model that matched Webb’s mid-infrared observations ... Their modeling resulted in the first mass estimate for the smaller, now demolished, companion.",
+      "coaching_guidance": "Accept answers that (1) note the binary’s long-term orbit, the contact leading to a common-envelope phase, the merger after seven orbits, (2) mention the 2025 eruption and the 47-day Webb follow-up, and (3) describe how simulations matching mid-infrared dust data gave mass estimates that confirmed the merger. If a student omits any of these three components, prompt them to add the missing piece.",
+      "grading": {
+        "core_idea": "The smaller star spiraled into the giant, triggering a common-envelope phase that ended in merger after seven orbits; early Webb observations captured the eruption, and later simulations matching mid-infrared dust data provided mass estimates that confirmed the merger.",
+        "accept_ideas": [
+          "Long-term binary contact led to a common envelope, the companion plunged and merged after about seven orbits; Webb’s 47-day-post-eruption data recorded the event, and simulations that fit the mid-IR dust observations gave mass estimates confirming the merger.",
+          "After millennia of orbiting, the stars entered a common envelope, the smaller star spiraled in and merged; the 2025 eruption was observed by Webb 47 days later, and models matching the dust emission yielded the masses, proving the merger happened.",
+          "The binary’s contact caused a shared envelope, the companion was dragged inward and merged after seven years; Webb’s early follow-up captured the eruption, and simulations that reproduced the infrared dust signal supplied the mass measurements that verified the merger."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "sequence of merger events",
+            "terms": [
+              "binary orbit",
+              "contact",
+              "common envelope",
+              "spiraling",
+              "seven orbits",
+              "merger",
+              "eruption",
+              "2025"
+            ]
+          },
+          {
+            "label": "evidence confirming the sequence",
+            "terms": [
+              "Webb observed",
+              "47 days",
+              "mid-infrared observations",
+              "model matched",
+              "mass estimate",
+              "simulations"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "the nickname \"Bao\"",
+              "the phrase \"rejuvenated\""
+            ],
+            "note": "These are true details but do not address the full event chain and confirming evidence."
+          }
+        ],
+        "not_required": [
+          "the exact quote from Viraj Karambelkar",
+          "the specific phrase \"absolutely mind-blowing\""
+        ],
+        "confirm": "Well done—the chain from long-term binary orbit through common-envelope merger, captured by early Webb data and verified by matching simulations, explains how the researchers confirmed Bao’s formation.",
+        "miss_explanation": "The researchers traced the binary’s contact, common-envelope plunge, and merger after seven orbits; Webb’s 47-day-post-eruption observations and simulations that fit the mid-infrared dust data provided the mass estimates that confirmed the merger."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures both the event sequence and the confirming evidence described in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The stars orbited for millennia, then the smaller star entered a common envelope and merged after seven orbits; Webb observed the eruption 47 days later, and simulations that matched mid-infrared dust data gave mass estimates that confirmed the merger."
+          },
+          {
+            "key": "B",
+            "text": "The stars slowly brightened over years, never interacted directly, and remained separate; later telescopes simply measured their individual brightness without any modeling."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A includes the full sequence (orbit → common envelope → merger) and the observational and modeling evidence that the passage details.",
+        "why_wrong": "Option B misrepresents the passage, which describes a direct interaction, merger, and detailed evidence."
+      }
+    }
+  ]
+}

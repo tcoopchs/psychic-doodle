@@ -19,6 +19,7 @@ Living checklist for upcoming work. Core architecture, 6-skill taxonomy, band wo
 - [x] **Sandboxed Tutoring Lane & 4-Layer API Cost/Injection Guardrails (`coach/engine.py`, `coach/grader.py`, `coach/server.py`):** Added sandboxed `side_question` Tutor Asides (Hard Turn Nudge, never pollutes `previous_attempt`), capped `off_task` redirects (max 2/item), prompt-injection fence, `1,200`-char student input limit, `32 KB` HTTP POST cap, and strict `max_tokens`/`maxOutputTokens` (`350`, ceiling `600`) across all providers — verified live on `xai:grok-4.3`.
 - [x] **Workstream 3 — Wave 1 54-Lesson Runpod Batch (54/54 Promoted to `lessons/`):** Generated across Bands 4–12 × 6 skills on 1× `NVIDIA RTX PRO 6000 Blackwell Server Edition` (`vllm/vllm-openai:v0.32.0`, `openai/gpt-oss-120b`, `$1.79` total Runpod spend) + `xai:grok-4.3` independent Stage 3 judge (all 54/54 passing both `--strict-quality` and Grok-4.3).
 - [x] **Workstream 4 — Multi-Lesson FastAPI Server, Stateless Progression Loop, `/teacher` Console & Linux Deploy Stack (`coach/catalog.py`, `web/`, `deploy/`):** Local-disk catalog loader (`LESSONS_DIR`), dynamic 6→12 rung progression, selectable coach backends (`xai`, `gemini`, `openrouter`, `local-llm`, `local`), collapsible non-spoiler Full Passage drawer, ticket-paste progression router, PIN-protected `/teacher` console + in-class over-the-shoulder hold override, and hardened Linux `systemd` + `Caddyfile` templates.
+- [x] **Workstream 5 — Wave 2 54-Lesson Runpod Batch (108/108 Rung Lessons Live in `lessons/`):** Added `--lock-wave1` Rung 2 export (`tools/source_ranker.py`, `tools/wave2_sources.json`), harvested/ranked 54 fresh verbatim human passages (including WWI, WWII, and Livy / Tacitus / Plutarch’s *Lives* at the upper bands), generated on 1× `NVIDIA RTX PRO 6000 Blackwell Server Edition` (`vllm/vllm-openai:v0.32.0`, `openai/gpt-oss-120b`, `$1.81` total Runpod spend) + `xai:grok-4.3` Stage 3 judge (all 54/54 passing both `--strict-quality` and Stage 3; 94/94 unit & FastAPI integration tests passing).
 
 ## Catalog & Progression Decisions (Locked)
 - **Band 4 Floor (Bands 4–12):** Band 4 is the starting floor for autonomous guided-reading lessons (Band 3 readers need more focused 1-on-1 tutoring).
@@ -31,7 +32,5 @@ Living checklist for upcoming work. Core architecture, 6-skill taxonomy, band wo
 ## Next Workstreams
 1. **Live A/B Coach Benchmark (`gemini-2.5-flash` vs. `grok-4.3` vs. `openrouter` / `local-llm`):**
    - Run `python3 -m coach.benchmark --backends gemini,xai` to compare verdict accuracy, Attempt-1 non-leakage, middle/high-school tone, and latency before choosing the default production model.
-2. **Wave 2 Expansion (+54 Fresh Passages → 108 Total):**
-   - Harvest/rank Rung 2 (`seq 7–12` per band across Bands 4–12), generate on Runpod vLLM, validate via `coach.schema --strict-quality`, and deploy via `git pull && sudo systemctl restart psychic-doodle` (dynamic 6→12 rung progression is already live in `coach/progression.py` & `coach/catalog.py`).
-3. **Production School Firewall & Caching Evaluation:**
+2. **Production School Firewall & Caching Evaluation:**
    - Evaluate Gemini Context Caching for shared `SYSTEM_PROMPT + passage + skill_guide` prefix and Vertex AI vs. AI Studio / OpenRouter / self-hosted `local-llm` for K-12 FERPA/firewall governance.

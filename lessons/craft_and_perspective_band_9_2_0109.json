@@ -1,0 +1,357 @@
+{
+  "schema_version": 5,
+  "lesson_id": "craft_and_perspective_band_9_2_0109",
+  "meta": {
+    "title": "From \"Around the World in Eighty Days\": Phileas Fogg",
+    "skill": "craft_and_perspective",
+    "skill_name": "Author's Craft, Character & Perspective",
+    "target_grade": 9,
+    "band_label": "Band 9.2",
+    "learning_goal": "Analyze how the narrator’s selective evidence and understated cues shape a mysterious portrait of Phileas Fogg.",
+    "skill_frame": "Author's craft: tracing how selective evidence shapes character perception",
+    "attribution": "Verne, Jules. Around the World in Eighty Days (1873), Chapter 1. Translated by George Makepeace Towle. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/Around_the_World_in_Eighty_Days_(Towle)/Chapter_1",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "Mr. Phileas Fogg lived, in 1872, at No. 7, Saville Row, Burlington Gardens, the house in which Sheridan died in 1814. He was one of the most noticeable members of the Reform Club, though he seemed always to avoid attracting attention; an enigmatical personage, about whom little was known, except that he was a polished man of the world. People said that he resembled Byron—at least that his head was Byronic; but he was a bearded, tranquil Byron, who might live on a thousand years without growing old.",
+    "part_2": "Certainly an Englishman, it was more doubtful whether Phileas Fogg was a Londoner. He was never seen on 'Change, nor at the Bank, nor in the counting-rooms of the \"City\"; no ships ever came into London docks of which he was the owner; he had no public employment; he had never been entered at any of the Inns of Court, either at the Temple, or Lincoln's Inn, or Gray's Inn; nor had his voice ever resounded in the Court of Chancery, or in the Exchequer, or the Queen's Bench, or the Ecclesiastical Courts. He certainly was not a manufacturer; nor was he a merchant or a gentleman farmer. His name was strange to the scientific and learned societies, and he never was known to take part in the sage deliberations of the Royal Institution or the London Institution, the Artisan's Association, or the Institution of Arts and Sciences. He belonged, in fact, to none of the numerous societies which swarm in the English capital, from the Harmonic to that of the Entomologists, founded mainly for the purpose of abolishing pernicious insects.",
+    "part_3": "Phileas Fogg was a member of the Reform, and that was all.\n\nThe way in which he got admission to this exclusive club was simple enough.\n\nHe was recommended by the Barings, with whom he had an open credit. His cheques were regularly paid at sight from his account current, which was always flush.\n\nWas Phileas Fogg rich? Undoubtedly. But those who knew him best could not imagine how he had made his fortune, and Mr. Fogg was the last person to whom to apply for the information. He was not lavish, nor, on the contrary, avaricious; for, whenever he knew that money was needed for a noble, useful, or benevolent purpose, he supplied it quietly and sometimes anonymously. He was, in short, the least communicative of men. He talked very little, and seemed all the more mysterious for his taciturn manner. His daily habits were quite open to observation; but whatever he did was so exactly the same thing that he had always done before, that the wits of the curious were fairly puzzled."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does the author’s brief description of Fogg’s appearance and the limited facts known about him suggest about his character?",
+      "watch_for": "Notice the contrast between the Byronic comparison and the statement about how little is known.",
+      "target_clue": "an enigmatical personage, about whom little was known, except that he was a polished man of the world. People said that he resembled Byron—at least that his head was Byronic; but he was a bearded, tranquil Byron, who might live on a thousand years without growing old.",
+      "coaching_guidance": "Help the student see how the author uses a single vivid comparison and the admission of scarce knowledge to hint at mystery without explicit explanation.",
+      "grading": {
+        "core_idea": "The author signals Fogg’s mystery by noting that little is known about him and by comparing his head to a tranquil, ageless Byron.",
+        "accept_ideas": [
+          "The passage highlights Fogg’s enigma through the scarcity of information and the calm, Byronic image.",
+          "By stating that little is known and likening him to a timeless Byron, the author creates a sense of mystery around Fogg.",
+          "The brief Byronic comparison coupled with the admission of limited knowledge paints Fogg as an enigmatic figure."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "limited knowledge and Byronic comparison",
+            "terms": [
+              "enigmatical",
+              "little was known",
+              "Byronic",
+              "tranquil",
+              "mysterious"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Saville Row",
+              "Burlington Gardens",
+              "Sheridan died"
+            ],
+            "note": "These are factual details about location and history that do not explain the character impression."
+          }
+        ],
+        "not_required": [
+          "The exact year 1872",
+          "The name of the Reform Club"
+        ],
+        "confirm": "The scarcity of facts and the calm Byronic image together signal Fogg’s mysterious nature.",
+        "miss_explanation": "By emphasizing how little is known and using a tranquil Byronic likeness, the author subtly marks Fogg as an enigmatic figure."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures the effect of the author’s brief description?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It hints at Fogg’s mystery by noting how little is known and by comparing his head to a calm, ageless Byron."
+          },
+          {
+            "key": "B",
+            "text": "It establishes Fogg as a flamboyant, socially dominant figure who seeks attention."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly identifies the limited knowledge and the understated Byronic comparison as cues to mystery.",
+        "why_wrong": "Option B misreads the passage; there is no indication of flamboyance or a desire for attention."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does the exhaustive list of places and roles where Fogg is absent function as a narrative strategy?",
+      "watch_for": "Observe the repeated pattern of negations and the breadth of institutions mentioned.",
+      "target_clue": "He was never seen on 'Change, nor at the Bank, nor in the counting-rooms of the \"City\"; no ships ever came into London docks of which he was the owner; he had no public employment; he had never been entered at any of the Inns of Court, either at the Temple, or Lincoln's Inn, or Gray's Inn; nor had his voice ever resounded in the Court of Chancery, or in the Exchequer, or the Queen's Bench, or the Ecclesiastical Courts. He certainly was not a manufacturer; nor was he a merchant or a gentleman farmer. His name was strange to the scientific and learned societies, and he never was known to take part in the sage deliberations of the Royal Institution or the London Institution, the Artisan's Association, or the Institution of Arts and Sciences. He belonged, in fact, to none of the numerous societies which swarm in the English capital, from the Harmonic to that of the Entomologists, founded mainly for the purpose of abolishing pernicious insects.",
+      "coaching_guidance": "Prompt the student to consider why the author chooses to enumerate what Fogg is not, rather than what he is.",
+      "grading": {
+        "core_idea": "The catalog of absences builds mystery by showing what Fogg is not, emphasizing his detachment from ordinary social and professional spheres.",
+        "accept_ideas": [
+          "By listing every institution and role that excludes Fogg, the author highlights his isolation and deepens the enigma.",
+          "The exhaustive negative inventory underscores Fogg’s detachment from public life, reinforcing his mysterious aura.",
+          "The author’s litany of what Fogg is not serves to accentuate his anonymity and the intrigue surrounding him."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "negative evidence catalog",
+            "terms": [
+              "never seen",
+              "no ships",
+              "no public employment",
+              "never been entered",
+              "not a manufacturer",
+              "not a merchant",
+              "not a gentleman farmer",
+              "strange to the scientific and learned societies",
+              "none of the numerous societies",
+              "detachment",
+              "mystery",
+              "catalog",
+              "ordinary"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Barings",
+              "open credit",
+              "flush account"
+            ],
+            "note": "These details appear later in part_3 and are unrelated to the negative catalog in part_2."
+          }
+        ],
+        "not_required": [
+          "The specific names of the courts listed",
+          "The mention of 'pernicious insects'"
+        ],
+        "confirm": "The exhaustive list of what Fogg is not emphasizes his detachment and fuels the reader’s sense of mystery.",
+        "miss_explanation": "By enumerating every institution and role that excludes Fogg, the author underscores his isolation and deepens the enigmatic portrait."
+      },
+      "two_choices": {
+        "prompt": "What purpose does the long series of negatives serve in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It highlights Fogg’s detachment from ordinary institutions, thereby intensifying his mysterious character."
+          },
+          {
+            "key": "B",
+            "text": "It provides a detailed biography of Fogg’s professional achievements and social affiliations."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly notes that the passage emphasizes Fogg’s detachment, which intensifies his mystery.",
+        "why_wrong": "Option B misinterprets the list as a biography of achievements, which it is not."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "In what way does the brief explanation of how Fogg entered the Reform Club reveal the author’s approach to portraying his wealth?",
+      "watch_for": "Look for the mention of Barings, open credit, and the description of his account.",
+      "target_clue": "He was recommended by the Barings, with whom he had an open credit. His cheques were regularly paid at sight from his account current, which was always flush.",
+      "coaching_guidance": "Encourage the student to notice that wealth is shown through financial reliability rather than ostentatious display.",
+      "grading": {
+        "core_idea": "The author indicates Fogg’s wealth indirectly through his open credit with the Barings and a perpetually flush account, avoiding flamboyant description.",
+        "accept_ideas": [
+          "Fogg’s riches are implied by the Barings’ recommendation and the constant flow of his account, not by lavish spending.",
+          "The passage reveals wealth through steady credit and a flush account, underscoring understated affluence.",
+          "By noting his open credit and always-flush account, the author subtly signals wealth without overt display."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "understated wealth evidence",
+            "terms": [
+              "Barings",
+              "open credit",
+              "cheques paid at sight",
+              "always flush",
+              "account current"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "daily habits",
+              "curious wits",
+              "puzzled"
+            ],
+            "note": "These refer to later sentences about his routines, not the financial evidence."
+          }
+        ],
+        "not_required": [
+          "The exact name of the Reform Club",
+          "The year 1872"
+        ],
+        "confirm": "Wealth is conveyed through the Barings’ recommendation and a consistently flush account, showing understated affluence.",
+        "miss_explanation": "The author signals Fogg’s riches by mentioning his open credit with the Barings and a constantly flush account, rather than by describing lavish expenditures."
+      },
+      "two_choices": {
+        "prompt": "How does the passage convey Fogg’s financial status?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It mentions an open line of credit and a flush account, but these details do not indicate wealth."
+          },
+          {
+            "key": "B",
+            "text": "Through the mention of an open line of credit with the Barings and a consistently flush account, indicating wealth without flaunting it."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B correctly identifies the indirect financial cues that signal wealth.",
+        "why_wrong": "Option A incorrectly claims the details do not indicate wealth, ignoring the author's intent."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What does the author’s comment on Fogg’s daily habits reveal about his personality?",
+      "watch_for": "Pay attention to the phrasing about observation and the reaction of curious wits.",
+      "target_clue": "His daily habits were quite open to observation; but whatever he did was so exactly the same thing that he had always done before, that the wits of the curious were fairly puzzled.",
+      "coaching_guidance": "Guide the student to connect the sameness of routine with the perception of an inscrutable, disciplined individual.",
+      "grading": {
+        "core_idea": "The unchanging, openly observable routines emphasize Fogg’s disciplined, taciturn nature and deepen the sense of mystery.",
+        "accept_ideas": [
+          "The passage shows that Fogg’s perfectly regular habits puzzle observers, highlighting his disciplined and enigmatic personality.",
+          "By noting that his routines never vary and are openly visible, the author underscores his methodical, mysterious character.",
+          "The constancy of his daily actions, despite being observable, reinforces his inscrutable and disciplined demeanor."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "unchanging routines and puzzlement",
+            "terms": [
+              "open to observation",
+              "exactly the same",
+              "fairly puzzled",
+              "disciplined",
+              "taciturn",
+              "unchanging",
+              "mystery"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "open credit",
+              "Barings",
+              "flush account"
+            ],
+            "note": "These financial details belong to an earlier part of the passage and do not address daily habits."
+          }
+        ],
+        "not_required": [
+          "The specific time of day he performs his routines",
+          "The exact number of habits mentioned"
+        ],
+        "confirm": "The strict sameness of his observable routines underscores Fogg’s disciplined, enigmatic personality.",
+        "miss_explanation": "By emphasizing that his habits never change and are openly observable, the author highlights Fogg’s disciplined, taciturn nature, which puzzles onlookers."
+      },
+      "two_choices": {
+        "prompt": "What does the description of Fogg’s habits suggest about his character?",
+        "options": [
+          {
+            "key": "A",
+            "text": "His perfectly regular, unvarying routines make him appear disciplined and mysterious, puzzling those who watch him."
+          },
+          {
+            "key": "B",
+            "text": "His erratic and unpredictable daily actions reveal a chaotic and careless personality."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly captures the passage’s portrayal of disciplined, mysterious routines.",
+        "why_wrong": "Option B invents erratic behavior that is not present in the text."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the entire excerpt, how does the narrator’s strategy of listing what Fogg is not, noting his understated wealth, and emphasizing his rigid habits work together to shape the reader’s perception of him?",
+      "watch_for": "Connect the negative catalog, the subtle financial cues, and the unchanging routines.",
+      "target_clue": "an enigmatical personage, about whom little was known, ... He was never seen on 'Change, nor at the Bank, ... He certainly was not a manufacturer; ... He was recommended by the Barings, with whom he had an open credit. His cheques were regularly paid at sight from his account current, which was always flush. ... His daily habits were quite open to observation; but whatever he did was so exactly the same thing that he had always done before, that the wits of the curious were fairly puzzled.",
+      "coaching_guidance": "Help the student see how the three techniques—negative evidence, understated financial detail, and immutable routines—combine to create an ironic understatement that leaves Fogg both clearly defined and profoundly unknowable.",
+      "grading": {
+        "core_idea": "By repeatedly stating what Fogg is not, subtly indicating his wealth, and highlighting his unchanging habits, the narrator crafts an ironic understatement that presents Fogg as both precisely described and ultimately unknowable.",
+        "accept_ideas": [
+          "The catalog of absences, the quiet hint of a flush account, and the rigid daily routine together produce a portrait that is detailed yet deliberately vague, reinforcing Fogg’s enigmatic aura.",
+          "Through negative evidence, understated financial cues, and immutable habits, the author builds a character who is meticulously outlined but whose true nature remains concealed, creating an ironic, mysterious impression."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "negative evidence and understated wealth",
+            "terms": [
+              "never seen",
+              "not a manufacturer",
+              "open credit",
+              "always flush",
+              "wealth",
+              "detachment",
+              "catalog"
+            ]
+          },
+          {
+            "label": "rigid habits and ironic understatement",
+            "terms": [
+              "daily habits",
+              "exactly the same",
+              "fairly puzzled",
+              "unchanging",
+              "ironic",
+              "understatement",
+              "unknowable",
+              "precisely described"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Saville Row",
+              "Sheridan died",
+              "Byronic head"
+            ],
+            "note": "These are location and physical description details that do not directly address the combined authorial strategy."
+          }
+        ],
+        "not_required": [
+          "The specific year 1872",
+          "The exact name of every society listed in part_2"
+        ],
+        "confirm": "The narrator’s use of negative evidence, subtle wealth cues, and unchanging routines creates an ironic understatement that makes Fogg both clearly outlined and fundamentally mysterious.",
+        "miss_explanation": "By cataloging what Fogg is not, hinting at his wealth through a flush account, and emphasizing his immutable habits, the author crafts an ironic understatement that leaves the character precisely described yet ultimately unknowable."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best captures how the three narrative techniques shape the overall portrait of Phileas Fogg?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The combination of listing what he is not, subtly noting his constant cash flow, and stressing his unchanging routines creates an ironic understatement that makes Fogg appear both meticulously defined and fundamentally mysterious."
+          },
+          {
+            "key": "B",
+            "text": "The passage simply provides a straightforward biography, detailing Fogg’s career achievements, social clubs, and daily hobbies without any underlying irony."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly links the negative catalog, understated wealth, and rigid habits to the ironic, mysterious portrait.",
+        "why_wrong": "Option B ignores the author’s strategic omissions and understated cues, mischaracterizing the passage as a plain biography."
+      }
+    }
+  ]
+}

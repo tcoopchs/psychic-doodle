@@ -1,0 +1,358 @@
+{
+  "schema_version": 5,
+  "lesson_id": "craft_and_perspective_band_10_2_0108",
+  "meta": {
+    "title": "President Roosevelt's \"Day of Infamy\" Address (December 8, 1941)",
+    "skill": "craft_and_perspective",
+    "skill_name": "Author's Craft, Character & Perspective",
+    "target_grade": 10,
+    "band_label": "Band 10.2",
+    "learning_goal": "Students will see how Roosevelt’s formal address, repeated emphasis on deliberate planning, and moral language work together to create outrage and a persuasive call for war.",
+    "skill_frame": "Author's craft: analyze how rhetorical choices shape perspective and purpose.",
+    "attribution": "Roosevelt, Franklin D. Address to Congress Requesting a Declaration of War with Japan (December 8, 1941). U.S. Government work (public domain), via Wikisource.",
+    "source_url": "https://en.wikisource.org/wiki/Pearl_Harbor_speech",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "Mr. Vice President, Mr. Speaker, members of the Senate and the House of Representatives: Yesterday, December 7th, 1941—a date which will live in infamy—the United States of America was suddenly and deliberately attacked by naval and air forces of the Empire of Japan.\n\nThe United States was at peace with that nation, and, at the solicitation of Japan, was still in conversation with its Government and its Emperor looking toward the maintenance of peace in the Pacific. Indeed, one hour after Japanese air squadrons had commenced bombing in the American island of Oahu, the Japanese Ambassador to the United States and his colleague delivered to our Secretary of State a formal reply to a recent American message. And while this reply stated that it seemed useless to continue the existing diplomatic negotiations, it contained no threat or hint of war or of armed attack.",
+    "part_2": "It will be recorded that the distance of Hawaii from Japan makes it obvious that the attack was deliberately planned many days or even weeks ago. During the intervening time the Japanese Government has deliberately sought to deceive the United States by false statements and expressions of hope for continued peace.\n\nThe attack yesterday on the Hawaiian Islands has caused severe damage to American naval and military forces. I regret to tell you that very many American lives have been lost. In addition American ships have been reported torpedoed on the high seas between San Francisco and Honolulu.\n\nJapan has, therefore, undertaken a surprise offensive extending throughout the Pacific area. The facts of yesterday and today speak for themselves. The people of the United States have already formed their opinions and well understand the implications to the very life and safety of our nation.\n\nAs Commander-in-Chief of the Army and Navy, I have directed that all measures be taken for our defense.",
+    "part_3": "But always will our whole nation remember the character of the onslaught against us. No matter how long it may take us to overcome this premeditated invasion, the American people in their righteous might will win through to absolute victory.\n\nI believe that I interpret the will of the Congress and of the people when I assert that we will not only defend ourselves to the uttermost but will make it very certain that this form of treachery shall never again endanger us.\n\nHostilities exist. There is no blinking at the fact that our people, our territory and our interests are in grave danger.\n\nWith confidence in our armed forces—with the unbounding determination of our people—we will gain the inevitable triumph—so help us God.\n\nI ask that the Congress declare that since the unprovoked and dastardly attack by Japan on Sunday, December 7th, 1941, a state of war has existed between the United States and the Japanese Empire.\n\nThis work is in the public domain in the United States because it is a work of the United States federal government (see 17 U.S.C. 105)."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does Roosevelt’s description of December 7th as “a date which will live in infamy” shape the tone of his address?",
+      "watch_for": "Notice the phrase “date which will live in infamy” and its placement at the start of the speech.",
+      "target_clue": "Yesterday, December 7th, 1941—a date which will live in infamy—the United States of America was suddenly and deliberately attacked by naval and air forces of the Empire of Japan.",
+      "coaching_guidance": "Guide the student to see how labeling the day as infamy signals moral condemnation and historic weight.",
+      "grading": {
+        "core_idea": "Calling the date ‘infamy’ frames the attack as a disgraceful, shocking act, creating a tone of moral outrage.",
+        "accept_ideas": [
+          "It condemns the attack as a disgraceful event, heightening moral outrage.",
+          "The label casts the day as a shameful moment in history, setting a condemnatory tone.",
+          "By calling it ‘infamy,’ Roosevelt signals that the attack is a moral outrage."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "value-laden label",
+            "terms": [
+              "infamy",
+              "disgrace",
+              "outrage",
+              "shocking"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "suddenly",
+              "deliberately",
+              "attacked",
+              "naval",
+              "air",
+              "forces"
+            ],
+            "note": "These details describe the attack but do not explain the tonal effect of the ‘infamy’ label."
+          }
+        ],
+        "not_required": [
+          "the specific mention of naval and air forces",
+          "the exact calendar date"
+        ],
+        "confirm": "The infamy label casts the attack as a disgrace, setting a tone of outrage.",
+        "miss_explanation": "By calling the day ‘infamy,’ Roosevelt condemns the attack and establishes a tone of moral outrage."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best reflects the effect of calling the date ‘infamy’?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It condemns the attack as a disgraceful act, heightening moral outrage."
+          },
+          {
+            "key": "B",
+            "text": "It simply notes the calendar date without any judgment."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A directly links the label ‘infamy’ to condemnation and outrage, which matches the passage.",
+        "why_wrong": "Option B ignores the evaluative language that Roosevelt uses."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What purpose does the repeated use of the word “deliberately” serve in the passage?",
+      "watch_for": "Find the two sentences that contain ‘deliberately’ and consider why they are paired.",
+      "target_clue": "It will be recorded that the distance of Hawaii from Japan makes it obvious that the attack was deliberately planned many days or even weeks ago. During the intervening time the Japanese Government has deliberately sought to deceive the United States by false statements and expressions of hope for continued peace.",
+      "coaching_guidance": "Guide the student to link the repetition to emphasis on planning and deception.",
+      "grading": {
+        "core_idea": "Repeating ‘deliberately’ stresses that the attack was premeditated and that Japan intentionally misled the United States.",
+        "accept_ideas": [
+          "The repetition underscores that Japan acted with forethought and deceit.",
+          "By using ‘deliberately’ twice, Roosevelt highlights intentional planning and deception.",
+          "The word’s repetition signals that the assault was a calculated, purposeful act."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "emphasis on premeditation",
+            "terms": [
+              "deliberately",
+              "planned",
+              "deceive",
+              "false",
+              "hope"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "distance",
+              "Hawaii",
+              "Japan",
+              "obvious"
+            ],
+            "note": "The geographic observation is factual but does not explain the rhetorical purpose of the repeated word."
+          }
+        ],
+        "not_required": [
+          "the phrase “many days or even weeks ago”",
+          "the mention of “expressions of hope for continued peace”"
+        ],
+        "confirm": "The repetition underscores intentional planning and deception.",
+        "miss_explanation": "By repeating ‘deliberately,’ Roosevelt highlights that the attack was pre-planned and that Japan acted with intentional deceit."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures the purpose of the repeated word “deliberately”?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The repetition is merely stylistic, adding rhythm but no substantive meaning."
+          },
+          {
+            "key": "B",
+            "text": "The repetition underscores that Japan’s attack was intentionally planned and that its government sought to deceive the United States."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B correctly identifies the rhetorical effect of emphasizing premeditation and deception.",
+        "why_wrong": "Option A treats the repetition as decorative rather than purposeful."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does Roosevelt appeal to the American public’s existing judgment about the attack?",
+      "watch_for": "Look for statements about “facts speak for themselves” and “people have already formed their opinions.”",
+      "target_clue": "The facts of yesterday and today speak for themselves. The people of the United States have already formed their opinions and well understand the implications to the very life and safety of our nation.",
+      "coaching_guidance": "Help the student see how the speaker asserts a shared consensus to strengthen his argument.",
+      "grading": {
+        "core_idea": "He asserts that the evidence is clear and that the public already understands the danger, thereby building a sense of common agreement to support war.",
+        "accept_ideas": [
+          "He claims the facts are evident and Americans already recognize the threat, creating a shared urgency.",
+          "Roosevelt emphasizes that the public has formed opinions based on clear facts, reinforcing consensus for action.",
+          "By stating that the facts speak for themselves, he shows that the nation already agrees on the need to respond."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "assertion of consensus",
+            "terms": [
+              "formed",
+              "opinions",
+              "implications",
+              "danger",
+              "consensus",
+              "already",
+              "facts",
+              "speak"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "severe",
+              "damage",
+              "American",
+              "naval",
+              "military",
+              "forces"
+            ],
+            "note": "The damage description is factual but does not address the appeal to public judgment."
+          }
+        ],
+        "not_required": [
+          "the exact number of American lives lost",
+          "the specific locations of torpedoed ships"
+        ],
+        "confirm": "He claims the public already understands the threat, so Congress need not persuade them.",
+        "miss_explanation": "Roosevelt emphasizes that the evidence is obvious and that Americans already grasp the implications, creating a shared sense of urgency."
+      },
+      "two_choices": {
+        "prompt": "Which statement best reflects Roosevelt’s appeal to public judgment?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He says the public already understands the threat, so Congress need not persuade them."
+          },
+          {
+            "key": "B",
+            "text": "He suggests the public is still uncertain and needs more information."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A matches the passage’s claim that the facts speak for themselves and people have formed opinions.",
+        "why_wrong": "Option B contradicts the explicit statement about already-formed opinions."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "In the concluding section, how does Roosevelt’s language about “righteous might” and “absolute victory” function?",
+      "watch_for": "Identify the moral adjectives and the promise of victory.",
+      "target_clue": "But always will our whole nation remember the character of the onslaught against us. No matter how long it may take us to overcome this premeditated invasion, the American people in their righteous might will win through to absolute victory.",
+      "coaching_guidance": "Guide the student to interpret the moral framing as a rallying call.",
+      "grading": {
+        "core_idea": "He uses moral language to portray the war as a just cause that will inevitably lead to victory, motivating the nation.",
+        "accept_ideas": [
+          "The phrasing casts the conflict as morally right and destined to succeed, urging collective resolve.",
+          "By invoking ‘righteous might’ and ‘absolute victory,’ Roosevelt frames the fight as a just battle that will be won.",
+          "The moral diction presents the war as a righteous undertaking with an assured triumph."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "moral rallying language",
+            "terms": [
+              "righteous",
+              "victory",
+              "onslaught",
+              "character",
+              "will win",
+              "absolute"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "premeditated",
+              "invasion",
+              "overcome",
+              "long",
+              "take"
+            ],
+            "note": "These describe the difficulty of the conflict but do not explain the moral framing."
+          }
+        ],
+        "not_required": [
+          "the exact length of time it may take to overcome the invasion",
+          "the specific description of the onslaught’s character"
+        ],
+        "confirm": "The moral language frames the conflict as just and destined to succeed.",
+        "miss_explanation": "By invoking ‘righteous might’ and ‘absolute victory,’ Roosevelt casts the war as a moral battle that the nation will inevitably win."
+      },
+      "two_choices": {
+        "prompt": "Which description best captures the function of the moral language in this passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He describes the conflict in neutral, strategic terms."
+          },
+          {
+            "key": "B",
+            "text": "He emphasizes moral righteousness and inevitable triumph to inspire the nation."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B reflects the passage’s use of ‘righteous might’ and ‘absolute victory’ as a rallying appeal.",
+        "why_wrong": "Option A ignores the explicit moral framing."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the entire excerpt, how do Roosevelt’s formal address, the repeated emphasis on deliberate planning, and the moral framing together build moral outrage and a call to action?",
+      "watch_for": "Connect the opening label of ‘infamy,’ the repeated ‘deliberately,’ and the later moral language about ‘righteous might.’",
+      "target_clue": "Yesterday, December 7th, 1941—a date which will live in infamy—the United States of America was suddenly and deliberately attacked by naval and air forces of the Empire of Japan. ... It will be recorded that the distance of Hawaii from Japan makes it obvious that the attack was deliberately planned many days or even weeks ago. ... the American people in their righteous might will win through to absolute victory.",
+      "coaching_guidance": "Help the student see how each rhetorical move contributes to a unified persuasive strategy.",
+      "grading": {
+        "core_idea": "Roosevelt combines a formal congressional address, the label of ‘infamy,’ repeated emphasis on deliberate planning, and moral language about righteous might to generate moral outrage and compel Congress to declare war.",
+        "accept_ideas": [
+          "The speech’s opening address and ‘infamy’ label condemn the attack, the repeated ‘deliberately’ stresses premeditation, and the moral diction frames the war as a just cause, together urging a declaration of war.",
+          "By formally addressing Congress, calling the day ‘infamy,’ emphasizing that the assault was deliberately planned, and invoking righteous victory, Roosevelt creates outrage and a clear call for action."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "formal address and labeling",
+            "terms": [
+              "Vice President",
+              "Speaker",
+              "Congress",
+              "infamy",
+              "date",
+              "address",
+              "declaration"
+            ]
+          },
+          {
+            "label": "moral framing and call to action",
+            "terms": [
+              "righteous",
+              "victory",
+              "treachery",
+              "declare",
+              "war",
+              "outrage",
+              "action"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Japanese Ambassador",
+              "formal reply",
+              "Secretary of State"
+            ],
+            "note": "These diplomatic details are factual but do not illustrate the overall persuasive strategy."
+          }
+        ],
+        "not_required": [
+          "the exact number of ships torpedoed between San Francisco and Honolulu",
+          "the specific phrase ‘unbounding determination’"
+        ],
+        "confirm": "The speech’s formal address, repeated emphasis on deliberate planning, and moral language together create outrage and a clear call for war.",
+        "miss_explanation": "Roosevelt’s formal opening, the repeated emphasis on deliberate planning, and the moral framing of the conflict combine to condemn the attack and urge Congress to declare war."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures how the rhetorical moves work together to spur a war declaration?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The speech combines formal address, repeated emphasis on deliberate planning, and moral language to generate outrage and urge Congress to declare war."
+          },
+          {
+            "key": "B",
+            "text": "The speech mainly recounts factual details without urging any specific action."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A accurately reflects the combined effect of the address, the ‘deliberately’ repetitions, and the moral framing.",
+        "why_wrong": "Option B ignores the explicit call for war and the persuasive language."
+      }
+    }
+  ]
+}

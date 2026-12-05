@@ -1,0 +1,367 @@
+{
+  "schema_version": 5,
+  "lesson_id": "text_structure_band_9_2_0112",
+  "meta": {
+    "title": "El Niño Rains Paint the Atacama",
+    "skill": "text_structure",
+    "skill_name": "Text Structure, Sequence & Cause-Effect",
+    "target_grade": 9,
+    "band_label": "Band 9.2",
+    "learning_goal": "Identify and trace the cause-effect sequence that produced the 2026 Atacama desert bloom, from El Niño atmospheric changes through storm events to the extensive flowering observed by satellite.",
+    "skill_frame": "Analyze a multi-step cause-effect chain in a scientific narrative",
+    "attribution": "NASA Science. \"El Niño Rains Paint the Atacama\" (2026-11-19). U.S. Government work (public domain).",
+    "source_url": "https://science.nasa.gov/earth/earth-observatory/el-nino-rains-paint-the-atacama/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "Parts of the Atacama Desert in northern Chile, normally one of the driest places on Earth, turned red-purple, green, and white in austral spring 2026 following an unusually wet winter. The rain woke seeds lying dormant in the soil, setting off what scientists say may be the most extensive desierto florido, or “flowering desert,” of the satellite era.\n\nThe rains came as El Niño was strengthening in the tropical Pacific. During an El Niño, the subtropical Pacific high that normally keeps the region dry weakens, while a blocking high tends to form in the South Pacific near the tip of South America. Together, these shifts push the Southern Hemisphere storm track equatorward.\n\nBeginning in mid-July, a series of storm fronts fed by an atmospheric river brought one of the heaviest July rain events in decades to a long stretch of Chile, from the Atacama region south to Los Lagos, according to Chile’s national weather service (Dirección Meteorológica de Chile). In August, back-to-back winter storms blanketed parts of the Atacama Desert in rare snow.\n\nThe spring blooms that followed are visible in these satellite image pairs, which show the desert at different stages of flowering on September 14 (left) and on October 24 (right). The OLI (Operational Land Imager) on Landsat 8 acquired the September images, and the OLI on Landsat 9 acquired the October images.",
+    "part_2": "The pair above shows a part of the desert about 30 kilometers (20 miles) southwest of Copiapó, near the eastern sector of Desierto Florido National Park. The red-purple areas prominent in the October 24 scene are vast blooms of pata de guanaco, most likely Cistanthe longiscapa or another Cistanthe species, according to Roberto Chávez, a remote sensing scientist at Pontificia Universidad Católica de Valparaíso.\n\nChávez and colleagues photographed the Cistanthe blooms (above) in the area that same day. They were in the field to study the bloom with satellite data, drones, and digital cameras. The project aims to use these data to map how the bloom’s biodiversity changes across space and over time, to inform land-use planners and conservation managers.\n\nThe pair below shows another part of the blooming desert, about 50 kilometers (30 miles) southwest of Copiapó. It lies within a priority area of the desert cited for its biological significance, including the flowering landscape.\n\nCistanthe is abundant here in the October view, but the September scene (left) reveals another desert beauty. The green areas capped with white are blooms of suspiros, or Nolana, probably Nolana baccata, according to Andres Moreira-Muñoz, a scientist at Pontificia Universidad Católica de Valparaíso who studies plant geography. The researchers photographed the Nolana-covered hillsides below on September 24, 2026.",
+    "part_3": "Satellite data have been key to understanding the Atacama’s blooms. A 2014 study used Landsat observations to map where flowering and fog-fed plants grow around the Copiapó dune field. And a 2019 study used NASA’s long-term vegetation record to identify 13 Atacama Desert blooms between 1981 and 2015.\n\nCompared with those past blooms, the 2026 event stands out. “This instance of the ‘blooming desert’ phenomenon appears to be the most significant to date—in terms of its extent, intensity, and duration,” Moreira-Muñoz said, “at least since we began using remote sensing.”\n\nNASA Earth Observatory images by Michala Garrison, using Landsat data from the U.S. Geological Survey. Photos by Matías Pérez-Evens and Roberto O. Chávez/LabGRS-Instituto de Geografía- Pontificia Universidad Católica de Valparaíso, Chile, acquired during Fondecyt Regular Project 1251184 (ANID, Chile): Spatiotemporal variation of Flowering Desert biodiversity via multispectral remote sensing. Story by Kathryn Hansen.\n\nStay up-to-date with the latest content from NASA as we explore the universe and discover more about our home planet.\n\nBack-to-back winter storms in August 2026 brought snowfall to northern Chile, from the Andes to near the Pacific coast.\n\nThe coastal dune field in Brazil looks like a desert but fills with freshwater lagoons every year.\n\nNASA's Earth Observatory brings you the Earth, every day, with in-depth stories and stunning imagery."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What atmospheric change during El Niño helped shift the storm track toward the Atacama?",
+      "watch_for": "Notice which high-pressure systems are described as changing and consider how that would affect storm movement.",
+      "target_clue": "During an El Niño, the subtropical Pacific high that normally keeps the region dry weakens, while a blocking high tends to form in the South Pacific near the tip of South America.",
+      "coaching_guidance": "Accept answers that mention the weakening subtropical high and the formation of a blocking high as the reason storms moved equatorward. If a student cites temperature alone, point back to the high-pressure description.",
+      "grading": {
+        "core_idea": "The subtropical Pacific high weakens and a blocking high forms, pushing the Southern Hemisphere storm track equatorward.",
+        "accept_ideas": [
+          "The subtropical high weakens and a new blocking high appears, moving storms toward the equator.",
+          "A weakening high and a blocking high shift the storm track southward.",
+          "Changes in the subtropical and blocking highs push storms closer to the Atacama."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "high-pressure changes",
+            "terms": [
+              "subtropical",
+              "high",
+              "weakens",
+              "blocking",
+              "high",
+              "forms",
+              "storm",
+              "track",
+              "equatorward"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "rain woke seeds",
+              "dormant",
+              "soil"
+            ],
+            "note": "The passage notes seeds waking later, but that does not explain the atmospheric shift."
+          }
+        ],
+        "not_required": [
+          "the tip of South America",
+          "El Niño"
+        ],
+        "confirm": "Exactly. The weakening subtropical high and the new blocking high move the storm track toward the equator.",
+        "miss_explanation": "The passage says the subtropical high weakens and a blocking high forms, which together push the storm track equatorward."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two explanations for why storms reached the Atacama during El Niño:",
+        "options": [
+          {
+            "key": "A",
+            "text": "The subtropical high weakens and a blocking high forms, shifting the storm track equatorward."
+          },
+          {
+            "key": "B",
+            "text": "Warmer ocean water directly creates rain over the desert."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage links the weakening high and the blocking high to the equatorward shift of storms.",
+        "why_wrong": "Temperature alone is not mentioned as the mechanism for moving storms in the text."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How did the heavy July rain reach the Atacama region?",
+      "watch_for": "Look for the description of the weather system that delivered the rain.",
+      "target_clue": "Beginning in mid-July, a series of storm fronts fed by an atmospheric river brought one of the heaviest July rain events in decades to a long stretch of Chile, from the Atacama region south to Los Lagos, according to Chile’s national weather service (Dirección Meteorológica de Chile).",
+      "coaching_guidance": "Accept answers that identify storm fronts carried by an atmospheric river as the source of the heavy July rain. If a student mentions isolated thunderstorms, redirect to the atmospheric-river description.",
+      "grading": {
+        "core_idea": "Storm fronts supplied by an atmospheric river delivered an unusually heavy July rain across the Atacama.",
+        "accept_ideas": [
+          "An atmospheric river fed a series of storm fronts that produced the heavy July rain.",
+          "Storm fronts carried by an atmospheric river brought the July rain event.",
+          "The atmospheric river’s storm fronts caused the intense July precipitation."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "atmospheric river storms",
+            "terms": [
+              "atmospheric",
+              "river",
+              "storm",
+              "fronts",
+              "heavy",
+              "rain",
+              "July"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "snow",
+              "August",
+              "winter storms"
+            ],
+            "note": "Snowfall in August is mentioned later but does not explain the July rain."
+          }
+        ],
+        "not_required": [
+          "Dirección Meteorológica de Chile",
+          "Los Lagos"
+        ],
+        "confirm": "Correct. The atmospheric river’s storm fronts brought the heavy July rain to the desert.",
+        "miss_explanation": "The passage says a series of storm fronts fed by an atmospheric river produced one of the heaviest July rain events."
+      },
+      "two_choices": {
+        "prompt": "Choose the explanation that matches the passage for the July rain:",
+        "options": [
+          {
+            "key": "A",
+            "text": "Dry winds from the interior lifted dust clouds that were mistaken for precipitation."
+          },
+          {
+            "key": "B",
+            "text": "Storm fronts carried by an atmospheric river delivered the heavy July rain."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The text explicitly links the atmospheric river and storm fronts to the July rain event.",
+        "why_wrong": "Dry winds and dust clouds are not mentioned as the source of the July rain."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Which plant species dominated the red-purple blooms seen in the October 24 satellite image?",
+      "watch_for": "Identify the scientific name linked to the red-purple coloration.",
+      "target_clue": "The red-purple areas prominent in the October 24 scene are vast blooms of pata de guanaco, most likely Cistanthe longiscapa or another Cistanthe species, according to Roberto Chávez, a remote sensing scientist at Pontificia Universidad Católica de Valparaíso.",
+      "coaching_guidance": "Accept answers that name Cistanthe (especially Cistanthe longiscapa) as the dominant red-purple bloom. If a student mentions Nolana, note that Nolana appears in the green-white areas, not the red-purple ones.",
+      "grading": {
+        "core_idea": "The red-purple blooms are primarily Cistanthe longiscapa (pata de guanaco).",
+        "accept_ideas": [
+          "Cistanthe longiscapa (pata de guanaco) dominates the red-purple areas.",
+          "The red-purple blooms are vast Cistanthe species, likely C. longiscapa.",
+          "Cistanthe, probably C. longiscapa, is the main plant in the October red-purple scene."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "dominant bloom species",
+            "terms": [
+              "Cistanthe",
+              "longiscapa",
+              "pata",
+              "guanaco",
+              "red-purple",
+              "bloom"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Nolana",
+              "green",
+              "white",
+              "suspiros"
+            ],
+            "note": "Nolana appears in the September image, not the October red-purple bloom."
+          }
+        ],
+        "not_required": [
+          "Roberto Chávez",
+          "remote sensing scientist"
+        ],
+        "confirm": "Exactly. The red-purple blooms are vast Cistanthe (pata de guanaco) flowers.",
+        "miss_explanation": "The passage identifies the red-purple areas as blooms of Cistanthe longiscapa (pata de guanaco)."
+      },
+      "two_choices": {
+        "prompt": "Select the plant that accounts for the October red-purple coloration:",
+        "options": [
+          {
+            "key": "A",
+            "text": "Cistanthe (pata de guanaco), likely C. longiscapa."
+          },
+          {
+            "key": "B",
+            "text": "Nolana (suspiros), likely N. baccata."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage directly links the red-purple areas to Cistanthe longiscapa.",
+        "why_wrong": "Nolana is described for the green-white hillsides in September, not the October red-purple scene."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How do scientists characterize the 2026 bloom relative to earlier recorded events?",
+      "watch_for": "Find the quotation that compares the 2026 event to past observations.",
+      "target_clue": "“This instance of the ‘blooming desert’ phenomenon appears to be the most significant to date—in terms of its extent, intensity, and duration,” Moreira-Muñoz said, “at least since we began using remote sensing.”",
+      "coaching_guidance": "Accept answers that note the 2026 bloom is the most extensive, intense, and long-lasting bloom recorded by remote sensing. If a student only mentions one of those aspects, still accept as partial but guide toward the three-part description.",
+      "grading": {
+        "core_idea": "The 2026 bloom is the most significant recorded event in extent, intensity, and duration.",
+        "accept_ideas": [
+          "It is the largest, most intense, and longest-lasting bloom observed by remote sensing.",
+          "Scientists say the 2026 event tops all previous blooms in size, strength, and length.",
+          "The 2026 flowering is described as the most extensive, intense, and durable to date."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "significance criteria",
+            "terms": [
+              "extent",
+              "intensity",
+              "duration",
+              "most",
+              "significant",
+              "recorded"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Satellite data",
+              "key",
+              "understanding",
+              "blooms"
+            ],
+            "note": "The passage notes satellite data are important, but that does not address the comparative significance."
+          }
+        ],
+        "not_required": [
+          "2014 study",
+          "2019 study"
+        ],
+        "confirm": "Correct. Scientists call the 2026 bloom the most extensive, intense, and long-lasting on record.",
+        "miss_explanation": "The quoted scientist says the 2026 event is the most significant to date in terms of extent, intensity, and duration."
+      },
+      "two_choices": {
+        "prompt": "Choose the statement that matches the scientists’ assessment of the 2026 bloom:",
+        "options": [
+          {
+            "key": "A",
+            "text": "It is similar in size to the 2014 bloom."
+          },
+          {
+            "key": "B",
+            "text": "It is the largest, most intense, and longest-lasting bloom recorded by remote sensing."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly describes the 2026 event as the most significant in extent, intensity, and duration.",
+        "why_wrong": "The text does not compare the 2026 bloom as being similar to the 2014 event."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the cause-effect chain that produced the extensive 2026 desert flowering, from atmospheric conditions to the satellite observations.",
+      "watch_for": "Connect the atmospheric changes, the storm-driven rain, the seed awakening, and the resulting bloom that scientists deem unprecedented.",
+      "target_clue": "During an El Niño, the subtropical Pacific high that normally keeps the region dry weakens, while a blocking high tends to form in the South Pacific near the tip of South America. ... Beginning in mid-July, a series of storm fronts fed by an atmospheric river brought one of the heaviest July rain events in decades to a long stretch of Chile, from the Atacama region south to Los Lagos, according to Chile’s national weather service (Dirección Meteorológica de Chile). ... The red-purple areas prominent in the October 24 scene are vast blooms of pata de guanaco, most likely Cistanthe longiscapa or another Cistanthe species, according to Roberto Chávez, a remote sensing scientist at Pontificia Universidad Católica de Valparaíso. ... “This instance of the ‘blooming desert’ phenomenon appears to be the most significant to date—in terms of its extent, intensity, and duration,” Moreira-Muñoz said, “at least since we began using remote sensing.”",
+      "coaching_guidance": "Accept answers that mention (1) El Niño weakening the subtropical high and creating a blocking high, (2) atmospheric-river storm fronts delivering heavy July rain, (3) rain waking dormant seeds and producing massive Cistanthe blooms, and (4) scientists describing the event as the most extensive, intense, and long-lasting bloom recorded.",
+      "grading": {
+        "core_idea": "El Niño altered pressure patterns, leading to atmospheric-river storms that produced heavy rain, which awakened dormant seeds and generated a vast Cistanthe bloom that scientists label the most extensive, intense, and long-lasting desert flowering recorded.",
+        "accept_ideas": [
+          "The weakening subtropical high and new blocking high during El Niño shifted storm tracks, an atmospheric river brought heavy July rain, the rain triggered massive Cistanthe blooms, and researchers say the 2026 event is the most extensive, intense, and long-lasting on record.",
+          "El Niño changed high-pressure systems, causing an atmospheric river to deliver heavy rain that woke seeds, leading to a huge Cistanthe flowering that is considered the most significant bloom in extent, intensity, and duration."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "atmospheric drivers",
+            "terms": [
+              "El",
+              "Niño",
+              "subtropical",
+              "high",
+              "weakens",
+              "blocking",
+              "high",
+              "storm",
+              "track",
+              "equatorward",
+              "atmospheric",
+              "river",
+              "storm",
+              "fronts",
+              "rain"
+            ]
+          },
+          {
+            "label": "bloom outcome",
+            "terms": [
+              "Cistanthe",
+              "pata",
+              "guanaco",
+              "red-purple",
+              "bloom",
+              "extent",
+              "intensity",
+              "duration",
+              "most",
+              "significant"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "snow",
+              "August",
+              "winter storms"
+            ],
+            "note": "Snowfall is mentioned later but does not belong to the cause-effect chain for the flowering."
+          }
+        ],
+        "not_required": [
+          "Landsat image dates",
+          "Roberto Chávez"
+        ],
+        "confirm": "Exactly. The passage links El Niño pressure changes, atmospheric-river storms, heavy rain, seed awakening, and a record-breaking Cistanthe bloom.",
+        "miss_explanation": "The text describes a chain: El Niño weakens the subtropical high and creates a blocking high, an atmospheric river brings heavy rain, the rain awakens dormant seeds producing massive Cistanthe blooms, and scientists call the 2026 event the most extensive, intense, and long-lasting desert flowering recorded."
+      },
+      "two_choices": {
+        "prompt": "Which summary best reflects the passage’s cause-effect sequence for the 2026 bloom?",
+        "options": [
+          {
+            "key": "A",
+            "text": "El Niño altered pressure patterns, an atmospheric-river storm delivered heavy rain, the rain awakened dormant seeds, and the resulting Cistanthe bloom is the most extensive, intense, and long-lasting event recorded."
+          },
+          {
+            "key": "B",
+            "text": "A rise in regional temperature alone caused the desert to flower without any involvement of storms or atmospheric pressure changes."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A follows the chain of atmospheric changes, storm-driven rain, seed awakening, and the unprecedented bloom described in the passage.",
+        "why_wrong": "Option B introduces a temperature-only cause that the passage never mentions."
+      }
+    }
+  ]
+}

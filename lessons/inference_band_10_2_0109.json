@@ -1,0 +1,331 @@
+{
+  "schema_version": 5,
+  "lesson_id": "inference_band_10_2_0109",
+  "meta": {
+    "title": "From \"Up From Slavery\": The Struggle for an Education",
+    "skill": "inference",
+    "skill_name": "Making Inferences",
+    "target_grade": 10,
+    "band_label": "Band 10.2",
+    "learning_goal": "Use textual evidence to infer how Booker T. Washington’s early observations of the Hampton Institute and Mrs. Ruffner’s household reveal the motivations and disciplined values that shape his lifelong ambition.",
+    "skill_frame": "Infer meaning from explicit textual evidence",
+    "attribution": "Washington, Booker T. Up From Slavery (1901), Chapter 3. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/Up_From_Slavery/Chapter_3",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "ONE day, while at work in the coal-mine, I happened to overhear two miners talking about a great school for coloured people somewhere in Virginia. This was the first time that I had ever heard anything about any kind of school or college that was more pretentious than the little coloured school in our town.\n\nIn the darkness of the mine I noiselessly crept as close as I could to the two men who were talking. I heard one tell the other that not only was the school established for the members of my race, but that opportunities were provided by which poor but worthy students could work out all or a part of the cost of board, and at the same time be taught some trade or industry.\n\nAs they went on describing the school, it seemed to me that it must be the greatest place on earth, and not even Heaven presented more attractions for me at that time than did the Hampton Normal and Agricultural Institute in Virginia, about which these men were talking. I resolved at once to go to that school, although I had no idea where it was, or how many miles away, or how I was going to reach it; I remembered only that I was on fire constantly with one ambition, and that was to go to Hampton. This thought was with me day and night.",
+    "part_2": "After hearing of the Hampton Institute, I continued to work for a few months longer in the coal-mine. While at work there, I heard of a vacant position in the household of General Lewis Ruffner, the owner of the salt-furnace and coal-mine. Mrs. Viola Ruffner, the wife of General Ruffner, was a \"Yankee\" woman from Vermont. Mrs. Ruffner had a reputation all through the vicinity for being very strict with her servants, and especially with the boys who tried to serve her. Few of them had remained with her more than two or three weeks. They all left with the same excuse: she was too strict. I decided, however, that I would rather try Mrs. Ruffner's house than remain in the coal-mine, and so my mother applied to her for the vacant position. I was hired at a salary of $5 per month.\n\nI had heard so much about Mrs. Ruffner's severity that I was almost afraid to see her, and trembled when I went into her presence. I had not lived with her many weeks, however, before I began to understand her. I soon began to learn that, first of all, she wanted everything kept clean about her, that she wanted things done promptly and systematically, and that at the bottom of everything she wanted absolute honestly and frankness. Nothing must be sloven or slipshod; every door, every fence, must be kept in repair.",
+    "part_3": "I cannot now recall how long I lived with Mrs. Ruffner before going to Hampton, but I think it must have been a year and a half. At any rate, I here repeat what I have said more than once before, that the lessons that I learned in the home of Mrs. Ruffner were as valuable to me as any education I have ever gotten anywhere since. Even to this day I never see bits of paper scattered around a house or in the street that I do not want to pick them up at once. I never see a filthy yard that I do not want to clean it, a paling off of a fence that I do not want to put it on, an unpainted or unwhitewashed house that I do not want to paint or whitewash it, or a button off one's clothes, or a grease-spot on them or on a floor, that I do not want to call attention to it."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "From Washington’s own words in Part 1, what can you infer about the intensity of his desire to attend the school he heard about?",
+      "watch_for": "Notice the metaphorical language describing his feeling.",
+      "target_clue": "I was on fire constantly with one ambition, and that was to go to Hampton.",
+      "coaching_guidance": "Direct the student to the sentence where Washington describes his feeling as being “on fire” with ambition.",
+      "grading": {
+        "core_idea": "Washington feels an intense, all-consuming ambition to attend the Hampton Institute.",
+        "accept_ideas": [
+          "He has a burning, constant desire to go to Hampton.",
+          "His ambition to attend the school is described as a fire that never goes out.",
+          "He is driven by a fierce, unrelenting goal to reach the institute."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Missing explanation of how his feeling shows intensity",
+            "terms": [
+              "ambition",
+              "fire",
+              "intense",
+              "Hampton"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "great school for coloured people",
+              "pretentious",
+              "little coloured school"
+            ],
+            "note": "These details appear in Part 1 but do not answer the question about the intensity of his desire."
+          }
+        ],
+        "not_required": [
+          "the mention that the school offered trade instruction"
+        ],
+        "confirm": "Exactly, his desire is described as a constant fire of ambition.",
+        "miss_explanation": "He does not simply want a new job; the passage says he is “on fire” with ambition to go to Hampton."
+      },
+      "two_choices": {
+        "prompt": "Which reading matches the passage’s depiction of his desire?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He feels a burning, constant ambition to attend Hampton."
+          },
+          {
+            "key": "B",
+            "text": "He is mildly interested and hopes to maybe consider the school later."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The quoted sentence states he is “on fire constantly” with the ambition to go to Hampton.",
+        "why_wrong": "The passage does not suggest a mild or tentative interest; it emphasizes an intense, ongoing fire of ambition."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does Washington evaluate the school after hearing the miners’ description in Part 1?",
+      "watch_for": "Look for superlative language that compares the school to other places.",
+      "target_clue": "it seemed to me that it must be the greatest place on earth, and not even Heaven presented more attractions for me at that time than did the Hampton Normal and Agricultural Institute in Virginia",
+      "coaching_guidance": "Point the student to the clause where Washington calls the institute the “greatest place on earth.”",
+      "grading": {
+        "core_idea": "He infers the school is the most desirable place imaginable, surpassing even heavenly attractions.",
+        "accept_ideas": [
+          "He believes the institute is the greatest place on earth, more attractive than Heaven.",
+          "Washington judges the school to be the ultimate destination, beyond any other allure.",
+          "He sees the Hampton Institute as the most appealing place he could imagine."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Missing comparison to other places",
+            "terms": [
+              "greatest",
+              "place",
+              "earth",
+              "Heaven",
+              "attractions"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "poor but worthy students could work out all or a part of the cost of board",
+              "be taught some trade or industry"
+            ],
+            "note": "These details describe the school’s offerings but do not answer how Washington evaluates it."
+          }
+        ],
+        "not_required": [
+          "the fact that the school was established for members of his race"
+        ],
+        "confirm": "Exactly, he calls the school the greatest place on earth, even more attractive than Heaven.",
+        "miss_explanation": "He does not merely note the school’s practical benefits; he elevates it to the highest possible value."
+      },
+      "two_choices": {
+        "prompt": "Which reading accurately captures Washington’s evaluation of the school?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He thinks the school is an ordinary institution with modest benefits."
+          },
+          {
+            "key": "B",
+            "text": "He believes the school is the greatest place on earth, more attractive than Heaven."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly says it “must be the greatest place on earth, and not even Heaven presented more attractions.”",
+        "why_wrong": "Option A ignores the superlative language Washington uses to describe the institute."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Based on Washington’s observations in Part 2, what can you infer about Mrs. Ruffner’s core values as a household manager?",
+      "watch_for": "Notice the repeated emphasis on cleanliness, promptness, and honesty.",
+      "target_clue": "she wanted everything kept clean about her, that she wanted things done promptly and systematically, and that at the bottom of everything she wanted absolute honestly and frankness. Nothing must be sloven or slipshod; every door, every fence, must be kept in repair.",
+      "coaching_guidance": "Guide the student to the sentence that lists her expectations for order, speed, and truthfulness.",
+      "grading": {
+        "core_idea": "Mrs. Ruffner values meticulous cleanliness, prompt systematic work, and absolute honesty.",
+        "accept_ideas": [
+          "She prioritizes a clean, orderly environment.",
+          "Ruffner demands prompt, systematic action and complete honesty.",
+          "Her core values are cleanliness, efficiency, and frankness."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Missing detail of her standards for order and honesty",
+            "terms": [
+              "clean",
+              "prompt",
+              "systematic",
+              "honesty",
+              "repair"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "she had a reputation all through the vicinity for being very strict with her servants",
+              "few of them had remained with her more than two or three weeks"
+            ],
+            "note": "These statements describe her reputation but do not specify the values she enforces."
+          }
+        ],
+        "not_required": [
+          "the salary of $5 per month"
+        ],
+        "confirm": "Exactly, she insists on cleanliness, efficiency, and absolute honesty.",
+        "miss_explanation": "He does not simply note her strictness; the passage details the specific values she demands."
+      },
+      "two_choices": {
+        "prompt": "Which inference best reflects Mrs. Ruffner’s priorities according to the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She prioritizes cleanliness, efficiency, and honesty in the household."
+          },
+          {
+            "key": "B",
+            "text": "She mainly cares about paying low wages to servants."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The quoted passage lists clean, prompt, systematic work and absolute honesty as her core demands.",
+        "why_wrong": "Option B misreads the passage; wages are mentioned only in passing and are not presented as her priority."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What inference can you draw about how Washington’s habits were shaped by his time with Mrs. Ruffner, as described in Part 3?",
+      "watch_for": "Observe the list of things he never neglects.",
+      "target_clue": "the lessons that I learned in the home of Mrs. Ruffner were as valuable to me as any education I have ever gotten anywhere since. Even to this day I never see bits of paper scattered around a house or in the street that I do not want to pick them up at once. I never see a filthy yard that I do not want to clean it, a paling off of a fence that I do not want to put it on, an unpainted or unwhitewashed house that I do not want to paint or whitewash it, or a button off one's clothes, or a grease-spot on them or on a floor, that I do not want to call attention to it.",
+      "coaching_guidance": "Ask the student to link the described behaviors to the earlier lessons about cleanliness and promptness.",
+      "grading": {
+        "core_idea": "He internalized a habit of immediate attention to cleanliness and repair, reflecting the discipline taught by Mrs. Ruffner.",
+        "accept_ideas": [
+          "Washington feels compelled to fix any disorder he sees, showing the lasting impact of Ruffner’s lessons.",
+          "His everyday actions—picking up paper, cleaning yards, repairing fences—demonstrate the disciplined habits he learned.",
+          "He consistently attends to cleanliness and repair, a habit traced back to his time with Mrs. Ruffner."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Missing link between past lessons and present meticulous habits",
+            "terms": [
+              "pick",
+              "clean",
+              "paint",
+              "repair",
+              "immediate",
+              "habit"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "I cannot now recall how long I lived with Mrs. Ruffner before going to Hampton"
+            ],
+            "note": "This statement is true but does not explain how his habits were shaped."
+          }
+        ],
+        "not_required": [
+          "the exact length of his stay with Mrs. Ruffner"
+        ],
+        "confirm": "Exactly, his constant urge to tidy and repair shows the disciplined influence of Mrs. Ruffner.",
+        "miss_explanation": "He does not merely remember the lessons; he acts on them every day by addressing any mess or disrepair."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures the effect of Mrs. Ruffner’s instruction on Washington’s daily behavior?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He occasionally notices messes but often ignores them."
+          },
+          {
+            "key": "B",
+            "text": "He consistently feels compelled to fix any disorder he sees, reflecting learned discipline."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage lists numerous specific actions he takes immediately, showing a disciplined habit.",
+        "why_wrong": "Option A contradicts the passage, which describes his constant, proactive cleaning and repairing."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the whole passage, how can you infer the way Washington’s early exposure to the Hampton school idea and Mrs. Ruffner’s strict household together shaped his lifelong drive for education and disciplined work?",
+      "watch_for": "Connect his burning ambition with the habits he describes later.",
+      "target_clue": "I was on fire constantly with one ambition, and that was to go to Hampton ... the lessons that I learned in the home of Mrs. Ruffner were as valuable to me as any education I have ever gotten anywhere since. Even to this day I never see ... that I do not want to",
+      "coaching_guidance": "Encourage the student to explain how his intense ambition and the disciplined habits reinforce each other to produce a lasting commitment to learning and order.",
+      "grading": {
+        "core_idea": "Washington’s intense ambition to attend Hampton, combined with the disciplined habits learned from Mrs. Ruffner, forged a lifelong commitment to education and meticulous work.",
+        "accept_ideas": [
+          "His burning desire for schooling and the strict, clean habits he adopted together explain his enduring drive for learning and order.",
+          "The passion for the institute and the disciplined routine from Ruffner’s house together shaped his persistent pursuit of education and meticulous effort.",
+          "Both his early ambition and the household discipline merged to create a lasting, disciplined approach to education."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "Washington’s ambition for education",
+            "terms": [
+              "ambition",
+              "fire",
+              "Hampton",
+              "go"
+            ]
+          },
+          {
+            "label": "Mrs. Ruffner’s disciplined influence",
+            "terms": [
+              "clean",
+              "prompt",
+              "honesty",
+              "habit",
+              "repair"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "After hearing of the Hampton Institute, I continued to work for a few months longer in the coal-mine"
+            ],
+            "note": "This detail is true but does not address how the two experiences together shape his lifelong drive."
+          }
+        ],
+        "not_required": [
+          "the exact salary he earned while working for Mrs. Ruffner"
+        ],
+        "confirm": "Exactly, his fiery ambition and the disciplined habits he learned together explain his enduring commitment to education and meticulous work.",
+        "miss_explanation": "If a response mentions only his ambition or only the household habits, it misses the combined effect the passage suggests."
+      },
+      "two_choices": {
+        "prompt": "Which inference accurately reflects the overall implication of the passage about Washington’s lifelong drive?",
+        "options": [
+          {
+            "key": "A",
+            "text": "His burning desire to study and the strict, clean habits he adopted together explain his enduring drive for education and disciplined effort."
+          },
+          {
+            "key": "B",
+            "text": "His desire for education was separate from any influence of household discipline, which played no role in his later ambitions."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The combined excerpts show both his intense ambition for Hampton and the lasting disciplined habits from Mrs. Ruffner, indicating a joint influence.",
+        "why_wrong": "Option B ignores the passage’s clear link between the lessons learned at Ruffner’s house and his ongoing commitment."
+      }
+    }
+  ]
+}

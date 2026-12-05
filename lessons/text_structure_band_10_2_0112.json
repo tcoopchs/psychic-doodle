@@ -1,0 +1,352 @@
+{
+  "schema_version": 5,
+  "lesson_id": "text_structure_band_10_2_0112",
+  "meta": {
+    "title": "MALARIA—WHY Do Mostly Children Get Sick?",
+    "skill": "text_structure",
+    "skill_name": "Text Structure, Sequence & Cause-Effect",
+    "target_grade": 10,
+    "band_label": "Band 10.2",
+    "learning_goal": "Follow the multi-stage cause-and-effect chain of malaria infection from mosquito bite to human symptoms.",
+    "skill_frame": "Track a sequential biological process and its health consequences.",
+    "attribution": "Rolando Garza, Mischa Huson, Anakaren Garcia et al.. \"MALARIA—WHY DO MOSTLY CHILDREN GET SICK?.\" Frontiers for Young Minds (2024).",
+    "source_url": "https://doi.org/10.3389/frym.2024.1305938",
+    "license": "CC BY 4.0 (Frontiers for Young Minds)"
+  },
+  "passage": {
+    "part_1": "Malaria is a disease caused by a germ or micro-organism that can live in blood. This micro-organism is a parasite named Plasmodium. Humans can get infected with this parasite when they are bitten by a mosquito that carries the Plasmodium parasite. The word “malaria” comes from the Italian words “mala aria”, which means “bad air”. A long time ago, people thought that breathing in the bad air coming from smelly swamps caused this disease. Later, in the late 1800s, scientists learned that it is not something bad in the air that causes malaria, but instead malaria is caused by a parasite [] that is transmitted from mosquitoes to humans [, ]. The standing water of swamps was simply a perfect place for mosquitoes to live. This explains why malaria was seen in areas with standing water.\n\nParasites are small, living things that need to live on or inside other organisms—called hosts—for food. Parasites are unwanted guests that can make their host very sick. The Plasmodium parasite has two hosts—it needs to live inside mosquitoes and humans. The life cycle of the Plasmodium parasite is complex because it involves two hosts, and different shapes (life stages) of the parasite.",
+    "part_2": "The Plasmodium parasite needs to live inside the human body to survive. But where exactly in the body does the parasite live and multiply? When a mosquito “bites” a human, it actually drinks a little bit of blood. Female mosquitoes need blood to make eggs. When the snout of an infected mosquito is in the skin of a human, Plasmodium parasites can enter the human body. These parasites first travel to the liver, one of the biggest organs, located just below the heart. The parasites grow in the liver for about a week and undergo an important change: they become able to infect red blood cells, which is bad news! Red blood cells carry oxygen from the lungs to all parts of the body.\n\nAfter a Plasmodium parasite has entered or infected a red blood cell, it starts to eat the cell’s hemoglobin—the molecule that binds oxygen. Even worse, inside the red blood cell, the parasite grows bigger and multiplies. After about 2 days, there are so many new parasites inside the red blood cell that it bursts open, releasing the parasites and dying in the process. At some point there may not be enough red blood cells left to carry oxygen to the tissues. Furthermore, infected red blood cells can become sticky and block the body’s blood vessels []. Blocked blood flow can prevent important organs, like the brain, from receiving enough oxygen.",
+    "part_3": "With infected red blood cells flowing through the blood vessels, the next time a mosquito “bites” an infected human, the mosquito can become infected, too. Now, this newly infected mosquito can bite and infect another person. This completes the circle of the Plasmodium parasite life cycle ().\n\nMost people with malaria have a fever and feel very weak. With a fever, the body is too hot—sometimes malaria fevers can even reach 40°C (104°F), and people sweat a lot. Other symptoms are headaches, chills, aching muscles, feeling extremely tired, and not wanting to eat. When people are very sick, their urine can be the brownish color of cola, which is caused by the presence of destroyed red blood cells in the urine. These symptoms result from the Plasmodium parasites living and multiplying in the red blood cells."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "According to Part 1, how does a person become infected with the malaria parasite?",
+      "watch_for": "Notice the mechanism described for transmission.",
+      "target_clue": "Humans can get infected with this parasite when they are bitten by a mosquito that carries the Plasmodium parasite.",
+      "coaching_guidance": "Accept answers that mention a mosquito bite delivering the parasite to a human. If a student says the disease comes from bad air, point them back to the bite description. If they focus on standing water alone, note that water is only a mosquito habitat, not the direct cause of infection.",
+      "grading": {
+        "core_idea": "Infection occurs when an infected mosquito bites a human.",
+        "accept_ideas": [
+          "A mosquito bite transfers the Plasmodium parasite into the person.",
+          "People get malaria when an infected mosquito bites them."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the transmission method described",
+            "terms": [
+              "mosquito",
+              "bite",
+              "transmit",
+              "human",
+              "infection"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "The word “malaria” comes from the Italian words “mala aria”, which means “bad air”."
+            ],
+            "note": "This historical belief is true but does not answer how infection occurs."
+          }
+        ],
+        "not_required": [
+          "the historical belief about bad air",
+          "standing water"
+        ],
+        "confirm": "Right. A bite from an infected mosquito introduces the parasite into the human body.",
+        "miss_explanation": "The passage explains that malaria spreads when a mosquito carrying Plasmodium bites a person, not through air or water."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two reasons — why does malaria spread to people?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A mosquito bite transfers the Plasmodium parasite into the person."
+          },
+          {
+            "key": "B",
+            "text": "Breathing air from smelly swamps causes the parasite to enter the bloodstream."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage states that infection happens when a mosquito carrying the parasite bites a human.",
+        "why_wrong": "The bad-air idea was an earlier misconception; the passage says the disease is not caused by air."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What organ does the parasite first inhabit after entering the human body, and what key change happens there?",
+      "watch_for": "Identify the location and the transformation mentioned.",
+      "target_clue": "These parasites first travel to the liver, one of the biggest organs, located just below the heart. The parasites grow in the liver for about a week and undergo an important change: they become able to infect red blood cells, which is bad news!",
+      "coaching_guidance": "Accept answers that name the liver as the first site and note that the parasite matures there to gain the ability to infect red blood cells. If a student mentions the lungs or says the parasite is immediately harmful, redirect them to the liver passage.",
+      "grading": {
+        "core_idea": "The parasite first goes to the liver, where after about a week it matures and can then infect red blood cells.",
+        "accept_ideas": [
+          "It first settles in the liver, where it grows for a week and becomes capable of infecting red blood cells.",
+          "The liver is the initial site, and after maturation the parasite can invade red blood cells."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "where the parasite first goes",
+            "terms": [
+              "liver",
+              "organ",
+              "first",
+              "travel"
+            ]
+          },
+          {
+            "label": "the change that enables red-blood-cell infection",
+            "terms": [
+              "mature",
+              "grow",
+              "week",
+              "able",
+              "infect",
+              "red blood cells",
+              "change"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Female mosquitoes need blood to make eggs."
+            ],
+            "note": "True about mosquitoes but not part of the parasite’s internal sequence."
+          }
+        ],
+        "not_required": [
+          "the size of the liver",
+          "its location below the heart"
+        ],
+        "confirm": "Right. The parasite travels to the liver first, matures there, and then can infect red blood cells.",
+        "miss_explanation": "The passage explains that after a bite, the parasites move to the liver, grow for about a week, and acquire the ability to infect red blood cells."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two statements — where does the parasite initially develop and what does it achieve there?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It first enters the lungs, where it immediately begins destroying oxygen molecules."
+          },
+          {
+            "key": "B",
+            "text": "It first settles in the liver, where after about a week it matures and gains the ability to infect red blood cells."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage clearly says the parasites travel to the liver, grow for a week, and become able to infect red blood cells.",
+        "why_wrong": "The lungs are never mentioned as the first site; the passage describes the liver as the initial location."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Describe the sequence of events that leads a red blood cell to burst after being infected.",
+      "watch_for": "Look for what the parasite does inside the cell and the timing.",
+      "target_clue": "After a Plasmodium parasite has entered or infected a red blood cell, it starts to eat the cell’s hemoglobin—the molecule that binds oxygen. Even worse, inside the red blood cell, the parasite grows bigger and multiplies. After about 2 days, there are so many new parasites inside the red blood cell that it bursts open, releasing the parasites and dying in the process.",
+      "coaching_guidance": "Accept answers that mention the parasite eating hemoglobin, growing and multiplying, and the cell bursting after roughly two days. If a student says the cell instantly explodes or that the parasite leaves without harming the cell, point them to the timing and multiplication details.",
+      "grading": {
+        "core_idea": "The parasite consumes hemoglobin, multiplies inside the red blood cell, and after about two days the overloaded cell bursts, releasing more parasites.",
+        "accept_ideas": [
+          "The parasite eats the cell’s hemoglobin, grows and multiplies, and the cell ruptures after roughly two days.",
+          "Inside the red blood cell the parasite feeds, expands, and the swollen cell bursts about two days later."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the cause of red-blood-cell bursting",
+            "terms": [
+              "hemoglobin",
+              "eat",
+              "grow",
+              "multiply",
+              "2 days",
+              "burst",
+              "rupture"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Blocked blood flow can prevent important organs, like the brain, from receiving enough oxygen."
+            ],
+            "note": "True consequence later in the passage, but not the direct cause of the cell bursting."
+          }
+        ],
+        "not_required": [
+          "the molecule that binds oxygen",
+          "the exact temperature of fever"
+        ],
+        "confirm": "Right. The parasite feeds on hemoglobin, multiplies, and the red blood cell bursts after about two days.",
+        "miss_explanation": "The passage explains that the parasite eats hemoglobin, grows, and after roughly two days the cell can no longer contain the many parasites and bursts."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two explanations — why does an infected red blood cell rupture?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The parasite consumes the cell’s hemoglobin, multiplies inside, and after roughly two days the swollen cell ruptures."
+          },
+          {
+            "key": "B",
+            "text": "The parasite releases toxins that instantly dissolve the cell membrane upon entry."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage describes a timeline of eating, growing, and bursting after about two days.",
+        "why_wrong": "The passage never mentions instant toxin release; bursting is due to overload after multiplication."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How do infected red blood cells affect blood vessels, and what is a possible consequence for the body?",
+      "watch_for": "Find the description of stickiness and blockage.",
+      "target_clue": "infected red blood cells can become sticky and block the body’s blood vessels []. Blocked blood flow can prevent important organs, like the brain, from receiving enough oxygen.",
+      "coaching_guidance": "Accept answers that note the cells become sticky, can block vessels, and that this blockage can limit oxygen to organs such as the brain. If a student says the cells dissolve or improve flow, correct them toward the sticky-blockage description.",
+      "grading": {
+        "core_idea": "Sticky infected red blood cells can clog blood vessels, reducing oxygen delivery to vital organs like the brain.",
+        "accept_ideas": [
+          "The cells become sticky, which can block vessels and limit oxygen to organs.",
+          "Clogged blood flow from sticky cells can deprive the brain of oxygen."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the property that makes cells block vessels",
+            "terms": [
+              "sticky",
+              "adhere",
+              "clog",
+              "block"
+            ]
+          },
+          {
+            "label": "the result of blocked blood flow",
+            "terms": [
+              "oxygen",
+              "brain",
+              "organs",
+              "deprive",
+              "lack"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Most people with malaria have a fever and feel very weak."
+            ],
+            "note": "True symptom statement but not about vessel blockage."
+          }
+        ],
+        "not_required": [
+          "the exact mechanism of stickiness",
+          "the term \"blood vessels\""
+        ],
+        "confirm": "Right. Sticky infected cells can block vessels, cutting off oxygen to organs such as the brain.",
+        "miss_explanation": "The passage says infected red blood cells become sticky, can block vessels, and this blockage can prevent organs like the brain from getting enough oxygen."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two possibilities — what effect do sticky infected cells have on circulation?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They dissolve quickly, allowing blood to flow more freely and increase oxygen supply."
+          },
+          {
+            "key": "B",
+            "text": "They become sticky, which can clog vessels and reduce oxygen delivery to vital organs like the brain."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explains that sticky infected cells can block blood vessels, limiting oxygen to the brain.",
+        "why_wrong": "The passage does not describe dissolution; it describes blockage."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the chain of cause-and-effect that starts with a mosquito bite and ends with the fever and other symptoms described in Part 3.",
+      "watch_for": "Connect the bite, liver stage, red-blood-cell stage, and symptom outcomes.",
+      "target_clue": "Humans can get infected with this parasite when they are bitten by a mosquito that carries the Plasmodium parasite. ... These parasites first travel to the liver, one of the biggest organs, located just below the heart. The parasites grow in the liver for about a week and undergo an important change: they become able to infect red blood cells, which is bad news! ... After about 2 days, there are so many new parasites inside the red blood cell that it bursts open, releasing the parasites and dying in the process. ... These symptoms result from the Plasmodium parasites living and multiplying in the red blood cells.",
+      "coaching_guidance": "Accept answers that trace the sequence: mosquito bite → parasite enters liver → matures → infects red blood cells → cells burst → loss of oxygen and cell debris cause fever, chills, weakness, etc. If a student leaves out any major link, prompt them to add the missing step.",
+      "grading": {
+        "core_idea": "A mosquito bite introduces parasites that mature in the liver, then invade and burst red blood cells, and the resulting loss of oxygen and cell debris produce fever and other malaria symptoms.",
+        "accept_ideas": [
+          "The bite deposits parasites that first grow in the liver, then invade red blood cells where they multiply and rupture, leading to fever, chills, and weakness.",
+          "The cycle begins with an infected mosquito bite, the parasite matures in the liver, attacks red blood cells, the cells burst, and the resulting oxygen shortage and toxins cause malaria symptoms."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the sequence from bite to red-blood-cell infection",
+            "terms": [
+              "bite",
+              "mosquito",
+              "liver",
+              "mature",
+              "red blood cells",
+              "infect"
+            ]
+          },
+          {
+            "label": "the link between cell bursting and symptoms",
+            "terms": [
+              "burst",
+              "fever",
+              "symptoms",
+              "multiply",
+              "oxygen",
+              "weak"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "The word “malaria” comes from the Italian words “mala aria”, which means “bad air”."
+            ],
+            "note": "Historical note, true but unrelated to the cause-effect chain."
+          }
+        ],
+        "not_required": [
+          "the exact temperature 40°C (104°F)",
+          "the brownish color of urine"
+        ],
+        "confirm": "Right. The passage shows how a bite leads to liver maturation, red-blood-cell destruction, and then fever and other symptoms.",
+        "miss_explanation": "The passage outlines a chain: mosquito bite → parasite travels to liver and matures → it infects red blood cells, multiplies, and bursts them → the loss of oxygen and cell debris cause fever, chills, weakness, and other malaria symptoms."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two explanations — how does the mosquito bite ultimately produce fever and other symptoms?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The bite introduces parasites that mature in the liver, then destroy red blood cells, and the resulting loss of oxygen and cell debris cause fever and other malaria symptoms."
+          },
+          {
+            "key": "B",
+            "text": "The mosquito bite directly causes fever, and the liver stage only helps the parasite hide from the immune system."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage connects the bite to liver maturation, red-blood-cell bursting, and then to the symptoms.",
+        "why_wrong": "The passage does not say the bite directly causes fever; the symptoms arise after the parasite multiplies in red blood cells."
+      }
+    }
+  ]
+}

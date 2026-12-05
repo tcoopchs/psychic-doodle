@@ -1,0 +1,336 @@
+{
+  "schema_version": 5,
+  "lesson_id": "text_structure_band_4_2_0111",
+  "meta": {
+    "title": "What is the Carbon Cycle?",
+    "skill": "text_structure",
+    "skill_name": "Text Structure, Sequence & Cause-Effect",
+    "target_grade": 4,
+    "band_label": "Band 4.2",
+    "learning_goal": "Students will trace the sequence of how carbon moves into and out of the atmosphere and explain why changes in carbon-dioxide levels affect Earth’s climate.",
+    "skill_frame": "Identify cause-effect steps in a scientific process and link them to their consequences.",
+    "attribution": "NASA Climate Kids. \"What is the Carbon Cycle?.\" NASA Jet Propulsion Laboratory / NASA Science. U.S. Government work (public domain).",
+    "source_url": "https://climatekids.nasa.gov/carbon/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "Carbon is found all around Earth, including inside us. It moves around Earth as part of the carbon cycle. One way carbon travels is in the form of carbon dioxide, a greenhouse gas in the atmosphere. Carbon dioxide traps some of the heat from the sun, warming the planet. However, the more carbon dioxide there is, the hotter the planet becomes, which can affect weather patterns, sea levels, and more.\n\nTake a deep breath in. And breathe out. You just exhaled carbon dioxide, or CO2!\n\nAll living things on Earth contain carbon — even you! Lots of it! Like every other living thing on this planet, we are a part of Earth's carbon cycle.\n\nThe carbon cycle describes how carbon moves through the planet, including the process for adding and removing carbon from the atmosphere. Here is the carbon cycle in a nutshell:\n\nCarbon is added to the atmosphere by living organisms, like when we breathe out. It is also released when plants and animals decay. Volcanic eruptions add CO2 to the air. And the burning of fuels like gas, oil, and coal for energy and transportation also adds CO2 into the air.",
+    "part_2": "Carbon is removed from the atmosphere by plants, soil, and the ocean. Plants, both on land and in the water, absorb CO2 during photosynthesis – a process where they use CO2, water, and sunlight to make food and release oxygen. The ocean and soil also absorb CO2 directly from the air. It then undergoes a chemical reaction that turns it into new forms, allowing it to be stored. On the land, some of this carbon slowly sinks deeper into the Earth over long periods of time. Eventually, this sinking forms fossil fuels like oil and coal that can be used as energy.\n\nThis cycle circulates carbon around the planet. Some parts of the cycle happen very quickly – like when a person breathes, which takes less than a second. Other parts take much longer. For example, forming oil from ancient plant and animal remains can take millions of years.\n\nCarbon dioxide is an important gas for life on the planet. (Remember our deep breath in and out?) It is one of the primary greenhouse gases on Earth."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does the passage say about carbon dioxide’s role as a greenhouse gas?",
+      "watch_for": "Notice the sentence that connects CO₂ to heat from the sun.",
+      "target_clue": "One way carbon travels is in the form of carbon dioxide, a greenhouse gas in the atmosphere. Carbon dioxide traps some of the heat from the sun, warming the planet.",
+      "coaching_guidance": "Accept any answer that mentions CO₂ trapping heat and warming the planet. If a student says it cools the Earth, point them back to the sentence about trapping heat.",
+      "grading": {
+        "core_idea": "Carbon dioxide traps heat from the sun, which warms the planet.",
+        "accept_ideas": [
+          "It traps heat and warms the planet.",
+          "CO₂ acts as a greenhouse gas that keeps the Earth warm.",
+          "The gas holds solar heat, leading to warming."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "effect of CO₂ as greenhouse gas",
+            "terms": [
+              "traps",
+              "heat",
+              "warming",
+              "planet",
+              "greenhouse"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "affect weather patterns",
+              "sea levels"
+            ],
+            "note": "These are mentioned later in the same sentence but are not the core idea about heat trapping."
+          }
+        ],
+        "not_required": [
+          "the phrase \"affect weather patterns\"",
+          "the phrase \"sea levels\""
+        ],
+        "confirm": "Right. The passage says CO₂ traps heat from the sun, warming the planet.",
+        "miss_explanation": "Carbon dioxide is described as a greenhouse gas that traps some of the sun’s heat, which makes the planet warmer."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two statements about carbon dioxide’s climate effect:",
+        "options": [
+          {
+            "key": "A",
+            "text": "It traps heat from the sun, warming the planet."
+          },
+          {
+            "key": "B",
+            "text": "It cools the atmosphere by reflecting sunlight."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly says CO₂ traps heat and warms the planet.",
+        "why_wrong": "The passage never says CO₂ cools the Earth; it says the opposite."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "According to the text, which processes add carbon dioxide to the air?",
+      "watch_for": "Look for the list of ways carbon enters the atmosphere.",
+      "target_clue": "Carbon is added to the atmosphere by living organisms, like when we breathe out. It is also released when plants and animals decay. Volcanic eruptions add CO2 to the air. And the burning of fuels like gas, oil, and coal for energy and transportation also adds CO2 into the air.",
+      "coaching_guidance": "Accept any answer that mentions breathing, decay, volcanic eruptions, and burning of fuels. If a student mentions only one source, prompt them to recall the other items in the list.",
+      "grading": {
+        "core_idea": "Breathing, decay, volcanic eruptions, and burning fuels all add CO₂ to the atmosphere.",
+        "accept_ideas": [
+          "People exhaling, decay of plants and animals, volcanoes, and burning of gas, oil, and coal.",
+          "Respiration, decomposition, eruptions, and fuel combustion each release CO₂.",
+          "Breathing, decay, volcanic activity, and burning fuels add carbon dioxide to the air."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "sources that add CO₂",
+            "terms": [
+              "breathing",
+              "decay",
+              "volcanic",
+              "eruption",
+              "burning",
+              "fuels"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Carbon is found all around Earth",
+              "including inside us"
+            ],
+            "note": "True statement about carbon’s presence but not a source that adds CO₂ to the atmosphere."
+          }
+        ],
+        "not_required": [
+          "the phrase \"living organisms\"",
+          "the phrase \"energy and transportation\""
+        ],
+        "confirm": "Exactly. The passage lists breathing, decay, volcanic eruptions, and burning of fuels as ways CO₂ enters the air.",
+        "miss_explanation": "Carbon is added to the atmosphere when we breathe out, when plants and animals decay, during volcanic eruptions, and when we burn gas, oil, or coal."
+      },
+      "two_choices": {
+        "prompt": "Choose the statement that correctly captures all the ways CO₂ is added to the atmosphere:",
+        "options": [
+          {
+            "key": "A",
+            "text": "Carbon dioxide is primarily removed from the atmosphere by trees."
+          },
+          {
+            "key": "B",
+            "text": "Breathing, decay of organisms, volcanic eruptions, and burning of fuels each add carbon dioxide to the atmosphere."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage enumerates all four processes as sources of atmospheric CO₂.",
+        "why_wrong": "The passage mentions several sources, not removal by trees."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How do plants, soil, and the ocean take carbon out of the atmosphere, as described in the passage?",
+      "watch_for": "Find the sentences that explain absorption and photosynthesis.",
+      "target_clue": "Carbon is removed from the atmosphere by plants, soil, and the ocean. Plants, both on land and in the water, absorb CO2 during photosynthesis – a process where they use CO2, water, and sunlight to make food and release oxygen. The ocean and soil also absorb CO2 directly from the air.",
+      "coaching_guidance": "Accept answers that note plants use photosynthesis to absorb CO₂ and that soil and the ocean absorb CO₂ directly. If a student omits one of the three components, ask which of the three was left out.",
+      "grading": {
+        "core_idea": "Plants absorb CO₂ through photosynthesis, while soil and the ocean absorb CO₂ directly from the air.",
+        "accept_ideas": [
+          "Plants use photosynthesis to take in CO₂; soil and ocean take it up directly.",
+          "Through photosynthesis plants remove CO₂, and the ocean and soil also pull it from the atmosphere.",
+          "Absorption by plants (photosynthesis) and direct uptake by soil and ocean remove carbon."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "removal mechanisms",
+            "terms": [
+              "absorb",
+              "photosynthesis",
+              "soil",
+              "ocean",
+              "directly"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "It then undergoes a chemical reaction that turns it into new forms"
+            ],
+            "note": "True later in the paragraph but not part of the basic removal description."
+          }
+        ],
+        "not_required": [
+          "the phrase \"new forms\"",
+          "the phrase \"stored\""
+        ],
+        "confirm": "Correct. Plants use photosynthesis, and soil and the ocean absorb CO₂ directly.",
+        "miss_explanation": "Plants pull CO₂ out of the air during photosynthesis, and the ocean and soil also absorb CO₂ directly."
+      },
+      "two_choices": {
+        "prompt": "Select the accurate description of how carbon is removed from the atmosphere:",
+        "options": [
+          {
+            "key": "A",
+            "text": "Plants use photosynthesis to absorb CO₂, while soil and the ocean absorb it directly from the air."
+          },
+          {
+            "key": "B",
+            "text": "Carbon dioxide is stored permanently in rocks and never returns to the air."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage states that plants absorb CO₂ via photosynthesis and that soil and ocean also absorb CO₂ directly.",
+        "why_wrong": "The passage does not say carbon is permanently stored in rocks; it describes removal by plants, soil, and ocean."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What contrast does the passage draw between how quickly different parts of the carbon cycle occur?",
+      "watch_for": "Compare the sentences about breathing and oil formation.",
+      "target_clue": "Some parts of the cycle happen very quickly – like when a person breathes, which takes less than a second. Other parts take much longer. For example, forming oil from ancient plant and animal remains can take millions of years.",
+      "coaching_guidance": "Accept any answer that mentions the rapid breathing step versus the extremely slow oil-formation step. If a student mentions only one side, ask what the other side is.",
+      "grading": {
+        "core_idea": "Breathing happens in less than a second, while forming oil can take millions of years, showing a speed contrast in the cycle.",
+        "accept_ideas": [
+          "Breathing is almost instantaneous, but oil formation takes millions of years.",
+          "One part takes seconds, another takes millions of years.",
+          "The cycle includes very fast steps like breathing and very slow steps like fossil-fuel formation."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "speed contrast",
+            "terms": [
+              "quickly",
+              "seconds",
+              "slow",
+              "millions",
+              "years"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Carbon dioxide is an important gas for life on the planet"
+            ],
+            "note": "True statement but unrelated to the speed comparison."
+          }
+        ],
+        "not_required": [
+          "the phrase \"primary greenhouse gases\"",
+          "the phrase \"deep breath\""
+        ],
+        "confirm": "Exactly. The passage notes that breathing takes less than a second, whereas forming oil can take millions of years.",
+        "miss_explanation": "The text contrasts very fast processes like breathing with very slow processes like the formation of oil over millions of years."
+      },
+      "two_choices": {
+        "prompt": "Which statement correctly reflects the passage’s comparison of cycle speeds?",
+        "options": [
+          {
+            "key": "A",
+            "text": "All parts of the carbon cycle occur at the same speed."
+          },
+          {
+            "key": "B",
+            "text": "Breathing takes less than a second, while forming oil can take millions of years."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly contrasts the rapid breathing step with the very slow oil-formation step.",
+        "why_wrong": "The passage does not say all steps are equally fast; it highlights a big difference."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize how the carbon cycle both adds carbon to and removes carbon from the atmosphere, and explain why changes in CO₂ levels matter for the planet.",
+      "watch_for": "Combine the addition sources, removal mechanisms, and the warming effect of CO₂.",
+      "target_clue": "Carbon is added to the atmosphere by living organisms, like when we breathe out. It is also released when plants and animals decay. Volcanic eruptions add CO2 to the air. And the burning of fuels like gas, oil, and coal for energy and transportation also adds CO2 into the air ... Carbon is removed from the atmosphere by plants, soil, and the ocean. Plants, both on land and in the water, absorb CO2 during photosynthesis – a process where they use CO2, water, and sunlight to make food and release oxygen. The ocean and soil also absorb CO2 directly from the air ... Carbon dioxide traps some of the heat from the sun, warming the planet.",
+      "coaching_guidance": "Accept answers that (1) list at least one addition source and one removal method, and (2) note that higher CO₂ traps heat and warms Earth. If a student omits either the removal or the warming consequence, prompt them to consider the other half of the passage.",
+      "grading": {
+        "core_idea": "The cycle adds CO₂ through breathing, decay, volcanic eruptions, and burning fuels, removes CO₂ via plants (photosynthesis), soil, and the ocean, and higher CO₂ levels trap heat, warming the planet.",
+        "accept_ideas": [
+          "CO₂ enters the air from respiration, decay, eruptions and fuel burning, and is taken out by photosynthesizing plants, soil and oceans; more CO₂ traps heat and raises temperatures.",
+          "Adding processes include breathing, decay, volcanoes, and burning; removal happens through plants, soil, and ocean absorption, and increased CO₂ leads to warming.",
+          "The cycle’s sources add carbon, the sinks remove it, and extra CO₂ acts as a greenhouse gas that warms Earth."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "addition sources",
+            "terms": [
+              "breathing",
+              "decay",
+              "volcanic",
+              "burning"
+            ]
+          },
+          {
+            "label": "removal mechanisms and warming effect",
+            "terms": [
+              "photosynthesis",
+              "soil",
+              "ocean",
+              "absorb",
+              "traps",
+              "heat",
+              "warming"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Some parts of the cycle happen very quickly"
+            ],
+            "note": "True but not part of the required summary."
+          }
+        ],
+        "not_required": [
+          "the phrase \"forming oil\"",
+          "the phrase \"millions of years\""
+        ],
+        "confirm": "Well done. You identified the main ways carbon enters and leaves the atmosphere and explained why more CO₂ means a warmer planet.",
+        "miss_explanation": "The passage explains that carbon is added by breathing, decay, volcanic eruptions, and burning fuels, removed by plants (photosynthesis), soil, and the ocean, and that higher CO₂ traps heat, warming Earth."
+      },
+      "two_choices": {
+        "prompt": "Which summary correctly captures both the sources and sinks of carbon and the climate impact of CO₂?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Carbon is added by respiration, decay, eruptions, and burning, and removed by plants, soil, and oceans; higher CO₂ traps heat and warms the planet."
+          },
+          {
+            "key": "B",
+            "text": "Carbon is only added by volcanoes and never removed, so it always cools the planet."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A includes the addition sources, removal mechanisms, and the warming effect described in the passage.",
+        "why_wrong": "Option B contradicts the passage, which lists multiple addition sources, several removal processes, and states CO₂ warms the planet."
+      }
+    }
+  ]
+}

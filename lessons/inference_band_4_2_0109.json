@@ -1,0 +1,330 @@
+{
+  "schema_version": 5,
+  "lesson_id": "inference_band_4_2_0109",
+  "meta": {
+    "title": "From \"The Call of the Wild\": The Dominant Primordial Beast",
+    "skill": "inference",
+    "skill_name": "Making Inferences",
+    "target_grade": 4,
+    "band_label": "Band 4.2",
+    "learning_goal": "Use precise textual evidence to infer characters’ motivations, inner changes, and how the harsh setting fuels the conflict between Buck and Spitz.",
+    "skill_frame": "Infer meaning from explicit textual evidence",
+    "attribution": "London, Jack. The Call of the Wild (1903), Chapter 3. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/The_Call_of_the_Wild_(London)/Chapter_3",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "On the other hand, possibly because he divined in Buck a dangerous rival, Spitz never lost an opportunity of showing his teeth. He even went out of his way to bully Buck, striving constantly to start the fight which could end only in the death of one or the other. Early in the trip this might have taken place had it not been for an unwonted accident. At the end of this day they made a bleak and miserable camp on the shore of Lake Le Barge. Driving snow, a wind that cut like a white-hot knife, and darkness had forced them to grope for a camping place. They could hardly have fared worse. At their backs rose a perpendicular wall of rock, and Perrault and François were compelled to make their fire and spread their sleeping robes on the ice of the lake itself. The tent they had discarded at Dyea in order to travel light. A few sticks of driftwood furnished them with a fire that thawed down through the ice and left them to eat supper in the dark.",
+    "part_2": "Close in under the sheltering rock Buck made his nest. So snug and warm was it, that he was loath to leave it when François distributed the fish which he had first thawed over the fire. But when Buck finished his ration and returned, he found his nest occupied. A warning snarl told him that the trespasser was Spitz. Till now Buck had avoided trouble with his enemy, but this was too much. The beast in him roared. He sprang upon Spitz with a fury which surprised them both, and Spitz particularly, for his whole experience with Buck had gone to teach him that his rival was an unusually timid dog, who managed to hold his own only because of his great weight and size.\n\nFrançois was surprised, too, when they shot out in a tangle from the disrupted nest and he divined the cause of the trouble. \"A-a-ah!\" he cried to Buck. \"Gif it to heem, by Gar! Gif it to heem, the dirty t'eef!\""
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What can you infer about why Spitz keeps trying to provoke Buck in Part 1?",
+      "watch_for": "Notice how the passage describes Spitz’s constant attempts to show his teeth and start a fight.",
+      "target_clue": "possibly because he divined in Buck a dangerous rival, Spitz never lost an opportunity of showing his teeth. He even went out of his way to bully Buck, striving constantly to start the fight which could end only in the death of one or the other.",
+      "coaching_guidance": "Point the student to the sentences that explain Spitz’s perception of Buck as a threat and his habit of bullying.",
+      "grading": {
+        "core_idea": "Spitz provokes Buck because he sees Buck as a dangerous rival he must dominate.",
+        "accept_ideas": [
+          "Spitz thinks Buck could challenge him, so he constantly tries to intimidate him.",
+          "He sees Buck as a threat and therefore seeks to start a fight.",
+          "Spitz’s bullying stems from viewing Buck as a dangerous competitor."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Spitz’s perception of Buck as rival",
+            "terms": [
+              "rival",
+              "dangerous",
+              "bully"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Driving snow",
+              "white-hot knife",
+              "perpendicular wall of rock"
+            ],
+            "note": "These details describe the setting but do not answer why Spitz provokes Buck."
+          }
+        ],
+        "not_required": [
+          "the tent they had discarded at Dyea",
+          "the fire that thawed down through the ice"
+        ],
+        "confirm": "Exactly, Spitz’s actions are driven by his view of Buck as a dangerous rival he must dominate.",
+        "miss_explanation": "Mentioning the cold or the fire does not explain Spitz’s motivation; the passage links his bullying to seeing Buck as a threat."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — which one matches what the passage actually says about Spitz’s motivation?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Spitz provokes Buck because he sees him as a dangerous rival."
+          },
+          {
+            "key": "B",
+            "text": "Spitz tries to protect Buck from the harsh weather."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The quoted sentences state that Spitz sees Buck as a dangerous rival and constantly tries to start a fight.",
+        "why_wrong": "The passage never says Spitz is protecting Buck; it describes him bullying Buck."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does Buck’s reaction to Spitz’s intrusion reveal a shift in his character?",
+      "watch_for": "Look for the description of the “beast” inside Buck and the sudden fury with which he attacks.",
+      "target_clue": "The beast in him roared. He sprang upon Spitz with a fury which surprised them both",
+      "coaching_guidance": "Ask the student to explain what the “beast” metaphor suggests about Buck’s inner change.",
+      "grading": {
+        "core_idea": "Buck’s dormant wildness awakens, causing him to attack Spitz with unexpected ferocity.",
+        "accept_ideas": [
+          "Buck’s inner beast surfaces, leading to a sudden, fierce attack.",
+          "He moves from restraint to violent aggression when his nest is invaded.",
+          "The passage shows Buck’s transformation from calm to raging."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Buck’s emerging ferocity",
+            "terms": [
+              "beast",
+              "roared",
+              "fury",
+              "sprang",
+              "attack"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "François distributed the fish",
+              "the nest was snug and warm"
+            ],
+            "note": "These details describe the setting but do not explain Buck’s character shift."
+          }
+        ],
+        "not_required": [
+          "the fish that were first thawed over the fire",
+          "the warning snarl"
+        ],
+        "confirm": "Exactly, the “beast” metaphor shows Buck’s inner wildness breaking out in a fierce attack.",
+        "miss_explanation": "Focusing only on the cold or the fish misses the key evidence of Buck’s sudden fury."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best captures Buck’s change after the nest is invaded?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Buck’s sudden fury shows his inner beast awakening."
+          },
+          {
+            "key": "B",
+            "text": "Buck calmly leaves the nest to avoid further conflict."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly says “The beast in him roared… He sprang upon Spitz with a fury,” indicating a violent shift.",
+        "why_wrong": "The text does not describe Buck as calm; it describes a fierce attack."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What can you infer about François’s understanding of the cause of the fight when he shouts after the dogs tangle?",
+      "watch_for": "Notice François’s exclamation and the phrase where he says he “divined the cause of the trouble.”",
+      "target_clue": "he divined the cause of the trouble",
+      "coaching_guidance": "Guide the student to connect François’s shouted words to his attribution of blame.",
+      "grading": {
+        "core_idea": "François blames Spitz, calling him the “dirty thief,” for starting the conflict.",
+        "accept_ideas": [
+          "He thinks Spitz stole the fish and caused the fight.",
+          "François attributes the trouble to Spitz’s thievery.",
+          "He blames the “dirty t’eef” (Spitz) for the altercation."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "François’s attribution of blame",
+            "terms": [
+              "cause",
+              "trouble",
+              "dirty"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Buck finished his ration",
+              "Spitz was unusually timid"
+            ],
+            "note": "These details describe the dogs’ actions but do not reveal François’s interpretation."
+          }
+        ],
+        "not_required": [
+          "the fish being thawed over the fire",
+          "the warning snarl"
+        ],
+        "confirm": "Exactly, François points to Spitz as the “dirty thief” who caused the trouble.",
+        "miss_explanation": "Mentioning the cold or Buck’s hunger does not answer what François believes caused the fight."
+      },
+      "two_choices": {
+        "prompt": "Which reading matches François’s reaction as described in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "François blames the harsh weather for the dogs’ fight."
+          },
+          {
+            "key": "B",
+            "text": "François blames Spitz, calling him the dirty thief."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage says François “divined the cause of the trouble” and shouts “the dirty t’eef,” indicating he blames Spitz.",
+        "why_wrong": "The text never links the fight to weather; François explicitly points to a thief."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Based on Spitz’s comment after the fight, what can you infer about how he previously judged Buck’s abilities?",
+      "watch_for": "Look for the sentence that explains Spitz’s past experience with Buck and how he described Buck’s nature.",
+      "target_clue": "his whole experience with Buck had gone to teach him that his rival was an unusually timid dog, who managed to hold his own only because of his great weight and size.",
+      "coaching_guidance": "Encourage the student to explain how Spitz’s earlier view of Buck as timid contrasts with Buck’s sudden aggression.",
+      "grading": {
+        "core_idea": "Spitz thought Buck was a timid, heavy dog who could only rely on size, underestimating his ferocity.",
+        "accept_ideas": [
+          "Spitz believed Buck was mostly timid and depended on his weight.",
+          "He saw Buck as a non-aggressive dog whose only advantage was size.",
+          "Spitz’s earlier judgment was that Buck was unusually timid, using weight as his only strength."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Spitz’s underestimation of Buck",
+            "terms": [
+              "timid",
+              "weight",
+              "size"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "the nest was snug and warm",
+              "François was surprised"
+            ],
+            "note": "These describe the scene but do not address Spitz’s prior view of Buck."
+          }
+        ],
+        "not_required": [
+          "the fish that were first thawed over the fire",
+          "the warning snarl"
+        ],
+        "confirm": "Exactly, Spitz had previously judged Buck as a timid dog who relied on his great weight and size.",
+        "miss_explanation": "Focusing on the cold or the fish misses the specific description of Buck’s perceived timidity."
+      },
+      "two_choices": {
+        "prompt": "Which inference aligns with Spitz’s description of Buck after the fight?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Spitz believed Buck was only a timid, heavy dog."
+          },
+          {
+            "key": "B",
+            "text": "Spitz thought Buck was a fierce, cunning predator."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The quoted sentence calls Buck an “unusually timid dog” who relied on “great weight and size.”",
+        "why_wrong": "The passage does not describe Buck as fierce or cunning in Spitz’s view; it emphasizes timidity."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Taking the whole passage into account, how would you infer the relationship between the bleak, cold setting and the escalating conflict between Buck and Spitz?",
+      "watch_for": "Connect the description of the miserable camp and cutting wind with Buck’s sudden feral outburst and the fight.",
+      "target_clue": "bleak and miserable camp on the shore of Lake Le Barge. Driving snow, a wind that cut like a white-hot knife, and darkness had forced them to grope for a camping place ... The beast in him roared. He sprang upon Spitz with a fury which surprised them both",
+      "coaching_guidance": "Prompt the student to explain how the harsh environment heightens tension and pushes Buck’s inner beast to emerge, intensifying the rivalry.",
+      "grading": {
+        "core_idea": "The severe cold and wind amplify the dogs’ tension, prompting Buck’s inner beast to surface and escalating the fight with Spitz.",
+        "accept_ideas": [
+          "The brutal weather fuels the conflict, causing Buck to unleash his feral side.",
+          "Harsh conditions heighten aggression, leading to Buck’s sudden fury against Spitz.",
+          "The bleak setting pushes the rivalry to a violent climax."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "Harsh environmental conditions",
+            "terms": [
+              "bleak",
+              "snow",
+              "wind",
+              "cold"
+            ]
+          },
+          {
+            "label": "Buck’s feral response",
+            "terms": [
+              "beast",
+              "roared",
+              "fury",
+              "sprang"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "François distributed the fish",
+              "Spitz’s earlier bullying"
+            ],
+            "note": "These details are relevant to the characters but do not directly link setting to the escalation."
+          }
+        ],
+        "not_required": [
+          "the tent they had discarded at Dyea",
+          "the fire that thawed down through the ice"
+        ],
+        "confirm": "Exactly, the passage shows the brutal cold intensifies the rivalry, prompting Buck’s inner beast to erupt.",
+        "miss_explanation": "Mentioning only the cold or only the fight misses the combined effect of environment and Buck’s reaction."
+      },
+      "two_choices": {
+        "prompt": "Which reading accurately captures the passage’s overall implication about the setting and the dogs’ conflict?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The cold setting merely provides background and does not affect the dogs’ behavior."
+          },
+          {
+            "key": "B",
+            "text": "The severe cold and wind heighten tension, prompting Buck’s inner beast to surface and intensify the fight."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The combined excerpts describe a bleak, cutting wind and Buck’s sudden feral outburst, linking environment to heightened aggression.",
+        "why_wrong": "The passage clearly ties the harsh conditions to the dogs’ heightened conflict; it does not treat the setting as neutral background."
+      }
+    }
+  ]
+}

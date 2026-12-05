@@ -1,0 +1,352 @@
+{
+  "schema_version": 5,
+  "lesson_id": "text_structure_band_7_2_0112",
+  "meta": {
+    "title": "From Livy's \"History of Rome,\" Book XXII (The Battle of Cannae)",
+    "skill": "text_structure",
+    "skill_name": "Text Structure, Sequence & Cause-Effect",
+    "target_grade": 7,
+    "band_label": "Band 7.2",
+    "learning_goal": "Identify how Livy sequences political events, reports uncertain army figures, and records omens to reveal his method of presenting conflicting sources.",
+    "skill_frame": "Analyze sequential narrative and cause-effect while noting historiographic choices.",
+    "attribution": "Livy (Titus Livius). From the Founding of the City (Ab Urbe Condita), Book XXII. Translated by Rev. Canon Roberts (1912). Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_22",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "Harangues like these kindled intense excitement amongst the plebs. There were three patrician candidates in the field, P. Cornelius Merenda, L. Manlius Vulso, and M. Aemilius Lepidus; two plebeians who were now ennobled, C. Atilius Serranus and Q. Aelius Paetus, one of whom was a pontiff, the other an augur. But the only one elected was C. Terentius Varro, so that the elections for appointing his colleague were in his hands. The nobility saw that his rivals were not strong enough, and they compelled L. Aemilius Paulus to come forward. He had come off with a blasted reputation from the trial in which his colleague had been found guilty, and he narrowly escaped, and for a long time stoutly resisted the proposal to become a candidate owing to his intense dislike of the plebs. On the next election day, after all Varro's opponents had retired, he was given to him not so much to be his colleague as to oppose him on equal terms. The elections of praetors followed; those elected were Manlius Pomponius Matho and P. Furius Philus. To Philus was assigned the jurisdiction over Roman citizens, to Pomponius the decision of suits between citizens and foreigners. Two additional praetors were appointed, M. Claudius Marcellus for Sicily, and L. Postumius Albinus to act in Gaul. These were all elected in their absence, and none of them, with the exception of Varro, were new to office. Several strong and capable men were passed over, for at such a time it seemed undesirable that a magistracy should be entrusted to new and untried men.",
+    "part_2": "The armies were increased, but as to what additions were made to the infantry and cavalry, the authorities vary so much, both as to the numbers and nature of the forces, that I should hardly venture to assert anything as positively certain. Some say that 10,000 recruits were called out to make up the losses; others, that four new legions were enrolled so that they might carry on the war with eight legions. Some authorities record that both horse and foot in the legions were made stronger by the addition of 1000 infantry and 100 cavalry to each, so that they contained 5000 infantry and 300 cavalry, whilst the allies furnished double the number of cavalry and an equal number of infantry. Thus, according to these writers, there were 87,200 men in the Roman camp when the battle of Cannae was fought. One thing is quite certain; the struggle was resumed with greater vigour and energy than in former years, because the Dictator had given them reason to hope that the enemy might be conquered. But before the newly raised legions left the City the decemvirs were ordered to consult the Sacred Books owing to the general alarm which had been created by fresh portents. It was reported that showers of stones had fallen simultaneously on the Aventine in Rome and at Aricia; that the statues of the gods amongst the Sabines had sweated blood, and cold water had flowed from the hot springs. This latter portent created more terror, because it had happened several times. In the colonnade near the Campus several men had been killed by lightning. The proper expiation of these portents was ascertained from the Sacred Books. Some envoys from Paestum brought golden bowls to Rome. Thanks were voted to them as in the case of the Neapolitans, but the gold was not accepted."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What circumstance led to C. Terentius Varro being the only person elected in the first set of elections?",
+      "watch_for": "Notice which candidates are described as withdrawing or being considered weak before the election result is given.",
+      "target_clue": "But the only one elected was C. Terentius Varro, so that the elections for appointing his colleague were in his hands.",
+      "coaching_guidance": "Accept answers that explain Varro was the sole elected candidate because his rivals either retired, were compelled not to run, or were judged too weak, leaving his election uncontested. If a student says Varro won because the plebs loved him, point back to the passage that mentions rivals’ withdrawal, not popular support.",
+      "grading": {
+        "core_idea": "Varro was the only elected candidate because the other contenders withdrew or were deemed insufficient, leaving his election uncontested.",
+        "accept_ideas": [
+          "Varro won because the other candidates retired or were considered weak.",
+          "His rivals withdrew, so Varro faced no competition.",
+          "Only Varro remained after the others were forced out or gave up."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "evidence of sole election",
+            "terms": [
+              "only",
+              "elected",
+              "Varro",
+              "uncontested",
+              "rivals",
+              "withdraw"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "three patrician candidates",
+              "two plebeian candidates"
+            ],
+            "note": "The passage lists the candidates, but that detail does not answer why Varro was the only one elected."
+          }
+        ],
+        "not_required": [
+          "the names of the other candidates",
+          "the phrase \"harangues like these\""
+        ],
+        "confirm": "Correct. Varro was the sole elected official because the other candidates withdrew or were judged too weak.",
+        "miss_explanation": "Livy notes that Varro was the only one elected because his rivals either retired, were compelled not to stand, or were considered insufficient, leaving his election uncontested."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two explanations for Varro’s sole election:",
+        "options": [
+          {
+            "key": "A",
+            "text": "His opponents withdrew or were judged too weak, leaving him unopposed."
+          },
+          {
+            "key": "B",
+            "text": "He was especially popular with the plebs, which guaranteed his victory."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage says the other candidates retired or were not strong enough, so Varro faced no competition.",
+        "why_wrong": "Popularity with the plebs is not mentioned as the reason for his election."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "According to the passage, what specific jurisdiction was assigned to P. Furius Philus?",
+      "watch_for": "Look for the sentence that pairs Philus with a particular legal responsibility.",
+      "target_clue": "To Philus was assigned the jurisdiction over Roman citizens, to Pomponius the decision of suits between citizens and foreigners.",
+      "coaching_guidance": "Accept answers that state Philus received authority over Roman citizens. If a student mentions foreign affairs, note that the passage links foreign matters to Pomponius, not Philus.",
+      "grading": {
+        "core_idea": "Philus was given jurisdiction over Roman citizens.",
+        "accept_ideas": [
+          "He was put in charge of legal matters concerning Roman citizens.",
+          "Philus handled jurisdiction over the citizens of Rome.",
+          "His assignment concerned the citizens of Rome."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "jurisdiction assigned to Philus",
+            "terms": [
+              "jurisdiction",
+              "Roman",
+              "citizens",
+              "Philus",
+              "over"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "decision of suits between citizens and foreigners"
+            ],
+            "note": "That jurisdiction belongs to Pomponius, not Philus."
+          }
+        ],
+        "not_required": [
+          "the name of the other praetor",
+          "the phrase \"decision of suits\""
+        ],
+        "confirm": "Exactly. Philus was assigned jurisdiction over Roman citizens.",
+        "miss_explanation": "Livy states that Philus received the jurisdiction over Roman citizens, while Pomponius handled suits involving foreigners."
+      },
+      "two_choices": {
+        "prompt": "Choose the correct description of Philus’s role:",
+        "options": [
+          {
+            "key": "A",
+            "text": "He oversaw legal matters concerning Roman citizens."
+          },
+          {
+            "key": "B",
+            "text": "He managed disputes involving foreign peoples."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage assigns jurisdiction over Roman citizens to Philus; foreign disputes go to Pomponius.",
+        "why_wrong": "Managing foreign disputes is Pomponius’s assignment, not Philus’s."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does Livy describe his confidence in the reported size of the Roman army at Cannae?",
+      "watch_for": "Find the passage where Livy comments on the reliability of the numbers given by different authorities.",
+      "target_clue": "the authorities vary so much, both as to the numbers and nature of the forces, that I should hardly venture to assert anything as positively certain.",
+      "coaching_guidance": "Accept answers that convey Livy’s uncertainty because sources differ. If a student says Livy gives a precise figure, redirect them to the sentence about varying authorities and lack of certainty.",
+      "grading": {
+        "core_idea": "Livy admits he cannot state the army size with certainty because the authorities disagree on the numbers and composition.",
+        "accept_ideas": [
+          "He says the figures are uncertain because sources conflict.",
+          "Livy cannot assert a definite number because the reports vary.",
+          "He expresses doubt about the exact size of the forces."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "evidence of uncertainty about army size",
+            "terms": [
+              "vary",
+              "authorities",
+              "numbers",
+              "uncertain",
+              "hardly venture",
+              "positively certain"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "87,200 men"
+            ],
+            "note": "Livy mentions this figure, but he presents it as one of several possible counts, not as a certain fact."
+          }
+        ],
+        "not_required": [
+          "the exact number 87,200",
+          "the phrase \"four new legions\""
+        ],
+        "confirm": "Right. Livy says he can’t be certain about the army’s size because the sources disagree.",
+        "miss_explanation": "Livy notes that the authorities differ so much on both numbers and composition that he can hardly assert anything as positively certain about the army’s size."
+      },
+      "two_choices": {
+        "prompt": "Which statement matches Livy’s attitude toward the army figures?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He provides a single, exact count of 87,200 soldiers."
+          },
+          {
+            "key": "B",
+            "text": "He expresses doubt, saying the numbers vary and he cannot state them with certainty."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly says the authorities vary and he can hardly assert anything as positively certain.",
+        "why_wrong": "Livy mentions 87,200 as one possible figure, but he does not present it as a definitive count."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "List the unusual natural phenomena that the passage reports as portents before the newly raised legions left the city.",
+      "watch_for": "Identify each distinct omen described in the same paragraph about the Sacred Books.",
+      "target_clue": "It was reported that showers of stones had fallen simultaneously on the Aventine in Rome and at Aricia; that the statues of the gods amongst the Sabines had sweated blood, and cold water had flowed from the hot springs. ... In the colonnade near the Campus several men had been killed by lightning.",
+      "coaching_guidance": "Accept any answer that includes the stone showers, sweating statues, cold water from hot springs, and lightning deaths. If a student mentions only some of them, prompt them to recall the other details in the same passage.",
+      "grading": {
+        "core_idea": "The reported portents were simultaneous stone showers, statues sweating blood, cold water flowing from hot springs, and lightning killing men in the colonnade.",
+        "accept_ideas": [
+          "Stone showers, sweating statues, cold water from hot springs, and lightning strikes.",
+          "Showering stones, blood-sweating statues, cold water from springs, and lightning-killed men.",
+          "Stones falling, statues weeping blood, cold water from hot springs, and lightning deaths."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "list of reported portents",
+            "terms": [
+              "stone",
+              "showers",
+              "statues",
+              "sweated",
+              "blood",
+              "cold",
+              "water",
+              "hot",
+              "springs",
+              "lightning",
+              "killed"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "golden bowls"
+            ],
+            "note": "Envoys from Paestum brought golden bowls, but that is unrelated to the portents."
+          }
+        ],
+        "not_required": [
+          "the mention of Paestum envoys",
+          "the phrase \"general alarm\""
+        ],
+        "confirm": "Exactly. The passage lists stone showers, sweating statues, cold water from hot springs, and lightning deaths as the ominous signs.",
+        "miss_explanation": "Livy records that the portents included simultaneous stone showers, statues of the Sabine gods sweating blood, cold water issuing from hot springs, and lightning that killed several men in the colonnade."
+      },
+      "two_choices": {
+        "prompt": "Which set correctly captures the omens described?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Earthquakes, volcanic eruptions, and a sudden famine."
+          },
+          {
+            "key": "B",
+            "text": "Stone showers, statues sweating blood, cold water from hot springs, and lightning killing men."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage enumerates those four phenomena as portents.",
+        "why_wrong": "Earthquakes, eruptions, and famine are not mentioned in the passage."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "How does Livy’s juxtaposition of uncertain army numbers with detailed religious portents demonstrate his historiographic approach?",
+      "watch_for": "Connect the statement about varying authorities on troop strength with the vivid description of omens, noting what each reveals about his method.",
+      "target_clue": "the authorities vary so much, both as to the numbers and nature of the forces, that I should hardly venture to assert anything as positively certain. ... It was reported that showers of stones had fallen simultaneously on the Aventine in Rome and at Aricia; that the statues of the gods amongst the Sabines had sweated blood, and cold water had flowed from the hot springs.",
+      "coaching_guidance": "Accept answers that explain Livy records multiple, conflicting reports on army size while also providing a rich account of omens, showing he presents differing sources and highlights divine signs as part of the narrative. If a student mentions only one of these elements, ask how the other element contributes to his method.",
+      "grading": {
+        "core_idea": "Livy juxtaposes conflicting numerical reports with vivid omens, revealing a method that records multiple sources and emphasizes divine signs to explain events.",
+        "accept_ideas": [
+          "He shows the uncertainty of the army size and then details omens, indicating he includes differing accounts and stresses religious interpretation.",
+          "By presenting varied troop figures alongside striking portents, Livy demonstrates a historiography that balances factual disagreement with moral/divine explanation.",
+          "Livy’s method is to note the lack of certainty about numbers while giving a full account of omens, reflecting his practice of reporting multiple sources and linking events to divine signs."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "evidence of conflicting army figures",
+            "terms": [
+              "authorities",
+              "vary",
+              "numbers",
+              "forces",
+              "uncertain",
+              "hardly venture",
+              "army",
+              "size",
+              "Cannae"
+            ]
+          },
+          {
+            "label": "evidence of detailed religious portents",
+            "terms": [
+              "portents",
+              "stone",
+              "showers",
+              "statues",
+              "sweated",
+              "blood",
+              "cold",
+              "water",
+              "hot",
+              "springs",
+              "lightning",
+              "omen"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "golden bowls"
+            ],
+            "note": "The gold bowls are mentioned later and are unrelated to the historiographic technique."
+          }
+        ],
+        "not_required": [
+          "the exact figure 87,200",
+          "the phrase \"general alarm\""
+        ],
+        "confirm": "Correct. Livy’s juxtaposition of uncertain troop numbers with vivid omens shows he records multiple sources and highlights divine signs in his narrative.",
+        "miss_explanation": "Livy notes that authorities differ on the army’s size, making the figures uncertain, and then provides a detailed list of portents, illustrating his practice of presenting conflicting reports while emphasizing religious omens."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best reflects Livy’s historiographic technique as shown here?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He gives a single, definitive army count and ignores omens, focusing only on military facts."
+          },
+          {
+            "key": "B",
+            "text": "He presents differing accounts of army size and then records vivid omens, showing he includes multiple sources and stresses divine signs."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage first admits uncertainty about numbers and then details several portents, demonstrating Livy’s method of reporting multiple sources and emphasizing omens.",
+        "why_wrong": "Livy does not provide a single definitive count nor does he ignore the omens; both elements are present."
+      }
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "schema_version": 5,
+  "lesson_id": "craft_and_perspective_band_6_2_0110",
+  "meta": {
+    "title": "From \"Treasure Island\": The Old Sea-Dog at the Admiral Benbow",
+    "skill": "craft_and_perspective",
+    "skill_name": "Author's Craft, Character & Perspective",
+    "target_grade": 6,
+    "band_label": "Band 6.2",
+    "learning_goal": "Analyze how vivid sensory details and the captain’s self-presentation combine to create an ironic portrait of a rough yet commanding figure.",
+    "skill_frame": "Author's craft: linking description and dialogue to reveal character irony",
+    "attribution": "Stevenson, Robert Louis. Treasure Island (1883), Chapter 1. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/Treasure_Island_(1883)/Chapter_1",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "I remember him as if it were yesterday, as he came plodding to the inn door, his sea-chest following behind him in a hand-barrow; a tall, strong, heavy, nut-brown man; his tarry pigtail falling over the shoulders of his soiled blue coat; his hands ragged and scarred, with black, broken nails; and the sabre cut across one cheek, a dirty, livid white. I remember him looking round the cove and whistling to himself as he did so, and then breaking out in that old sea-song that he sang so often afterwards:—\n\n\"Fifteen men on the dead man's chest— Yo-ho-ho, and a bottle of rum!\"\n\nin the high, old tottering voice that seemed to have been tuned and broken at the capstan bars. Then he rapped on the door with a bit of stick like a handspike that he carried, and when my father appeared, called roughly for a glass of rum. This, when it was brought to him, he drank slowly, like a connoisseur, lingering on the taste, and still looking about him at the cliffs and up at our signboard.",
+    "part_2": "\"This is a handy cove,\" says he, at length; \"and a pleasant sittyated grog-shop. Much company, mate?\"\n\nMy father told him no, very little company, the more was the pity.\n\n\"Well, then,\" said he, \"this is the berth for me. Here you, matey,\" he cried to the man who trundled the barrow; \"bring up alongside and help up my chest. I'll stay here a bit,\" he continued. \"I'm a plain man; rum and bacon and eggs is what I want, and that head up there for to watch ships off. What you mought call me? You mought call me captain. Oh, I see what you're at—there;\" and he threw down three or four gold pieces on the threshold. \"You can tell me when I've worked through that,\" says he, looking as fierce as a commander.",
+    "part_3": "And, indeed, bad as his clothes were, and coarsely as he spoke, he had none of the appearance of a man who sailed before the mast; but seemed like a mate or skipper, accustomed to be obeyed or to strike. The man who came with the barrow told us the mail had set him down the morning before at the \"Royal George;\" that he had inquired what inns there were along the coast, and hearing ours well spoken of, I suppose, and described as lonely, had chosen it from the others for his place of residence. And that was all we could learn of our guest."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What effect does the narrator’s detailed physical description have on our impression of the old sea-dog?",
+      "watch_for": "Notice the specific adjectives used for his body, clothing, and scars.",
+      "target_clue": "a tall, strong, heavy, nut-brown man; his tarry pigtail falling over the shoulders of his soiled blue coat; his hands ragged and scarred, with black, broken nails; and the sabre cut across one cheek, a dirty, livid white.",
+      "coaching_guidance": "Guide the student to connect the gritty visual details with the sense of a weathered, seasoned sailor.",
+      "grading": {
+        "core_idea": "The detailed, gritty description paints the sea-dog as a rugged, weather-worn figure, establishing his tough character.",
+        "accept_ideas": [
+          "The narrator’s vivid physical details highlight the sailor’s roughness and experience.",
+          "By listing scars, ragged hands, and a dirty cheek, the passage emphasizes his hardened, seasoned nature.",
+          "The sensory specifics create an image of a weather-beaten man, underscoring his toughness."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "physical description shaping character",
+            "terms": [
+              "tarry",
+              "pigtail",
+              "scarred",
+              "sabres",
+              "nut-brown",
+              "rugged",
+              "weathered"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "sea-song",
+              "rum",
+              "whistling"
+            ],
+            "note": "These details appear later in Part 1 but relate to sound, not to the visual impression of his appearance."
+          }
+        ],
+        "not_required": [
+          "the exact number of gold pieces he later throws down",
+          "the precise shade of his blue coat"
+        ],
+        "confirm": "The gritty physical description establishes the sea-dog as a rugged, weather-worn figure.",
+        "miss_explanation": "The passage’s detailed visual imagery emphasizes the sailor’s rough, seasoned character."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures the impact of the physical description?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It suggests the sailor is wealthy and refined, emphasizing his high social status."
+          },
+          {
+            "key": "B",
+            "text": "It creates a vivid picture of a rugged, weather-worn sailor, highlighting his toughness."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B directly references the gritty details that portray the sea-dog as rugged and seasoned.",
+        "why_wrong": "Option A misinterprets the description; the passage focuses on roughness, not refinement or wealth."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does the captain’s opening line reveal his attitude toward the inn and himself?",
+      "watch_for": "Pay attention to the words he chooses to describe the cove and the grog-shop.",
+      "target_clue": "This is a handy cove,\" says he, at length; \"and a pleasant sittyated grog-shop. Much company, mate?",
+      "coaching_guidance": "Prompt the student to consider the informal tone and the confidence embedded in his phrasing.",
+      "grading": {
+        "core_idea": "His casual, boastful opening shows confidence and a self-assured, pirate-like attitude toward the place and his own presence.",
+        "accept_ideas": [
+          "The captain’s relaxed description and question display his confidence and familiarity with the setting.",
+          "By calling the cove ‘handy’ and the shop ‘pleasant’, he asserts a comfortable, commanding stance.",
+          "His informal speech signals a bold, self-assured personality."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "dialogue revealing personality",
+            "terms": [
+              "handy",
+              "cove",
+              "pleasant",
+              "grog-shop",
+              "mate",
+              "confident",
+              "boastful"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "rum",
+              "bacon",
+              "eggs"
+            ],
+            "note": "These foods are mentioned later in Part 2 but do not pertain to his opening line."
+          }
+        ],
+        "not_required": [
+          "the exact phrasing of the sea-song he later sings",
+          "the number of gold pieces he later tosses"
+        ],
+        "confirm": "His opening line, with informal and confident language, reveals a bold, self-assured attitude.",
+        "miss_explanation": "The captain’s casual description of the cove and grog-shop, plus his friendly address, signals confidence and a pirate-like demeanor."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best reflects the captain’s opening remark?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It shows his relaxed confidence and a self-assured, pirate-like attitude toward the inn."
+          },
+          {
+            "key": "B",
+            "text": "It indicates his uncertainty and fear about staying at the inn."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly notes the captain’s relaxed confidence and self-assured tone.",
+        "why_wrong": "Option B misreads the passage; the captain sounds confident, not uncertain."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What irony emerges when the captain demands simple food yet insists on being called “captain”?",
+      "watch_for": "Look at the contrast between his stated wants and the title he claims.",
+      "target_clue": "\"I'm a plain man; rum and bacon and eggs is what I want, and that head up there for to watch ships off. What you mought call me? You mought call me captain. Oh, I see what you're at—there;\" and he threw down three or four gold pieces on the threshold. \"You can tell me when I've worked through that,\" says he, looking as fierce as a commander.",
+      "coaching_guidance": "Encourage the student to discuss how modest desires clash with a lofty title, creating an ironic portrait.",
+      "grading": {
+        "core_idea": "The captain’s modest food request juxtaposed with his demand to be called “captain” creates irony between his coarse manners and asserted authority.",
+        "accept_ideas": [
+          "He asks for simple fare but insists on the title, highlighting the gap between his rough speech and his claim to command.",
+          "The contrast between wanting rum and bacon and demanding the rank of captain produces an ironic effect.",
+          "His humble cravings clash with his self-styled title, underscoring an ironic tension."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "claim of authority vs coarse manners",
+            "terms": [
+              "plain",
+              "rum",
+              "bacon",
+              "captain",
+              "fierce",
+              "commander",
+              "gold"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "hand-barrow",
+              "sea-song"
+            ],
+            "note": "These elements appear earlier but do not address the irony of his food request versus title."
+          }
+        ],
+        "not_required": [
+          "the exact number of gold pieces he drops",
+          "the precise wording of the sea-song"
+        ],
+        "confirm": "The irony lies in his simple food request while demanding the lofty title of captain.",
+        "miss_explanation": "The passage pairs a modest desire for rum and bacon with a demand to be called captain, creating an ironic contrast between coarse speech and asserted authority."
+      },
+      "two_choices": {
+        "prompt": "Which reading best explains the irony in the captain’s demands?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He wants simple food but insists on being called captain, highlighting a gap between his rough speech and claimed authority."
+          },
+          {
+            "key": "B",
+            "text": "He refuses any food and only wants to be left alone, showing his disdain for authority."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A accurately captures the contrast between modest cravings and the demand for a commanding title.",
+        "why_wrong": "Option B misstates the passage; the captain explicitly requests rum, bacon, and eggs."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How does the narrator reconcile the captain’s shabby appearance with his perception of the captain’s authority?",
+      "watch_for": "Observe the narrator’s comparison between clothing, speech, and the captain’s commanding look.",
+      "target_clue": "And, indeed, bad as his clothes were, and coarsely as he spoke, he had none of the appearance of a man who sailed before the mast; but seemed like a mate or skipper, accustomed to be obeyed or to strike.",
+      "coaching_guidance": "Prompt the student to explain how the narrator notes the contrast yet still sees a commanding presence.",
+      "grading": {
+        "core_idea": "Despite ragged clothes and rough speech, the narrator perceives the captain as having a commanding, commander-like presence.",
+        "accept_ideas": [
+          "The narrator notes the poor attire but still sees him as a figure to be obeyed, like a skipper.",
+          "Even though his clothes are bad, his fierce look makes him appear as a commander.",
+          "The contrast between shabby appearance and fierce demeanor leads the narrator to view him as authoritative."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "contrast appearance vs presence",
+            "terms": [
+              "fierce",
+              "commander",
+              "skipper",
+              "obeyed"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "mail",
+              "Royal George",
+              "inn signboard"
+            ],
+            "note": "These factual details are mentioned in Part 3 but do not address the appearance-authority contrast."
+          }
+        ],
+        "not_required": [
+          "the exact name of the inn",
+          "the specific route of the mail"
+        ],
+        "confirm": "The narrator acknowledges the captain’s shabby look yet still perceives a fierce, commander-like authority.",
+        "miss_explanation": "The passage contrasts the captain’s poor clothing and coarse speech with his fierce, commander-like demeanor, leading the narrator to view him as authoritative."
+      },
+      "two_choices": {
+        "prompt": "Which statement best reflects the narrator’s view of the captain’s authority despite his appearance?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The narrator sees the captain’s fierce look as evidence of authority, even though his clothes and speech are shabby."
+          },
+          {
+            "key": "B",
+            "text": "The narrator believes the captain’s ragged appearance proves he lacks any real authority."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly notes that the narrator perceives authority in the captain’s fierce demeanor despite his shabby appearance.",
+        "why_wrong": "Option B misreads the passage; the narrator does not dismiss the captain’s authority."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Across the whole excerpt, how do the narrator’s sensory details and the captain’s self-presentation work together to create an ironic portrait of a rough yet commanding figure?",
+      "watch_for": "Connect the vivid physical description, the captain’s speech, and the narrator’s final assessment.",
+      "target_clue": "a tall, strong, heavy, nut-brown man; his tarry pigtail falling over the shoulders of his soiled blue coat; his hands ragged and scarred, with black, broken nails; and the sabre cut across one cheek, a dirty, livid white ... \"This is a handy cove,\" says he, at length; \"and a pleasant sittyated grog-shop. Much company, mate?\" ... \"I'm a plain man; rum and bacon and eggs is what I want, and that head up there for to watch ships off. What you mought call me? You mought call me captain. Oh, I see what you're at—there;\" and he threw down three or four gold pieces on the threshold. \"You can tell me when I've worked through that,\" says he, looking as fierce as a commander",
+      "coaching_guidance": "Guide the student to synthesize how gritty visual imagery, informal boastful dialogue, and the narrator’s note of a fierce demeanor combine to produce irony.",
+      "grading": {
+        "core_idea": "The vivid, gritty description of the captain’s appearance combined with his coarse, boastful speech and the narrator’s note of a fierce, commander-like look creates an ironic portrait of a rough man who nonetheless commands authority.",
+        "accept_ideas": [
+          "The passage blends harsh visual details with bold, informal dialogue, producing an ironic picture of a shabby yet commanding figure.",
+          "Through gritty imagery and the captain’s self-styled title, the narrator highlights the contrast between coarse manners and evident authority."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "sensory/visual description",
+            "terms": [
+              "nut-brown",
+              "tarry",
+              "scarred",
+              "sabre",
+              "hand-barrow",
+              "sea-song",
+              "rough",
+              "gritty",
+              "visual",
+              "description"
+            ]
+          },
+          {
+            "label": "authoritative self-presentation",
+            "terms": [
+              "captain",
+              "commander",
+              "fierce",
+              "rum",
+              "gold",
+              "title",
+              "boastful",
+              "speech",
+              "authority",
+              "commanding",
+              "irony"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "inn signboard",
+              "cliffs",
+              "cove"
+            ],
+            "note": "These details are present but do not directly address the combined effect of description and self-presentation on the ironic portrait."
+          }
+        ],
+        "not_required": [
+          "the exact number of gold pieces tossed on the threshold",
+          "the specific wording of the sea-song lyrics"
+        ],
+        "confirm": "The gritty visual details and the captain’s boastful, authoritative speech together create an ironic portrait of a rough yet commanding figure.",
+        "miss_explanation": "By pairing the harsh sensory description with the captain’s self-styled title and fierce demeanor, the narrator crafts an ironic image of a coarse man who nonetheless commands respect."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures how sensory detail and the captain’s self-presentation combine to shape the passage’s ironic portrait?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The gritty visual description and the captain’s boastful claim to be ‘captain’ together produce an ironic image of a rough man who nonetheless commands authority."
+          },
+          {
+            "key": "B",
+            "text": "The passage focuses only on the captain’s appearance, ignoring his speech and any sense of authority."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly links the vivid sensory details with the captain’s self-presentation to explain the ironic portrait.",
+        "why_wrong": "Option B overlooks the explicit references to the captain’s speech and commanding demeanor."
+      }
+    }
+  ]
+}

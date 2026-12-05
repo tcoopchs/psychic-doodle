@@ -1,0 +1,352 @@
+{
+  "schema_version": 5,
+  "lesson_id": "vocab_band_4_2_0108",
+  "meta": {
+    "title": "From \"Between Rounds\"",
+    "skill": "vocab",
+    "skill_name": "Word Meaning in Context",
+    "target_grade": 4,
+    "band_label": "Band 4.2",
+    "learning_goal": "Use contextual clues in O. Henry’s dialect to infer the meanings of unfamiliar words and phrases.",
+    "skill_frame": "Derive word meanings from surrounding dialogue and idiomatic usage",
+    "attribution": "O. Henry (William Sydney Porter). \"Between Rounds,\" in The Four Million (1906). Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/The_Four_Million/Between_Rounds",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "THE May moon shone bright upon the private boarding-house of Mrs. Murphy. By reference to the almanac a large amount of territory will be discovered upon which its rays also fell. Spring was in its heydey, with hay fever soon to follow. The parks were green with new leaves and buyers for the Western and Southern trade. Flowers and summer-resort agents were blowing; the air and answers to Lawson were growing milder; hand-organs, fountains and pinochle were playing everywhere.\n\nThe windows of Mrs. Murphy’s boarding-house were open. A group of boarders were seated on the high stoop upon round, flat mats like German pancakes.",
+    "part_2": "In one of the second-floor front windows Mrs. McCaskey awaited her husband. Supper was cooling on the table. Its heat went into Mrs. McCaskey.\n\nAt nine Mr. McCaskey came. He carried his coat on his arm and his pipe in his teeth; and he apologised for disturbing the boarders on the steps as he selected spots of stone between them on which to set his size 9, width Ds.\n\nAs he opened the door of his room he received a surprise. Instead of the usual stove-lid or potato-masher for him to dodge, came only words.\n\nMr. McCaskey reckoned that the benign May moon had softened the breast of his spouse.",
+    "part_3": "“I heard ye,” came the oral substitutes for kitchenware. “Ye can apollygise to riff-raff of the streets for settin’ yer unhandy feet on the tails of their frocks, but ye’d walk on the neck of yer wife the length of a clothes-line without so much as a ‘Kiss me fut,’ and I’m sure it’s that long from rubberin’ out the windy for ye and the victuals cold such as there’s money to buy after drinkin’ up yer wages at Gallegher’s every Saturday evenin’, and the gas man here twice to-day for his.”\n\n“Woman!” said Mr. McCaskey, dashing his coat and hat upon a chair, “the noise of ye is an insult to me appetite. When ye run down politeness ye take the mortar from between the bricks of the foundations of society. ’Tis no more than exercisin’ the acrimony of a gentleman when ye ask the dissent of ladies blockin’ the way for steppin’ between them. Will ye bring the pig’s face of ye out of the windy and see to the food?”"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What does the word “apollygise” mean in the speaker’s sentence, and which part of the passage tells you that?",
+      "watch_for": "Notice the action the speaker is describing and how it relates to the people she mentions.",
+      "target_clue": "“Ye can apollygise to riff-raff of the streets for settin’ yer unhandy feet on the tails of their frocks, but ye’d walk on the neck of yer wife the length of a clothes-line without so much as a ‘Kiss me fut,’ and I’m sure it’s that long from rubberin’ out the windy for ye and the victuals cold such as there’s money to buy after drinkin’ up yer wages at Gallegher’s every Saturday evenin’, and the gas man here twice to-day for his.”",
+      "coaching_guidance": "Accept any answer that identifies “apollygise” as an act of apologizing or saying sorry. If a response mentions only the word itself without the idea of an apology, point them to the clause “Ye can apollygise …”.",
+      "grading": {
+        "core_idea": "Apollygise means to apologize or express regret.",
+        "accept_ideas": [
+          "It is a way of saying sorry.",
+          "It means to make an apology.",
+          "The word refers to apologising."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the action being described",
+            "terms": [
+              "apolog",
+              "sorry",
+              "apology"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "riff-raff",
+              "streets",
+              "clothes-line"
+            ],
+            "note": "These details appear in the sentence but do not define the word apollygise."
+          }
+        ],
+        "not_required": [
+          "the phrase ‘Kiss me fut’",
+          "the reference to Gallegher’s"
+        ],
+        "confirm": "Correct. “Apollygise” means to apologize or say sorry.",
+        "miss_explanation": "The passage uses the verb in the sense of making an apology."
+      },
+      "two_choices": {
+        "prompt": "Which reading matches the meaning of “apollygise” in Part 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "To apologize or say sorry to someone."
+          },
+          {
+            "key": "B",
+            "text": "To ignore or dismiss someone."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The sentence pairs “apollygise” with a request to address the riff-raff, indicating an apology.",
+        "why_wrong": "The passage never suggests that “apollygise” means to ignore."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "Based on the context, what group of people does the phrase “riff-raff” refer to here?",
+      "watch_for": "Look at who the speaker is addressing and how they are described.",
+      "target_clue": "“Ye can apollygise to riff-raff of the streets for settin’ yer unhandy feet on the tails of their frocks, but ye’d walk on the neck of yer wife the length of a clothes-line without so much as a ‘Kiss me fut,’",
+      "coaching_guidance": "Accept any answer that identifies riff-raff as low-class, disreputable, or otherwise undesirable people. If a student mentions “streets” without the social judgment, prompt them to note the negative tone.",
+      "grading": {
+        "core_idea": "Riff-raff denotes low-class or disreputable people.",
+        "accept_ideas": [
+          "It refers to the undesirable crowd on the streets.",
+          "It means people of low status or bad reputation.",
+          "It describes the common, rough-around-the-edges folk."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "social standing implied",
+            "terms": [
+              "low",
+              "disreputable",
+              "common",
+              "rough"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "streets",
+              "frocks",
+              "clothes-line"
+            ],
+            "note": "These are setting details, not the definition of riff-raff."
+          }
+        ],
+        "not_required": [
+          "the exact length of the clothes-line",
+          "the reference to Gallegher’s"
+        ],
+        "confirm": "Exactly. “Riff-raff” means low-class or disreputable people.",
+        "miss_explanation": "The passage uses the term to describe the undesirable crowd on the streets."
+      },
+      "two_choices": {
+        "prompt": "Which description best fits “riff-raff” as used in Part 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "People who are very polite and refined."
+          },
+          {
+            "key": "B",
+            "text": "People who are considered low-class or disreputable."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The speaker pairs “riff-raff” with street-level imagery, indicating a low-status group.",
+        "why_wrong": "Option A describes the opposite of the passage’s tone."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What does the expression “the acrimony of a gentleman” convey in the husband’s retort?",
+      "watch_for": "Focus on the adjective “acrimony” and how it is linked to “gentleman.”",
+      "target_clue": "’Tis no more than exercisin’ the acrimony of a gentleman when ye ask the dissent of ladies blockin’ the way for steppin’ between them.",
+      "coaching_guidance": "Accept any answer that captures the idea of a gentleman’s bitter or hostile feeling. If a student mentions only “gentleman” without the sense of bitterness, ask them to consider the word “acrimony.”",
+      "grading": {
+        "core_idea": "The phrase means a gentleman’s bitter or hostile attitude.",
+        "accept_ideas": [
+          "It refers to a gentleman’s resentment or harsh feeling.",
+          "It describes a bitter, hostile stance taken by a gentleman.",
+          "It signals a gentleman’s angry or spiteful mood."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "emotional quality described",
+            "terms": [
+              "acrimony",
+              "bitter",
+              "hostile",
+              "resent"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "ladies",
+              "blockin’",
+              "steppin’"
+            ],
+            "note": "These refer to the situation, not the meaning of acrimony."
+          }
+        ],
+        "not_required": [
+          "the specific act of asking for dissent",
+          "the mention of “gentleman” itself"
+        ],
+        "confirm": "Correct. “The acrimony of a gentleman” means a gentleman’s bitter or hostile attitude.",
+        "miss_explanation": "The passage uses “acrimony” to describe a harsh feeling belonging to a gentleman."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation matches the meaning of “the acrimony of a gentleman” in Part 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A gentleman’s bitter or hostile feeling."
+          },
+          {
+            "key": "B",
+            "text": "A gentleman’s generous kindness."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "“Acrimony” denotes bitterness, and the passage links it to a gentleman’s attitude.",
+        "why_wrong": "The passage never suggests generosity."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "When the speaker says “Ye can apollygise to riff-raff…,” what action is she urging the husband to take?",
+      "watch_for": "Identify the verb and the group it is directed toward.",
+      "target_clue": "“Ye can apollygise to riff-raff of the streets for settin’ yer unhandy feet on the tails of their frocks, but ye’d walk on the neck of yer wife the length of a clothes-line without so much as a ‘Kiss me fut,’",
+      "coaching_guidance": "Accept any answer that says the speaker is urging an apology to the low-class street people. If a student mentions only “apollygise” without the target group, remind them of the phrase “to riff-raff of the streets.”",
+      "grading": {
+        "core_idea": "She is urging him to apologize to the low-class street people.",
+        "accept_ideas": [
+          "She wants him to say sorry to the riff-raff.",
+          "She is telling him to make amends with the street crowd.",
+          "She suggests an apology toward the common folk."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "action requested",
+            "terms": [
+              "apolog",
+              "sorry",
+              "make amends"
+            ]
+          },
+          {
+            "label": "target of the action",
+            "terms": [
+              "riff",
+              "raff",
+              "street",
+              "common",
+              "folk"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "unhandy feet",
+              "tails of their frocks"
+            ],
+            "note": "These describe the metaphorical image, not the requested action."
+          }
+        ],
+        "not_required": [
+          "the length of a clothes-line",
+          "the reference to the gas man"
+        ],
+        "confirm": "Exactly. She is urging him to apologize to the riff-raff.",
+        "miss_explanation": "The sentence pairs “apollygise” with “riff-raff,” indicating an apology toward that group."
+      },
+      "two_choices": {
+        "prompt": "What does the speaker mean by “Ye can apollygise to riff-raff …” in Part 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She is telling him to keep quiet."
+          },
+          {
+            "key": "B",
+            "text": "She is urging him to apologize to the low-class crowd."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The verb “apollygise” combined with “riff-raff” signals an apology toward that group.",
+        "why_wrong": "The passage never suggests that she wants him to stay silent."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "How do O. Henry’s dialect words (“apollygise,” “riff-raff,” “acrimony of a gentleman”) shape the overall tone of the passage?",
+      "watch_for": "Combine the meanings you identified earlier with the narrator’s attitude toward the characters.",
+      "target_clue": "“Ye can apollygise to riff-raff of the streets for settin’ yer unhandy feet on the tails of their frocks, but ye’d walk on the neck of yer wife the length of a clothes-line without so much as a ‘Kiss me fut,’ and I’m sure it’s that long from rubberin’ out the windy for ye and the victuals cold such as there’s money to buy after drinkin’ up yer wages at Gallegher’s every Saturday evenin’, and the gas man here twice to-day for his.” ... ’Tis no more than exercisin’ the acrimony of a gentleman when ye ask the dissent of ladies blockin’ the way for steppin’ between them.",
+      "coaching_guidance": "Accept any answer that notes the words give the narration a mocking, ironic tone that undercuts the husband’s self-importance. If a response mentions only meaning without tone, prompt them to link the diction to the narrator’s attitude.",
+      "grading": {
+        "core_idea": "The dialect terms create a mocking, ironic tone that highlights the husband’s pretensions and the speaker’s sarcasm.",
+        "accept_ideas": [
+          "The colorful slang makes the scene feel satirical, undercutting the husband’s seriousness.",
+          "These words give the narration a sarcastic edge that pokes fun at the characters.",
+          "The use of “apollygise,” “riff-raff,” and “acrimony of a gentleman” adds irony and mockery to the exchange."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "dialect vocabulary used",
+            "terms": [
+              "apollygise",
+              "riff-raff",
+              "acrimony",
+              "dialect"
+            ]
+          },
+          {
+            "label": "effect on tone",
+            "terms": [
+              "ironic",
+              "mocking",
+              "sarcastic",
+              "satirical",
+              "tone"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "May moon",
+              "private boarding-house",
+              "Mrs. Murphy"
+            ],
+            "note": "These set the scene but do not explain the tonal effect of the dialect."
+          },
+          {
+            "terms": [
+              "size 9, width Ds",
+              "pipe in his teeth"
+            ],
+            "note": "These are character details, not tone indicators."
+          }
+        ],
+        "not_required": [
+          "the exact wording of the husband’s apology",
+          "the description of the high stoop"
+        ],
+        "confirm": "Correct. The dialect words give the passage an ironic, mocking tone that undercuts the husband’s pretensions.",
+        "miss_explanation": "The passage’s slang and idioms create a satirical tone that highlights the characters’ absurdity."
+      },
+      "two_choices": {
+        "prompt": "Which statement best describes how the dialect words affect the passage’s tone?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They give the narration a mocking, ironic tone that undercuts the husband’s self-importance."
+          },
+          {
+            "key": "B",
+            "text": "They simply describe the setting without influencing the tone."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The unusual dialect and sarcastic phrasing create an ironic, satirical tone.",
+        "why_wrong": "The passage’s language does more than set a scene; it shapes a mocking attitude."
+      }
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "schema_version": 5,
+  "lesson_id": "text_structure_band_5_2_0112",
+  "meta": {
+    "title": "How Does GPS Work?",
+    "skill": "text_structure",
+    "skill_name": "Text Structure, Sequence & Cause-Effect",
+    "target_grade": 5,
+    "band_label": "Band 5.2",
+    "learning_goal": "Explain how the passage describes GPS components and uses an ancient-sailor analogy to structure the explanation.",
+    "skill_frame": "Track a multi-stage explanation and interpret an analogy that orders the ideas.",
+    "attribution": "NASA Space Place. \"How Does GPS Work?.\" NASA Jet Propulsion Laboratory / NASA Science. U.S. Government work (public domain).",
+    "source_url": "https://spaceplace.nasa.gov/gps/en/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "Humans have looked to the skies to find their way since ancient times. Ancient sailors used the constellations in the night sky to figure out where they were and where they were going.\n\nToday, all we need is a simple hand-held GPS (short for Global Positioning System) receiver to figure out exactly where we are anywhere in the world. But we still need objects high in the sky to figure out where we are and how we get to other places.\n\nInstead of stars, we use satellites. Over 30 navigation satellites are zipping around high above Earth. These satellites can tell us exactly where we are.\n\nGPS is a system. It’s made up of three parts: satellites, ground stations, and receivers.\n\nSatellites act like the stars in constellations—we know where they are supposed to be at any given time.\n\nThe ground stations use radar to make sure they are actually where we think they are.",
+    "part_2": "A receiver, like you might find in your phone or in your parents car, is constantly listening for a signal from these satellites. The receiver figures out how far away they are from some of them.\n\nOnce the receiver calculates its distance from four or more satellites, it knows exactly where you are. Presto! From miles up in space your location on the ground can be determined with incredible precision! They can usually determine where you are within a few yards of your actual location. More high-tech receivers, though, can figure out where you are to within a few inches!\n\nThe ancient sailors of history would be flabbergasted by the speed and ease of pinpointing your location today.\n\nThere’s a whole lot of important things GPS is used for—but perhaps nothing is more important than finding the quickest slice of pizza! Check out our fun Space Place in a Snap animation “GPS and the Quest for Pizza” to learn more about how GPS works."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What did ancient sailors rely on to know where they were and where they were going?",
+      "watch_for": "Notice the activity the sailors performed in the sky before any mention of modern technology.",
+      "target_clue": "Ancient sailors used the constellations in the night sky to figure out where they were and where they were going.",
+      "coaching_guidance": "Accept answers that name the constellations or stars as the sailors’ navigation tool. If a student mentions GPS, point back to the passage that describes the ancient method first.",
+      "grading": {
+        "core_idea": "Ancient sailors used constellations (the stars) to determine their position and direction.",
+        "accept_ideas": [
+          "They looked at constellations in the night sky to navigate.",
+          "The sailors used the stars to figure out where they were and where they were heading."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "constellations and stars in the night sky",
+            "terms": [
+              "constellations",
+              "stars",
+              "night sky"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "satellites",
+              "GPS"
+            ],
+            "note": "Satellites are mentioned later, but they are not the method used by ancient sailors."
+          }
+        ],
+        "not_required": [
+          "the phrase \"ancient sailors\"",
+          "the word \"figure out\""
+        ],
+        "confirm": "Correct - the passage says the sailors used constellations in the night sky to navigate.",
+        "miss_explanation": "The ancient sailors looked at the constellations (the stars) to know their position and direction."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two statements about how ancient people found their way:",
+        "options": [
+          {
+            "key": "A",
+            "text": "Ancient sailors used constellations to determine their position, similar to how GPS uses satellites."
+          },
+          {
+            "key": "B",
+            "text": "Ancient sailors used satellites to navigate, just as modern GPS does."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly says ancient sailors used constellations (stars) for navigation.",
+        "why_wrong": "The passage never mentions satellites as a method used by ancient sailors."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "List the three main parts that make up the GPS system.",
+      "watch_for": "Find the sentence that breaks the system down into separate components.",
+      "target_clue": "GPS is a system. It’s made up of three parts: satellites, ground stations, and receivers.",
+      "coaching_guidance": "Accept any answer that includes all three items: satellites, ground stations, and receivers. If a student omits one, prompt them to look for the word \"three\".",
+      "grading": {
+        "core_idea": "The GPS system consists of satellites, ground stations, and receivers.",
+        "accept_ideas": [
+          "Satellites, ground stations, and receivers.",
+          "The three parts are satellites, ground stations, and receivers."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "satellites in orbit",
+            "terms": [
+              "satellites",
+              "satellite"
+            ]
+          },
+          {
+            "label": "ground stations and receivers",
+            "terms": [
+              "ground stations",
+              "receivers"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "stars",
+              "constellations"
+            ],
+            "note": "Stars are compared to satellites later, but they are not listed as a GPS component."
+          }
+        ],
+        "not_required": [
+          "the phrase \"made up of\"",
+          "the word \"system\""
+        ],
+        "confirm": "Exactly - the passage lists satellites, ground stations, and receivers as the three parts.",
+        "miss_explanation": "The GPS system is composed of three parts: satellites, ground stations, and receivers."
+      },
+      "two_choices": {
+        "prompt": "Which grouping correctly names the three GPS parts?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Satellites, ground stations, and receivers."
+          },
+          {
+            "key": "B",
+            "text": "Stars, ground stations, and receivers."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A lists the three parts exactly as the passage states.",
+        "why_wrong": "Option B incorrectly includes stars, which are not a GPS component."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does a receiver figure out where you are?",
+      "watch_for": "Look for the step that explains what the receiver does after it hears the satellite signals.",
+      "target_clue": "Once the receiver calculates its distance from four or more satellites, it knows exactly where you are.",
+      "coaching_guidance": "Accept answers that mention measuring distance to at least four satellites and then determining the location. If a student only mentions “listening” without the distance calculation, ask them to find the next sentence.",
+      "grading": {
+        "core_idea": "The receiver measures its distance from four or more satellites and then computes the exact location.",
+        "accept_ideas": [
+          "It calculates distance to at least four satellites and then knows the position.",
+          "By figuring out how far it is from four+ satellites, the receiver pinpoints where you are."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "receiver calculation",
+            "terms": [
+              "distance",
+              "four",
+              "satellites",
+              "calculates",
+              "location"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "within a few yards",
+              "precision"
+            ],
+            "note": "The passage notes the precision later, but the core idea is about distance calculation."
+          }
+        ],
+        "not_required": [
+          "the word \"Presto!\"",
+          "the phrase \"constantly listening\""
+        ],
+        "confirm": "Right - after measuring distance from four or more satellites, the receiver knows exactly where you are.",
+        "miss_explanation": "The receiver determines location by calculating its distance from at least four satellites."
+      },
+      "two_choices": {
+        "prompt": "Which description matches how a GPS receiver determines your spot?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It measures its distance from four or more satellites and then computes the exact position."
+          },
+          {
+            "key": "B",
+            "text": "It looks at the stars' positions to triangulate where you are."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explains the receiver uses distances to four+ satellites to pinpoint location.",
+        "why_wrong": "The passage does not say the receiver uses stars; it uses satellite signals."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Compare the accuracy of a typical receiver with that of a high-tech receiver.",
+      "watch_for": "Find the sentences that give the yard-level and inch-level precision numbers.",
+      "target_clue": "They can usually determine where you are within a few yards of your actual location. More high-tech receivers, though, can figure out where you are to within a few inches!",
+      "coaching_guidance": "Accept any answer that states typical receivers are accurate to a few yards and high-tech receivers to a few inches. If a student only mentions one level, ask them to locate the other figure.",
+      "grading": {
+        "core_idea": "Typical receivers are accurate within a few yards, while high-tech receivers can be accurate within a few inches.",
+        "accept_ideas": [
+          "Standard GPS gives location within a few yards; high-tech units can narrow it down to a few inches.",
+          "A regular receiver is accurate to a few yards, but a high-tech one reaches a few-inch precision."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "typical receiver accuracy (a few yards)",
+            "terms": [
+              "few yards",
+              "yards"
+            ]
+          },
+          {
+            "label": "high-tech receiver accuracy (a few inches)",
+            "terms": [
+              "few inches",
+              "inches"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "flabbergasted",
+              "ancient sailors"
+            ],
+            "note": "The passage notes sailors would be amazed, but that does not address accuracy."
+          }
+        ],
+        "not_required": [
+          "the exclamation \"Presto!\"",
+          "the phrase \"few yards\""
+        ],
+        "confirm": "Correct - the passage contrasts a few-yard accuracy with a few-inch accuracy for high-tech receivers.",
+        "miss_explanation": "Typical receivers locate you within a few yards; high-tech receivers can locate you within a few inches."
+      },
+      "two_choices": {
+        "prompt": "Which pair correctly states the two accuracy ranges described?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Typical and high-tech receivers only locate you within a few miles of your position."
+          },
+          {
+            "key": "B",
+            "text": "Typical receivers are accurate to a few yards, while high-tech receivers are accurate to a few inches."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B matches the passage’s yard-level and inch-level figures.",
+        "why_wrong": "The passage states that typical receivers locate you within a few yards and high-tech receivers within a few inches, not a few miles."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Describe how the analogy of ancient sailors and constellations structures the presentation of the GPS components in order.",
+      "watch_for": "Connect the sailors’ use of constellations with the description of satellites acting like those stars and the three-part system.",
+      "target_clue": "Ancient sailors used the constellations in the night sky to figure out where they were and where they were going. ... Satellites act like the stars in constellations—we know where they are supposed to be at any given time. ... GPS is a system. It’s made up of three parts: satellites, ground stations, and receivers.",
+      "coaching_guidance": "Accept answers that (1) note the analogy between constellations and satellites, and (2) say the analogy introduces the three parts (satellites, ground stations, receivers) in a logical order. If a student mentions only the analogy or only the parts, prompt them to address both.",
+      "grading": {
+        "core_idea": "The passage likens ancient sailors’ reliance on constellations to modern GPS’s use of satellites, and this analogy frames the three-part sequence of satellites, ground stations, and receivers.",
+        "accept_ideas": [
+          "It compares constellations to satellites, then shows the three components—satellites, ground stations, receivers—so readers see how each replaces the old method.",
+          "By saying satellites act like the stars sailors used, the text sets up the three-part system and makes the sequence clear."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "ancient navigation",
+            "terms": [
+              "constellations",
+              "stars",
+              "ancient sailors"
+            ]
+          },
+          {
+            "label": "GPS components",
+            "terms": [
+              "satellites",
+              "ground stations",
+              "receivers"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "flabbergasted",
+              "speed"
+            ],
+            "note": "The passage says ancient sailors would be flabbergasted, but that does not explain the structural comparison."
+          }
+        ],
+        "not_required": [
+          "the pizza example",
+          "the word \"Presto!\""
+        ],
+        "confirm": "Exactly - the analogy to constellations introduces the three GPS parts and clarifies their order.",
+        "miss_explanation": "The passage uses the ancient-sailor constellations comparison to set up the three-part GPS system (satellites, ground stations, receivers)."
+      },
+      "two_choices": {
+        "prompt": "Which statement best captures the purpose of the ancient-sailor analogy?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It shows that, like constellations for sailors, satellites replace the stars and lead into the three-part sequence of satellites, ground stations, and receivers."
+          },
+          {
+            "key": "B",
+            "text": "It argues that ancient sailors used compasses, which is why modern GPS needs magnetic sensors."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A accurately reflects the passage’s comparison and its role in presenting the GPS components.",
+        "why_wrong": "Option B introduces compasses, which the passage never mentions."
+      }
+    }
+  ]
+}

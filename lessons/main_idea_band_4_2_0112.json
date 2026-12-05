@@ -1,0 +1,323 @@
+{
+  "schema_version": 5,
+  "lesson_id": "main_idea_band_4_2_0112",
+  "meta": {
+    "title": "What Is a Supernova?",
+    "skill": "main_idea",
+    "skill_name": "Central Idea & Summarizing",
+    "target_grade": 4,
+    "band_label": "Band 4.2",
+    "learning_goal": "Identify the cause-effect sequences for each supernova type and compare the massive-star and white-dwarf mechanisms.",
+    "skill_frame": "Main-idea identification: trace the chain of events that leads to a supernova and contrast the two pathways.",
+    "attribution": "NASA Space Place. \"What Is a Supernova?.\" NASA Jet Propulsion Laboratory / NASA Science. U.S. Government work (public domain).",
+    "source_url": "https://spaceplace.nasa.gov/supernova/en/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "A supernova is the biggest explosion that humans have ever seen. Each blast is the extremely bright, super-powerful explosion of a star.\n\nOne type of supernova is caused by the “last hurrah” of a dying massive star. This happens when a star at least five times the mass of our sun goes out with a fantastic bang!\n\nMassive stars burn huge amounts of nuclear fuel at their cores, or centers. This produces tons of energy, so the center gets very hot. Heat generates pressure, and the pressure created by a star’s nuclear burning also keeps that star from collapsing.\n\nA star is in balance between two opposite forces. The star’s gravity tries to squeeze the star into the smallest, tightest ball possible. But the nuclear fuel burning in the star’s core creates strong outward pressure. This outward push resists the inward squeeze of gravity.",
+    "part_2": "When a massive star runs out of fuel, it cools off. This causes the pressure to drop. Gravity wins out, and the star suddenly collapses. Imagine something one million times the mass of Earth collapsing in 15 seconds! The collapse happens so quickly that it creates enormous shock waves that cause the outer part of the star to explode!\n\nUsually a very dense core is left behind, along with an expanding cloud of hot gas called a nebula. A supernova of a star more than about 10 times the size of our sun may leave behind the densest objects in the universe—black holes.\n\nA second type of supernova can happen in systems where two stars orbit one another and at least one of those stars is an Earth-sized white dwarf. A white dwarf is what's left after a star the size of our sun has run out of fuel. If one white dwarf collides with another or pulls too much matter from its nearby star, the white dwarf can explode. Kaboom!\n\nThese spectacular events can be so bright that they outshine their entire galaxies for a few days or even months. They can be seen across the universe."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does the passage say a supernova is, and how does the first type begin?",
+      "watch_for": "Notice the definition of a supernova and the trigger described for the massive-star case.",
+      "target_clue": "A supernova is the biggest explosion that humans have ever seen. Each blast is the extremely bright, super-powerful explosion of a star. ... One type of supernova is caused by the “last hurrah” of a dying massive star.",
+      "coaching_guidance": "Accept any concise answer that states a supernova is an extremely bright stellar explosion and that the first type starts when a massive star reaches its final, dramatic burst.",
+      "grading": {
+        "core_idea": "A supernova is an extremely bright explosion of a star, and the first type occurs when a massive star ends its life with a final “last hurrah.”",
+        "accept_ideas": [
+          "supernova = bright stellar explosion; massive star’s final burst",
+          "the first type begins with a dying massive star’s last hurrah",
+          "massive star’s final explosion creates a supernova"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "definition and massive-star trigger",
+            "terms": [
+              "biggest explosion",
+              "bright blast",
+              "last hurrah"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "heat generates pressure",
+              "pressure keeps star from collapsing"
+            ],
+            "note": "These details appear in Part 1 but do not answer the definition or trigger question."
+          }
+        ],
+        "not_required": [
+          "the star’s gravity tries to squeeze the star into the smallest, tightest ball possible"
+        ],
+        "confirm": "Correct. The passage defines a supernova as a huge, bright explosion and explains that the first type starts with the “last hurrah” of a dying massive star.",
+        "miss_explanation": "Part 1 focuses on the definition of a supernova and the initial massive-star mechanism, not on later collapse details."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures what Part 1 is mainly about?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A supernova is an enormous stellar explosion, and the first type begins when a massive star has its final “last hurrah.”"
+          },
+          {
+            "key": "B",
+            "text": "A supernova is a slow dimming of a star that never reaches a bright burst."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "All details in Part 1 describe a supernova as a huge bright blast and introduce the massive-star “last hurrah” as the trigger.",
+        "why_wrong": "The passage never mentions a slow dimming; it emphasizes a bright, sudden explosion."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Explain how the passage describes the collapse of a massive star after it runs out of fuel.",
+      "watch_for": "Look for the link between fuel depletion, pressure loss, and gravity’s dominance.",
+      "target_clue": "A star is in balance between two opposite forces. The star’s gravity tries to squeeze the star into the smallest, tightest ball possible. ... When a massive star runs out of fuel, it cools off. This causes the pressure to drop. Gravity wins out, and the star suddenly collapses.",
+      "coaching_guidance": "Accept any answer that mentions the loss of fuel, the resulting drop in pressure, and gravity overcoming pressure to cause a rapid collapse.",
+      "grading": {
+        "core_idea": "When a massive star exhausts its fuel, pressure falls, gravity overcomes the outward push, and the star collapses suddenly.",
+        "accept_ideas": [
+          "fuel runs out → pressure drops → gravity wins → collapse",
+          "the star’s pressure loss lets gravity squeeze it into collapse",
+          "collapse happens because gravity dominates after fuel is gone"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "fuel loss and collapse",
+            "terms": [
+              "fuel",
+              "exhausts",
+              "pressure",
+              "gravity"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Imagine something one million times the mass of Earth collapsing in 15 seconds"
+            ],
+            "note": "A vivid illustration that appears in Part 2 but does not explain the cause of the collapse."
+          }
+        ],
+        "not_required": [
+          "the shock waves cause the outer part of the star to explode"
+        ],
+        "confirm": "Right. The passage links fuel exhaustion to pressure loss, letting gravity force the star to collapse.",
+        "miss_explanation": "Part 2 explains the cause-effect chain of fuel depletion → pressure drop → gravity-driven collapse, not the later explosion details."
+      },
+      "two_choices": {
+        "prompt": "Which statement best reflects the cause of the massive-star collapse described in Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The star collapses because its nuclear fuel runs out, pressure falls, and gravity takes over."
+          },
+          {
+            "key": "B",
+            "text": "The star collapses because external forces from nearby galaxies push it inward."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The excerpt directly ties fuel exhaustion, pressure loss, and gravity’s win to the sudden collapse.",
+        "why_wrong": "The passage never mentions external galactic forces influencing the collapse."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What remnants are left after a massive-star supernova, and how does the star’s original size affect those remnants?",
+      "watch_for": "Identify the description of the dense core, nebula, and the special case for stars >10 × the Sun’s mass.",
+      "target_clue": "Usually a very dense core is left behind, along with an expanding cloud of hot gas called a nebula. A supernova of a star more than about 10 times the size of our sun may leave behind the densest objects in the universe—black holes.",
+      "coaching_guidance": "Accept any answer that notes a dense core and nebula remain, and that especially massive stars (>10 × Sun) can leave a black hole.",
+      "grading": {
+        "core_idea": "A massive-star supernova leaves a dense core and a nebula, and if the original star was more than about ten times the Sun’s mass, the core can become a black hole.",
+        "accept_ideas": [
+          "remnant = dense core + nebula; very massive stars become black holes",
+          "after the blast a nebula and dense core remain; >10 × Sun yields black hole",
+          "the explosion leaves a core and gas cloud, with the most massive forming black holes"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "remnant outcomes",
+            "terms": [
+              "dense core",
+              "nebula",
+              "black holes"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "The collapse happens so quickly that it creates enormous shock waves"
+            ],
+            "note": "Describes the collapse speed but does not address the remnants."
+          }
+        ],
+        "not_required": [
+          "the outer part of the star to explode"
+        ],
+        "confirm": "Correct. The passage says a dense core and nebula remain, and stars >10 × Sun can leave black holes.",
+        "miss_explanation": "Part 2’s focus here is on what stays behind after the explosion, not on the earlier collapse process."
+      },
+      "two_choices": {
+        "prompt": "Which answer best summarizes the remnants described for massive-star supernovae?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A dense core and an expanding nebula remain, and if the star was over ten times the Sun’s mass, the core becomes a black hole."
+          },
+          {
+            "key": "B",
+            "text": "Only a cloud of dust is left, and no dense objects survive any supernova."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The excerpt explicitly mentions a dense core, a nebula, and black holes for the most massive stars.",
+        "why_wrong": "The passage does not say that nothing dense survives; it describes a core and nebula."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Describe the conditions that lead to the second type of supernova involving a white dwarf.",
+      "watch_for": "Focus on the binary system, the white dwarf’s origin, and the ways it can gain enough matter to explode.",
+      "target_clue": "A second type of supernova can happen in systems where two stars orbit one another and at least one of those stars is an Earth-sized white dwarf. A white dwarf is what's left after a star the size of our sun has run out of fuel. If one white dwarf collides with another or pulls too much matter from its nearby star, the white dwarf can explode. Kaboom!",
+      "coaching_guidance": "Accept any concise answer that mentions a binary (or multiple) star system, a white dwarf, and either a collision or mass accretion that triggers the explosion.",
+      "grading": {
+        "core_idea": "A white-dwarf supernova occurs in a binary system when a white dwarf either merges with another white dwarf or accretes too much matter from its companion, causing it to explode.",
+        "accept_ideas": [
+          "white dwarf gains excess mass or collides, then explodes",
+          "binary stars with a white dwarf lead to explosion via merger or accretion",
+          "the second type happens when a white dwarf’s mass limit is exceeded"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "white-dwarf mechanism",
+            "terms": [
+              "binary system",
+              "collision",
+              "mass transfer",
+              "explosion"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "These spectacular events can be so bright that they outshine their entire galaxies"
+            ],
+            "note": "Describes brightness, not the cause of the white-dwarf supernova."
+          }
+        ],
+        "not_required": [
+          "the white dwarf is Earth-sized"
+        ],
+        "confirm": "Right. The passage explains that a white dwarf in a binary system can explode after a collision or after pulling too much matter from its partner.",
+        "miss_explanation": "Part 2’s second half details the white-dwarf pathway, focusing on binary interaction and mass overload."
+      },
+      "two_choices": {
+        "prompt": "Which description correctly captures how the white-dwarf supernova occurs?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It happens when a lone white dwarf runs out of fuel and fades away."
+          },
+          {
+            "key": "B",
+            "text": "It occurs in a binary system where a white dwarf either merges with another white dwarf or accretes too much material from its companion, leading to an explosion."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The excerpt specifies a binary system, collision, or mass transfer as the trigger for the white-dwarf explosion.",
+        "why_wrong": "The passage does not describe a solitary white dwarf fading; it describes an explosive outcome."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the two different ways a supernova can happen, noting the cause-effect chain for each type.",
+      "watch_for": "Identify the massive-star collapse sequence and the white-dwarf mass-gain or merger sequence, then compare them.",
+      "target_clue": "One type of supernova is caused by the “last hurrah” of a dying massive star. ... When a massive star runs out of fuel, it cools off. This causes the pressure to drop. Gravity wins out, and the star suddenly collapses. ... A second type of supernova can happen in systems where two stars orbit one another and at least one of those stars is an Earth-sized white dwarf. ... If one white dwarf collides with another or pulls too much matter from its nearby star, the white dwarf can explode. Kaboom!",
+      "coaching_guidance": "Accept any answer that mentions (1) a massive star’s fuel exhaustion leading to pressure loss, gravity-driven collapse, and a bright explosion, and (2) a white dwarf in a binary gaining excess mass or merging, which triggers a thermonuclear explosion.",
+      "grading": {
+        "core_idea": "There are two supernova pathways: a massive star explodes after fuel runs out, pressure drops, and gravity causes a rapid collapse; a white dwarf explodes when it gains too much mass or merges with another white dwarf in a binary system.",
+        "accept_ideas": [
+          "massive-star collapse after fuel loss versus white-dwarf mass overload or merger",
+          "the first type is a core-collapse event, the second is a thermonuclear runaway in a binary",
+          "one supernova comes from a dying massive star’s collapse, the other from a white dwarf that accretes or collides"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "massive-star mechanism",
+            "terms": [
+              "fuel",
+              "exhausts",
+              "pressure",
+              "gravity",
+              "collapse"
+            ]
+          },
+          {
+            "label": "white-dwarf mechanism",
+            "terms": [
+              "white dwarf",
+              "binary",
+              "collision",
+              "mass",
+              "accretes",
+              "merge"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "They can be seen across the universe"
+            ],
+            "note": "A true detail about visibility, but it does not address the two cause-effect chains."
+          }
+        ],
+        "not_required": [
+          "the events can outshine their entire galaxies for a few days"
+        ],
+        "confirm": "Exactly. The passage outlines a core-collapse route for massive stars and a mass-gain/merger route for white dwarfs, each leading to a spectacular explosion.",
+        "miss_explanation": "Across the whole text, the two distinct mechanisms are described: fuel-driven collapse of massive stars and binary-driven mass overload of white dwarfs."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the overall claim about how supernovae occur?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Supernovae happen either when a massive star runs out of fuel and collapses, or when a white dwarf in a binary system gains too much mass or merges, causing it to explode."
+          },
+          {
+            "key": "B",
+            "text": "All supernovae are caused by the same process: a star simply getting older and fading away."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The excerpt details two distinct cause-effect sequences—massive-star collapse and white-dwarf mass overload—matching option A.",
+        "why_wrong": "Option B contradicts the passage, which describes two different mechanisms rather than a single fading process."
+      }
+    }
+  ]
+}

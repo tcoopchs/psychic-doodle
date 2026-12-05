@@ -1,0 +1,334 @@
+{
+  "schema_version": 5,
+  "lesson_id": "craft_and_perspective_band_4_2_0110",
+  "meta": {
+    "title": "From \"The Adventures of Tom Sawyer\": Aunt Polly Looks for Tom",
+    "skill": "craft_and_perspective",
+    "skill_name": "Author's Craft, Character & Perspective",
+    "target_grade": 4,
+    "band_label": "Band 4.2",
+    "learning_goal": "Analyze how brisk physical actions and subtly ironic narration reveal Aunt Polly’s character.",
+    "skill_frame": "Author's craft: examine how action verbs and adult perspective shape character perception.",
+    "attribution": "Twain, Mark. The Adventures of Tom Sawyer (1876), Chapter 1. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/The_Adventures_of_Tom_Sawyer/Chapter_I",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "She did not finish, for by this time she was bending down and punching under the bed with the broom, and so she needed breath to punctuate the punches with. She resurrected nothing but the cat.\n\nShe went to the open door and stood in it and looked out among the tomato vines and \"jimpson\" weeds that constituted the garden. No Tom. So she lifted up her voice at an angle calculated for distance, and shouted:\n\nThere was a slight noise behind her and she turned just in time to seize a small boy by the slack of his roundabout and arrest his flight.",
+    "part_2": "\"There! I might 'a' thought of that closet. What you been doing in there?\"\n\n\"Nothing! Look at your hands. And look at your mouth. What is that truck?\"\n\n\"Well, I know. It's jam—that's what it is. Forty times I've said if you didn't let that jam alone I'd skin you. Hand me that switch.\"\n\nThe old lady whirled round, and snatched her skirts out of danger. The lad fled, on the instant, scrambled up the high board-fence, and disappeared over it.\n\nHis aunt Polly stood surprised a moment, and then broke into a gentle laugh."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "Which verb phrase best captures Aunt Polly’s movement as she searches under the bed?",
+      "watch_for": "Notice the physical verbs that describe her posture and effort.",
+      "target_clue": "she was bending down and punching under the bed with the broom, and so she needed breath to punctuate the punches with.",
+      "coaching_guidance": "Guide the student to see how the verbs convey frantic, physical effort, showing Aunt Polly’s urgency.",
+      "grading": {
+        "core_idea": "Aunt Polly is bending and punching under the bed, showing frantic, physical effort as she searches.",
+        "accept_ideas": [
+          "She crouches and thrusts the broom under the bed, indicating hurried searching.",
+          "The description of her bending and punching shows she is energetically looking for Tom.",
+          "Her physical actions—bending down and punching with the broom—reveal a frantic search."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "physical verbs that shape perception",
+            "terms": [
+              "bending",
+              "punching",
+              "punctuate"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "She resurrected nothing but the cat"
+            ],
+            "note": "This detail is true but does not explain the frantic physical effort."
+          }
+        ],
+        "not_required": [
+          "She looked out among the tomato vines and \"jimpson\" weeds"
+        ],
+        "confirm": "Aunt Polly’s bending and punching under the bed show a frantic, physical search.",
+        "miss_explanation": "The passage emphasizes her physical effort—bending and punching—to illustrate her urgent search."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures the effect of the action description?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It shows Aunt Polly is bending down and punching under the bed with the broom, indicating frantic, physical effort."
+          },
+          {
+            "key": "B",
+            "text": "It suggests she is standing still and calling out calmly."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The correct choice repeats the verb phrase that demonstrates her frantic physical effort.",
+        "why_wrong": "Option B misreads the passage; there is no indication of her standing still or speaking calmly."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the phrase ‘at an angle calculated for distance’ shape our view of Aunt Polly’s character?",
+      "watch_for": "Focus on the description of her voice and the purpose behind it.",
+      "target_clue": "So she lifted up her voice at an angle calculated for distance, and shouted:",
+      "coaching_guidance": "Prompt the student to consider why the narrator mentions the angle and what it reveals about her practical nature.",
+      "grading": {
+        "core_idea": "The calculated angle shows Aunt Polly’s purposeful, practical approach to being heard over a distance.",
+        "accept_ideas": [
+          "It indicates she deliberately shapes her shout to travel far, reflecting a no-nonsense attitude.",
+          "The description reveals she is methodical, using an angle to make her voice carry.",
+          "Her measured shout demonstrates a practical, goal-oriented character."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "voice description that reveals intent",
+            "terms": [
+              "angle",
+              "calculated",
+              "distance",
+              "shouted"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "There was a slight noise behind her"
+            ],
+            "note": "The noise is mentioned but does not explain the purpose of her voice."
+          }
+        ],
+        "not_required": [
+          "She stood in the open door and looked out among the garden."
+        ],
+        "confirm": "The calculated angle of her shout shows a purposeful, practical side to Aunt Polly.",
+        "miss_explanation": "By noting the angle calculated for distance, the author highlights her deliberate, pragmatic method of communication."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best fits the narrator’s description of Aunt Polly’s voice?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It suggests she is whispering delicately, reflecting a shy nature."
+          },
+          {
+            "key": "B",
+            "text": "It shows she deliberately shapes her shout to reach a distance, revealing her practical, no-nonsense attitude."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B directly links the calculated angle to a purposeful, practical character trait.",
+        "why_wrong": "Option A misreads the passage; the voice is loud and measured, not a delicate whisper."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What does the child's exclamation ‘Nothing! Look at your hands… What is that truck?’ reveal about his reaction to Aunt Polly?",
+      "watch_for": "Examine the defensive tone and the shift of focus in his words.",
+      "target_clue": "Nothing! Look at your hands. And look at your mouth. What is that truck?",
+      "coaching_guidance": "Encourage the student to notice how the child denies wrongdoing and redirects attention with an odd question.",
+      "grading": {
+        "core_idea": "The child’s denial and bizarre question show fear and an attempt to deflect blame.",
+        "accept_ideas": [
+          "He refuses responsibility and tries to distract Aunt Polly with a strange query.",
+          "His defensive reply indicates panic and a desire to shift focus away from his actions.",
+          "The exclamation reveals a fearful, evasive reaction as he looks for an excuse."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "defensive dialogue that signals fear",
+            "terms": [
+              "nothing",
+              "look",
+              "hands",
+              "mouth",
+              "truck",
+              "defensive",
+              "fearful",
+              "evasive",
+              "denial"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "The lad fled, on the instant, scrambled up the high board-fence"
+            ],
+            "note": "The fleeing action is true but does not explain the child's spoken reaction."
+          }
+        ],
+        "not_required": [
+          "He disappeared over the fence."
+        ],
+        "confirm": "The child's denial and odd question reveal a fearful, evasive response.",
+        "miss_explanation": "By refusing and asking a bizarre question, the child shows panic and attempts to divert Aunt Polly’s attention."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures the child’s attitude in this exchange?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He denies any mischief and redirects attention with a bizarre question, showing fear."
+          },
+          {
+            "key": "B",
+            "text": "He calmly explains what he was doing and apologizes."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly identifies the defensive, fearful tone of the child's words.",
+        "why_wrong": "Option B misrepresents the passage; the child is not calm or apologetic."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does Aunt Polly’s ‘gentle laugh’ after the boy runs away affect the tone of the scene?",
+      "watch_for": "Look at the description of her reaction following the chase.",
+      "target_clue": "His aunt Polly stood surprised a moment, and then broke into a gentle laugh.",
+      "coaching_guidance": "Prompt the student to think about how a soft laugh contrasts with the frantic chase and adds irony.",
+      "grading": {
+        "core_idea": "The gentle laugh adds an ironic, light-hearted tone that softens the tension of the chase.",
+        "accept_ideas": [
+          "It shows amused relief, turning a chaotic moment into something comic.",
+          "The laugh conveys bemusement, undercutting the seriousness of the pursuit.",
+          "Her gentle laugh creates a playful, ironic contrast to the frantic action."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "ironic reaction that softens tension",
+            "terms": [
+              "gentle",
+              "laugh",
+              "surprised",
+              "moment"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "He disappeared over it"
+            ],
+            "note": "The boy’s disappearance is factual but does not explain the tonal effect of the laugh."
+          }
+        ],
+        "not_required": [
+          "She lifted her voice at an angle calculated for distance."
+        ],
+        "confirm": "The gentle laugh introduces an ironic, light-hearted tone that eases the chase’s tension.",
+        "miss_explanation": "By breaking into a gentle laugh, Aunt Polly injects humor and irony, softening the scene’s intensity."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best reflects the effect of Aunt Polly’s laugh?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It shows she is angry and scolds the boy."
+          },
+          {
+            "key": "B",
+            "text": "It conveys amused relief, softening the tension of the chase."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B correctly links the gentle laugh to an amused, tension-relieving tone.",
+        "why_wrong": "Option A misreads the passage; the laugh is gentle, not angry."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the whole excerpt, how do the brisk physical actions and the subtly ironic narration together shape our perception of Aunt Polly’s character?",
+      "watch_for": "Connect the rapid actions with the narrator’s lightly mocking tone.",
+      "target_clue": "she was bending down and punching under the bed with the broom, ... lifted up her voice at an angle calculated for distance, ... seize a small boy by the slack of his roundabout and arrest his flight ... His aunt Polly stood surprised a moment, and then broke into a gentle laugh.",
+      "coaching_guidance": "Guide the student to explain how the fast, comic actions paired with the narrator’s understated irony portray Aunt Polly as energetic, practical, and endearingly human.",
+      "grading": {
+        "core_idea": "The rapid, comic actions combined with the narrator’s subtly ironic tone present Aunt Polly as a vigorous, practical adult whose humor softens her authority.",
+        "accept_ideas": [
+          "Her frantic searching, shouted command, and quick laugh, narrated with a light, slightly mocking voice, paint her as energetic yet affectionate.",
+          "The brisk physical verbs and the gently ironic description make Aunt Polly seem both authoritative and warmly human."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "brisk physical actions",
+            "terms": [
+              "bending",
+              "punching",
+              "seize",
+              "arrest",
+              "fled",
+              "scrambled",
+              "laugh",
+              "energetic",
+              "vigorous"
+            ]
+          },
+          {
+            "label": "ironic adult narration",
+            "terms": [
+              "calculated",
+              "gentle",
+              "surprised",
+              "moment",
+              "ironic",
+              "comic",
+              "practical",
+              "humorous"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "tomato vines",
+              "\"jimpson\" weeds"
+            ],
+            "note": "The garden details are true but do not explain Aunt Polly’s character portrayal."
+          }
+        ],
+        "not_required": [
+          "The old lady whirled round and snatched her skirts out of danger."
+        ],
+        "confirm": "The fast, comic actions and the lightly mocking narration together depict Aunt Polly as vigorous, practical, and endearingly human.",
+        "miss_explanation": "By pairing brisk, physical verbs with a subtly ironic tone, the author shows Aunt Polly as an energetic adult whose humor undercuts the chaos, making her both authoritative and relatable."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures how action and irony combine to shape Aunt Polly’s character?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The fast, comic actions paired with the narrator’s subtly mocking description make Aunt Polly seem both vigorous and affectionately human."
+          },
+          {
+            "key": "B",
+            "text": "The passage depicts Aunt Polly as a cold, unfeeling authority who never shows any humor."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A directly links the brisk actions and ironic tone to a nuanced, energetic, and warm portrayal of Aunt Polly.",
+        "why_wrong": "Option B misreads the passage; the gentle laugh and playful descriptions reveal humor, not cold authority."
+      }
+    }
+  ]
+}

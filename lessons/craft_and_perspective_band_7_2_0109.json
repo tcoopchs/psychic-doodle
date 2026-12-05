@@ -1,0 +1,349 @@
+{
+  "schema_version": 5,
+  "lesson_id": "craft_and_perspective_band_7_2_0109",
+  "meta": {
+    "title": "From \"Roughing It\": Heading West by Stagecoach",
+    "skill": "craft_and_perspective",
+    "skill_name": "Author's Craft, Character & Perspective",
+    "target_grade": 7,
+    "band_label": "Band 7.2",
+    "learning_goal": "Identify how Twain’s vivid details and deadpan narration combine to create humor.",
+    "skill_frame": "Author's craft: linking description and narrator’s tone to humor",
+    "attribution": "Twain, Mark. Roughing It (1872), Chapter 1. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/Roughing_It/Chapter_I",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "At the end of an hour or two I was ready for the journey. Not much packing up was necessary, because we were going in the overland stage from the Missouri frontier to Nevada, and passengers were only allowed a small quantity of baggage apiece. There was no Pacific railroad in those fine times of ten or twelve years ago—not a single rail of it. I only proposed to stay in Nevada three months—I had no thought of staying longer than that. I meant to see all I could that was new and strange, and then hurry home to business. I little thought that I would not see the end of that three-month pleasure excursion for six or seven uncommonly long years!\n\nI dreamed all night about Indians, deserts, and silver bars, and in due time, next day, we took shipping at the St. Louis wharf on board a steamboat bound up the Missouri River.",
+    "part_2": "We were six days going from St. Louis to \"St. Jo.\"—a trip that was so dull, and sleepy, and eventless that it has left no more impression on my memory than if its duration had been six minutes instead of that many days. No record is left in my mind, now, concerning it, but a confused jumble of savage-looking snags, which we deliberately walked over with one wheel or the other; and of reefs which we butted and butted, and then retired from and climbed over in some softer place; and of sand-bars which we roosted on occasionally, and rested, and then got out our crutches and sparred over.\n\nIn fact, the boat might almost as well have gone to St. Jo. by land, for she was walking most of the time, anyhow—climbing over reefs and clambering over snags patiently and laboriously all day long. The captain said she was a \"bully\" boat, and all she wanted was more \"shear\" and a bigger wheel. I thought she wanted a pair of stilts, but I had the deep sagacity not to say so."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does the narrator’s remark about planning a three-month trip but staying six or seven years reveal about his tone?",
+      "watch_for": "Notice the contrast between the brief plan and the unexpectedly long stay.",
+      "target_clue": "I little thought that I would not see the end of that three-month pleasure excursion for six or seven uncommonly long years!",
+      "coaching_guidance": "Help the student see how the exaggerated time span is presented in a flat, matter-of-fact way that undercuts the narrator’s original optimism, creating irony.",
+      "grading": {
+        "core_idea": "The narrator’s ironic comment that a short-term plan turned into many years creates a deadpan, humorous tone that undercuts his initial optimism.",
+        "accept_ideas": [
+          "He uses dry irony by contrasting his three-month expectation with a seven-year reality, which makes the tone humorous.",
+          "The exaggerated length of stay, stated matter-of-factly, produces a subtle, sarcastic humor.",
+          "By noting the unexpected long stay, the narrator injects a wry, deadpan humor into the passage."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "ironic exaggeration of time",
+            "terms": [
+              "three-month",
+              "six",
+              "seven",
+              "years",
+              "irony",
+              "humor"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "dreamed",
+              "Indians",
+              "deserts",
+              "silver",
+              "bars"
+            ],
+            "note": "These details appear in Part 1 but do not explain the tonal effect of the time-span comment."
+          }
+        ],
+        "not_required": [
+          "The exact number of months he intended to stay",
+          "The mention of business back home"
+        ],
+        "confirm": "The contrast between the brief plan and the long stay creates a dry, ironic humor.",
+        "miss_explanation": "The narrator’s flat statement about the unexpected length of his stay uses irony to produce a subtle, humorous tone."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures the effect of the three-month versus seven-year comment?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It shows a dry, ironic humor by contrasting his short-term plan with the unexpectedly long stay."
+          },
+          {
+            "key": "B",
+            "text": "It emphasizes his fear of the unknown frontier and his determination to explore."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage juxtaposes a brief plan with a much longer reality in a deadpan way, producing irony and humor.",
+        "why_wrong": "Option B misreads the passage; the focus is on the ironic time contrast, not on fear or determination."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does Twain’s description of the steamboat’s progress create a comedic effect?",
+      "watch_for": "Look for the language that likens the boat to a creature walking over obstacles.",
+      "target_clue": "In fact, the boat might almost as well have gone to St. Jo. by land, for she was walking most of the time, anyhow—climbing over reefs and clambering over snags patiently and laboriously all day long.",
+      "coaching_guidance": "Encourage the student to notice the absurdity of describing a boat as if it were walking, and how that flat description makes the slow journey funny.",
+      "grading": {
+        "core_idea": "The flat, exaggerated description of the boat “walking” and “climbing” over snags turns a tedious trip into a comic image, producing humor through deadpan irony.",
+        "accept_ideas": [
+          "By treating the boat like a laboring animal, the narrator makes the uneventful voyage amusing.",
+          "The literal, matter-of-fact language about the boat’s slow trek creates a humorous contrast with the expectation of river travel.",
+          "The exaggerated depiction of the boat’s effort adds a dry, comic tone to the passage."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "deadpan boat description",
+            "terms": [
+              "walking",
+              "climbing",
+              "snags",
+              "reef",
+              "laboriously",
+              "humor"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "six",
+              "days",
+              "St. Jo.",
+              "duration"
+            ],
+            "note": "The length of the trip is stated but does not explain the comedic effect of the boat description."
+          }
+        ],
+        "not_required": [
+          "The exact distance between St. Louis and St. Jo.",
+          "The name of the river"
+        ],
+        "confirm": "The exaggerated, flat description of the boat’s slow, laborious movement creates a dry, humorous tone.",
+        "miss_explanation": "Twain’s deadpan portrayal of the boat as if it were walking over obstacles turns the dull journey into a comic image."
+      },
+      "two_choices": {
+        "prompt": "Which reading best reflects how the boat description produces humor?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The narrator uses vivid, serious language to highlight the danger of the river."
+          },
+          {
+            "key": "B",
+            "text": "He uses a flat, exaggerated description of the boat’s labor to mock the tedious journey."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage treats the boat’s slow progress in a matter-of-fact way, which mocks the uneventful trip and creates humor.",
+        "why_wrong": "Option A mischaracterizes the tone; the language is not serious or danger-focused but rather deadpan and comic."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What effect does the captain’s quote that the boat is a “bully” boat wanting more “shear” and a bigger wheel have?",
+      "watch_for": "Notice the odd nautical terms presented without comment.",
+      "target_clue": "The captain said she was a \"bully\" boat, and all she wanted was more \"shear\" and a bigger wheel.",
+      "coaching_guidance": "Guide the student to see how the absurd jargon, delivered deadpan, adds irony and humor to the scene.",
+      "grading": {
+        "core_idea": "The absurd nautical jargon, stated flatly, creates irony and humor, reinforcing the narrator’s deadpan tone.",
+        "accept_ideas": [
+          "The strange terms are presented without explanation, making the situation sound comically ridiculous.",
+          "By quoting the captain’s odd phrasing in a matter-of-fact way, the narrator adds a layer of dry humor.",
+          "The deadpan delivery of the bizarre language highlights the humorous absurdity of the boat’s condition."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "absurd nautical jargon",
+            "terms": [
+              "bully",
+              "shear",
+              "wheel",
+              "irony",
+              "humor"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "boat",
+              "walking",
+              "land"
+            ],
+            "note": "These details describe the boat’s movement but do not address the effect of the captain’s quote."
+          }
+        ],
+        "not_required": [
+          "The captain’s name (if any)",
+          "The exact size of the wheel"
+        ],
+        "confirm": "The odd jargon is delivered deadpan, producing irony and humor.",
+        "miss_explanation": "The captain’s bizarre terms are presented without comment, which creates a dry, humorous effect."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best captures the impact of the captain’s odd phrasing?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The odd terminology is presented deadpan, creating a comic contrast with the mundane situation."
+          },
+          {
+            "key": "B",
+            "text": "It signals a serious mechanical problem that threatens the voyage."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage delivers the strange words in a flat tone, making them funny rather than alarming.",
+        "why_wrong": "Option B reads the language as a warning, which ignores the deadpan, humorous presentation."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Why does the narrator claim he had the “deep sagacity not to say so” about the boat needing stilts?",
+      "watch_for": "Focus on the self-deprecating comment regarding his own wisdom.",
+      "target_clue": "I thought she wanted a pair of stilts, but I had the deep sagacity not to say so.",
+      "coaching_guidance": "Prompt the student to notice how the narrator mocks his own supposed insight, which adds to the dry humor.",
+      "grading": {
+        "core_idea": "The self-deprecating remark about “deep sagacity” satirically highlights his lack of insight, reinforcing the narrator’s ironic, humorous voice.",
+        "accept_ideas": [
+          "By calling his restraint “deep sagacity,” the narrator jokes about his own foolishness, adding humor.",
+          "The comment mocks his pretended wisdom, showing a dry, ironic tone.",
+          "The sarcastic claim of wisdom underscores the narrator’s deadpan humor."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "self-deprecating irony",
+            "terms": [
+              "sagacity",
+              "stilts",
+              "not",
+              "irony",
+              "humor"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "bully",
+              "shear",
+              "wheel"
+            ],
+            "note": "These are part of the earlier joke about the boat but do not explain the self-deprecating comment."
+          }
+        ],
+        "not_required": [
+          "The exact type of boat",
+          "The captain’s opinion of the boat"
+        ],
+        "confirm": "The narrator’s sarcastic claim of “deep sagacity” mocks his own insight, adding dry humor.",
+        "miss_explanation": "By labeling his restraint as “deep sagacity,” the narrator satirically points out his own lack of insight, reinforcing the ironic tone."
+      },
+      "two_choices": {
+        "prompt": "Which reading best explains the purpose of the narrator’s “deep sagacity” comment?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It shows his confidence in offering practical advice to the captain."
+          },
+          {
+            "key": "B",
+            "text": "It mocks his own pretended wisdom, adding to the dry humor of the passage."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The narrator’s sarcastic phrasing undercuts his own insight, creating humor.",
+        "why_wrong": "Option A misinterprets the tone; the comment is not confident but self-mocking."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Across the whole excerpt, how do Twain’s vivid sensory details and the narrator’s deadpan, ironic remarks work together to create humor?",
+      "watch_for": "Connect the exaggerated expectations with the literal, laborious boat description.",
+      "target_clue": "I little thought that I would not see the end of that three-month pleasure excursion for six or seven uncommonly long years! ... In fact, the boat might almost as well have gone to St. Jo. by land, for she was walking most of the time, anyhow—climbing over reefs and clambering over snags patiently and laboriously all day long.",
+      "coaching_guidance": "Help the student see how the narrator’s over-stated plans and the flat, detailed account of the boat’s slow trek combine to produce a dry, ironic humor throughout the passage.",
+      "grading": {
+        "core_idea": "Twain pairs the narrator’s exaggerated expectations with a deadpan, detailed account of the boat’s laborious progress, using irony and vivid imagery to generate a dry, humorous tone.",
+        "accept_ideas": [
+          "The overstatement of a short trip turning into many years, coupled with the literal description of the boat “walking,” creates a subtle, ironic humor.",
+          "By juxtaposing lofty plans with the flat, labor-intensive portrayal of the steamboat’s journey, the narrator crafts a dry, comic tone."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "ironic exaggeration of expectations",
+            "terms": [
+              "three-month",
+              "six",
+              "seven",
+              "years",
+              "irony"
+            ]
+          },
+          {
+            "label": "literal laborious boat description",
+            "terms": [
+              "walking",
+              "climbing",
+              "snags",
+              "reef",
+              "laboriously",
+              "humor"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "St. Louis",
+              "wharf",
+              "steamboat",
+              "Missouri",
+              "River"
+            ],
+            "note": "These factual details appear in the passage but do not explain how the sensory details and irony create humor."
+          }
+        ],
+        "not_required": [
+          "The narrator’s dream about Indians, deserts, and silver bars",
+          "The exact number of days the trip took"
+        ],
+        "confirm": "The exaggerated expectation and the flat, detailed boat description together produce a dry, ironic humor.",
+        "miss_explanation": "Twain’s over-stated plans combined with the literal, labor-intensive depiction of the steamboat’s trek generate a subtle, humorous tone through irony and vivid detail."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures how sensory detail and ironic remarks combine to set the passage’s tone?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The narrator’s ironic overstatement of his plans together with the deadpan, detailed account of the boat’s slow trek creates a dry, humorous tone."
+          },
+          {
+            "key": "B",
+            "text": "The passage relies solely on factual reporting of the journey without any humorous intent."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A directly links the exaggerated expectations and the flat, laborious description to the overall humorous tone, as demonstrated in the excerpt.",
+        "why_wrong": "Option B ignores the clear ironic and comedic elements present in the narrator’s language."
+      }
+    }
+  ]
+}

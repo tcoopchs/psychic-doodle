@@ -1,0 +1,356 @@
+{
+  "schema_version": 5,
+  "lesson_id": "text_structure_band_6_2_0112",
+  "meta": {
+    "title": "Earth",
+    "skill": "text_structure",
+    "skill_name": "Text Structure, Sequence & Cause-Effect",
+    "target_grade": 6,
+    "band_label": "Band 6.2",
+    "learning_goal": "Identify cause-effect relationships in climate data and explain the distinct measurement purpose of each satellite mission.",
+    "skill_frame": "Trace cause-effect links and compare parallel mission descriptions.",
+    "attribution": "NASA Climate Kids. \"Earth.\" NASA Jet Propulsion Laboratory / NASA Science. U.S. Government work (public domain).",
+    "source_url": "https://climatekids.nasa.gov/glaciers/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "Since we live here, you might think we know all there is to know about Earth. Not at all, actually! We have a lot we can learn about our home planet.\n\nOur home planet Earth is a rocky, terrestrial planet. It has a solid and active surface with mountains, valleys, canyons, plains and so much more. Earth is special because it is an ocean planet. Water covers 70% of Earth's surface.\n\nThe world's largest glacier is the Lambert-Fisher Glacier in Antarctica. It is approximately 250 miles (400 kilometers) long and 60 miles (100 kilometers) wide. Even small glaciers are about the size of a football field!\n\nEarth's atmosphere now has 430 parts of Carbon Dioxide for every million parts of air.\n\nOverall, Earth is about 2.5 degrees Fahrenheit (or about 1.4 degrees Celsius) warmer now than it was in the mid-19th century.\n\nSea ice in the Arctic Ocean (measured and compared each year in September) has shrunk by around 46% since 1979 due to warmer temperatures.\n\nThe global average sea level has risen 4 inches since January 1993.",
+    "part_2": "The Airborne Science Program uses different kinds of aircraft to test the instruments that fly on spacecraft, such as satellites.\n\nAqua’s main goal is to improve our understanding of Earth's water cycle.\n\nAura has several instruments that work together to measure particles in the air called aerosols, ozone gas and other gases in Earth’s atmosphere.\n\nCLARREO Pathfinder will measure the light and energy reflected off the Earth that comes from the Sun and will help to improve the accuracy of climate measurements collected by other satellites.\n\nThe Global Navigation Satellite System provides our cell phones and cars with locations for navigation; the CYGNSS mission has seven satellites that measure how these signals bounce off of the ocean.\n\nDSCOVR collects observations of the Earth’s atmosphere and monitors the flow of particles from the Sun, called solar wind.\n\nGEDI is the first laser to create 3-D maps of Earth's forests and geographic features, such as how tall the forest is, how dense its branches are, and how its leaves are spaced throughout the canopy."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the passage connect the reported warming to the change in Arctic sea ice?",
+      "watch_for": "Look for the sentence that connects the warming figure to the Arctic sea-ice loss.",
+      "target_clue": "Overall, Earth is about 2.5 degrees Fahrenheit (or about 1.4 degrees Celsius) warmer now than it was in the mid-19th century. ... Sea ice in the Arctic Ocean (measured and compared each year in September) has shrunk by around 46% since 1979 due to warmer temperatures.",
+      "coaching_guidance": "Accept any answer that states the warming (2.5 °F/1.4 °C) is linked to a roughly 46% reduction in Arctic sea ice. If a student mentions a different cause, point them back to the phrase “due to warmer temperatures.”",
+      "grading": {
+        "core_idea": "The passage links the 2.5 °F (1.4 °C) warming to a 46% reduction in Arctic sea ice.",
+        "accept_ideas": [
+          "Warmer temperatures have caused the Arctic sea ice to shrink by about 46%.",
+          "The 2.5 °F warming is tied to a 46% loss of Arctic sea ice.",
+          "Because Earth is warmer, Arctic sea ice has decreased roughly 46%."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "warming-sea-ice link",
+            "terms": [
+              "2.5",
+              "warming",
+              "linked",
+              "reduction"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "70%",
+              "water",
+              "covers"
+            ],
+            "note": "The passage notes water covers 70% of Earth, but that does not answer the warming-sea-ice link."
+          }
+        ],
+        "not_required": [
+          "the phrase \"mid-19th century\"",
+          "the word \"overall\""
+        ],
+        "confirm": "Right. The passage links the warming to the 46% loss of Arctic sea ice.",
+        "miss_explanation": "The sentence about sea ice explicitly says the shrinkage is due to warmer temperatures."
+      },
+      "two_choices": {
+        "prompt": "Choose the statement that correctly reflects the passage’s cause-effect relationship:",
+        "options": [
+          {
+            "key": "A",
+            "text": "The passage attributes the 46% loss of Arctic sea ice to volcanic activity."
+          },
+          {
+            "key": "B",
+            "text": "The passage says the 2.5 °F warming is linked to a 46% reduction in Arctic sea ice."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B accurately captures the link between warming and sea-ice loss described in the passage.",
+        "why_wrong": "Option A introduces a cause (volcanic activity) that is never mentioned in the text."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What cause does the passage give for the 46% loss of Arctic sea ice since 1979?",
+      "watch_for": "Connect the percentage loss to the reason mentioned right after it.",
+      "target_clue": "Sea ice in the Arctic Ocean (measured and compared each year in September) has shrunk by around 46% since 1979 due to warmer temperatures.",
+      "coaching_guidance": "Accept any answer that links the shrinkage to warmer temperatures. If a student mentions glaciers or CO₂ directly, point them back to the phrase \"due to warmer temperatures\".",
+      "grading": {
+        "core_idea": "Warmer temperatures have caused the Arctic sea ice to shrink by about 46% since 1979.",
+        "accept_ideas": [
+          "Because of warmer temperatures",
+          "Due to the increase in temperature",
+          "Warmer temperatures are the reason the sea ice has shrunk"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "cause of sea-ice loss",
+            "terms": [
+              "warmer",
+              "temperatures",
+              "cause",
+              "shrink",
+              "loss",
+              "46%"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Lambert-Fisher",
+              "Glacier",
+              "250",
+              "miles"
+            ],
+            "note": "The glacier size is true information from Part 1 but unrelated to sea-ice loss."
+          }
+        ],
+        "not_required": [
+          "the phrase \"measured and compared each year in September\"",
+          "the exact percentage 46%"
+        ],
+        "confirm": "Correct. The passage says the sea-ice decline is due to warmer temperatures.",
+        "miss_explanation": "The loss of sea ice is directly linked to the warming mentioned in the sentence."
+      },
+      "two_choices": {
+        "prompt": "Choose the statement that accurately explains why Arctic sea ice has shrunk:",
+        "options": [
+          {
+            "key": "A",
+            "text": "Warmer temperatures have caused the sea ice to shrink."
+          },
+          {
+            "key": "B",
+            "text": "Increased volcanic activity has melted the sea ice."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage attributes the 46% shrinkage to warmer temperatures.",
+        "why_wrong": "Volcanic activity is never mentioned; the passage cites temperature as the cause."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What specific Earth system does the Aqua mission aim to improve our understanding of?",
+      "watch_for": "Find the sentence that states Aqua’s main goal.",
+      "target_clue": "Aqua’s main goal is to improve our understanding of Earth's water cycle.",
+      "coaching_guidance": "Accept any answer that mentions the water cycle. If a student says “oceans” or “atmosphere,” remind them that the passage specifies the water cycle.",
+      "grading": {
+        "core_idea": "Aqua’s purpose is to improve understanding of Earth’s water cycle.",
+        "accept_ideas": [
+          "It focuses on the water cycle",
+          "The mission studies Earth’s water cycle",
+          "Improving knowledge of the water cycle"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Aqua’s focus",
+            "terms": [
+              "water",
+              "cycle",
+              "understanding"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "aerosols",
+              "ozone",
+              "gases"
+            ],
+            "note": "Those are measured by Aura, not Aqua."
+          }
+        ],
+        "not_required": [
+          "the word \"main\"",
+          "the phrase \"Earth’s water cycle\""
+        ],
+        "confirm": "Exactly. Aqua is designed to improve our understanding of the water cycle.",
+        "miss_explanation": "The passage explicitly says Aqua’s main goal is the water cycle."
+      },
+      "two_choices": {
+        "prompt": "Which description matches Aqua’s mission purpose?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It seeks to improve our understanding of Earth's water cycle."
+          },
+          {
+            "key": "B",
+            "text": "It measures the height and density of forest canopies."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage states Aqua’s goal is the water cycle.",
+        "why_wrong": "Measuring forest canopies is the purpose of GEDI, not Aqua."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does Aura’s measurement focus differ from that of CLARREO Pathfinder?",
+      "watch_for": "Compare the two sentences that describe each mission’s instruments and goals.",
+      "target_clue": "Aura has several instruments that work together to measure particles in the air called aerosols, ozone gas and other gases in Earth’s atmosphere. ... CLARREO Pathfinder will measure the light and energy reflected off the Earth that comes from the Sun and will help to improve the accuracy of climate measurements collected by other satellites.",
+      "coaching_guidance": "Accept answers that note Aura looks at atmospheric particles (aerosols, ozone, gases) while CLARREO looks at reflected sunlight to improve climate-measurement accuracy. If a student mixes the two, point them to the distinct verbs “measure particles” vs. “measure the light and energy reflected.”",
+      "grading": {
+        "core_idea": "Aura measures aerosols, ozone and other atmospheric gases; CLARREO Pathfinder measures reflected sunlight to improve climate-measurement accuracy.",
+        "accept_ideas": [
+          "Aura focuses on particles like aerosols and ozone, whereas CLARREO looks at reflected sunlight for climate data.",
+          "Aura’s instruments detect atmospheric gases; CLARREO measures reflected light to refine climate measurements."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Aura’s measurement",
+            "terms": [
+              "aerosols",
+              "ozone",
+              "gases",
+              "particles",
+              "atmosphere"
+            ]
+          },
+          {
+            "label": "CLARREO’s measurement",
+            "terms": [
+              "reflected",
+              "light",
+              "energy",
+              "climate",
+              "accuracy"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "water",
+              "cycle",
+              "Aqua"
+            ],
+            "note": "Aqua’s goal is unrelated to the comparison of Aura and CLARREO."
+          }
+        ],
+        "not_required": [
+          "the phrase \"several instruments\"",
+          "the word \"Pathfinder\""
+        ],
+        "confirm": "Correct. Aura looks at atmospheric particles, while CLARREO measures reflected sunlight for climate accuracy.",
+        "miss_explanation": "The two missions have distinct purposes: Aura studies aerosols and gases, CLARREO studies reflected solar energy."
+      },
+      "two_choices": {
+        "prompt": "Select the accurate contrast between Aura and CLARREO Pathfinder:",
+        "options": [
+          {
+            "key": "A",
+            "text": "Aura measures aerosols, ozone and other atmospheric gases, while CLARREO Pathfinder measures reflected sunlight to improve climate data accuracy."
+          },
+          {
+            "key": "B",
+            "text": "Both Aura and CLARREO Pathfinder measure sea-level rise directly."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly describes the distinct measurement focuses of the two missions.",
+        "why_wrong": "Option B misstates the missions; the passage does not say either measures sea-level rise directly."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize how the passage links rising temperatures to changes in sea ice and sea level, and name one satellite mission that helps scientists monitor these climate changes.",
+      "watch_for": "Connect the warming statistic, the sea-ice loss, the sea-level rise, and the mission that provides climate-measurement data.",
+      "target_clue": "Overall, Earth is about 2.5 degrees Fahrenheit (or about 1.4 degrees Celsius) warmer now than it was in the mid-19th century. ... Sea ice in the Arctic Ocean (measured and compared each year in September) has shrunk by around 46% since 1979 due to warmer temperatures. ... The global average sea level has risen 4 inches since January 1993. ... CLARREO Pathfinder will measure the light and energy reflected off the Earth that comes from the Sun and will help to improve the accuracy of climate measurements collected by other satellites.",
+      "coaching_guidance": "Accept any answer that (1) states that warmer temperatures have caused Arctic sea ice to shrink and global sea level to rise, and (2) names CLARREO Pathfinder (or another mission that measures climate data, such as Aqua). If a student mentions a mission not in the excerpt, prompt them to choose one that the passage describes.",
+      "grading": {
+        "core_idea": "The passage says warmer temperatures have led to a 46% loss of Arctic sea ice and a 4-inch rise in global sea level, and CLARREO Pathfinder provides data to improve climate measurements.",
+        "accept_ideas": [
+          "Warmer Earth has caused Arctic sea ice to shrink and sea level to rise; CLARREO Pathfinder tracks climate data.",
+          "The warming of about 2.5 °F is linked to less sea ice and higher sea level, and CLARREO Pathfinder helps monitor those changes."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "temperature-driven changes",
+            "terms": [
+              "warmer",
+              "temperature",
+              "sea ice",
+              "shrink",
+              "46%",
+              "sea level",
+              "rise",
+              "4 inches"
+            ]
+          },
+          {
+            "label": "climate-monitoring mission",
+            "terms": [
+              "CLARREO",
+              "Pathfinder",
+              "measure",
+              "reflected",
+              "light",
+              "energy",
+              "climate",
+              "accuracy"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Lambert-Fisher",
+              "Glacier",
+              "250",
+              "miles"
+            ],
+            "note": "Glacier size is true but unrelated to the cause-effect and mission link asked for."
+          }
+        ],
+        "not_required": [
+          "the exact figure 2.5 °F",
+          "the phrase \"mid-19th century\""
+        ],
+        "confirm": "Exactly. Warmer temperatures have reduced Arctic sea ice and raised sea level, and CLARREO Pathfinder supplies data to monitor those climate shifts.",
+        "miss_explanation": "The passage connects warming to sea-ice loss and sea-level rise, and identifies CLARREO Pathfinder as a mission that improves climate-measurement accuracy."
+      },
+      "two_choices": {
+        "prompt": "Which combined statement best reflects the passage’s overall climate picture?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The passage says warmer temperatures have caused Arctic sea ice to shrink and global sea level to rise, and CLARREO Pathfinder measures reflected sunlight to improve climate data."
+          },
+          {
+            "key": "B",
+            "text": "The passage says cooler temperatures have increased sea ice and the Aqua mission measures forest height."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A accurately captures the cause-effect links and the role of CLARREO Pathfinder.",
+        "why_wrong": "Option B reverses the temperature trend and assigns Aqua an unrelated task."
+      }
+    }
+  ]
+}

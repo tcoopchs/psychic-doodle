@@ -1,0 +1,337 @@
+{
+  "schema_version": 5,
+  "lesson_id": "inference_band_8_2_0111",
+  "meta": {
+    "title": "Women in World War II",
+    "skill": "inference",
+    "skill_name": "Making Inferences",
+    "target_grade": 8,
+    "band_label": "Band 8.2",
+    "learning_goal": "Infer how the passage expands the image of Rosie the Riveter into a broader picture of women’s varied roles, opportunities, and discrimination during World II.",
+    "skill_frame": "Making Inferences from explicit textual evidence",
+    "attribution": "National Park Service (NPS). \"Women in World War II (U.S. National Park Service).\" U.S. Department of the Interior. U.S. Government work (public domain).",
+    "source_url": "https://www.nps.gov/articles/000/women-in-world-war-ii.htm",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "Rosie the Riveter is an icon of the American experience during World War II. With her denim uniform, red kerchief, and flexed bicep, she represents women’s employment and empowerment. But the story of women on the home front is broader, deeper, and more complex than Rosie’s image suggests. Millions of women did work in shipyards and factories during World War II. They labored as welders, machinists, and (of course) riveters. Women also drove trucks, cleaned houses, flew planes, organized fundraisers, treated patients, grew crops, broke codes, and took care of children. Hundreds of thousands of them joined the armed forces. With opportunities came struggles. Some Americans heralded women’s patriotism, but others thought it was inappropriate for them to work outside the home. Women experienced sexual harassment and violence at work, in public, and in their homes. Black, Latina, Native American, and Asian American women faced racism and discrimination in war work and society. The US government forced Japanese American and Unangax̂ (Aleut) people into incarceration camps. On this page, you will find stories of American women spending World War II in uniform, at work, and in their homes and communities. You can engage with this legacy through articles, lesson plans, travel ideas, and historic places. Learn about the history of women in World War II at national parks, like Rosie the Riveter WWII Home Front National Historical Park in California. Or investigate how women lived and worked on the home front in American World War II Heritage Cities. Women’s home front experience is the American experience. Explore your history here.",
+    "part_2": "Explore the home front through heritage travel! This page collects information about parks and historic places related to WWII.\n\nThe first Chinese American woman to become a physician, Dr. Margaret “Mom” Chung lobbied for the creation of the WAVES in WWII.\n\nMore than 8000 civilian women worked at Boston's Charlestown Navy Yard during WWII, building ships for the US Navy.\n\nDuring World War II, more than 100,000 American women served their country as members of the United States Cadet Nurse Corps.",
+    "part_3": "First Lady Eleanor Roosevelt traveled to conflict zones in Europe and Pacific as part of her work during World War II.\n\nHaruko Takahashi was a Shintō priestess who spent part of World War II imprisoned at Honouliuli Internment Camp on O’ahu, Hawai’i.\n\nWWII drew millions of servicemen and women and defense workers to the Bay Area, where many of them found queer community.\n\nFrom 1944 to 1946, Fort Ontario served as the only shelter in the US for Jewish refugees fleeing the Holocaust.\n\nSupply issues, military needs, and economic factors drove food rationing during World War II."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "Considering the description of Rosie the Riveter in Part 1, what can you infer about what she symbolizes regarding women’s roles in the war effort?",
+      "watch_for": "Notice how the passage links Rosie’s appearance to broader ideas of work and empowerment.",
+      "target_clue": "Rosie the Riveter is an icon of the American experience during World War II. With her denim uniform, red kerchief, and flexed bicep, she represents women’s employment and empowerment.",
+      "coaching_guidance": "Direct the student to the sentence that explicitly says she represents women’s employment and empowerment.",
+      "grading": {
+        "core_idea": "Rosie the Riveter stands as a symbol of women’s employment and empowerment during WWII, representing their contribution to the war effort.",
+        "accept_ideas": [
+          "She embodies women’s work in factories and shipyards.",
+          "Rosie signifies that women were empowered to take on industrial jobs.",
+          "The icon shows that women’s employment was a key part of the home-front war effort."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Rosie as symbol of employment and empowerment",
+            "terms": [
+              "employment",
+              "empowerment"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "denim uniform",
+              "red kerchief",
+              "flexed bicep"
+            ],
+            "note": "These details describe Rosie’s appearance but do not answer the inference about her symbolic meaning."
+          }
+        ],
+        "not_required": [
+          "the denim uniform",
+          "the red kerchief"
+        ],
+        "confirm": "Exactly, she represents women’s work and empowerment.",
+        "miss_explanation": "Mentioning only her clothing misses the deeper meaning that she embodies women’s employment and empowerment."
+      },
+      "two_choices": {
+        "prompt": "Which reading matches the passage’s implication about Rosie?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Rosie represents women’s employment and empowerment."
+          },
+          {
+            "key": "B",
+            "text": "Rosie represents only a single type of work, rivetting."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The quoted sentence states she represents women’s employment and empowerment, directly supporting option A.",
+        "why_wrong": "Option B narrows her meaning to rivetting, which the passage does not claim."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "From the information in Part 2, what inference can you draw about Dr. Margaret “Mom” Chung’s impact on women’s military opportunities?",
+      "watch_for": "Pay attention to her role in lobbying for the WAVES.",
+      "target_clue": "The first Chinese American woman to become a physician, Dr. Margaret “Mom” Chung lobbied for the creation of the WAVES in WWII.",
+      "coaching_guidance": "Ask the student to explain how lobbying for WAVES relates to expanding roles for women in the armed forces.",
+      "grading": {
+        "core_idea": "Dr. Margaret “Mom” Chung’s lobbying helped create the WAVES, showing that women actively shaped new military opportunities for themselves.",
+        "accept_ideas": [
+          "Her advocacy led to a women’s naval reserve program.",
+          "Chung’s work demonstrates women influencing wartime policy.",
+          "The passage credits her with expanding military roles for women."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Chung’s lobbying for WAVES",
+            "terms": [
+              "Chung",
+              "lobbied",
+              "WAVES",
+              "creation"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "physician",
+              "Chinese American"
+            ],
+            "note": "These facts are true about Dr. Chung but do not address the inference about military opportunities."
+          }
+        ],
+        "not_required": [
+          "her medical career",
+          "her ethnicity"
+        ],
+        "confirm": "Correct, her advocacy contributed to a new women’s naval program.",
+        "miss_explanation": "Focusing only on her being a physician overlooks the inference about expanding military roles."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation aligns with the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Her lobbying was a personal achievement but did not affect broader opportunities for women."
+          },
+          {
+            "key": "B",
+            "text": "Her lobbying helped create a new branch for women in the Navy, showing women influencing wartime policy."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The sentence explicitly says she lobbied for the creation of the WAVES, a women’s naval program.",
+        "why_wrong": "Option A downplays the broader impact that the passage attributes to her lobbying."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How does Eleanor Roosevelt’s travel, as described in Part 3, let you infer the scope of women’s participation beyond domestic duties?",
+      "watch_for": "Observe the locations she visited and her role.",
+      "target_clue": "First Lady Eleanor Roosevelt traveled to conflict zones in Europe and Pacific as part of her work during World War II.",
+      "coaching_guidance": "Encourage the student to connect her international travel with a broader view of women’s public engagement.",
+      "grading": {
+        "core_idea": "Eleanor Roosevelt’s travel shows that women held prominent public and diplomatic roles, extending their influence far beyond the home front.",
+        "accept_ideas": [
+          "Her overseas work illustrates women’s involvement in international affairs.",
+          "The passage indicates that women could serve as leaders in wartime diplomacy.",
+          "Eleanor’s travel demonstrates a public, global dimension to women’s wartime contributions."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Eleanor’s international work",
+            "terms": [
+              "conflict zones",
+              "Europe and Pacific",
+              "international",
+              "diplomatic"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "First Lady",
+              "Eleanor Roosevelt"
+            ],
+            "note": "These identify her but do not explain the inference about public participation."
+          }
+        ],
+        "not_required": [
+          "her title as First Lady"
+        ],
+        "confirm": "Exactly, her overseas work illustrates women’s active participation in global war efforts.",
+        "miss_explanation": "Mentioning only that she was the First Lady misses the inference about her public, international role."
+      },
+      "two_choices": {
+        "prompt": "Which reading best reflects the passage’s implication about Eleanor Roosevelt?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Her travel demonstrates that women took on public, international responsibilities during the war."
+          },
+          {
+            "key": "B",
+            "text": "Her travel shows that women remained solely on the home front."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The excerpt states she traveled to conflict zones as part of her work, indicating a public, international role.",
+        "why_wrong": "Option B contradicts the passage’s description of her overseas activities."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What can you infer about the social environment of wartime Bay Area workers from the mention of a queer community?",
+      "watch_for": "Notice the phrase about queer community.",
+      "target_clue": "WWII drew millions of servicemen and women and defense workers to the Bay Area, where many of them found queer community.",
+      "coaching_guidance": "Ask the student to explain what the existence of a queer community reveals about the diversity of social interactions among wartime workers.",
+      "grading": {
+        "core_idea": "The reference indicates that the wartime influx created spaces where LGBTQ individuals could connect, highlighting social diversity among workers.",
+        "accept_ideas": [
+          "The passage shows that queer people formed their own networks in the Bay Area.",
+          "It reveals that wartime migration fostered socially diverse communities, including LGBTQ groups.",
+          "The mention of a queer community points to broader social dynamics beyond work duties."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Queer community in Bay Area",
+            "terms": [
+              "queer community",
+              "LGBTQ",
+              "social diversity",
+              "wartime influx",
+              "connect"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "millions of servicemen",
+              "defense workers"
+            ],
+            "note": "These quantify the population but do not address the inference about social diversity."
+          }
+        ],
+        "not_required": [
+          "the mention of millions",
+          "the Bay Area location"
+        ],
+        "confirm": "Correct, it shows that wartime migration fostered diverse social networks, including queer communities.",
+        "miss_explanation": "Focusing only on the number of workers overlooks the inference about LGBTQ social spaces."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation aligns with the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The passage indicates that wartime workers did not interact socially beyond their jobs."
+          },
+          {
+            "key": "B",
+            "text": "The passage suggests that many wartime workers formed queer communities, showing social diversity."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The sentence explicitly says many workers found queer community, indicating social diversity.",
+        "why_wrong": "Option A contradicts the passage’s mention of a queer community."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering all three parts, what overall inference can you make about the range of opportunities and challenges women faced on the World War II home front?",
+      "watch_for": "Track both the examples of new roles and the mentions of discrimination and harassment.",
+      "target_clue": "Millions of women did work in shipyards and factories during World War II. They labored as welders, machinists, and (of course) riveters. Women also drove trucks, cleaned houses, flew planes, organized fundraisers, treated patients, grew crops, broke codes, and took care of children. Hundreds of thousands of them joined the armed forces. With opportunities came struggles. Some Americans heralded women’s patriotism, but others thought it was inappropriate for them to work outside the home. Women experienced sexual harassment and violence at work, in public, and in their homes. Black, Latina, Native American, and Asian American women faced racism and discrimination in war work and society. ... The first Chinese American woman to become a physician, Dr. Margaret “Mom” Chung lobbied for the creation of the WAVES in WWII. ... First Lady Eleanor Roosevelt traveled to conflict zones in Europe and Pacific as part of her work during World War II.",
+      "coaching_guidance": "Guide the student to synthesize the opportunities (new jobs, military service, leadership) with the challenges (harassment, racism, societal opposition).",
+      "grading": {
+        "core_idea": "Women gained unprecedented employment, military, and public roles during WWII, but they simultaneously confronted sexism, racism, harassment, and societal resistance.",
+        "accept_ideas": [
+          "The passage shows both expanded opportunities and persistent discrimination for women.",
+          "Women’s wartime contributions were marked by new jobs and leadership alongside harassment and racism.",
+          "Overall, the text depicts a dual reality of empowerment and oppression for women on the home front."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "Opportunities for women",
+            "terms": [
+              "work",
+              "factory",
+              "shipyard",
+              "military",
+              "WAVES",
+              "Eleanor",
+              "leadership"
+            ]
+          },
+          {
+            "label": "Challenges and discrimination",
+            "terms": [
+              "harassment",
+              "violence",
+              "racism",
+              "discrimination",
+              "inappropriate",
+              "opposition"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Rosie the Riveter",
+              "denim uniform",
+              "red kerchief"
+            ],
+            "note": "These iconic details are true but do not address the overall inference about opportunities and challenges."
+          }
+        ],
+        "not_required": [
+          "the list of historic parks",
+          "the travel-idea suggestions"
+        ],
+        "confirm": "Exactly, the passage shows both expanded roles and persistent obstacles for women during the war.",
+        "miss_explanation": "Mentioning only the new jobs or only the discrimination misses the full inference that both existed together."
+      },
+      "two_choices": {
+        "prompt": "Which synthesis best captures the passage’s overall message about women’s WWII experience?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Women gained new jobs, military service, and public visibility, yet they also faced harassment, racism, and societal resistance."
+          },
+          {
+            "key": "B",
+            "text": "Women’s wartime contributions were uniformly praised and free of any difficulties."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The combined excerpts highlight both the expanded opportunities and the documented struggles, matching option A.",
+        "why_wrong": "Option B ignores the passage’s explicit references to harassment, racism, and opposition."
+      }
+    }
+  ]
+}

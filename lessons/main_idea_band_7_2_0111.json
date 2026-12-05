@@ -1,0 +1,327 @@
+{
+  "schema_version": 5,
+  "lesson_id": "main_idea_band_7_2_0111",
+  "meta": {
+    "title": "What is coral bleaching?",
+    "skill": "main_idea",
+    "skill_name": "Central Idea & Summarizing",
+    "target_grade": 7,
+    "band_label": "Band 7.2",
+    "learning_goal": "Students will trace the cause-effect chain of coral bleaching from a healthy symbiotic state through stressors to documented bleaching events.",
+    "skill_frame": "Main-idea identification: locate the central cause-effect sequence and supporting evidence.",
+    "attribution": "National Ocean Service (NOAA). \"What is coral bleaching?.\" National Oceanic and Atmospheric Administration. U.S. Government work (public domain).",
+    "source_url": "https://oceanservice.noaa.gov/facts/coral_bleach.html",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "Warmer water temperatures can result in coral bleaching. When water is too warm, corals will expel the algae (zooxanthellae) living in their tissues causing the coral to turn completely white. This is called coral bleaching. When a coral bleaches, it is not dead. Corals can survive a bleaching event, but they are under more stress and are subject to mortality.\n\nIn 2005, the U.S. lost half of its coral reefs in the Caribbean in one year due to a massive bleaching event. The warm waters centered around the northern Antilles near the Virgin Islands and Puerto Rico expanded southward. Comparison of satellite data from the previous 20 years confirmed that thermal stress from the 2005 event was greater than the previous 20 years combined.\n\nIn January 2010, cold water temperatures in the Florida Keys caused a coral bleaching event that resulted in some coral death. Water temperatures dropped -6.7 degrees Celsius lower than the typical temperatures observed at this time of year. Researchers will evaluate if this cold-stress event will make corals more susceptible to disease in the same way that warmer waters impact corals.",
+    "part_2": "Healthy Coral: Coral and algae depend on each other to survive. Corals have a symbiotic relationship with microscopic algae called zooxanthellae that live in their tissues. These algae are the coral’s primary food source and give them their color Stressed Coral: If stressed, algae leaves the coral. When the symbiotic relationship becomes stressed due to increased ocean temperature or pollution, the algae leave the coral's tissue. Bleached Coral: Coral is left bleached and vulnerable. Without the algae, the coral loses its major source of food, turns white or very pale, and is more susceptible to disease.\n\nWHAT CAUSES BLEACHING? Change in ocean temperature Increased ocean temperature caused by climate change is the leading cause of coral bleaching. Runoff and pollution Storm generated precipitation can rapidly dilute ocean water and runoff can carry pollutants — these can bleach near-shore corals. Overexposure to sunlight When temperatures are high, high solar irradiance contributes to bleaching in shallow-water corals. Extreme low tides Exposure to the air during extreme low tides can cause bleaching in shallow corals. NOAA’s Coral Reef Conservation Program."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "According to the first paragraph, what immediate change happens to corals when water becomes too warm?",
+      "watch_for": "Look for the description of what corals do in response to elevated temperature.",
+      "target_clue": "When water is too warm, corals will expel the algae (zooxanthellae) living in their tissues causing the coral to turn completely white.",
+      "coaching_guidance": "Accept any concise answer that says corals expel their algae and turn white, indicating bleaching. If a response only mentions that bleaching is not death, mark it as off-target and prompt the student to address the specific change.",
+      "grading": {
+        "core_idea": "Warm water makes corals expel their symbiotic algae, turning them completely white.",
+        "accept_ideas": [
+          "corals lose algae",
+          "they turn white",
+          "bleaching occurs"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "expulsion of algae",
+            "terms": [
+              "expel",
+              "algae",
+              "zooxanthellae",
+              "white"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Corals can survive a bleaching event"
+            ],
+            "note": "A real detail in Part 1 but it does not answer the question about the immediate change."
+          }
+        ],
+        "not_required": [
+          "the phrase \"coral bleaching\""
+        ],
+        "confirm": "Correct. The passage explains that excessive warmth forces corals to eject their algae, leaving them white.",
+        "miss_explanation": "The question asks for the direct effect of warm water; the answer must mention algae loss and whitening."
+      },
+      "two_choices": {
+        "prompt": "Which statement best captures the effect of warm water on corals?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Warm water makes corals expel their algae, turning them white."
+          },
+          {
+            "key": "B",
+            "text": "Warm water strengthens the coral’s color and health."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly says warm water causes algae expulsion and whitening.",
+        "why_wrong": "The passage never claims warm water improves coral health; it describes bleaching."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does the passage tell us about the scale of the 2005 bleaching event in the U.S. Caribbean?",
+      "watch_for": "Identify the quantitative impact described for that year.",
+      "target_clue": "In 2005, the U.S. lost half of its coral reefs in the Caribbean in one year due to a massive bleaching event.",
+      "coaching_guidance": "Accept any answer that mentions the loss of half of the U.S. Caribbean reefs in a single year. Details about temperature or satellite data are extra and should not be required.",
+      "grading": {
+        "core_idea": "The 2005 event caused the loss of half of the U.S. Caribbean coral reefs in one year.",
+        "accept_ideas": [
+          "half of the reefs were lost",
+          "massive bleaching eliminated 50 % of reefs",
+          "a single-year event wiped out half the reefs"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "extent of loss",
+            "terms": [
+              "half",
+              "lost",
+              "reefs",
+              "2005"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Comparison of satellite data from the previous 20 years confirmed that thermal stress from the 2005 event was greater than the previous 20 years combined"
+            ],
+            "note": "True detail but not needed for the core idea of the question."
+          }
+        ],
+        "not_required": [
+          "the exact geographic description of the warm waters"
+        ],
+        "confirm": "Right. The passage states that half of the U.S. Caribbean reefs disappeared in 2005 because of bleaching.",
+        "miss_explanation": "The answer must convey the 50 % loss; other background information is not required."
+      },
+      "two_choices": {
+        "prompt": "Which statement accurately reflects the 2005 bleaching impact?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The event resulted in a temporary rise in water temperature."
+          },
+          {
+            "key": "B",
+            "text": "The event eliminated half of the U.S. Caribbean reefs in one year."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly says half of the reefs were lost in 2005.",
+        "why_wrong": "The passage never mentions a temporary temperature rise as the main impact."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does the passage describe the relationship between corals and zooxanthellae when the coral is healthy?",
+      "watch_for": "Find the description of their symbiosis in the Healthy Coral section.",
+      "target_clue": "Corals have a symbiotic relationship with microscopic algae called zooxanthellae that live in their tissues. These algae are the coral’s primary food source and give them their color",
+      "coaching_guidance": "Accept any answer that notes a mutual, symbiotic relationship where the algae provide food and color to the coral. Omitting either the food or color aspect makes the response incomplete.",
+      "grading": {
+        "core_idea": "Healthy corals host zooxanthellae that supply food and coloration through a symbiotic partnership.",
+        "accept_ideas": [
+          "corals and algae live together mutually",
+          "algae feed the coral and give it color",
+          "the relationship is symbiotic"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "symbiotic relationship",
+            "terms": [
+              "symbiotic",
+              "algae",
+              "food",
+              "color",
+              "zooxanthellae"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "When the symbiotic relationship becomes stressed due to increased ocean temperature or pollution"
+            ],
+            "note": "Relevant later in the passage but not needed for the healthy-state description."
+          }
+        ],
+        "not_required": [
+          "the heading \"Healthy Coral\""
+        ],
+        "confirm": "Correct. The passage explains that the algae live inside coral tissue, feeding it and providing its color.",
+        "miss_explanation": "The answer must mention both the food and color functions of the algae."
+      },
+      "two_choices": {
+        "prompt": "Which sentence best summarizes the healthy coral-algae relationship?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Corals and zooxanthellae live together, with the algae supplying food and color."
+          },
+          {
+            "key": "B",
+            "text": "Corals obtain all their nutrients directly from the water, and the tiny organisms simply float nearby."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage directly states the algae are the coral’s primary food source and give it color.",
+        "why_wrong": "The passage does not describe corals getting nutrients solely from water."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "List the main factors the passage identifies as causes of coral bleaching.",
+      "watch_for": "Locate the section titled \"WHAT CAUSES BLEACHING?\" and note each factor mentioned.",
+      "target_clue": "Change in ocean temperature Increased ocean temperature caused by climate change is the leading cause of coral bleaching. Runoff and pollution Storm generated precipitation can rapidly dilute ocean water and runoff can carry pollutants — these can bleach near-shore corals. Overexposure to sunlight When temperatures are high, high solar irradiance contributes to bleaching in shallow-water corals. Extreme low tides Exposure to the air during extreme low tides can cause bleaching in shallow corals.",
+      "coaching_guidance": "Accept any answer that names temperature increase, runoff/pollution, intense sunlight, and extreme low tides as bleaching triggers. Missing any one of these makes the response incomplete.",
+      "grading": {
+        "core_idea": "Bleaching is triggered by higher ocean temperature, runoff and pollution, strong sunlight, and exposure during extreme low tides.",
+        "accept_ideas": [
+          "temperature rise",
+          "runoff or pollution",
+          "high solar irradiance",
+          "extreme low tides"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "bleaching triggers",
+            "terms": [
+              "temperature",
+              "runoff",
+              "pollution",
+              "sunlight",
+              "low tides"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "NOAA’s Coral Reef Conservation Program"
+            ],
+            "note": "A real line in the passage but not a cause of bleaching."
+          }
+        ],
+        "not_required": [
+          "the heading \"WHAT CAUSES BLEACHING?\""
+        ],
+        "confirm": "Right. The passage lists four distinct stressors that can lead to bleaching.",
+        "miss_explanation": "All four factors must be mentioned; omitting any one leaves the answer incomplete."
+      },
+      "two_choices": {
+        "prompt": "Which option correctly enumerates the bleaching causes described?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Bleaching is caused only by warm water."
+          },
+          {
+            "key": "B",
+            "text": "Bleaching results from temperature rise, runoff/pollution, strong sunlight, and extreme low tides."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage names each of those four stressors as causes.",
+        "why_wrong": "The passage explicitly mentions multiple causes beyond just warm water."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the overall process of coral bleaching described in the passage, including the initial healthy state, the stressors that lead to bleaching, and the evidence from the 2005 and 2010 events.",
+      "watch_for": "Combine the description of healthy coral, the listed stressors, and the two event examples.",
+      "target_clue": "Corals have a symbiotic relationship with microscopic algae called zooxanthellae that live in their tissues. These algae are the coral’s primary food source and give them their color ... When water is too warm, corals will expel the algae (zooxanthellae) living in their tissues causing the coral to turn completely white. ... In 2005, the U.S. lost half of its coral reefs in the Caribbean in one year due to a massive bleaching event. ... In January 2010, cold water temperatures in the Florida Keys caused a coral bleaching event that resulted in some coral death.",
+      "coaching_guidance": "Accept any concise synthesis that (1) notes healthy corals depend on algae, (2) lists at least two stressors (e.g., temperature change, runoff/pollution, sunlight, low tides), and (3) cites the 2005 half-reef loss and the 2010 cold-water death as concrete evidence.",
+      "grading": {
+        "core_idea": "Bleaching begins when healthy corals lose their symbiotic algae because of stressors such as temperature shifts, runoff, sunlight, or low tides, a process illustrated by the 2005 loss of half the U.S. Caribbean reefs and the 2010 cold-water event that killed some corals.",
+        "accept_ideas": [
+          "Healthy corals rely on algae; stressors cause algae loss and whitening; 2005 halved reefs, 2010 cold water caused deaths.",
+          "The symbiotic algae are expelled when water temperature changes, pollution, sunlight, or low tides stress corals, as shown by the 2005 and 2010 bleaching events."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "symbiosis and stressors",
+            "terms": [
+              "symbiotic",
+              "algae",
+              "temperature",
+              "runoff",
+              "sunlight",
+              "low tides"
+            ]
+          },
+          {
+            "label": "event evidence",
+            "terms": [
+              "2005",
+              "half",
+              "reefs",
+              "2010",
+              "cold",
+              "death"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Researchers will evaluate if this cold-stress event will make corals more susceptible to disease"
+            ],
+            "note": "A real sentence that discusses future research but does not serve as the core evidence for bleaching."
+          }
+        ],
+        "not_required": [
+          "the exact temperature drop of -6.7 °C"
+        ],
+        "confirm": "Exactly. The passage moves from a healthy symbiotic state, through several stressors that force algae loss, to documented bleaching events in 2005 and 2010.",
+        "miss_explanation": "Both the cause side (symbiosis loss due to stressors) and the evidence side (2005 and 2010 events) must be present."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the overall bleaching process described?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Healthy corals rely on algae; stressors like temperature shifts, runoff, sunlight, and low tides cause algae loss and whitening, as shown by the 2005 loss of half the reefs and the 2010 cold-water bleaching that killed some corals."
+          },
+          {
+            "key": "B",
+            "text": "Coral bleaching only occurs when cold water freezes corals, and the passage provides no examples of warm-water impacts."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A includes the symbiotic relationship, the multiple stressors, and both event examples, matching the passage.",
+        "why_wrong": "Option B misstates the cause and ignores the evidence presented for both warm and cold stressors."
+      }
+    }
+  ]
+}

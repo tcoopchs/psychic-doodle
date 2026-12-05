@@ -1,0 +1,375 @@
+{
+  "schema_version": 5,
+  "lesson_id": "vocab_band_8_2_0107",
+  "meta": {
+    "title": "From \"The Story of My Life\": The Mystery of Language",
+    "skill": "vocab",
+    "skill_name": "Word Meaning in Context",
+    "target_grade": 8,
+    "band_label": "Band 8.2",
+    "learning_goal": "Use contextual clues and author-provided analogies to infer the meanings of challenging vocabulary and track the shift from imitation to understanding language.",
+    "skill_frame": "Derive word meanings from surrounding description and metaphor",
+    "attribution": "Keller, Helen. The Story of My Life (1903), Part I, Chapter IV. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/The_Story_of_My_Life_(Keller)/Part_1",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "The most important day I remember in all my life is the one on which my teacher, Anne Mansfield Sullivan, came to me. I am filled with wonder when I consider the immeasurable contrast between the two lives which it connects. It was the third of March, 1887, three months before I was seven years old.\n\nOn the afternoon of that eventful day, I stood on the porch, dumb, expectant. I guessed vaguely from my mother's signs and from the hurrying to and fro in the house that something unusual was about to happen, so I went to the door and waited on the steps. The afternoon sun penetrated the mass of honeysuckle that covered the porch, and fell on my upturned face. My fingers lingered almost unconsciously on the familiar leaves and blossoms which had just come forth to greet the sweet southern spring. I did not know what the future held of marvel or surprise for me. Anger and bitterness had preyed upon me continually for weeks and a deep languor had succeeded this passionate struggle.",
+    "part_2": "Have you ever been at sea in a dense fog, when it seemed as if a tangible white darkness shut you in, and the great ship, tense and anxious, groped her way toward the shore with plummet and sounding-line, and you waited with beating heart for something to happen? I was like that ship before my education began, only I was without compass or sounding-line, and had no way of knowing how near the harbour was. \"Light! give me light!\" was the wordless cry of my soul, and the light of love shone on me in that very hour.\n\nI felt approaching footsteps. I stretched out my hand as I supposed to my mother. Some one took it, and I was caught up and held close in the arms of her who had come to reveal all things to me, and, more than all things else, to love me.",
+    "part_3": "The morning after my teacher came she led me into her room and gave me a doll. The little blind children at the Perkins Institution had sent it and Laura Bridgman had dressed it; but I did not know this until afterward. When I had played with it a little while, Miss Sullivan slowly spelled into my hand the word \"d-o-l-l.\" I was at once interested in this finger play and tried to imitate it. When I finally succeeded in making the letters correctly I was flushed with childish pleasure and pride. Running downstairs to my mother I held up my hand and made the letters for doll. I did not know that I was spelling a word or even that words existed; I was simply making my fingers go in monkey-like imitation. In the days that followed I learned to spell in this uncomprehending way a great many words, among them pin, hat, cup and a few verbs like sit, stand and walk. But my teacher had been with me several weeks before I understood that everything has a name."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does the word “languor” convey in the passage, and which phrase signals that meaning?",
+      "watch_for": "Notice the description of the feeling that follows the “passionate struggle.”",
+      "target_clue": "a deep languor had succeeded this passionate struggle.",
+      "coaching_guidance": "Accept any answer that identifies languor as a lingering, heavy feeling of fatigue or listlessness, supported by the phrase that shows it follows a struggle. If a response mentions only “languor” without the sense of tiredness, point them to the word “deep” and the contrast with the earlier “passionate struggle.”",
+      "grading": {
+        "core_idea": "Languor means a deep, lingering feeling of fatigue or listlessness.",
+        "accept_ideas": [
+          "It is a heavy, tired feeling that comes after a struggle.",
+          "Languor refers to a lingering sense of weariness or listlessness.",
+          "The word describes a deep, exhausted state following intense effort."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "type of feeling described",
+            "terms": [
+              "languor",
+              "deep",
+              "fatigue",
+              "listlessness"
+            ]
+          },
+          {
+            "label": "position in the narrative",
+            "terms": [
+              "succeeded",
+              "passionate struggle",
+              "after"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "honeysuckle",
+              "porch",
+              "upturned face"
+            ],
+            "note": "These details set the scene but do not explain the meaning of languor."
+          }
+        ],
+        "not_required": [
+          "the exact date March 3, 1887",
+          "the phrase “dumb, expectant”"
+        ],
+        "confirm": "Correct. Languor is a deep, lingering feeling of fatigue or listlessness.",
+        "miss_explanation": "The passage says a deep languor succeeded the passionate struggle, indicating a heavy, tired feeling."
+      },
+      "two_choices": {
+        "prompt": "Which definition best matches “languor” as used in Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A deep, lingering feeling of fatigue or listlessness."
+          },
+          {
+            "key": "B",
+            "text": "A sudden burst of energy and excitement."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage links languor with a deep, exhausted state after a struggle.",
+        "why_wrong": "The text never describes languor as energetic; it portrays it as a heavy, tired feeling."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "In the sea-in-fog analogy, what does the term “plummet” refer to, and what part of the sentence tells you this?",
+      "watch_for": "Look for the description of the ship’s equipment as it tries to find the shore.",
+      "target_clue": "the great ship, tense and anxious, groped her way toward the shore with plummet and sounding-line",
+      "coaching_guidance": "Accept any answer that identifies plummet as a heavy weight dropped to gauge depth, as implied by its pairing with a sounding-line. If a student says it means “to fall quickly,” ask them to consider why it appears alongside a tool for measuring depth.",
+      "grading": {
+        "core_idea": "Plummet is a heavy weight dropped from a ship to measure depth, used together with a sounding-line.",
+        "accept_ideas": [
+          "It is a weight attached to a line for finding how deep the water is.",
+          "A plummet is a lead weight used to gauge depth when a ship is navigating.",
+          "The term denotes a heavy measuring weight used with a sounding line."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "function of the object",
+            "terms": [
+              "plummet",
+              "depth",
+              "measure",
+              "sounding-line"
+            ]
+          },
+          {
+            "label": "association with ship equipment",
+            "terms": [
+              "ship",
+              "groped",
+              "harbour"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "tense and anxious",
+              "great ship",
+              "fog"
+            ],
+            "note": "These describe the ship’s mood and setting, not the purpose of the plummet."
+          }
+        ],
+        "not_required": [
+          "the phrase “dense fog”",
+          "the word “groped”"
+        ],
+        "confirm": "Exactly. Plummet is a heavy weight used with a sounding-line to measure depth.",
+        "miss_explanation": "The passage mentions the ship using plummet and sounding-line, indicating a depth-measuring weight."
+      },
+      "two_choices": {
+        "prompt": "What does “plummet” mean in the ship analogy?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A sudden burst of energy and excitement."
+          },
+          {
+            "key": "B",
+            "text": "A heavy weight dropped to gauge how deep the water is."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage pairs plummet with sounding-line, indicating a measuring device, not a ship’s motion.",
+        "why_wrong": "Option A describes a feeling, which the text does not associate with the word plummet."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How is the phrase “sounding-line” used in the analogy, and which words clue you into its meaning?",
+      "watch_for": "Pay attention to the objects that accompany the ship’s attempt to locate the shore.",
+      "target_clue": "the great ship, tense and anxious, groped her way toward the shore with plummet and sounding-line",
+      "coaching_guidance": "Accept any answer that explains sounding-line as a rope marked for depth measurement, as implied by its partnership with a plummet. If a response only says it is a “line,” ask them to connect it to depth measurement.",
+      "grading": {
+        "core_idea": "A sounding-line is a marked rope used with a plummet to determine water depth.",
+        "accept_ideas": [
+          "It is a rope with markings that helps measure how deep the water is.",
+          "The term refers to a line used together with a weight to gauge depth.",
+          "A sounding-line is a depth-measuring rope attached to a plummet."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "type of instrument",
+            "terms": [
+              "sounding-line",
+              "marked rope",
+              "depth"
+            ]
+          },
+          {
+            "label": "purpose in the scene",
+            "terms": [
+              "measure",
+              "plummet",
+              "shore"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "dense fog",
+              "white darkness",
+              "ship"
+            ],
+            "note": "These set the mood but do not explain what a sounding-line does."
+          }
+        ],
+        "not_required": [
+          "the word “tense” describing the ship",
+          "the phrase “groped her way”"
+        ],
+        "confirm": "Correct. A sounding-line is a marked rope used with a plummet to measure depth.",
+        "miss_explanation": "The passage links sounding-line with a plummet, indicating a depth-measuring rope."
+      },
+      "two_choices": {
+        "prompt": "What does “sounding-line” refer to in Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A rope marked for measuring depth, used together with a plummet."
+          },
+          {
+            "key": "B",
+            "text": "A decorative rope hanging on the ship’s deck."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The context pairs it with a plummet, a known depth-measuring tool.",
+        "why_wrong": "Option B invents a decorative purpose not supported by the passage."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "When Helen first spells “d-o-l-l,” how does her understanding of words change, and which sentence shows that shift?",
+      "watch_for": "Look for the moment she realizes she is not just imitating but actually naming an object.",
+      "target_clue": "I did not know that I was spelling a word or even that words existed; I was simply making my fingers go in monkey-like imitation.",
+      "coaching_guidance": "Accept any answer that notes the transition from blind imitation to recognizing that the finger movements form a word that names an object. If a student mentions only the pleasure of spelling, prompt them to address the realization about words existing.",
+      "grading": {
+        "core_idea": "She moves from mindless imitation to realizing that the letters she forms constitute a word that names an object.",
+        "accept_ideas": [
+          "She understands that the finger movements are actually spelling a word that refers to a doll.",
+          "The passage shows her shift from copying motions to recognizing that words have meaning and label things.",
+          "She realizes that she is not just imitating but creating a name for an object."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "previous state of imitation",
+            "terms": [
+              "monkey-like imitation",
+              "making my fingers go",
+              "did not know"
+            ]
+          },
+          {
+            "label": "new awareness of naming",
+            "terms": [
+              "spelling a word",
+              "words existed",
+              "name"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "flushed with childish pleasure",
+              "pride"
+            ],
+            "note": "These describe her emotional reaction, not the conceptual shift about words."
+          }
+        ],
+        "not_required": [
+          "the fact that the doll was sent by blind children",
+          "the name Laura Bridgman"
+        ],
+        "confirm": "Exactly. She goes from imitation to realizing that the letters form a word that names the doll.",
+        "miss_explanation": "The passage says she didn’t know she was spelling a word, indicating a shift from imitation to naming."
+      },
+      "two_choices": {
+        "prompt": "What change in Helen’s thinking does the “monkey-like imitation” sentence reveal?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She realizes that the finger movements are spelling a word that names an object."
+          },
+          {
+            "key": "B",
+            "text": "She thinks the doll is alive and can talk."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The sentence explicitly says she didn’t know she was spelling a word, indicating the new awareness.",
+        "why_wrong": "Option B adds an idea not present in the passage."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "How do the sea-in-fog analogy in Part 2 and the spelling episode in Part 3 together illustrate Helen’s overall journey toward language?",
+      "watch_for": "Combine the image of a ship without a compass with the moment she discovers that letters name things.",
+      "target_clue": "I was like that ship before my education began, only I was without compass or sounding-line, and had no way of knowing how near the harbour was ... I did not know that I was spelling a word or even that words existed; I was simply making my fingers go in monkey-like imitation.",
+      "coaching_guidance": "Accept any answer that explains the analogy shows her initial lack of language (lost in fog, no compass), while the spelling episode shows her gaining a “compass” - the understanding that words name things - thus moving from confusion to clarity. If a response mentions only one part, ask them to address the other as well.",
+      "grading": {
+        "core_idea": "The fog-ship analogy depicts Helen’s pre-language state of confusion and lack of direction, and the spelling episode shows her gaining the conceptual “compass” that words name things, marking the transition from bewilderment to linguistic awareness.",
+        "accept_ideas": [
+          "The ship without a compass represents her being lost before language, and learning that letters form words gives her a way to navigate meaning.",
+          "The sea-in-fog picture shows her initial helplessness, while the realization that spelling creates names provides the mental map she needed.",
+          "She moves from drifting in fog (no language) to holding a compass (understanding that words label objects)."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "analogy of ship without compass",
+            "terms": [
+              "ship",
+              "fog",
+              "no compass",
+              "lost",
+              "harbour"
+            ]
+          },
+          {
+            "label": "realization that words name things",
+            "terms": [
+              "spelling a word",
+              "words existed",
+              "name",
+              "imitation"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "dense fog",
+              "white darkness",
+              "great ship"
+            ],
+            "note": "These set the scene but do not directly state the conceptual link to language acquisition."
+          },
+          {
+            "terms": [
+              "monkey-like imitation",
+              "childish pleasure",
+              "pride"
+            ],
+            "note": "These describe her emotional response, not the broader shift from confusion to understanding."
+          }
+        ],
+        "not_required": [
+          "the exact date of the teacher’s arrival",
+          "the detail that the doll was sent by blind children"
+        ],
+        "confirm": "Correct. The fog-ship shows her pre-language confusion, and the spelling moment gives her the “compass” of word meaning.",
+        "miss_explanation": "The passage links the ship without compass to her lack of language and then shows her realizing that spelling creates words that name objects."
+      },
+      "two_choices": {
+        "prompt": "What overall picture do the two passages paint about Helen’s path to language?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They contrast her initial helplessness in a foggy sea (no compass) with the moment she discovers that letters form words that name objects, giving her a way to navigate meaning."
+          },
+          {
+            "key": "B",
+            "text": "They describe two separate events—a sea voyage and a toy—without any link to learning."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A accurately reflects the analogy of being lost and the later realization that words name things.",
+        "why_wrong": "Option B claims the scenes are unrelated, which the passage does not support."
+      }
+    }
+  ]
+}

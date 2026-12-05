@@ -1,0 +1,329 @@
+{
+  "schema_version": 5,
+  "lesson_id": "inference_band_6_2_0109",
+  "meta": {
+    "title": "From \"White Fang\": The Trail of the Meat",
+    "skill": "inference",
+    "skill_name": "Making Inferences",
+    "target_grade": 6,
+    "band_label": "Band 6.2",
+    "learning_goal": "Use precise textual evidence to infer how the narrator personifies the Wild as an antagonistic force and contrasts the living travelers with the motionless corpse.",
+    "skill_frame": "Infer meaning from explicit textual evidence",
+    "attribution": "London, Jack. White Fang (1906), Part I, Chapter 1. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/White_Fang/1.1",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "But there was life, abroad in the land and defiant. Down the frozen waterway toiled a string of wolfish dogs. Their bristly fur was rimed with frost. Their breath froze in the air as it left their mouths, spouting forth in spumes of vapour that settled upon the hair of their bodies and formed into crystals of frost. Leather harness was on the dogs, and leather traces attached them to a sled which dragged along behind. The sled was without runners. It was made of stout birch-bark, and its full surface rested on the snow. The front end of the sled was turned up, like a scroll, in order to force down and under the bore of soft snow that surged like a wave before it. On the sled, securely lashed, was a long and narrow oblong box. There were other things on the sled--blankets, an axe, and a coffee-pot and frying-pan; but prominent, occupying most of the space, was the long and narrow oblong box.",
+    "part_2": "In advance of the dogs, on wide snowshoes, toiled a man. At the rear of the sled toiled a second man. On the sled, in the box, lay a third man whose toil was over,--a man whom the Wild had conquered and beaten down until he would never move nor struggle again. It is not the way of the Wild to like movement. Life is an offence to it, for life is movement; and the Wild aims always to destroy movement. It freezes the water to prevent it running to the sea; it drives the sap out of the trees till they are frozen to their mighty hearts; and most ferociously and terribly of all does the Wild harry and crush into submission man--man who is the most restless of life, ever in revolt against the dictum that all movement must in the end come to the cessation of movement."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What sensory details does the passage give about the dogs’ breathing, and what do those details suggest about the cold environment?",
+      "watch_for": "Notice the description of breath turning into vapor and frost.",
+      "target_clue": "Their breath froze in the air as it left their mouths, spouting forth in spumes of vapour that settled upon the hair of their bodies and formed into crystals of frost.",
+      "coaching_guidance": "Direct the student to the sentence that describes the dogs’ breath becoming vapor and then frost; ask how that image conveys temperature.",
+      "grading": {
+        "core_idea": "The dogs’ breath instantly freezes into vapor and crystals of frost, showing an extremely cold atmosphere.",
+        "accept_ideas": [
+          "The breath turns into vapor that settles as frost on their fur, indicating severe cold.",
+          "The description shows exhaled moisture crystallizing immediately, highlighting the frigid setting.",
+          "The passage conveys intense cold by describing breath becoming frost."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "missing explanation of breath’s freezing effect",
+            "terms": [
+              "vapour",
+              "crystals"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "sled",
+              "birch-bark",
+              "blankets",
+              "coffee-pot",
+              "frying-pan"
+            ],
+            "note": "These details appear in Part 1 but do not answer the question about sensory description of breath."
+          }
+        ],
+        "not_required": [
+          "the description of the sled’s material",
+          "the mention of the dogs’ fur being rimed with frost"
+        ],
+        "confirm": "Exactly, the breath turning into vapor and frost shows the extreme cold.",
+        "miss_explanation": "The passage does not discuss the dogs’ warmth; it only describes the freezing of their breath."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — which one matches what the passage actually says about the dogs’ breathing?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The breath description shows the air is so cold that exhaled moisture instantly freezes."
+          },
+          {
+            "key": "B",
+            "text": "The dogs are exhaling warm air that melts surrounding frost."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The quoted sentence says the breath freezes into vapor and crystals of frost, confirming the cold.",
+        "why_wrong": "The passage never mentions warm air or melting frost; it describes freezing breath."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the narrator explain the shape of the sled’s front end, and what inference can you draw about its purpose in the snow?",
+      "watch_for": "Look at the comparison to a scroll and the wave of snow.",
+      "target_clue": "The front end of the sled was turned up, like a scroll, in order to force down and under the bore of soft snow that surged like a wave before it.",
+      "coaching_guidance": "Point the student to the scroll analogy and ask why the sled would need that shape in deep snow.",
+      "grading": {
+        "core_idea": "The sled’s upward-curved front, likened to a scroll, is designed to push under soft, wave-like snow rather than glide on runners.",
+        "accept_ideas": [
+          "The scroll-shaped front helps the sled dive beneath the soft snow.",
+          "The upward curve lets the sled force down into the surging snow.",
+          "The design enables the sled to move under deep snow instead of sliding on top."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "missing detail about sled’s function",
+            "terms": [
+              "scroll",
+              "snow"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "leather harness",
+              "wolfish dogs",
+              "bristly fur",
+              "rimed with frost"
+            ],
+            "note": "These are true details from Part 1 but do not address the sled’s front shape."
+          }
+        ],
+        "not_required": [
+          "the mention of blankets and coffee-pot",
+          "the description of the dogs’ harness"
+        ],
+        "confirm": "Exactly, the scroll-shaped front is meant to push under the soft, wave-like snow.",
+        "miss_explanation": "The passage does not say the front is for gliding over ice; it specifies pushing under snow."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best reflects the passage’s explanation of the sled’s front end?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The front is rounded to help the sled cut through thick ice."
+          },
+          {
+            "key": "B",
+            "text": "The scroll-shaped front is meant to push under soft, wave-like snow."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The excerpt says the front is turned up “to force down and under the bore of soft snow that surged like a wave.”",
+        "why_wrong": "Option A invents a purpose (cutting through ice) not mentioned in the passage."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "According to the passage, what attitude does the Wild have toward movement, and how is this attitude expressed?",
+      "watch_for": "Find the sentences that personify the Wild.",
+      "target_clue": "It is not the way of the Wild to like movement. Life is an offence to it, for life is movement; and the Wild aims always to destroy movement.",
+      "coaching_guidance": "Highlight the personification of the Wild and ask how the language shows its hostility toward movement.",
+      "grading": {
+        "core_idea": "The Wild is portrayed as disliking movement and actively seeking to destroy it, personified as an entity that attacks life.",
+        "accept_ideas": [
+          "The Wild hates movement and works to eliminate it.",
+          "The passage says the Wild aims always to destroy movement.",
+          "Movement is an offence to the Wild, which tries to crush it."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "missing explanation of Wild’s motives",
+            "terms": [
+              "destroy",
+              "offence"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "sled",
+              "birch-bark",
+              "box",
+              "blankets"
+            ],
+            "note": "These details are true in Part 2 but irrelevant to the Wild’s attitude."
+          }
+        ],
+        "not_required": [
+          "the description of the dogs’ breath freezing",
+          "the mention of the sled’s front shape"
+        ],
+        "confirm": "Exactly, the Wild is depicted as hating and trying to eliminate movement.",
+        "miss_explanation": "The passage does not suggest the Wild encourages movement; it explicitly says the Wild aims to destroy it."
+      },
+      "two_choices": {
+        "prompt": "Which reading correctly captures the Wild’s stance on movement?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The Wild is depicted as hating and trying to eliminate movement."
+          },
+          {
+            "key": "B",
+            "text": "The Wild tolerates movement only when it serves its own purposes."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The quoted sentences state the Wild “does not like movement” and “aims always to destroy movement.”",
+        "why_wrong": "The passage never says the Wild tolerates movement; it states the opposite."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What contrast does the narrator draw between the two men pulling the sled and the man inside the box?",
+      "watch_for": "Note the description of the men’s toil versus the third man’s condition.",
+      "target_clue": "In advance of the dogs, on wide snowshoes, toiled a man. At the rear of the sled toiled a second man. On the sled, in the box, lay a third man whose toil was over,--a man whom the Wild had conquered and beaten down until he would never move nor struggle again.",
+      "coaching_guidance": "Ask the student to compare the active labor of the first two men with the motionless state of the third man.",
+      "grading": {
+        "core_idea": "The first two men are actively toiling, while the third man lies motionless, having been conquered by the Wild, creating a stark contrast between effort and death.",
+        "accept_ideas": [
+          "The two men are working, but the third man is dead and cannot move.",
+          "The passage contrasts the living, active men with the motionless corpse in the box.",
+          "The third man has been beaten down by the Wild and will never struggle again."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "missing detail about third man’s state",
+            "terms": [
+              "conquered",
+              "motionless"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "front end of the sled",
+              "scroll",
+              "soft snow",
+              "wave"
+            ],
+            "note": "These are true details from Part 2 but do not address the contrast between the men."
+          }
+        ],
+        "not_required": [
+          "the description of the sled’s material",
+          "the mention of blankets"
+        ],
+        "confirm": "Exactly, the active men contrast with the lifeless man who has been defeated by the Wild.",
+        "miss_explanation": "The passage does not say all three men are equally active; it specifies the third man is motionless."
+      },
+      "two_choices": {
+        "prompt": "Which statement accurately reflects the passage’s contrast between the travelers?",
+        "options": [
+          {
+            "key": "A",
+            "text": "All three men are equally active, pulling the sled together."
+          },
+          {
+            "key": "B",
+            "text": "The first two men are working, while the third man lies motionless, defeated by the Wild."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The excerpt describes two men toiling and a third man whose “toil was over” after being conquered by the Wild.",
+        "why_wrong": "The passage clearly separates the active toil of the first two men from the lifeless state of the third."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the whole passage, how does the narrator use personification and vivid imagery to present the Wild as an active antagonist against both the environment and the travelers?",
+      "watch_for": "Connect the frost imagery, the sled design, and the Wild’s hatred of movement.",
+      "target_clue": "Their breath froze in the air as it left their mouths, spouting forth in spumes of vapour that settled upon the hair of their bodies and formed into crystals of frost ... It is not the way of the Wild to like movement. Life is an offence to it, for life is movement; and the Wild aims always to destroy movement.",
+      "coaching_guidance": "Ask the student to explain how the freezing breath and the Wild’s declared hostility toward movement together portray the Wild as a threatening force.",
+      "grading": {
+        "core_idea": "The narrator personifies the Wild as a hostile force that freezes breath and seeks to destroy movement, using vivid sensory images of vapor and frost to emphasize its antagonistic role toward nature and the men.",
+        "accept_ideas": [
+          "The Wild is shown freezing everything and trying to stop movement, making it an enemy.",
+          "Through images of breath turning to frost and the Wild’s hatred of movement, the passage paints the Wild as an active adversary.",
+          "The vivid cold imagery and the Wild’s intent to destroy movement together depict it as a threatening antagonist."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "evidence of sensory cold imagery",
+            "terms": [
+              "breath",
+              "frost"
+            ]
+          },
+          {
+            "label": "personification of the Wild opposing movement",
+            "terms": [
+              "Wild",
+              "movement"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "sled front turned up like a scroll",
+              "dogs harnessed with leather",
+              "blankets, axe, coffee-pot"
+            ],
+            "note": "These details are true in the passage but do not directly illustrate the Wild as an antagonist."
+          }
+        ],
+        "not_required": [
+          "the description of the box occupying most of the sled’s space",
+          "the mention of the axe and frying-pan"
+        ],
+        "confirm": "Exactly, the freezing breath and the Wild’s declared hatred of movement together portray the Wild as an active enemy of both nature and the travelers.",
+        "miss_explanation": "The passage links sensory cold details with the Wild’s intent to destroy movement, showing it as a hostile force."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures the overall implication about the Wild’s role in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The passage uses freezing breath and the Wild’s hatred of movement to portray the Wild as an active enemy of both nature and the men."
+          },
+          {
+            "key": "B",
+            "text": "The Wild is a neutral backdrop that the men must simply endure throughout their journey."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The combined excerpts describe breath turning to frost and the Wild’s aim to destroy movement, indicating antagonism.",
+        "why_wrong": "The passage never describes the Wild as neutral or merely a backdrop; it emphasizes hostility."
+      }
+    }
+  ]
+}

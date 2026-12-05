@@ -1,0 +1,376 @@
+{
+  "schema_version": 5,
+  "lesson_id": "argument_evidence_band_8_2_0108",
+  "meta": {
+    "title": "From FDR's Fireside Chat on World War II Strategy (February 23, 1942)",
+    "skill": "argument_evidence",
+    "skill_name": "Evaluating Claims & Evidence",
+    "target_grade": 8,
+    "band_label": "Band 8.2",
+    "learning_goal": "Students will identify Roosevelt’s explicit claims about the worldwide scope of the war, the Axis “divide-and-conquer” strategy, and the folly of isolationist advice, using the specific evidence he provides.",
+    "skill_frame": "Evaluating Claims & Evidence: locate a claim and the supporting detail that directly backs it.",
+    "attribution": "Roosevelt, Franklin D. Fireside Chat 20: On the Progress of the War (February 23, 1942). U.S. Government work (public domain), via Wikisource.",
+    "source_url": "https://en.wikisource.org/wiki/Roosevelt%27s_Fireside_Chat,_23_February_1942",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "Washington's conduct in those hard times has provided the model for all Americans ever since- a model of moral stamina. He held to his course, as it had been charted in the Declaration of Independence. He and the brave men who served with him knew that no man's life or fortune was secure, without freedom and free institutions.\n\nThe present great struggle has taught us increasingly that freedom of person and security of property anywhere in the world depend upon the security of the rights and obligations of liberty and justice everywhere in the world.\n\nThis war is a new kind of war. It is different from all other wars of the past, not only in its methods and weapons but also in its geography. It is warfare in terms of every continent, every island, every sea, every air lane in the world.",
+    "part_2": "That is the reason why I have asked you to take out and spread before you a map of the whole earth, and to follow with me the references which I shall make to the world-encircling battle lines of this war. Many questions will, I fear, remain unanswered tonight; but I know you will realize that I cannot cover everything in any one short report to the people.\n\nThe broad oceans which have been heralded in the past as our protection from attack have become endless battlefields on which we are constantly being challenged by our enemies.\n\nWe must all understand and face the hard fact that our job now is to fight at distances which extend all the way around the globe.\n\nWe fight at these vast distances because that is where our enemies are. Until our flow of supplies gives us clear superiority we must keep on striking our enemies wherever and whenever we can meet them, even if, for a while, we have to yield ground. Actually, though, we are taking a heavy toll of the enemy every day that goes by.",
+    "part_3": "We must fight at these vast distances to protect our supply lines and our lines of communication with our allies- protect these lines from the enemies who are bending very ounce of their strength, striving against time, to cut them. The object of the Nazis and the Japanese is to separate the United States, Britain, China, and Russia, and to isolate them one from another, so that each will be surrounded and cut off from sources of supplies and reinforcements. It is the old familiar Axis policy of \"divide and conquer.\"\n\nThere are those who still think in terms of the days of sailing ships. They advise us to pull our warships and our planes and our merchant ships into our own home waters and concentrate solely on last-ditch defense. But let me illustrate what would happen if we followed such foolish advice.\n\nLook at your map. Look at the vast area of China, with its millions of fighting men. Look at the vast area of Russia, with its powerful armies and proven military might. Look at the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, and the continent of Africa, with their resources of raw materials, and of peoples determined to resist Axis domination. Look too at North America, Central America, and South America."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does Roosevelt describe this war as unlike any that came before, and what wording does he use to illustrate its worldwide reach?",
+      "watch_for": "Notice the sentence that labels the conflict as a new kind of war and the phrase that lists the places it covers.",
+      "target_clue": "This war is a new kind of war. It is different from all other wars of the past, not only in its methods and weapons but also in its geography. It is warfare in terms of every continent, every island, every sea, every air lane in the world.",
+      "coaching_guidance": "If a student mentions only the claim that the war is new, praise that and ask them to point to the part of the sentence that shows the global scope; if they give only the list of places, ask for the introductory claim.",
+      "grading": {
+        "core_idea": "Roosevelt says the war is a new kind of war, different in methods, weapons, and especially geography, and he backs this by noting that fighting occurs on every continent, island, sea, and air lane.",
+        "accept_ideas": [
+          "The president calls it a new kind of war, different in its geography, and supports that by saying it is fought on every continent, island, sea and air lane.",
+          "He claims the conflict is unlike past wars because of its worldwide geography, citing warfare across every continent, island, sea and air lane."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the claim that the war is a new kind of war",
+            "terms": [
+              "new",
+              "different",
+              "geography"
+            ]
+          },
+          {
+            "label": "the evidence of worldwide scope",
+            "terms": [
+              "continent",
+              "island",
+              "sea",
+              "air lane"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "moral stamina",
+              "Declaration of Independence",
+              "freedom",
+              "justice"
+            ],
+            "note": "These ideas appear in part_1 but do not address the claim about the war’s global geography."
+          }
+        ],
+        "not_required": [
+          "The opening sentence about Washington’s conduct providing a model for all Americans",
+          "The statement that freedom of person and security of property depend on liberty everywhere"
+        ],
+        "confirm": "You identified both the claim that this is a new kind of war and the specific mention of every continent, island, sea and air lane as the supporting evidence.",
+        "miss_explanation": "Roosevelt says the war is a new kind of war, different in its geography, and backs it up by noting that fighting occurs on every continent, island, sea and air lane."
+      },
+      "two_choices": {
+        "prompt": "Which statement captures both Roosevelt’s claim about the war’s uniqueness and the evidence he gives for its global reach?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The conflict is unlike any before because it uses new weapons, and it is fought mainly in Europe and the Pacific."
+          },
+          {
+            "key": "B",
+            "text": "He calls it a new kind of war, different in geography, and says it is fought on every continent, every island, every sea, and every air lane."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B repeats the exact claim of a new kind of war and the worldwide list of places, matching the passage.",
+        "why_wrong": "Choice A mentions new weapons but limits the fighting to Europe and the Pacific, omitting the passage’s global list."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What reason does Roosevelt give for asking listeners to spread a map, and how does he describe the distance at which the United States must now fight?",
+      "watch_for": "Look for the sentence that explains the map request and the clause that defines the global distance of the fight.",
+      "target_clue": "That is the reason why I have asked you to take out and spread before you a map of the whole earth, and to follow with me the references which I shall make to the world-encircling battle lines of this war. ... We must all understand and face the hard fact that our job now is to fight at distances which extend all the way around the globe.",
+      "coaching_guidance": "If a student cites only the map request, prompt them to locate the sentence about fighting at distances; if they give only the distance description, ask for the reason the map is needed.",
+      "grading": {
+        "core_idea": "Roosevelt asks the audience to spread a world map so they can see the “world-encircling battle lines,” and he says the United States now has to fight at distances that go all the way around the globe.",
+        "accept_ideas": [
+          "He wants everyone to look at a map of the whole earth to follow the global battle lines, and notes that the U.S. must fight at distances that extend around the world.",
+          "The president asks listeners to spread a map to trace the worldwide battle lines, and stresses that the job now is to fight at distances that wrap around the globe."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the claim that a map is needed to follow world-encircling battle lines",
+            "terms": [
+              "map",
+              "world-encircling",
+              "battle lines"
+            ]
+          },
+          {
+            "label": "the evidence that the fight extends around the globe",
+            "terms": [
+              "around",
+              "globe",
+              "distances"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "broad oceans",
+              "endless battlefields",
+              "challenged by our enemies"
+            ],
+            "note": "These describe the oceans as battlefields but do not answer the map-request or distance claim."
+          }
+        ],
+        "not_required": [
+          "The statement that many questions will remain unanswered tonight",
+          "The comment that the United States must keep striking enemies even if we have to yield ground"
+        ],
+        "confirm": "You noted both the request for a world map to trace the battle lines and the description that the United States must fight at distances that go all the way around the globe.",
+        "miss_explanation": "Roosevelt asks the audience to spread a map of the whole earth to follow the world-encircling battle lines, and says the U.S. must now fight at distances that extend all the way around the globe."
+      },
+      "two_choices": {
+        "prompt": "Which option correctly reflects both why a map is requested and the extent of the distances the U.S. must fight?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He asks for a map so listeners can see the Pacific theater, and says the United States will fight only in the Atlantic and Pacific oceans."
+          },
+          {
+            "key": "B",
+            "text": "He wants a map of the whole earth to follow the world-encircling battle lines, and notes that the U.S. must fight at distances that extend all the way around the globe."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B mentions both the whole-earth map for the global battle lines and the “around the globe” distance, matching the passage.",
+        "why_wrong": "Choice A limits the fight to two oceans and does not mention the map’s purpose of showing worldwide battle lines."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "According to Roosevelt, what is the primary objective of the Nazis and the Japanese, and how does he label this strategy?",
+      "watch_for": "Find the sentence that states the enemy’s goal and the phrase that names the policy.",
+      "target_clue": "The object of the Nazis and the Japanese is to separate the United States, Britain, China, and Russia, and to isolate them one from another, so that each will be surrounded and cut off from sources of supplies and reinforcements. It is the old familiar Axis policy of \"divide and conquer.\"",
+      "coaching_guidance": "If a student mentions only the goal of separating the Allies, ask them to locate the label “divide and conquer”; if they give only the label, ask for the specific countries the enemy wants to isolate.",
+      "grading": {
+        "core_idea": "Roosevelt says the Nazis and Japanese aim to separate the United States, Britain, China, and Russia and isolate each, and he calls this the Axis “divide and conquer” policy.",
+        "accept_ideas": [
+          "He states the enemy’s objective is to split the U.S., Britain, China and Russia and isolate them, labeling it the familiar “divide and conquer” strategy.",
+          "The president explains that the Nazis and Japanese want to separate and cut off the United States, Britain, China, and Russia, which he describes as the Axis policy of divide and conquer."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the claim about the enemy’s objective",
+            "terms": [
+              "separate",
+              "isolate",
+              "supplies",
+              "reinforcements"
+            ]
+          },
+          {
+            "label": "the label of the strategy",
+            "terms": [
+              "divide",
+              "conquer",
+              "Axis"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "broad oceans",
+              "endless battlefields",
+              "challenged by our enemies"
+            ],
+            "note": "These describe the oceans as battlefields but do not address the enemy’s objective or the policy name."
+          }
+        ],
+        "not_required": [
+          "The earlier statement that the war is a new kind of war",
+          "The description of fighting at global distances"
+        ],
+        "confirm": "You identified both the enemy’s goal of separating and isolating the four nations and the label “divide and conquer” for that Axis policy.",
+        "miss_explanation": "Roosevelt says the Nazis and Japanese aim to separate the United States, Britain, China, and Russia and isolate them, calling it the Axis policy of “divide and conquer.”"
+      },
+      "two_choices": {
+        "prompt": "Which sentence accurately captures both the enemy’s aim and the term Roosevelt uses for their plan?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The Nazis and Japanese want to dominate the world’s oceans, and Roosevelt calls this the “global sea-control” strategy."
+          },
+          {
+            "key": "B",
+            "text": "Their objective is to separate the United States, Britain, China, and Russia and isolate them, which he describes as the Axis “divide and conquer” policy."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B repeats the exact goal of separating the four nations and the phrase “divide and conquer,” matching the passage.",
+        "why_wrong": "Choice A invents a “global sea-control” strategy that is not mentioned in the text."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What does Roosevelt say would happen if the United States followed the “foolish advice” of pulling its forces into home waters, and which geographic examples does he use to illustrate his point?",
+      "watch_for": "Locate the paragraph that calls the advice foolish and then the list of regions he asks listeners to look at on the map.",
+      "target_clue": "There are those who still think in terms of the days of sailing ships. They advise us to pull our warships and our planes and our merchant ships into our own home waters and concentrate solely on last-ditch defense. But let me illustrate what would happen if we followed such foolish advice.\n\nLook at your map. Look at the vast area of China, with its millions of fighting men. Look at the vast area of Russia, with its powerful armies and proven military might. Look at the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, and the continent of Africa, with their resources of raw materials, and of peoples determined ... Look too at North America, Central America, and South America.",
+      "coaching_guidance": "If a student mentions only the warning about pulling forces home, ask them to add the list of regions; if they give only the list, ask them to state why Roosevelt calls the advice foolish.",
+      "grading": {
+        "core_idea": "Roosevelt warns that pulling warships, planes, and merchant ships into home waters would be foolish, and he illustrates the danger by pointing to the vast areas of China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and the Americas.",
+        "accept_ideas": [
+          "He says the advice to retreat to home waters is foolish and backs it up by naming the huge regions—China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and the Americas—that would be left exposed.",
+          "Roosevelt calls the suggestion to pull forces into home waters “foolish,” then points to the massive territories of China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and both North and South America as evidence."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the claim that pulling forces home is foolish",
+            "terms": [
+              "foolish",
+              "home waters",
+              "last-ditch defense"
+            ]
+          },
+          {
+            "label": "the geographic examples used to refute the advice",
+            "terms": [
+              "China",
+              "Russia",
+              "British Isles",
+              "Australia",
+              "America"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "world-encircling battle lines",
+              "map of the whole earth",
+              "global distances"
+            ],
+            "note": "These appear earlier in part_3 but do not directly answer the question about the foolish advice and the specific regions listed."
+          }
+        ],
+        "not_required": [
+          "The phrase “days of sailing ships” that introduces the isolationist viewpoint",
+          "The mention that the enemies are “bending very ounce of their strength”"
+        ],
+        "confirm": "You identified the warning that pulling forces into home waters is foolish and the extensive list of regions—China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and the Americas—that Roosevelt cites as why that advice would fail.",
+        "miss_explanation": "Roosevelt calls the advice to pull warships, planes, and merchant ships into home waters foolish, and he illustrates the danger by pointing to the vast areas of China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and the Americas."
+      },
+      "two_choices": {
+        "prompt": "Which statement correctly combines Roosevelt’s criticism of the isolationist suggestion with the regions he cites as evidence?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He says it would be unwise to keep all forces at home, and points to Europe and the Pacific as the only places where fighting is needed."
+          },
+          {
+            "key": "B",
+            "text": "He calls the idea of pulling warships, planes, and merchant ships into home waters foolish, and lists China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and the Americas as the vast areas that would be left vulnerable."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B repeats both the criticism of the “foolish” home-water advice and the full set of geographic examples Roosevelt provides.",
+        "why_wrong": "Choice A understates the criticism and mentions only Europe and the Pacific, omitting the extensive list Roosevelt uses."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the three principal claims Roosevelt makes in this address—about fighting at global distances, the Axis “divide-and-conquer” plan, and the danger of isolationist strategy—and cite the specific evidence he provides for each.",
+      "watch_for": "Gather the claim from part 2 about worldwide distances, the claim from part 3 about the Axis goal, and the warning from part 3 about pulling forces home, then match each with its supporting quotation.",
+      "target_clue": "We must all understand ... our job now is to fight at distances which extend all the way around the globe. ... The object of the Nazis and the Japanese is to separate the United States, Britain, China, and Russia, and to isolate them ... It is the old familiar Axis policy of \"divide and conquer.\" ... They advise us to pull our warships and our planes and our merchant ships into our own home waters ... But let me illustrate what would happen if we followed such foolish advice.\n\nLook at your map. Look at the vast area of China ... Look at the vast area of Russia ... Look at the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, and the continent of Africa ... Look too at North America, Central America, and South America.",
+      "coaching_guidance": "If a student gives only two of the three claims, acknowledge what they have and prompt them to add the missing claim and its evidence from the same passage.",
+      "grading": {
+        "core_idea": "Roosevelt claims that (1) the United States must fight at distances that go all the way around the globe; (2) the Nazis and Japanese aim to separate and isolate the United States, Britain, China, and Russia as part of a “divide and conquer” Axis policy; and (3) pulling warships, planes, and merchant ships into home waters would be foolish, as illustrated by the vast regions of China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and the Americas that would be left exposed.",
+        "accept_ideas": [
+          "He says the U.S. must fight at global distances, that the Axis seeks to divide and isolate the four major Allies, and that retreating to home waters would be foolish—backed by the worldwide battle-line map, the “divide and conquer” description, and the list of far-flung regions such as China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and the Americas.",
+          "Roosevelt argues the war requires fighting around the globe, warns that the Nazis and Japanese want to split the United States, Britain, China, and Russia under a divide-and-conquer plan, and cautions against a home-water defense, supporting each point with the global-distance statement, the explicit “divide and conquer” label, and the extensive geographic examples he asks listeners to view on a map."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "global-distance fighting claim",
+            "terms": [
+              "global",
+              "distances",
+              "around",
+              "globe"
+            ]
+          },
+          {
+            "label": "Axis divide-and-conquer objective",
+            "terms": [
+              "divide",
+              "conquer",
+              "separate",
+              "isolate"
+            ]
+          },
+          {
+            "label": "refutation of isolationist advice with geographic examples",
+            "terms": [
+              "China",
+              "Russia",
+              "British Isles",
+              "Australia",
+              "America"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "moral stamina",
+              "Declaration of Independence",
+              "freedom",
+              "justice"
+            ],
+            "note": "These appear in part 1 but are unrelated to the three claims asked for."
+          }
+        ],
+        "not_required": [
+          "The opening remark that Washington’s conduct provides a model for all Americans",
+          "The comment that many questions will remain unanswered tonight"
+        ],
+        "confirm": "You identified all three of Roosevelt’s main claims—global-distance fighting, the Axis divide-and-conquer goal, and the folly of pulling forces into home waters—and you linked each to the specific evidence he supplies.",
+        "miss_explanation": "Roosevelt asserts that the United States must fight at distances that extend around the globe, that the Nazis and Japanese aim to separate and isolate the United States, Britain, China, and Russia under a “divide and conquer” policy, and that pulling warships, planes, and merchant ships into home waters would be foolish, as shown by the extensive list of regions such as China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and the Americas."
+      },
+      "two_choices": {
+        "prompt": "Which answer best combines all three of Roosevelt’s central claims with the supporting evidence he provides?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He says the war requires fighting at global distances, that the Axis seeks to divide and isolate the United States, Britain, China, and Russia, and that retreating to home waters would be foolish; he backs these points with the statement about fighting around the globe, the “divide and conquer” label, and a list of far-flung regions such as China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and the Americas."
+          },
+          {
+            "key": "B",
+            "text": "He argues that the United States should focus on defending its own coastlines, that the Axis plan is mainly about naval battles in the Atlantic, and that pulling forces home would conserve resources; he supports this with references to the broad oceans and the need for home-water protection."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A accurately restates all three claims and includes the exact supporting details from the passage.",
+        "why_wrong": "Choice B misrepresents the claims, inventing a focus on coastal defense and an Atlantic-only Axis plan that are not in the text."
+      }
+    }
+  ]
+}

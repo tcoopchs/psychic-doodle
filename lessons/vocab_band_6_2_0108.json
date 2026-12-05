@@ -1,0 +1,371 @@
+{
+  "schema_version": 5,
+  "lesson_id": "vocab_band_6_2_0108",
+  "meta": {
+    "title": "What Are Greenhouse Gases?",
+    "skill": "vocab",
+    "skill_name": "Word Meaning in Context",
+    "target_grade": 6,
+    "band_label": "Band 6.2",
+    "learning_goal": "Use contextual clues and author-provided analogies to determine the meanings of key scientific terms in the passage.",
+    "skill_frame": "Derive word meanings from surrounding sentences and analogies",
+    "attribution": "NASA Climate Kids. \"What Are Greenhouse Gases?.\" NASA Jet Propulsion Laboratory / NASA Science. U.S. Government work (public domain).",
+    "source_url": "https://climatekids.nasa.gov/greenhouse-cards/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "Greenhouse gases are gases in Earth’s atmosphere that trap the heat from the sun near the surface of our planet. They do this through a process known as the greenhouse effect. Greenhouse gases include carbon dioxide, methane, nitrous oxide, and water vapor.\n\nGreenhouse gases are gases that can trap the heat from the sun near Earth’s surface. They do this through a process known as the greenhouse effect. Greenhouse gases in the atmosphere work like glass greenhouses for growing plants. They trap heat from escaping the planet. Or, like when you wrap a blanket around yourself to warm up, these gases keep the planet warm.\n\nGreenhouse gases serve an important role. Without them, Earth would be too cold to support life as we know it. They are like a dial on the thermostat for Earth’s temperature. The more greenhouse gases there are in the air, the warmer Earth’s temperature becomes.",
+    "part_2": "For decades, scientists have measured greenhouse gases with instruments on the ground and in space, like satellites. Some greenhouse gases have always been in the air. But scientists have found that things like burning coal for power plants or gasoline for cars are adding more greenhouse gases to the air.\n\nSatellites like the Orbiting Carbon Observatory-2, or OCO-2, and OCO-3 measure carbon dioxide in the air. Other instruments like the Earth Surface Mineral Dust Source Investigation, or EMIT, are able to measure methane. These powerful tools help scientists see how greenhouse gases are changing over time.\n\nAqua’s main goal is to improve our understanding of Earth's water cycle.\n\nOCO-2 is the first spacecraft dedicated to studying carbon dioxide in Earth’s atmosphere.\n\nOCO-3 is a near replica of OCO-2 and measures carbon dioxide in our atmosphere to help us understand the relationship between plants and carbon dioxide."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does the phrase “greenhouse effect” refer to in Part 1, and which part of the sentence tells you this?",
+      "watch_for": "Notice the clause that explains what the process actually does.",
+      "target_clue": "They do this through a process known as the greenhouse effect.",
+      "coaching_guidance": "Accept any answer that says the greenhouse effect is the process by which greenhouse gases keep solar heat close to Earth’s surface. If a response mentions only the name without the idea of trapping heat, point them to the clause “through a process known as the greenhouse effect.”",
+      "grading": {
+        "core_idea": "The greenhouse effect is the process by which greenhouse gases trap heat from the sun near Earth’s surface.",
+        "accept_ideas": [
+          "It is the process that lets greenhouse gases keep solar heat close to the planet.",
+          "The greenhouse effect means gases hold onto the sun’s heat near the surface.",
+          "It describes how gases trap heat from the sun close to Earth."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the kind of action described",
+            "terms": [
+              "process",
+              "action",
+              "mechanism"
+            ]
+          },
+          {
+            "label": "what the action does",
+            "terms": [
+              "trap",
+              "heat",
+              "warm"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "glass greenhouses",
+              "blanket"
+            ],
+            "note": "These analogies appear in Part 1 but describe how gases work, not the definition of the greenhouse effect."
+          }
+        ],
+        "not_required": [
+          "the list of gases (carbon dioxide, methane, nitrous oxide, water vapor)",
+          "the statement that gases are in Earth’s atmosphere"
+        ],
+        "confirm": "Correct. The greenhouse effect is the process by which greenhouse gases trap heat from the sun near Earth’s surface.",
+        "miss_explanation": "The passage says the greenhouse effect is the process that lets gases trap solar heat near the planet’s surface."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does “greenhouse effect” refer to in Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A process by which gases trap heat from the sun near Earth’s surface."
+          },
+          {
+            "key": "B",
+            "text": "A type of greenhouse plant used for growing vegetables."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly calls the greenhouse effect a process that traps heat near the surface.",
+        "why_wrong": "The passage never describes the greenhouse effect as a plant; it describes it as a heat-trapping process."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the author’s “dial on the thermostat” analogy in Part 1 describe the role of greenhouse gases?",
+      "watch_for": "Look for the sentence that compares gases to a thermostat control.",
+      "target_clue": "They are like a dial on the thermostat for Earth’s temperature.",
+      "coaching_guidance": "Accept any answer that says greenhouse gases act like a thermostat dial, raising Earth’s temperature when more are present. If a student mentions only the blanket analogy, prompt them to address the thermostat comparison.",
+      "grading": {
+        "core_idea": "Greenhouse gases function like a thermostat dial, increasing Earth’s temperature as their concentration rises.",
+        "accept_ideas": [
+          "They are compared to a thermostat knob that turns the planet warmer when there are more gases.",
+          "The gases act like a dial that raises Earth’s temperature the more they are added.",
+          "Like a thermostat control, more greenhouse gases make the planet hotter."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the metaphorical device",
+            "terms": [
+              "dial",
+              "thermostat",
+              "control"
+            ]
+          },
+          {
+            "label": "the effect on temperature",
+            "terms": [
+              "warmer",
+              "temperature",
+              "increase"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "blanket",
+              "wrap",
+              "warm up"
+            ],
+            "note": "The blanket analogy appears in Part 1 but does not define the thermostat metaphor."
+          }
+        ],
+        "not_required": [
+          "the statement that Earth would be too cold without greenhouse gases",
+          "the list of gases that act as the dial"
+        ],
+        "confirm": "Exactly. The passage likens greenhouse gases to a thermostat dial that raises Earth’s temperature as their amount grows.",
+        "miss_explanation": "The author says the gases are like a dial on the thermostat for Earth’s temperature, meaning more gases make the planet warmer."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — how does the passage compare greenhouse gases to a thermostat?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It says they are like a fuel gauge that shows how much gasoline is left."
+          },
+          {
+            "key": "B",
+            "text": "It says they are like a dial on a thermostat that raises temperature when more gases are present."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B matches the “dial on the thermostat” analogy in Part 1.",
+        "why_wrong": "Option A introduces a fuel-gauge analogy that is not in the passage."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "In Part 2, what is the role of the satellite named “Orbiting Carbon Observatory-2 (OCO-2)”?",
+      "watch_for": "Find the sentence that describes what OCO-2 does.",
+      "target_clue": "OCO-2 is the first spacecraft dedicated to studying carbon dioxide in Earth’s atmosphere.",
+      "coaching_guidance": "Accept any answer that states OCO-2 is a spacecraft whose purpose is to study carbon dioxide in Earth’s atmosphere. If a response only mentions that it measures carbon dioxide without noting it is a spacecraft, remind them of the word “spacecraft” in the clue.",
+      "grading": {
+        "core_idea": "OCO-2 is a spacecraft dedicated to studying carbon dioxide in Earth’s atmosphere.",
+        "accept_ideas": [
+          "It is a satellite whose mission is to observe carbon dioxide in the atmosphere.",
+          "OCO-2 is a spacecraft built to study atmospheric carbon dioxide.",
+          "The satellite OCO-2 is devoted to measuring carbon dioxide from space."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "type of platform",
+            "terms": [
+              "spacecraft",
+              "first",
+              "dedicated"
+            ]
+          },
+          {
+            "label": "subject of study",
+            "terms": [
+              "carbon dioxide",
+              "atmosphere",
+              "study"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "measure carbon dioxide in the air",
+              "Satellites like the Orbiting Carbon Observatory-2"
+            ],
+            "note": "These sentences mention measurement but do not state the dedicated-spacecraft description."
+          }
+        ],
+        "not_required": [
+          "the fact that OCO-2 is mentioned alongside OCO-3",
+          "the phrase “first spacecraft”"
+        ],
+        "confirm": "Correct. OCO-2 is the first spacecraft dedicated to studying carbon dioxide in Earth’s atmosphere.",
+        "miss_explanation": "The passage says OCO-2 is a spacecraft whose purpose is to study carbon dioxide in the atmosphere."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does OCO-2 do according to Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It is a spacecraft whose purpose is to study carbon dioxide in Earth’s atmosphere."
+          },
+          {
+            "key": "B",
+            "text": "It is a weather balloon that measures atmospheric pressure."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A matches the sentence that calls OCO-2 a spacecraft dedicated to studying carbon dioxide.",
+        "why_wrong": "Option B describes a different type of platform and a different measurement, which is not mentioned for OCO-2."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What does the passage mean when it calls OCO-3 a “near replica” of OCO-2?",
+      "watch_for": "Identify the clause that explains the relationship between OCO-3 and OCO-2.",
+      "target_clue": "OCO-3 is a near replica of OCO-2 and measures carbon dioxide in our atmosphere to help us understand the relationship between plants and carbon dioxide.",
+      "coaching_guidance": "Accept any answer that says OCO-3 is a spacecraft that closely resembles OCO-2 and also measures carbon dioxide. If a student only mentions similarity without the measurement purpose, prompt them to include both ideas.",
+      "grading": {
+        "core_idea": "OCO-3 is a spacecraft that closely resembles OCO-2 and also measures carbon dioxide in the atmosphere.",
+        "accept_ideas": [
+          "It is a satellite very similar to OCO-2 that measures atmospheric carbon dioxide.",
+          "OCO-3 is a near copy of OCO-2 and performs the same carbon-dioxide measurements.",
+          "The passage says OCO-3 is almost the same as OCO-2 and tracks carbon dioxide."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the similarity claim",
+            "terms": [
+              "replica",
+              "similar",
+              "copy"
+            ]
+          },
+          {
+            "label": "the measurement function",
+            "terms": [
+              "measure",
+              "carbon",
+              "dioxide",
+              "atmosphere"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "EMIT",
+              "measure methane"
+            ],
+            "note": "This sentence mentions a different instrument measuring methane, not OCO-3."
+          }
+        ],
+        "not_required": [
+          "the goal of understanding the relationship between plants and carbon dioxide",
+          "the fact that OCO-3 is a near replica"
+        ],
+        "confirm": "Exactly. OCO-3 is a spacecraft that is very similar to OCO-2 and also measures carbon dioxide in the atmosphere.",
+        "miss_explanation": "The passage says OCO-3 is a near replica of OCO-2 and measures carbon dioxide."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — what does “near replica” indicate about OCO-3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It means OCO-3 is a spacecraft that is very similar to OCO-2 and also measures carbon dioxide."
+          },
+          {
+            "key": "B",
+            "text": "It means OCO-3 is a completely different mission that studies ocean currents."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A reflects the passage’s description of OCO-3 as a near replica that measures carbon dioxide.",
+        "why_wrong": "Option B introduces an unrelated mission not mentioned in the text."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the whole passage, explain what greenhouse gases do and how scientists monitor them, citing the specific analogies and satellite examples provided.",
+      "watch_for": "Make sure the answer includes both the heat-trapping idea from Part 1 and the satellite-measurement idea from Part 2.",
+      "target_clue": "Greenhouse gases are gases in Earth’s atmosphere that trap the heat from the sun near the surface of our planet. ... Satellites like the Orbiting Carbon Observatory-2, or OCO-2, and OCO-3 measure carbon dioxide in the air.",
+      "coaching_guidance": "Accept any response that says greenhouse gases keep solar heat close to Earth’s surface (the greenhouse effect) and that scientists use satellites such as OCO-2 and OCO-3 to measure their concentrations. If a student mentions only one of these ideas, prompt them to address the other.",
+      "grading": {
+        "core_idea": "Greenhouse gases trap solar heat near Earth’s surface via the greenhouse effect, and scientists monitor their concentrations using satellites such as OCO-2 and OCO-3.",
+        "accept_ideas": [
+          "They keep the planet warm by holding onto the sun’s heat, and researchers track them with satellites like OCO-2 and OCO-3.",
+          "The gases act like a blanket that traps heat, and scientists watch their levels with the OCO-2 and OCO-3 spacecraft.",
+          "Greenhouse gases hold solar heat close to the surface, and satellites (OCO-2, OCO-3) are used to measure how much is in the air."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "heat-trapping function",
+            "terms": [
+              "trap",
+              "heat",
+              "greenhouse",
+              "effect"
+            ]
+          },
+          {
+            "label": "satellite measurement",
+            "terms": [
+              "satellite",
+              "measure",
+              "carbon",
+              "dioxide",
+              "OCO-2",
+              "OCO-3"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "burning coal",
+              "power plants",
+              "gasoline for cars"
+            ],
+            "note": "These details explain why greenhouse gases are increasing, not how they are monitored."
+          },
+          {
+            "terms": [
+              "blanket",
+              "dial on the thermostat"
+            ],
+            "note": "These analogies illustrate the warming role but do not address the measurement methods."
+          }
+        ],
+        "not_required": [
+          "the fact that water vapor is also a greenhouse gas",
+          "the description of EMIT measuring methane"
+        ],
+        "confirm": "Correct. Greenhouse gases trap heat near Earth’s surface, and scientists monitor them with satellites such as OCO-2 and OCO-3.",
+        "miss_explanation": "The passage says greenhouse gases trap solar heat near the surface and that satellites like OCO-2 and OCO-3 measure carbon dioxide in the air."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — how do greenhouse gases affect Earth and how are they tracked?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They trap heat near Earth’s surface and are monitored by satellites such as OCO-2 and OCO-3."
+          },
+          {
+            "key": "B",
+            "text": "They cool the planet and are measured only by ground-based thermometers."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A matches the passage’s description of heat trapping and satellite monitoring.",
+        "why_wrong": "Option B contradicts the passage, which says greenhouse gases warm the planet and are measured by satellites."
+      }
+    }
+  ]
+}

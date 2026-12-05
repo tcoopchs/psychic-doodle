@@ -1,0 +1,334 @@
+{
+  "schema_version": 5,
+  "lesson_id": "inference_band_7_2_0110",
+  "meta": {
+    "title": "From \"Rikki-Tikki-Tavi\": The Flood and the Garden",
+    "skill": "inference",
+    "skill_name": "Making Inferences",
+    "target_grade": 7,
+    "band_label": "Band 7.2",
+    "learning_goal": "Use concrete sensory details and characters’ actions to infer Rikki-tikki’s fearless curiosity.",
+    "skill_frame": "Infer meaning from explicit textual evidence",
+    "attribution": "Kipling, Rudyard. \"Rikki-Tikki-Tavi,\" in The Jungle Book (1894). Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/The_Jungle_Book_(Century_edition)/%22Rikki-Tikki-Tavi%22",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "THIS is the story of the great war that Rikki-tikki-tavi fought single-handed, through the bath-rooms of the big bungalow in Segowlee cantonment. Darzee, the tailor-bird, helped him, and Chuchundra, the muskrat, who never comes out into the middle of the floor, but always creeps round by the wall, gave him advice; but Rikki-tikki did the real fighting.\n\nHe was a mongoose, rather like a little cat in his fur and his tail, but quite like a weasel in his head and his habits. His eyes and the end of his restless nose were pink; he could scratch himself anywhere he pleased, with any leg, front or back, that he chose to use; he could fluff up his tail till it looked like a bottle-brush, and his war-cry as he scuttled through the long grass, was: \"Rikk-tikk-tikki-tikki-tchk!\"\n\nOne day, a high summer flood washed him out of the burrow where he lived with his father and mother, and carried him, kicking and clucking, down a roadside ditch. He found a little wisp of grass floating there, and clung to it till he lost his senses. When he revived, he was lying in the hot sun on the middle of a garden path, very draggled indeed, and a small boy was saying: \"Here's a dead mongoose. Let's have a funeral.\"",
+    "part_2": "\"No,\" said his mother; \"let's take him in and dry him. Perhaps he isn't really dead.\"\n\nThey took him into the house, and a big man picked him up between his finger and thumb and said he was not dead but half choked; so they wrapped him in cotton-wool, and warmed him, and he opened his eyes and sneezed.\n\n\"Now,\" said the big man (he was an Englishman who had just moved into the bungalow); \"don't frighten him, and we'll see what he'll do.\"\n\nIt is the hardest thing in the world to frighten a mongoose, because he is eaten up from nose to tail with curiosity. The motto of all the mongoose family is, \"Run and find out\"; and Rikki-tikki was a true mongoose. He looked at the cotton-wool, decided that it was not good to eat, ran all round the table, sat up and put his fur in order, scratched himself, and jumped on the small boy's shoulder."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "In Part 1, how does the description of Rikki-tikki’s tail and his war-cry help you infer his attitude toward danger?",
+      "watch_for": "Notice the vivid image of his tail and the sound he makes while moving through grass.",
+      "target_clue": "he could fluff up his tail till it looked like a bottle-brush, and his war-cry as he scuttled through the long grass, was: \"Rikk-tikk-tikki-tikki-tchk!\"",
+      "coaching_guidance": "Point the student to the sentence that shows the tail and war-cry, then ask what those details suggest about his confidence.",
+      "grading": {
+        "core_idea": "The flamboyant tail and loud war-cry indicate Rikki-tikki is bold and unafraid of danger.",
+        "accept_ideas": [
+          "He shows confidence and fearlessness through the way he displays his tail and shouts.",
+          "The tail fluffing and war-cry reveal a daring, aggressive attitude.",
+          "These details suggest he confronts danger with bravado."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "boldness",
+            "terms": [
+              "bold",
+              "fearless",
+              "confident"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "He was a mongoose, rather like a little cat in his fur and his tail",
+              "His eyes and the end of his restless nose were pink",
+              "One day, a high summer flood washed him out of the burrow"
+            ],
+            "note": "These details appear in Part 1 but do not answer the question about his attitude toward danger."
+          }
+        ],
+        "not_required": [
+          "the comparison to a cat and a weasel",
+          "the description of his pink nose"
+        ],
+        "confirm": "Exactly, the tail and war-cry show he is bold and unafraid.",
+        "miss_explanation": "He isn’t described as shy; the passage emphasizes a loud war-cry and a striking tail."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings — which one matches what the passage actually says about Rikki-tikki’s attitude?",
+        "options": [
+          {
+            "key": "A",
+            "text": "His tail fluffing and war-cry show he is bold and unafraid."
+          },
+          {
+            "key": "B",
+            "text": "They suggest he is shy and tries to hide."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The quoted sentence describes an eye-catching tail and a loud war-cry, both signals of confidence.",
+        "why_wrong": "The passage never describes shyness; it highlights a conspicuous display."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What can you infer about Rikki-tikki’s response to the flood and being rescued, based on how he clings to the grass and later lies on the garden path?",
+      "watch_for": "Observe the actions he takes while drifting and after he revives.",
+      "target_clue": "He found a little wisp of grass floating there, and clung to it till he lost his senses. When he revived, he was lying in the hot sun on the middle of a garden path, very draggled indeed, and a small boy was saying: \"Here's a dead mongoose. Let's have a funeral.\"",
+      "coaching_guidance": "Ask the student to consider whether the details show passivity or continued engagement with his surroundings.",
+      "grading": {
+        "core_idea": "Even after the flood, Rikki-tikki remains alert and engaged, showing resilient, curious behavior.",
+        "accept_ideas": [
+          "He actively tries to stay afloat and later watches the boy, indicating he stays involved.",
+          "His clinging and later awareness of the boy suggest he is not passive.",
+          "He demonstrates persistence and curiosity despite near-death."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "resilience",
+            "terms": [
+              "resilient",
+              "persistent",
+              "alert"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "the flood washed him out of the burrow",
+              "the high summer flood",
+              "the boy’s funeral remark"
+            ],
+            "note": "These are factual details but do not explain his response."
+          }
+        ],
+        "not_required": [
+          "the description of the hot sun",
+          "the phrase \"very draggled indeed\""
+        ],
+        "confirm": "Exactly, his actions show he stays engaged and resilient.",
+        "miss_explanation": "He isn’t described as giving up; the passage shows he clings and later observes the boy."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best fits the passage’s depiction of Rikki-tikki after the flood?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He gives up and stays motionless, showing he is indifferent."
+          },
+          {
+            "key": "B",
+            "text": "He actively tries to stay afloat and later watches the boy, showing he remains engaged."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The excerpt describes him clinging to grass and later being aware of the boy, indicating continued engagement.",
+        "why_wrong": "The passage does not say he remains motionless; it shows active effort to survive."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "In Part 2, the narrator says a mongoose is ‘eaten up from nose to tail with curiosity.’ How does this statement, together with the family motto, let you infer what drives a mongoose’s behavior?",
+      "watch_for": "Look at the quoted motto and the description of curiosity.",
+      "target_clue": "It is the hardest thing in the world to frighten a mongoose, because he is eaten up from nose to tail with curiosity. The motto of all the mongoose family is, \"Run and find out\";",
+      "coaching_guidance": "Prompt the student to connect the idea of being ‘eaten up’ by curiosity with the imperative to ‘run and find out.’",
+      "grading": {
+        "core_idea": "Mongoose behavior is driven by an insatiable curiosity that pushes them to explore despite risk.",
+        "accept_ideas": [
+          "They act because they want to discover what’s around them.",
+          "Their actions are motivated by a strong desire to investigate.",
+          "Curiosity compels them to run and find out."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "curiosity drive",
+            "terms": [
+              "curiosity",
+              "explore",
+              "motivation"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "hardest thing in the world to frighten a mongoose",
+              "eaten up from nose to tail"
+            ],
+            "note": "These phrases describe difficulty of fright but do not explain the motivational inference."
+          }
+        ],
+        "not_required": [
+          "the exact wording of the motto",
+          "the phrase \"hardest thing in the world\""
+        ],
+        "confirm": "Exactly, the passage shows curiosity is the engine of their actions.",
+        "miss_explanation": "It isn’t fear that drives them; the text emphasizes curiosity as the overwhelming force."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures the inference about what motivates a mongoose?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Their actions are motivated by a strong desire to explore."
+          },
+          {
+            "key": "B",
+            "text": "They act mainly out of fear of predators."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage explicitly links curiosity (“eaten up… with curiosity”) to the motto “Run and find out.”",
+        "why_wrong": "The text does not present fear as the primary driver; it stresses curiosity."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "After being wrapped in cotton-wool, Rikki-tikki runs around the table, puts his fur in order, scratches himself, and jumps onto the boy’s shoulder. What inference can you draw about his character from these actions?",
+      "watch_for": "Notice the sequence of actions and his decision not to eat the cotton-wool.",
+      "target_clue": "He looked at the cotton-wool, decided that it was not good to eat, ran all round the table, sat up and put his fur in order, scratched himself, and jumped on the small boy's shoulder.",
+      "coaching_guidance": "Encourage the student to think about what the choice to explore rather than eat, and the confident movements, reveal about his personality.",
+      "grading": {
+        "core_idea": "He displays fearless curiosity and confidence, investigating his surroundings and asserting control.",
+        "accept_ideas": [
+          "He is bold and inquisitive, exploring even after being rescued.",
+          "His actions show he is comfortable and curious in a new situation.",
+          "He confidently examines his environment rather than retreating."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "fearless curiosity",
+            "terms": [
+              "fearless",
+              "curiosity",
+              "bold"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "decided that it was not good to eat",
+              "ran all round the table",
+              "put his fur in order"
+            ],
+            "note": "These are factual actions but do not themselves state the inference about character."
+          }
+        ],
+        "not_required": [
+          "the detail that the big man was an Englishman",
+          "the exact wording of the motto"
+        ],
+        "confirm": "Exactly, his confident, exploratory behavior shows fearless curiosity.",
+        "miss_explanation": "He isn’t hiding or trembling; the passage shows active, bold movement."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation aligns with the passage’s portrayal of Rikki-tikki after he is wrapped?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He is terrified and hides, avoiding interaction."
+          },
+          {
+            "key": "B",
+            "text": "He shows bold, inquisitive behavior, exploring despite being rescued."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The excerpt lists active, confident actions, indicating bold curiosity.",
+        "why_wrong": "The passage never describes him hiding; it describes him moving around the table and jumping onto the boy."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the whole passage, how would you infer Rikki-tikki’s overall personality, using the sensory details (fluffing tail, war-cry, motto) and his actions after the flood?",
+      "watch_for": "Connect the vivid descriptions from Part 1 with his choices in Part 2.",
+      "target_clue": "he could fluff up his tail till it looked like a bottle-brush, and his war-cry as he scuttled through the long grass, was: \"Rikk-tikk-tikki-tikki-tchk!\" ... It is the hardest thing in the world to frighten a mongoose, because he is eaten up from nose to tail with curiosity. The motto of all the mongoose family is, \"Run and find out\"; and Rikki-tikki was a true mongoose. He looked at the cotton-wool, decided that it was not good to eat, ran all round the table, sat up and put his fur in order, scratched himself, and jumped on the small boy's shoulder.",
+      "coaching_guidance": "Guide the student to synthesize the bold visual image of his tail and war-cry with the motto and his confident post-rescue actions to describe his character.",
+      "grading": {
+        "core_idea": "Rikki-tikki is portrayed as a fearless, intensely curious mongoose who confronts danger and new situations with bold, exploratory behavior.",
+        "accept_ideas": [
+          "He is a bold, curious creature who eagerly investigates and faces danger.",
+          "His personality is fearless and driven by an insatiable desire to explore.",
+          "The passage shows him as a daring, inquisitive animal that runs to find out."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "boldness/confidence",
+            "terms": [
+              "bold",
+              "confident",
+              "fearless",
+              "daring",
+              "intense"
+            ]
+          },
+          {
+            "label": "curiosity/exploration",
+            "terms": [
+              "curiosity",
+              "explore",
+              "run",
+              "find",
+              "exploratory",
+              "adventurous"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "the high summer flood",
+              "the small boy’s funeral remark",
+              "the Englishman who moved into the bungalow"
+            ],
+            "note": "These details are part of the story but do not directly answer the inference about his overall personality."
+          }
+        ],
+        "not_required": [
+          "the exact phrasing of his war-cry",
+          "the description of his pink nose"
+        ],
+        "confirm": "Exactly, the combined evidence paints him as a bold, curious explorer.",
+        "miss_explanation": "The passage does not describe him as timid; it emphasizes his daring tail display, war-cry, and active post-rescue actions."
+      },
+      "two_choices": {
+        "prompt": "Which reading accurately captures the passage’s overall implication about Rikki-tikki’s personality?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He is a bold, curious creature who eagerly investigates and faces danger."
+          },
+          {
+            "key": "B",
+            "text": "He is a timid animal that avoids any new situation."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The combined excerpts highlight his flamboyant tail, war-cry, motto, and confident actions, all pointing to bold curiosity.",
+        "why_wrong": "The passage never depicts him as timid; it consistently shows active, daring behavior."
+      }
+    }
+  ]
+}

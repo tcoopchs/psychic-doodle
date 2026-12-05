@@ -1,0 +1,385 @@
+{
+  "schema_version": 5,
+  "lesson_id": "vocab_band_11_2_0107",
+  "meta": {
+    "title": "From Plutarch's \"Lives\": How Demosthenes Trained as an Orator",
+    "skill": "vocab",
+    "skill_name": "Word Meaning in Context",
+    "target_grade": 11,
+    "band_label": "Band 11.2",
+    "learning_goal": "Use contextual clues to infer the meanings of discipline-specific vocabulary and to draw inferences about Demosthenes’ self-discipline from the passage.",
+    "skill_frame": "Derive word meanings and infer character traits from surrounding text",
+    "attribution": "Plutarch. Parallel Lives: Life of Demosthenes (Section 11). Translated by Bernadotte Perrin, Loeb Classical Library Vol. VII (1919). Public domain in the United States, via LacusCurtius.",
+    "source_url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Demosthenes*.html",
+    "license": "Public Domain (U.S., pre-1930 Loeb edition)"
+  },
+  "passage": {
+    "part_1": "For his bodily deficiencies he adopted the exercises which I shall describe, as Demetrius the Phalerian tells us, who says he heard about them from\n\nDemosthenes himself, now grown old. The indistinctness and lisping in his speech he used to correct and drive away by taking pebbles in his mouth and then reciting speeches. His voice he used to exercise by discoursing while running or going up steep places, and by reciting speeches or verses at a single breath. Moreover, he had in his house a large looking-glass , and in front of this he used to stand and go through his exercises in declamation.",
+    "part_2": "A story is told of a man coming to him and begging his services as an advocate, and telling at great length how he had been assaulted and beaten by some one. \"But certainly,\" said Demosthenes, \"you got none of the hurts which you describe.\" Then the man raised his voice and shouted: \"I, Demosthenes, no hurts?\" \"Now, indeed,\" said Demosthenes, \"I hear the voice of one who is wronged and hurt.\" So important in winning credence did he consider the tone and action of the speaker. Accordingly, his own action in speaking was astonishingly pleasing to most men, but men of refinement, like Demetrius the Phalerian, thought his manner low, ignoble, and weak. And Hermippus tells us that Aesion, when asked his opinion of the ancient orators as compared with those of his own time, said that one would have listened with admiration when the older orators discoursed to the people decorously and in the grand manner, but that the speeches, of Demosthenes, when read aloud, were far superior in point of arrangement and power. Now, it is needless to remark that",
+    "part_3": "his written speeches have much in them that is harsh and bitter; but in his extempore rejoinders he was also humorous. For instance, when Demades said \"Demosthenes teach me! As well might the sow teach Athena.\" \"It was this Athena,\" said Demosthenes, \"that was lately found playing the harlot in Collytus.\" And to the thief nicknamed Brazen, who attempted to make fun of him for his late hours and his writing at night, \"I know,\" he said, \"that I annoy you with my lighted lamp. But you, men of Athens, must not wonder at the thefts that are committed, when we have thieves of brass, but house-walls of clay.\" However, though I have still more to say on this head, I shall stop here; the other traits of his character, and his disposition, should be surveyed in connection with his achievements as a statesman.\n\nWell, then, he set out to engage in public matters after the Phocian war had broken out, as he himself says, and as it is possible to gather from his Philippic harangues. Some of these were made after the Phocian war was already ended, and the earliest of them touch upon affairs which were closely connected with it. And it is clear that when he prepared himself to speak in the prosecution of Meidias he was thirty-two years old, but had as yet no power or reputation in the conduct of the city's affairs. And his fears on this score were the chief reason, in my opinion, why he compromised his case against the man he hated for a sum of money:"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "In Part 1, how does the passage convey the meaning of the word “declamation,” and which phrase signals this?",
+      "watch_for": "Notice the activity described after mentioning the large looking-glass.",
+      "target_clue": "in front of this he used to stand and go through his exercises in declamation.",
+      "coaching_guidance": "Accept any answer that identifies declamation as a formal, rehearsed practice of speaking aloud, supported by the reference to “exercises.”",
+      "grading": {
+        "core_idea": "Declamation is the practice of delivering speeches aloud in a formal, rehearsed manner.",
+        "accept_ideas": [
+          "It means a structured, spoken practice of delivering a speech.",
+          "Declamation refers to rehearsed oral delivery of a speech or passage.",
+          "The term denotes formal speech practice performed aloud."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "kind of activity",
+            "terms": [
+              "speech",
+              "practice",
+              "exercise"
+            ]
+          },
+          {
+            "label": "formal delivery",
+            "terms": [
+              "declamation",
+              "oratory",
+              "recitation"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "pebbles",
+              "mirror",
+              "running",
+              "steep places"
+            ],
+            "note": "These details describe other exercises but do not define declamation."
+          }
+        ],
+        "not_required": [
+          "the fact that he recited verses at a single breath",
+          "that the looking-glass was large"
+        ],
+        "confirm": "Correct. Declamation here means rehearsed, formal speech practice.",
+        "miss_explanation": "The sentence says he stood before a mirror and performed his exercises in declamation, i.e., practiced delivering speeches."
+      },
+      "two_choices": {
+        "prompt": "Which of the following best captures the sense of “declamation” in Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A formal, rehearsed practice of speaking aloud."
+          },
+          {
+            "key": "B",
+            "text": "A type of musical performance involving chanting."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A matches the passage’s description of standing before a mirror and doing speech exercises.",
+        "why_wrong": "Option B introduces a musical activity that is not mentioned in the text."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What does the author mean by “credence” in Part 2, and what part of the sentence points to that meaning?",
+      "watch_for": "Focus on the phrase that links winning credence to the speaker’s tone.",
+      "target_clue": "So important in winning credence did he consider the tone and action of the speaker.",
+      "coaching_guidance": "Accept any answer that explains credence as the belief or trust that an audience places in a speaker.",
+      "grading": {
+        "core_idea": "Credence means the belief or trust that others place in a speaker.",
+        "accept_ideas": [
+          "It refers to the audience’s confidence in the speaker.",
+          "Credence is the trust or credibility earned by a speaker.",
+          "The word denotes the belief that listeners have in what is said."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "sense of belief",
+            "terms": [
+              "belief",
+              "trust",
+              "confidence"
+            ]
+          },
+          {
+            "label": "winning it",
+            "terms": [
+              "winning",
+              "tone",
+              "action",
+              "persuading",
+              "securing"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "advocate",
+              "assaulted",
+              "beaten",
+              "shouted"
+            ],
+            "note": "These describe the man’s story but do not define credence."
+          }
+        ],
+        "not_required": [
+          "the exact wording of the man’s complaint",
+          "the name of the man Demosthenes is speaking to"
+        ],
+        "confirm": "Correct. Credence here refers to the trust or belief an audience gives a speaker.",
+        "miss_explanation": "The passage says that winning credence depended on the speaker’s tone and action, indicating credence means belief or trust."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation of “credence” fits the passage’s use in Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Credence refers to the speaker's physical injuries or credibility from the assault story."
+          },
+          {
+            "key": "B",
+            "text": "Credence refers to the trust or belief the audience places in a speaker."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B matches the passage’s discussion of tone and audience belief.",
+        "why_wrong": "Option A invents a meaning tied to the assault narrative that never appears in the text."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "In Part 3, how is the word “rejoinders” used, and which clause clarifies its meaning?",
+      "watch_for": "Look at the description of Demosthenes’ extempore remarks.",
+      "target_clue": "in his extempore rejoinders he was also humorous.",
+      "coaching_guidance": "Accept any answer that identifies rejoinders as quick, witty replies given spontaneously.",
+      "grading": {
+        "core_idea": "Rejoinders are spontaneous, witty replies spoken on the spot.",
+        "accept_ideas": [
+          "They are quick, on-the-fly retorts.",
+          "Rejoinders are sharp, immediate replies made during conversation.",
+          "The term denotes witty, impromptu responses."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "quick reply",
+            "terms": [
+              "rejoinder",
+              "reply",
+              "retort"
+            ]
+          },
+          {
+            "label": "humorous and extempore",
+            "terms": [
+              "extempore",
+              "spontaneous",
+              "humorous"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Demades",
+              "sow",
+              "Athena",
+              "Brazen",
+              "thief"
+            ],
+            "note": "These are characters in the anecdotes but do not define rejoinders."
+          }
+        ],
+        "not_required": [
+          "the exact quote from Demades",
+          "the nickname Brazen"
+        ],
+        "confirm": "Correct. Rejoinders here are quick, witty, spontaneous replies.",
+        "miss_explanation": "The passage says his extempore rejoinders were humorous, showing they are on-the-spot witty replies."
+      },
+      "two_choices": {
+        "prompt": "Which definition best fits “rejoinders” as used in Part 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A quick, witty reply spoken on the spot."
+          },
+          {
+            "key": "B",
+            "text": "A written essay prepared in advance."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A reflects the passage’s description of humorous, extempore replies.",
+        "why_wrong": "Option B describes a written work, which the passage does not associate with rejoinders."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "Based on the exercises described, what does the passage suggest about Demosthenes’ self-discipline, and which details support that inference?",
+      "watch_for": "Notice the pebble-in-mouth and mirror practices mentioned earlier.",
+      "target_clue": "The indistinctness and lisping in his speech he used to correct and drive away by taking pebbles in his mouth and then reciting speeches ... in front of this he used to stand and go through his exercises in declamation.",
+      "coaching_guidance": "Accept any answer that explains he imposed rigorous, uncomfortable practices on himself to improve his speech, showing strong self-discipline.",
+      "grading": {
+        "core_idea": "Demosthenes exercised strict self-discipline by using difficult physical tricks (pebbles, mirror) to correct his speech and rehearse aloud.",
+        "accept_ideas": [
+          "He deliberately subjected himself to uncomfortable drills to perfect his voice.",
+          "His use of pebbles in the mouth and mirror exercises shows disciplined self-training.",
+          "The passage reveals a habit of rigorous practice to overcome speech flaws."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "self-discipline through effort",
+            "terms": [
+              "discipline",
+              "effort",
+              "practice",
+              "hard"
+            ]
+          },
+          {
+            "label": "specific exercises",
+            "terms": [
+              "pebbles",
+              "mirror",
+              "looking-glass",
+              "reciting"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "steep places",
+              "running",
+              "single breath"
+            ],
+            "note": "These describe other vocal exercises but do not directly illustrate self-discipline."
+          }
+        ],
+        "not_required": [
+          "the exact number of pebbles he used",
+          "the size of the looking-glass"
+        ],
+        "confirm": "Correct. The passage shows he used rigorous, uncomfortable drills, indicating strong self-discipline.",
+        "miss_explanation": "The text notes he corrected his lisp by taking pebbles in his mouth and practiced before a mirror, demonstrating disciplined effort."
+      },
+      "two_choices": {
+        "prompt": "Which statement accurately reflects Demosthenes’ self-discipline as shown in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He trained only when others were watching him."
+          },
+          {
+            "key": "B",
+            "text": "He imposed rigorous, uncomfortable practices on himself to correct his speech."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B matches the described pebble and mirror exercises aimed at self-improvement.",
+        "why_wrong": "Option A contradicts the passage’s depiction of deliberate, strenuous training."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the whole passage, how do Demosthenes’ training practices and his use of extempore rejoinders together explain his reputation as an effective orator?",
+      "watch_for": "Connect the physical/vocal exercises with the later comment on his humorous, spontaneous replies and the importance of tone for winning credence.",
+      "target_clue": "The indistinctness and lisping in his speech he used to correct and drive away by taking pebbles in his mouth and then reciting speeches ... in front of this he used to stand and go through his exercises in declamation ... in his extempore rejoinders he was also humorous ... So important in winning credence did he consider the tone and action of the speaker.",
+      "coaching_guidance": "Accept any answer that states his disciplined training gave him clear, confident delivery, while his witty, spontaneous rejoinders added persuasive charm, together earning audience trust and a strong reputation.",
+      "grading": {
+        "core_idea": "Demosthenes’ rigorous self-training produced a clear, confident voice, and his witty, spontaneous rejoinders added persuasive charm; together these qualities built his credibility and reputation as a powerful orator.",
+        "accept_ideas": [
+          "His disciplined exercises gave him a strong, steady delivery, and his quick, humorous replies won audience trust, explaining his fame as an orator.",
+          "The passage shows that hard vocal practice combined with clever, on-the-spot humor made his speeches effective and credible.",
+          "Through disciplined speech drills and lively extempore humor, Demosthenes secured both technical skill and audience confidence."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "training methods and voice improvement",
+            "terms": [
+              "pebbles",
+              "mirror",
+              "declamation",
+              "exercise",
+              "training",
+              "practice",
+              "voice",
+              "clear",
+              "confident",
+              "delivery"
+            ]
+          },
+          {
+            "label": "spontaneous humor and credibility",
+            "terms": [
+              "rejoinders",
+              "extempore",
+              "humorous",
+              "credence",
+              "tone",
+              "witty",
+              "spontaneous",
+              "persuasion",
+              "charm"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Phocian war",
+              "Meidias",
+              "thirty-two",
+              "sum of money"
+            ],
+            "note": "These historical details are true but unrelated to the question about his oratorical reputation."
+          }
+        ],
+        "not_required": [
+          "the exact age when he prepared his prosecution",
+          "the name of the thief nicknamed Brazen"
+        ],
+        "confirm": "Exactly. His disciplined practice gave him a strong delivery, and his witty, spontaneous replies earned audience trust, together explaining his powerful reputation.",
+        "miss_explanation": "The passage links his rigorous exercises (pebbles, mirror, declamation) with his humorous extempore rejoinders and the importance of tone for winning credence, showing how both contributed to his oratorical success."
+      },
+      "two_choices": {
+        "prompt": "Which explanation best captures how Demosthenes’ training and extempore style contributed to his reputation as an effective speaker?",
+        "options": [
+          {
+            "key": "A",
+            "text": "His disciplined physical and vocal exercises gave him a clear, confident delivery, and his quick, humorous extempore replies earned audience trust, together explaining his strong reputation."
+          },
+          {
+            "key": "B",
+            "text": "His reputation came only from his extempore humor, not from any preparation."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A directly reflects the passage’s description of rigorous training and witty, spontaneous replies as sources of credibility.",
+        "why_wrong": "Option B limits the cause to humor alone, ignoring the training described in the text."
+      }
+    }
+  ]
+}

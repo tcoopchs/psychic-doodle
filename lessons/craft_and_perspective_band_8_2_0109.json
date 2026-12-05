@@ -1,0 +1,357 @@
+{
+  "schema_version": 5,
+  "lesson_id": "craft_and_perspective_band_8_2_0109",
+  "meta": {
+    "title": "From \"Fighting the Flying Circus\": First Flights Over France (WWI)",
+    "skill": "craft_and_perspective",
+    "skill_name": "Author's Craft, Character & Perspective",
+    "target_grade": 8,
+    "band_label": "Band 8.2",
+    "learning_goal": "Analyze how the narrator’s first-person voice, anxious tone, and concrete sensory details convey pre-flight tension.",
+    "skill_frame": "Author's craft: examine how perspective and vivid description shape tone.",
+    "attribution": "Rickenbacker, Edward V. Fighting the Flying Circus (1919), Chapter 1. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/Fighting_the_Flying_Circus/Chapter_1",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "\"Who is to go?\" was the thought in every pilot's mind, as we all stood by in more or less unconcealed eagerness. None of us had as yet caught a glimpse of our future arenas. We all had vague ideas of the several kinds of surprises in store for us over Hun lines and every one of us was keen to get into it.\n\nMajor Lufbery looked us over without saying much. Luf was very quiet in manner and very droll when he wanted to be. He had seen almost four years of service with the French Air Service and in the Lafayette Escadrille and had shot down seventeen Hun aeroplanes before the American Air Service began active work at the front. Every one of us idolized Lufbery.\n\n\"Rick!\" said the Major casually, \"you and Campbell be ready to leave at 8.15.\"\n\nDouglas Campbell put up a much better face than I did. The other boys crowded around and presented us with good advice, such as \"Look out for Archy, mind,\" and one thoughtful fellow kindly cautioned me to crash in our lines if the Huns got me, so that he could personally put a cross over my grave.",
+    "part_2": "That memorable morning was the 6th day of March, 1918. I had joined the Hat-in-the-Ring Squadron just two days before at Villeneuve. We were then some twenty miles behind the lines and were well installed on an old aerodrome that had been used previously by several French Aero Squadrons. This expedition was to be the first essay over the lines by a made-in-America Squadron.\n\nSharp upon eight o'clock I walked into the 94th Squadron hangar and called my mechanics. We were flying the French single-seater Nieuport with a rotary motor, and every machine was kept in the pink of condition at all times. Nevertheless I wanted to make doubly sure that everything was right on this occasion, for Major Lufbery had a reputation for punctuality.\n\n\"Best machine in the shop, sir,\" the mechanic replied. \"She's been all tuned up since you came in last night and there's not a scratch on her.\"\n\n\"There will be when you see her again,\" I muttered. \"Run her out on the field and warm her up.\"",
+    "part_3": "I left the hangar and looked down the road for the Major. Campbell was already in his flying clothes. I wanted to be ready on the exact minute, but not too soon. So I lit a cigarette and kept an eye on the Major's door. All the boys came sauntering up, trying to look as though they were not half mad with envy over my chance to get my head blown off first. They wished me well, they said, but they would like to know what to do with my personal effects.\n\nWhen Major Lufbery entered the hangar he found us ready for him. It takes about ten seconds to step into your Teddy-Bear suit, slip a flying helmet over your head and snap on the glasses. Campbell and I climbed into our Nieuports. The Major gave a few instructions to Lieutenant Campbell, then came over to me. I felt like a man in the chair when the dentist approaches. Of course I listened politely to his parting words, but the only thing that appealed to me in his discourse was the order to stick close to him and keep formation. He did not have to repeat that order. Never before did I realize how seductively cold death beckons a pilot towards his first trip over enemy lines."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does the narrator reveal about the pilots’ collective mindset as they await orders?",
+      "watch_for": "Notice the opening question and the description of their eagerness.",
+      "target_clue": "\"Who is to go?\" was the thought in every pilot's mind, as we all stood by in more or less unconcealed eagerness.",
+      "coaching_guidance": "Help the student see how the quoted question and the phrase “unconcealed eagerness” expose a mix of uncertainty and excitement that sets the tone.",
+      "grading": {
+        "core_idea": "The narrator shows that every pilot is anxiously eager, uncertain about who will be chosen, which creates a tense, anticipatory tone.",
+        "accept_ideas": [
+          "He describes a nervous excitement, with each pilot wondering who will be sent first.",
+          "The passage conveys a blend of uncertainty and open eagerness among the pilots.",
+          "The collective questioning and visible eagerness highlight the anxious atmosphere."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "collective anticipation",
+            "terms": [
+              "eagerness",
+              "uncertainty",
+              "who",
+              "go",
+              "mind"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Major",
+              "Lufbery",
+              "quiet",
+              "droll"
+            ],
+            "note": "These details describe Lufbery’s demeanor but do not explain the pilots’ mindset."
+          }
+        ],
+        "not_required": [
+          "The exact number of pilots present",
+          "The reference to “Hun lines”"
+        ],
+        "confirm": "The quoted question and the description of “unconcealed eagerness” reveal a nervous, anticipatory mood.",
+        "miss_explanation": "The narrator’s focus on the pilots’ collective questioning and visible eagerness creates a tone of anxious anticipation."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best captures the effect of the opening line?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It shows every pilot is nervously eager, creating a tense atmosphere of anticipation."
+          },
+          {
+            "key": "B",
+            "text": "It indicates that the pilots are indifferent and relaxed about the upcoming mission."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A directly links the quoted question and “unconcealed eagerness” to a tense, anticipatory mood.",
+        "why_wrong": "Option B misreads the passage; the language conveys nervous excitement, not indifference."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does the narrator describe the condition of his aircraft and what does that reveal about his attitude toward the flight?",
+      "watch_for": "Look for the mechanic’s reassurance and the narrator’s mutter about running the plane out.",
+      "target_clue": "\"Best machine in the shop, sir,\" the mechanic replied. \"She's been all tuned up since you came in last night and there's not a scratch on her.\" ... \"There will be when you see her again,\" I muttered. \"Run her out on the field and warm her up.\"",
+      "coaching_guidance": "Guide the student to connect the mechanic’s confident report with the narrator’s lingering doubt, showing a careful, uneasy preparation.",
+      "grading": {
+        "core_idea": "The narrator notes the plane is freshly tuned and seemingly flawless, yet he still worries and insists on a final test, indicating cautious anxiety.",
+        "accept_ideas": [
+          "He emphasizes the aircraft’s perfect condition but follows it with a mutter that shows he wants to double-check before flying.",
+          "The description of a “scratch-free” machine paired with his own warning reveals a nervous need for extra assurance.",
+          "Even though the mechanic praises the plane, the narrator’s comment about running it out shows lingering apprehension."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "plane condition vs. narrator’s caution",
+            "terms": [
+              "tuned",
+              "scratch",
+              "muted",
+              "run",
+              "warm",
+              "caution",
+              "anxiety"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Villeneuve",
+              "twenty miles",
+              "old aerodrome"
+            ],
+            "note": "These locate the squadron but do not address the narrator’s attitude toward the aircraft."
+          }
+        ],
+        "not_required": [
+          "The exact model of the aircraft (Nieuport)",
+          "The date of the mission"
+        ],
+        "confirm": "The narrator’s juxtaposition of the mechanic’s praise with his own mutter shows cautious anxiety about the flight.",
+        "miss_explanation": "By noting the plane’s pristine condition yet insisting on a final run-out, the narrator reveals a nervous need for extra certainty."
+      },
+      "two_choices": {
+        "prompt": "Which reading best reflects the narrator’s attitude after hearing the mechanic’s report?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He feels reassured and ready, trusting the mechanic’s assessment without further concern."
+          },
+          {
+            "key": "B",
+            "text": "He remains uneasy, insisting on a final test despite the mechanic’s confidence."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B matches the narrator’s mutter about running the plane out, showing lingering unease.",
+        "why_wrong": "Option A ignores the narrator’s additional caution and misinterprets his mutter as complacency."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What impression does the narrator give of Major Lufbery’s order and its effect on him?",
+      "watch_for": "Notice the phrase about “seductively cold death” and the narrator’s reaction to the instruction.",
+      "target_clue": "Never before did I realize how seductively cold death beckons a pilot towards his first trip over enemy lines.",
+      "coaching_guidance": "Prompt the student to explain how the stark image of “cold death” intensifies the narrator’s sense of danger.",
+      "grading": {
+        "core_idea": "The narrator perceives the Major’s simple order as a lure toward death, heightening his awareness of mortal risk.",
+        "accept_ideas": [
+          "He sees the instruction as a tempting invitation to danger, underscoring the lethal stakes.",
+          "The line about “seductively cold death” shows the order feels like a pull toward fatality.",
+          "The narrator interprets the Major’s command as a direct path to a possible death."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "order as lure toward death",
+            "terms": [
+              "cold",
+              "death",
+              "beckons",
+              "pilot",
+              "first",
+              "trip",
+              "enemy"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "cigarette",
+              "eye on the Major's door"
+            ],
+            "note": "These describe his actions before the order, not the effect of the order itself."
+          }
+        ],
+        "not_required": [
+          "The time it takes to put on the flying gear",
+          "The description of the Teddy-Bear suit"
+        ],
+        "confirm": "The narrator interprets the Major’s order as a seductive invitation toward death, amplifying his sense of danger.",
+        "miss_explanation": "By describing the order as a lure for “seductively cold death,” the narrator highlights the lethal stakes of the upcoming flight."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best captures the narrator’s reaction to the Major’s instruction?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He feels the order is a tempting pull toward death, intensifying his awareness of danger."
+          },
+          {
+            "key": "B",
+            "text": "He sees the order as a routine procedural step with no emotional impact."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A directly reflects the phrase about “seductively cold death” and its emotional weight.",
+        "why_wrong": "Option B ignores the vivid metaphor that links the order to mortality."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How does the narrator depict his fellow pilots’ reactions as he prepares to leave?",
+      "watch_for": "Look for the description of envy, the boys’ “sauntering up,” and their questions about his personal effects.",
+      "target_clue": "All the boys came sauntering up, trying to look as though they were not half mad with envy over my chance to get my head blown off first. ... They wished me well, they said, but they would like to know what to do with my personal effects.",
+      "coaching_guidance": "Encourage the student to note the mixture of envy, bravado, and practical concern, showing the social atmosphere surrounding the narrator.",
+      "grading": {
+        "core_idea": "The narrator shows that his comrades display a blend of jealous bravado and genuine concern for his belongings, revealing a tense camaraderie.",
+        "accept_ideas": [
+          "He describes the boys as both envious and eager to help, asking about his effects.",
+          "The passage highlights a mix of envy over his risky chance and practical concern for his gear.",
+          "Their behavior combines a half-mad envy with polite wishes and curiosity about his belongings."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "mixed envy and concern",
+            "terms": [
+              "envy",
+              "envious",
+              "sauntering",
+              "well",
+              "personal",
+              "effects",
+              "concern",
+              "mad"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "cigarette",
+              "eye on the Major's door"
+            ],
+            "note": "These actions are about the narrator’s own preparation, not his peers’ reactions."
+          }
+        ],
+        "not_required": [
+          "The exact time the Major entered the hangar",
+          "The description of the Teddy-Bear suit"
+        ],
+        "confirm": "The narrator portrays his peers as enviously bold yet caring about his belongings, creating a complex social tension.",
+        "miss_explanation": "By noting the boys’ half-mad envy and their questions about his effects, the narrator reveals a mixture of rivalry and camaraderie."
+      },
+      "two_choices": {
+        "prompt": "Which reading best reflects the narrator’s view of his comrades’ behavior?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They are both enviously bold and genuinely concerned about his personal effects."
+          },
+          {
+            "key": "B",
+            "text": "They ignore him completely, showing indifference to his departure."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A matches the passage’s description of envy, bravado, and concern for his belongings.",
+        "why_wrong": "Option B misstates the passage; the narrator does not portray indifference."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the entire excerpt, how do the narrator’s sensory details and first-person reflections work together to create an anxious, tense tone?",
+      "watch_for": "Connect the cigarette, the careful aircraft check, the dentist metaphor, and the “cold death” line.",
+      "target_clue": "I lit a cigarette and kept an eye on the Major's door. ... \"There will be when you see her again,\" I muttered. \"Run her out on the field and warm her up.\" ... I felt like a man in the chair when the dentist approaches. ... Never before did I realize how seductively cold death beckons a pilot towards his first trip over enemy lines.",
+      "coaching_guidance": "Guide the student to explain how concrete actions (lighting a cigarette, checking the plane) and vivid metaphors (dentist, cold death) layer nervous anticipation over the whole scene.",
+      "grading": {
+        "core_idea": "The narrator’s concrete sensory actions and stark metaphors combine to produce a tone of nervous anticipation and looming danger.",
+        "accept_ideas": [
+          "His description of lighting a cigarette, checking the plane, and the dentist comparison builds a vivid, uneasy atmosphere.",
+          "The sensory details of the hangar and the metaphor of “cold death” together heighten the feeling of anxious tension.",
+          "By mixing physical preparation with images of mortality, the narrator creates a tense, anticipatory tone."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "sensory preparation",
+            "terms": [
+              "cigarette",
+              "eye",
+              "door",
+              "run",
+              "warm",
+              "plane",
+              "check",
+              "nervous",
+              "anticipation"
+            ]
+          },
+          {
+            "label": "mortality metaphor",
+            "terms": [
+              "dentist",
+              "cold",
+              "death",
+              "beckons",
+              "first",
+              "trip",
+              "enemy",
+              "tone",
+              "anxious"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Villeneuve",
+              "twenty miles",
+              "old aerodrome"
+            ],
+            "note": "These locate the squadron but do not directly contribute to the anxious tone."
+          }
+        ],
+        "not_required": [
+          "The exact number of machines in the hangar",
+          "The specific date of the mission"
+        ],
+        "confirm": "The narrator’s detailed actions and the stark “cold death” metaphor together forge a tone of nervous anticipation and looming danger.",
+        "miss_explanation": "By pairing concrete sensory details (cigarette, plane check) with vivid mortality metaphors (dentist, cold death), the narrator creates an anxious, tense atmosphere."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best captures how the passage’s sensory details and metaphors shape its tone?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Concrete actions like lighting a cigarette and checking the plane, combined with the dentist and cold-death metaphors, produce a nervous, anticipatory tone."
+          },
+          {
+            "key": "B",
+            "text": "The passage focuses only on logistical details of the flight, without any emotional or tonal effect."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly links the sensory details and mortality metaphors to the anxious tone evident throughout the excerpt.",
+        "why_wrong": "Option B ignores the vivid personal reflections and metaphors that clearly affect the tone."
+      }
+    }
+  ]
+}

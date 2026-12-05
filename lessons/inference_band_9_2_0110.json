@@ -1,0 +1,343 @@
+{
+  "schema_version": 5,
+  "lesson_id": "inference_band_9_2_0110",
+  "meta": {
+    "title": "From \"Up From Slavery\": Boyhood Days",
+    "skill": "inference",
+    "skill_name": "Making Inferences",
+    "target_grade": 9,
+    "band_label": "Band 9.2",
+    "learning_goal": "Infer how newly freed people expressed and tested their freedom through name changes, temporary departure, and arduous travel.",
+    "skill_frame": "Make inferences from explicit textual evidence",
+    "attribution": "Washington, Booker T. Up From Slavery (1901), Chapter 2. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/Up_From_Slavery/Chapter_2",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "AFTER the coming of freedom there were two points upon which practically all the people on our place were agreed, and I find that this was generally true throughout the South: that they must change their names, and that they must leave the old plantation for at least a few days or weeks in order that they might really feel sure that they were free.\n\nIn some way a feeling got among the coloured people that it was far from proper for them to bear the surname of their former owners, and a great many of them took other surnames. This was one of the first signs of freedom. When they were slaves, a coloured person was simply called \"John\" or \"Susan\". There was seldom occasion for more than the use of the one name. If \"John\" or \"Susan\" belonged to a white man by the name of \"Hatcher,\" sometimes he was called \"John Hatcher,\" or as often \" Hatcher's John.\" But there was a feeling that \"John Hatcher\" or \" Hatcher's John\" was not the proper title by which to denote a freeman; and so in many cases \"John Hatcher\" was changed to \"John S. Lincoln\" or \"John S. Sherman,\" the initial \"S\" standing for no name, it being simply a part of what the coloured man proudly called his \"entitles.\"",
+    "part_2": "As I have stated, most of the coloured people left the old plantation for a short while at least, so as to be sure, it seemed, that they could leave and try their freedom on to see how it felt. After they had remained away for a time, many of the older slaves, especially, returned to their old homes and made some kind of contract with their former owners by which they remained on the estate.",
+    "part_3": "My mother's husband, who was the stepfather of my brother John and myself, did not belong to the same owners as did my mother. In fact, he seldom came to our plantation. I remember seeing him there perhaps once a year, that being about Christmas time. In some way, during the war, by running away and following the Federal soldiers, it seems, he found his way into the new state of West Virginia. As soon as freedom was declared, he sent for my mother to come to the Kanawha Valley, in West Virginia. At that time a journey from Virginia over the mountains to West Virginia was rather a tedious and in some cases a painful undertaking. What little clothing and few household goods we had were placed in a cart, but the children walked the greater portion of the distance, which was several hundred miles."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What can you infer about why many coloured people chose to change their surnames after emancipation?",
+      "watch_for": "Notice the feelings described about bearing former owners’ names and the examples of new surnames.",
+      "target_clue": "a feeling got among the coloured people that it was far from proper for them to bear the surname of their former owners, and a great many of them took other surnames ... \"John Hatcher\" was changed to \"John S. Lincoln\" or \"John S. Sherman,\" the initial \"S\" standing for no name, it being simply a part of what the coloured man proudly called his \"entitles.\"",
+      "coaching_guidance": "Guide the student to the passage where the community feels the old surname is improper and adopts new ones, emphasizing the symbolic break from slavery.",
+      "grading": {
+        "core_idea": "Changing surnames was a way for freed people to assert a new, independent identity and reject the ownership implied by their former masters’ names.",
+        "accept_ideas": [
+          "They wanted a name that reflected their freedom rather than a former owner.",
+          "Adopting new surnames symbolized personal autonomy after slavery.",
+          "Renaming was a first public sign that they were no longer property."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Surname change as freedom",
+            "terms": [
+              "surname",
+              "freedom",
+              "identity",
+              "owner"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "\"John\"",
+              "\"Susan\"",
+              "\"Hatcher's John\"",
+              "\"entitles\""
+            ],
+            "note": "These details appear in the passage but do not directly answer why the name change was significant."
+          }
+        ],
+        "not_required": [
+          "the fact that the initial \"S\" stood for no name",
+          "the example of \"John S. Lincoln\""
+        ],
+        "confirm": "Exactly, the name change was a deliberate act to mark their new status as free individuals.",
+        "miss_explanation": "The passage does not say they changed names for fashion; it links the change to rejecting the former owners’ identity."
+      },
+      "two_choices": {
+        "prompt": "Which reading best matches the passage’s implication about the surname changes?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Changing surnames was a way to claim personal freedom and reject the owners' identity."
+          },
+          {
+            "key": "B",
+            "text": "They changed names mainly to avoid confusion with other slaves."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The quoted passage stresses that bearing a former owner’s surname felt improper, prompting many to adopt new names.",
+        "why_wrong": "Confusion with other slaves is not mentioned; the focus is on rejecting the former owners’ names."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Why did many freed people decide to leave the plantation for only a short time, according to Part 2?",
+      "watch_for": "Pay attention to the purpose they give for the brief departure.",
+      "target_clue": "most of the coloured people left the old plantation for a short while at least, so as to be sure, it seemed, that they could leave and try their freedom on to see how it felt.",
+      "coaching_guidance": "Ask the student to explain how the phrase “try their freedom on to see how it felt” reveals the motivation behind the temporary leave.",
+      "grading": {
+        "core_idea": "They left temporarily to experience and confirm what freedom actually felt like before making longer-term decisions.",
+        "accept_ideas": [
+          "The short departure was a test of their newly won liberty.",
+          "Leaving allowed them to see whether they truly were free.",
+          "They wanted to feel the reality of freedom before settling."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Testing freedom",
+            "terms": [
+              "test",
+              "freedom",
+              "feel",
+              "short"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "contract",
+              "older slaves",
+              "estate"
+            ],
+            "note": "These later details describe what some did after the short stay, but they do not answer why the initial departure occurred."
+          }
+        ],
+        "not_required": [
+          "the fact that older slaves sometimes returned",
+          "the mention of contracts with former owners"
+        ],
+        "confirm": "Exactly, the passage says they left to try out their freedom and see how it felt.",
+        "miss_explanation": "The text does not suggest they left because work was lacking; it emphasizes a desire to test freedom."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation aligns with the passage’s explanation for the brief departure?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They left because the plantation no longer had enough work for them."
+          },
+          {
+            "key": "B",
+            "text": "They left to experience and confirm their freedom before deciding to stay."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly says they left “to try their freedom on to see how it felt.”",
+        "why_wrong": "There is no mention of labor shortages; the motive is about testing freedom."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "Based on Part 3, what can you infer about the difficulties the family faced during their move to West Virginia?",
+      "watch_for": "Look for descriptions of the terrain, distance, and what they carried.",
+      "target_clue": "At that time a journey from Virginia over the mountains to West Virginia was rather a tedious and in some cases a painful undertaking. What little clothing and few household goods we had were placed in a cart, but the children walked the greater portion of the distance, which was several hundred miles.",
+      "coaching_guidance": "Prompt the student to mention both the physical terrain (mountains) and the limited supplies that made the trek hard.",
+      "grading": {
+        "core_idea": "The journey was long, physically demanding, and required the children to walk most of several hundred miles with very few possessions.",
+        "accept_ideas": [
+          "Crossing the mountains made travel arduous and painful.",
+          "They had only a cart of scant belongings while the children walked far.",
+          "The trek was tedious, covering several hundred miles with limited supplies."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Hardship of travel",
+            "terms": [
+              "tedious",
+              "painful",
+              "mountains",
+              "children",
+              "cart",
+              "miles"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "stepfather",
+              "Christmas time",
+              "Federal soldiers"
+            ],
+            "note": "These details provide background but do not explain the travel hardships."
+          }
+        ],
+        "not_required": [
+          "the mention of the Kanawha Valley",
+          "the fact that the stepfather seldom came to the plantation"
+        ],
+        "confirm": "Exactly, the passage describes a long, painful trek over mountains with very few supplies.",
+        "miss_explanation": "The text does not say the journey was comfortable; it stresses the tedious and painful nature of the travel."
+      },
+      "two_choices": {
+        "prompt": "Which reading best reflects the passage’s description of the family’s move?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The family’s move involved a long, difficult trek over mountains with limited supplies."
+          },
+          {
+            "key": "B",
+            "text": "They traveled comfortably by carriage with ample provisions."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The quoted sentences note a tedious, painful undertaking, few goods, and children walking most of the distance.",
+        "why_wrong": "The passage never mentions a comfortable carriage or ample provisions."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What does the family’s decision to undertake such a journey suggest about the broader desire for autonomy among freed people?",
+      "watch_for": "Connect the earlier idea of leaving the plantation with the later description of the arduous trek.",
+      "target_clue": "they must change their names, and that they must leave the old plantation for at least a few days or weeks in order that they might really feel sure that they were free ... At that time a journey from Virginia over the mountains to West Virginia was rather a tedious and in some cases a painful undertaking.",
+      "coaching_guidance": "Encourage the student to link the willingness to rename and depart with the willingness to endure a hard journey, showing a drive for self-determination.",
+      "grading": {
+        "core_idea": "The family’s willingness to endure a difficult, months-long trek reflects a larger determination among freed people to secure personal autonomy despite hardship.",
+        "accept_ideas": [
+          "Their move shows a readiness to face hardship to achieve freedom.",
+          "It indicates that freed people valued independence enough to risk painful travel.",
+          "The journey exemplifies the broader drive for self-determination after emancipation."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Autonomy through hardship",
+            "terms": [
+              "autonomy",
+              "freedom",
+              "hardship",
+              "journey",
+              "leave"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "\"John S. Lincoln\"",
+              "stepfather",
+              "Christmas time"
+            ],
+            "note": "These details are present in the passage but do not address the inference about autonomy."
+          }
+        ],
+        "not_required": [
+          "the specific names of the new surnames",
+          "the exact distance in miles"
+        ],
+        "confirm": "Exactly, the passage shows they were prepared to endure a painful trek to secure their newly claimed freedom.",
+        "miss_explanation": "The text does not suggest they moved because the plantation was destroyed; it ties the move to a desire for freedom."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best captures what the family’s journey reveals about freed people’s aspirations?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They moved simply because the plantation was destroyed."
+          },
+          {
+            "key": "B",
+            "text": "Their move shows a willingness to endure hardship to achieve personal autonomy."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The combined excerpts link name change, leaving the plantation, and a painful journey, all pointing to a drive for autonomy.",
+        "why_wrong": "The passage never mentions a destroyed plantation; the motivation is about freedom."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the entire passage, infer how the actions described (name changes, temporary departure, and the long journey) together illustrate the freed people’s approach to securing their freedom.",
+      "watch_for": "Tie together the reasons for renaming, the short-term leave, and the arduous trek.",
+      "target_clue": "they must change their names, and that they must leave the old plantation for at least a few days or weeks in order that they might really feel sure that they were free ... most of the coloured people left the old plantation for a short while at least, so as to be sure, it seemed, that they could leave and try their freedom on to see how it felt ... At that time a journey from Virginia over the mountains to West Virginia was rather a tedious and in some cases a painful undertaking.",
+      "coaching_guidance": "Ask the student to explain how each step—renaming, brief departure, and the difficult migration—represents an active, concrete effort to experience and cement freedom, even when it required sacrifice.",
+      "grading": {
+        "core_idea": "Freed people deliberately reshaped their identities, tested their liberty by leaving the plantation, and endured a hard journey, showing a determined, proactive pursuit of true freedom despite obstacles.",
+        "accept_ideas": [
+          "They took concrete actions—changing names, temporarily leaving, traveling far—to confirm and live their freedom, even though it meant hardship.",
+          "The passage shows a pattern of active steps toward autonomy, with each step requiring sacrifice.",
+          "Their approach combined symbolic gestures and physical endurance to secure genuine freedom."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "Active steps toward freedom",
+            "terms": [
+              "change",
+              "names",
+              "leave",
+              "plantation",
+              "freedom"
+            ]
+          },
+          {
+            "label": "Hardship and sacrifice",
+            "terms": [
+              "tedious",
+              "painful",
+              "journey",
+              "mountains",
+              "sacrifice"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "\"John S. Lincoln\"",
+              "stepfather",
+              "Kanawha Valley"
+            ],
+            "note": "These specifics appear in the passage but do not directly answer the overall inference about the pattern of actions."
+          }
+        ],
+        "not_required": [
+          "the exact number of miles traveled",
+          "the specific season when the stepfather was seen"
+        ],
+        "confirm": "Exactly, the passage shows a series of deliberate, often difficult actions taken to affirm and maintain freedom.",
+        "miss_explanation": "The text does not suggest they were passive; it details active, sometimes painful steps toward autonomy."
+      },
+      "two_choices": {
+        "prompt": "Which reading accurately reflects the passage’s overall implication about how freed people secured their freedom?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The passage suggests they were content to stay on plantations and avoid any challenges."
+          },
+          {
+            "key": "B",
+            "text": "The passage shows freed people deliberately reshaping their identities and enduring hardships to secure true freedom."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The combined excerpts highlight name changes, a test of freedom, and a painful journey, all indicating proactive effort toward liberty.",
+        "why_wrong": "The passage does not describe contentment with staying; it emphasizes active steps toward freedom."
+      }
+    }
+  ]
+}

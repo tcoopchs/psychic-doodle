@@ -1,0 +1,362 @@
+{
+  "schema_version": 5,
+  "lesson_id": "argument_evidence_band_4_2_0107",
+  "meta": {
+    "title": "General Eisenhower's D-Day Order of the Day (June 6, 1944)",
+    "skill": "argument_evidence",
+    "skill_name": "Evaluating Claims & Evidence",
+    "target_grade": 4,
+    "band_label": "Band 4.2",
+    "learning_goal": "Students will identify how Eisenhower’s order uses contrasting historical references, confident language, and global framing to present the D-Day invasion as a justified, morale-building mission.",
+    "skill_frame": "Evaluating Claims & Evidence: locate rhetorical claims and the supporting evidence within the speech.",
+    "attribution": "Eisenhower, Dwight D. Order of the Day to the Allied Expeditionary Force (June 6, 1944). U.S. Government work (public domain), via Wikisource.",
+    "source_url": "https://en.wikisource.org/wiki/D-Day_Statement_to_Soldiers,_Sailors,_and_Airmen_of_the_Allied_Expeditionary_Force",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "You are about to embark upon the Great Crusade, toward which we have striven these many months. The eyes of the world are upon you. The hopes and prayers of liberty-loving people everywhere march with you. In company with our brave Allies and brothers-in-arms on other Fronts, you will bring about the destruction of the German war machine, the elimination of Nazi tyranny over the oppressed peoples of Europe, and security for ourselves in a free world.\n\nYour task will not be an easy one. Your enemy is well trained, well equipped and battle-hardened. He will ﬁght savagely.",
+    "part_2": "But this is the year 1944! Much has happened since the Nazi triumphs of 1940–41. The United Nations have inflicted upon the Germans great defeats, in open battle, man-to-man. Our air offensive has seriously reduced their strength in the air and their capacity to wage war on the ground. Our Home Fronts have given us an overwhelming superiority in weapons and munitions of war, and placed at our disposal great reserves of trained ﬁghting men. The tide has turned! The free men of the world are marching together to Victory!\n\nI have full conﬁdence in your courage, devotion to duty and skill in battle. We will accept nothing less than full Victory!\n\nGood Luck! And let us all beseech the blessing of Almighty God upon this great and noble undertaking.\n\nThis work is in the public domain in the United States because it is a work of the United States federal government (see 17 U.S.C. 105)."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What central claim does Eisenhower make about the operation in the opening paragraph, and which phrase signals that the world is watching?",
+      "watch_for": "Find the sentence that names the mission and the line that mentions worldwide attention.",
+      "target_clue": "You are about to embark upon the Great Crusade, toward which we have striven these many months. ... The eyes of the world are upon you.",
+      "coaching_guidance": "If a student mentions only the mission name or only the worldwide phrase, acknowledge that part and prompt them to locate the missing element in the same paragraph.",
+      "grading": {
+        "core_idea": "Eisenhower claims the operation is a \"Great Crusade\" and emphasizes that the eyes of the world are upon the troops, framing the invasion as a pivotal, globally observed effort.",
+        "accept_ideas": [
+          "He calls the mission a Great Crusade and notes that the world is watching.",
+          "The speech says the soldiers are embarking on a Great Crusade and that the eyes of the world are upon them."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the claim that the mission is a Great Crusade",
+            "terms": [
+              "Great",
+              "Crusade"
+            ]
+          },
+          {
+            "label": "the indication that the world is watching",
+            "terms": [
+              "eyes",
+              "world"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Your task will not be an easy one",
+              "well trained",
+              "battle-hardened"
+            ],
+            "note": "These details describe the difficulty and enemy, not the claim about a Great Crusade or worldwide attention."
+          }
+        ],
+        "not_required": [
+          "The hopes and prayers of liberty-loving people everywhere march with you."
+        ],
+        "confirm": "You identified both the claim that the operation is a Great Crusade and the phrase that the eyes of the world are upon the troops.",
+        "miss_explanation": "Eisenhower frames the invasion as a Great Crusade and stresses that the eyes of the world are upon the soldiers, highlighting its global significance."
+      },
+      "two_choices": {
+        "prompt": "Which statement captures both the mission’s label and the worldwide attention mentioned?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The speech calls the operation a Great Crusade and says the eyes of the world are upon you."
+          },
+          {
+            "key": "B",
+            "text": "Eisenhower notes that the troops will face a difficult task against a well-trained enemy."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A names the Great Crusade and the phrase about the world’s eyes, matching the passage.",
+        "why_wrong": "Choice B mentions difficulty and the enemy but omits the mission label and worldwide attention."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does Eisenhower describe the enemy and the difficulty of the task ahead?",
+      "watch_for": "Look for the sentences that talk about the enemy’s training, equipment, and the statement that the task will not be easy.",
+      "target_clue": "Your task will not be an easy one. Your enemy is well trained, well equipped and battle-hardened. He will ﬁght savagely.",
+      "coaching_guidance": "Validate any mention of either the enemy description or the difficulty, then ask the student to retrieve the missing piece from the same paragraph.",
+      "grading": {
+        "core_idea": "He says the task will not be easy and characterizes the enemy as well-trained, well-equipped, battle-hardened, and fighting savagely.",
+        "accept_ideas": [
+          "Eisenhower warns that the mission is hard and that the enemy is well trained, equipped, battle-hardened, and will fight savagely.",
+          "The speech states the task is not easy and describes the foe as well-trained, well-equipped, battle-hardened, and savage in combat."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "description of the enemy",
+            "terms": [
+              "well",
+              "trained",
+              "equipped",
+              "battle-hardened",
+              "savagely"
+            ]
+          },
+          {
+            "label": "statement about task difficulty",
+            "terms": [
+              "not",
+              "easy"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Great Crusade",
+              "eyes of the world",
+              "liberty-loving"
+            ],
+            "note": "These lines speak to the mission’s framing, not to the enemy or difficulty."
+          }
+        ],
+        "not_required": [
+          "In company with our brave Allies and brothers-in-arms on other Fronts, you will bring about the destruction of the German war machine."
+        ],
+        "confirm": "You noted both that the task will not be easy and that the enemy is well trained, well equipped, battle-hardened, and will fight savagely.",
+        "miss_explanation": "Eisenhower stresses the difficulty of the mission and paints the enemy as well-trained, well-equipped, battle-hardened, and savage in combat."
+      },
+      "two_choices": {
+        "prompt": "Which answer reflects both the enemy’s description and the difficulty of the mission?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He emphasizes that the world is watching and that the troops are embarking on a Great Crusade."
+          },
+          {
+            "key": "B",
+            "text": "He says the task will not be easy and that the enemy is well trained, well equipped, battle-hardened, and will fight savagely."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B includes both the difficulty statement and the full enemy description, matching the passage.",
+        "why_wrong": "Choice A mentions the global framing but omits any reference to the enemy or task difficulty."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What contrast does Eisenhower draw between the Nazi triumphs of 1940-41 and the situation in 1944?",
+      "watch_for": "Identify the sentence that references the earlier Nazi victories and the later statement that the tide has turned.",
+      "target_clue": "But this is the year 1944! Much has happened since the Nazi triumphs of 1940–41. ... The tide has turned! The free men of the world are marching together to Victory!",
+      "coaching_guidance": "If a student cites only the past triumphs or only the present turning tide, prompt them to locate the missing contrasting element in the same paragraph.",
+      "grading": {
+        "core_idea": "He contrasts the Nazi triumphs of 1940-41 with the present successes of the United Nations, declaring that the tide has turned and the free world is moving toward victory.",
+        "accept_ideas": [
+          "Eisenhower notes that after the Nazi victories of 1940-41, the tide has now turned in favor of the Allies.",
+          "The speech says the earlier Nazi triumphs are behind us and now the tide has turned, with free men marching to Victory."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "reference to past Nazi triumphs",
+            "terms": [
+              "Nazi",
+              "triumphs",
+              "1940-41"
+            ]
+          },
+          {
+            "label": "statement that the tide has turned",
+            "terms": [
+              "tide",
+              "turned",
+              "Victory"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Good Luck",
+              "blessing of Almighty God",
+              "noble undertaking"
+            ],
+            "note": "These lines are prayers and well-wishes, not the contrast between past and present."
+          }
+        ],
+        "not_required": [
+          "Our air offensive has seriously reduced their strength in the air and their capacity to wage war on the ground."
+        ],
+        "confirm": "You identified the mention of the 1940-41 Nazi triumphs and the later claim that the tide has turned, showing the contrast.",
+        "miss_explanation": "Eisenhower contrasts the earlier Nazi victories of 1940-41 with the current situation, stating that the tide has turned and the free world is marching toward Victory."
+      },
+      "two_choices": {
+        "prompt": "Which statement correctly reflects the contrast Eisenhower makes between 1940-41 and 1944?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He says that after the Nazi triumphs of 1940-41, the tide has turned and the free men of the world are marching together to Victory."
+          },
+          {
+            "key": "B",
+            "text": "He notes that the Nazis remain unbeatable and that the Allies must still wait for a better chance."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A mentions both the past Nazi triumphs and the present turning tide, matching the passage.",
+        "why_wrong": "Choice B contradicts the passage’s claim that the tide has turned and does not mention the earlier triumphs."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does Eisenhower express confidence in the troops and state the desired outcome for the operation?",
+      "watch_for": "Find the sentence that declares his confidence and the one that sets the goal of ‘full Victory.’",
+      "target_clue": "I have full conﬁdence in your courage, devotion to duty and skill in battle. We will accept nothing less than full Victory!",
+      "coaching_guidance": "Acknowledge any mention of either confidence or the victory goal, then ask the student to provide the missing piece from the same paragraph.",
+      "grading": {
+        "core_idea": "He states he has full confidence in the soldiers’ courage, devotion, and skill, and declares that only full Victory will be acceptable.",
+        "accept_ideas": [
+          "Eisenhower says he has full confidence in the troops’ qualities and that they must achieve full Victory.",
+          "The speech declares full confidence in the soldiers’ courage, devotion, and skill, and insists that nothing less than full Victory will be accepted."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "expression of confidence",
+            "terms": [
+              "full",
+              "confidence",
+              "courage",
+              "devotion",
+              "skill"
+            ]
+          },
+          {
+            "label": "desired outcome",
+            "terms": [
+              "full",
+              "Victory",
+              "accept",
+              "nothing",
+              "less"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Good Luck",
+              "blessing of Almighty God",
+              "great and noble undertaking"
+            ],
+            "note": "These are prayers and well-wishes, not statements of confidence or the victory goal."
+          }
+        ],
+        "not_required": [
+          "Our Home Fronts have given us an overwhelming superiority in weapons and munitions of war."
+        ],
+        "confirm": "You captured both Eisenhower’s full confidence in the troops and his insistence that only full Victory will be acceptable.",
+        "miss_explanation": "Eisenhower declares full confidence in the soldiers’ courage, devotion, and skill, and says that nothing less than full Victory will be accepted."
+      },
+      "two_choices": {
+        "prompt": "Which option includes both Eisenhower’s confidence statement and his demand for full Victory?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He warns that the enemy is strong and that the troops should prepare for a long struggle."
+          },
+          {
+            "key": "B",
+            "text": "He expresses full confidence in the troops’ courage, devotion, and skill, and says they must achieve full Victory."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B contains both the confidence declaration and the full Victory requirement, matching the passage.",
+        "why_wrong": "Choice A focuses on the enemy’s strength and a long struggle, omitting confidence and the victory goal."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize how Eisenhower combines the framing of a ‘Great Crusade,’ worldwide attention, contrast with past Nazi triumphs, and his confidence in the troops to justify the invasion as a necessary, morale-boosting mission.",
+      "watch_for": "Gather evidence from the opening paragraph about the Crusade and world’s eyes, the contrast paragraph about the tide turning, and the confidence paragraph about full Victory.",
+      "target_clue": "You are about to embark upon the Great Crusade, toward which we have striven these many months. ... The eyes of the world are upon you. ... But this is the year 1944! Much has happened since the Nazi triumphs of 1940–41. ... The tide has turned! ... I have full conﬁdence in your courage, devotion to duty and skill in battle. We will accept nothing less than full Victory!",
+      "coaching_guidance": "If a response includes only the framing or only the confidence, validate that part and prompt the student to add the missing rhetorical element from another part of the speech.",
+      "grading": {
+        "core_idea": "Eisenhower frames the invasion as a historic Great Crusade watched by the world, contrasts past Nazi triumphs with a turned tide in 1944, and declares full confidence in the troops while demanding full Victory, thereby presenting the operation as necessary and morale-building.",
+        "accept_ideas": [
+          "He calls the mission a Great Crusade under the eyes of the world, notes that the tide has turned since the 1940-41 Nazi victories, and says he has full confidence in the troops and expects full Victory.",
+          "The speech presents the D-Day assault as a Great Crusade observed globally, contrasts earlier Nazi successes with a now-reversed tide, and stresses full confidence and the need for full Victory to boost morale."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "framing and contrast elements",
+            "terms": [
+              "Great",
+              "Crusade",
+              "eyes",
+              "world",
+              "Nazi",
+              "triumphs",
+              "tide",
+              "turned"
+            ]
+          },
+          {
+            "label": "confidence and outcome",
+            "terms": [
+              "full",
+              "confidence",
+              "courage",
+              "full",
+              "Victory"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Our Home Fronts have given us an overwhelming superiority",
+              "air offensive",
+              "weapons and munitions"
+            ],
+            "note": "These details describe material advantages, not the rhetorical framing and confidence that justify the invasion."
+          }
+        ],
+        "not_required": [
+          "Good Luck! And let us all beseech the blessing of Almighty God upon this great and noble undertaking."
+        ],
+        "confirm": "You identified the Great Crusade framing, the worldwide attention, the contrast with past Nazi triumphs, the turned tide, and Eisenhower’s full confidence and demand for full Victory.",
+        "miss_explanation": "Eisenhower combines the Great Crusade framing, the eyes of the world, the contrast with 1940-41 Nazi triumphs, the turned tide, and his full confidence in the troops with a demand for full Victory to justify the invasion as necessary and morale-boosting."
+      },
+      "two_choices": {
+        "prompt": "Which summary reflects both the rhetorical framing and the confidence/goal elements Eisenhower uses to justify the invasion?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He calls the operation a Great Crusade watched by the world, notes that the tide has turned since the Nazi triumphs of 1940-41, and declares full confidence in the troops while demanding full Victory."
+          },
+          {
+            "key": "B",
+            "text": "He emphasizes the difficulty of the task, describes the enemy as well-trained, and urges the troops to pray for divine assistance."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A includes the Crusade framing, worldwide attention, contrast with past triumphs, the turned tide, and the confidence plus full Victory demand, matching the passage.",
+        "why_wrong": "Choice B focuses on difficulty and prayer, omitting the framing, contrast, and confidence elements required."
+      }
+    }
+  ]
+}

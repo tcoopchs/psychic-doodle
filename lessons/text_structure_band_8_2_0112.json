@@ -1,0 +1,338 @@
+{
+  "schema_version": 5,
+  "lesson_id": "text_structure_band_8_2_0112",
+  "meta": {
+    "title": "What Is a Meteor Shower?",
+    "skill": "text_structure",
+    "skill_name": "Text Structure, Sequence & Cause-Effect",
+    "target_grade": 8,
+    "band_label": "Band 8.2",
+    "learning_goal": "Identify the cause-effect sequence that creates a meteor shower and explain why the visible streaks’ tails appear to converge in the sky.",
+    "skill_frame": "Trace a multi-step cause-effect chain and the perspective effect it produces.",
+    "attribution": "NASA Space Place. \"What Is a Meteor Shower?.\" NASA Jet Propulsion Laboratory / NASA Science. U.S. Government work (public domain).",
+    "source_url": "https://spaceplace.nasa.gov/meteor-shower/en/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "If it's time for a meteor shower, you won't need a telescope, binoculars, or a high mountain to have a \"star gazing\" party. You might need a warm sleeping bag and an alarm clock to wake you in the middle of the night. But then just lying down in your own back yard will put you in the perfect spot to enjoy a great show.\n\nA meteor is a space rock—or meteoroid—that enters Earth's atmosphere. As the space rock falls toward Earth, the resistance—or drag—of the air on the rock makes it extremely hot. What we see is a \"shooting star.\" That bright streak is not actually the rock, but rather the glowing hot air as the hot rock zips through the atmosphere.",
+    "part_2": "When Earth encounters many meteoroids at once, we call it a meteor shower.\n\nWhy would Earth encounter many meteoroids at once? Well, comets, like Earth and the other planets, also orbit the sun. Unlike the nearly circular orbits of the planets, the orbits of comets are usually quite lop-sided.\n\nAs a comet gets closer to the sun, some of its icy surface boils off, releasing lots of particles of dust and rock. This comet debris gets strewn out along the comet's path, especially in the inner solar system (where we live) as the sun's heat boils off more and more ice and debris. Then, several times each year as Earth makes its journey around the sun, its orbit crosses the orbit of a comet, which means Earth smacks into a bunch of comet debris.",
+    "part_3": "The meteoroids are usually small, from dust particle to boulder size. They are almost always small enough to quickly burn up in our atmosphere, so there's little chance any of them will strike Earth's surface. But there is a good chance that you can see a beautiful shooting star show in the middle of the night!\n\nIn the case of a meteor shower, the glowing streaks may appear anywhere in the sky, but their \"tails\" all seem to point back to the same spot in the sky. That's because all the meteors are coming at us at the same angle, and as they get closer to Earth the effect of perspective makes them seem to get farther apart. It's like standing in the middle of railroad tracks and seeing how the two tracks come together in the distance."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "According to the passage, what exactly do we see when a meteor creates a bright streak across the sky?",
+      "watch_for": "Notice the description of the bright streak and what produces it.",
+      "target_clue": "What we see is a \"shooting star.\" That bright streak is not actually the rock, but rather the glowing hot air as the hot rock zips through the atmosphere.",
+      "coaching_guidance": "Accept answers that say the visible streak is the glowing hot air around the rock, not the rock itself. If a student says the rock itself is seen, point them back to the sentence that distinguishes the streak from the rock.",
+      "grading": {
+        "core_idea": "The bright streak is the glowing hot air, not the rock itself.",
+        "accept_ideas": [
+          "We see glowing hot air, not the rock.",
+          "The streak is the hot air surrounding the rock as it burns up.",
+          "It’s the hot air that makes the shooting-star appearance."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "what produces the visible streak",
+            "terms": [
+              "glowing",
+              "hot",
+              "air"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "space rock",
+              "meteoroid"
+            ],
+            "note": "The passage mentions a meteor is a space rock, but that detail does not answer what the bright streak actually is."
+          }
+        ],
+        "not_required": [
+          "the phrase \"shooting star\"",
+          "the word \"atmosphere\""
+        ],
+        "confirm": "Right. The streak you see is the glowing hot air around the rock, not the rock itself.",
+        "miss_explanation": "The passage explains that the bright streak is the glowing hot air produced as the rock zips through the atmosphere, not the rock itself."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two explanations — which one correctly describes what the bright streak is?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The streak is the rock itself burning up as it falls."
+          },
+          {
+            "key": "B",
+            "text": "The streak is the glowing hot air that surrounds the rock as it speeds through the atmosphere."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage states the bright streak is the glowing hot air, not the rock.",
+        "why_wrong": "The rock is the source of heat, but the visible streak is the air heated around it, not the rock itself."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Why does Earth run into many meteoroids at once during a meteor shower?",
+      "watch_for": "Look for the link between comet activity and Earth’s orbital path.",
+      "target_clue": "As a comet gets closer to the sun, some of its icy surface boils off, releasing lots of particles of dust and rock. ... Then, several times each year as Earth makes its journey around the sun, its orbit crosses the orbit of a comet, which means Earth smacks into a bunch of comet debris.",
+      "coaching_guidance": "Accept answers that mention the comet shedding debris as it heats and Earth’s orbit intersecting that debris stream. If a student talks about gravity pulling meteoroids, redirect to the crossing-orbit explanation.",
+      "grading": {
+        "core_idea": "Comet debris is released when the comet heats, and Earth’s orbit crossing that debris causes the shower.",
+        "accept_ideas": [
+          "The comet boils off ice and dust, creating a trail that Earth’s orbit passes through.",
+          "When Earth’s path crosses the comet’s path, it collides with the released particles.",
+          "Earth smacks into a bunch of comet debris because its orbit intersects the comet’s debris stream."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "cause of the meteoroid influx",
+            "terms": [
+              "debris",
+              "boils off",
+              "orbit crosses",
+              "smacks into",
+              "particles",
+              "dust",
+              "rock"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "lop-sided",
+              "nearly circular"
+            ],
+            "note": "The passage notes comet orbits are lop-sided, but that fact alone does not explain why many meteoroids are encountered."
+          }
+        ],
+        "not_required": [
+          "the phrase \"several times each year\"",
+          "the term \"inner solar system\""
+        ],
+        "confirm": "Exactly. Earth’s orbit crossing the comet’s debris stream brings many meteoroids into our atmosphere at once.",
+        "miss_explanation": "The passage explains that as a comet approaches the sun it releases dust and rock, and when Earth’s orbit intersects that trail, we encounter many meteoroids together."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two reasons — which one correctly explains why Earth meets many meteoroids at once?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Earth’s orbit crosses the comet’s debris trail, so it collides with the particles released as the comet heats."
+          },
+          {
+            "key": "B",
+            "text": "Earth is pulled toward the comet by a strong gravitational attraction that drags the meteoroids with it."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage describes Earth intersecting the comet’s orbit and running into the debris.",
+        "why_wrong": "Gravity is not mentioned as the mechanism; the cause is the crossing of orbital paths."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "Why do the tails of meteors in a shower appear to point back to the same spot in the sky?",
+      "watch_for": "Find the explanation that links the meteors’ travel direction to a visual effect.",
+      "target_clue": "In the case of a meteor shower, the glowing streaks may appear anywhere in the sky, but their \"tails\" all seem to point back to the same spot in the sky. That's because all the meteors are coming at us at the same angle, and as they get closer to Earth the effect of perspective makes them seem to get farther apart. It's like standing in the middle of railroad tracks and seeing how the two tracks come together in the distance.",
+      "coaching_guidance": "Accept answers that mention the common travel angle and the perspective effect. If a student says the tails converge because of Earth’s magnetic field, point them to the passage’s railroad-track analogy.",
+      "grading": {
+        "core_idea": "The tails converge because meteors travel toward Earth from the same angle, and perspective makes them appear to meet at a point.",
+        "accept_ideas": [
+          "All meteors approach from the same direction, so perspective makes their tails seem to point to one spot.",
+          "Because they come at the same angle, the effect of perspective causes the tails to converge.",
+          "The railroad-track analogy shows that parallel paths appear to meet in the distance."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "reason for tail convergence",
+            "terms": [
+              "same angle",
+              "perspective",
+              "railroad"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "anywhere in the sky",
+              "glowing streaks"
+            ],
+            "note": "The passage notes streaks can appear anywhere, but that fact does not explain why tails point to one spot."
+          }
+        ],
+        "not_required": [
+          "the phrase \"middle of railroad tracks\"",
+          "the word \"distance\""
+        ],
+        "confirm": "Correct. Because the meteors travel toward us at the same angle, perspective makes their tails seem to point to a single spot.",
+        "miss_explanation": "The passage explains that the common travel angle and perspective cause the tails to appear to converge, like parallel railroad tracks meeting in the distance."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two statements — which one accurately describes why the tails seem to converge?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The tails seem to converge because the meteors are moving away from us at different angles, creating an illusion."
+          },
+          {
+            "key": "B",
+            "text": "The tails seem to converge because the meteors travel toward us at the same angle, and perspective makes them appear to meet at a point."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage links the common angle of approach and perspective to the converging appearance.",
+        "why_wrong": "The meteors are not moving away at different angles; they share a common direction."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What does the passage say about the likelihood that meteoroids reach Earth’s surface?",
+      "watch_for": "Identify the description of meteoroid size and what happens to them in the atmosphere.",
+      "target_clue": "The meteoroids are usually small, from dust particle to boulder size. They are almost always small enough to quickly burn up in our atmosphere, so there's little chance any of them will strike Earth's surface.",
+      "coaching_guidance": "Accept answers that note the meteoroids are small and burn up, making ground impact unlikely. If a student says they are large and often hit the ground, redirect to the passage’s statement about quick burn-up.",
+      "grading": {
+        "core_idea": "Meteoroids are generally small enough to burn up in the atmosphere, so they rarely reach the ground.",
+        "accept_ideas": [
+          "Because they are small, they quickly burn up and seldom strike the surface.",
+          "Their size means they are almost always consumed by atmospheric heat before hitting Earth.",
+          "There is little chance of a meteoroid reaching the surface because it burns up."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "burn-up and impact likelihood",
+            "terms": [
+              "small",
+              "burn up",
+              "atmosphere",
+              "little chance",
+              "strike",
+              "surface"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "boulder size",
+              "dust particle"
+            ],
+            "note": "The passage mentions size ranges, but the key idea is that even the larger ones still burn up."
+          }
+        ],
+        "not_required": [
+          "the exact size range \"dust particle to boulder\"",
+          "the phrase \"quickly burn up\""
+        ],
+        "confirm": "Exactly. Their small size means they usually burn up in the atmosphere, so they rarely hit the ground.",
+        "miss_explanation": "The passage explains that meteoroids are generally small enough to be consumed by atmospheric heat, leaving little chance of a surface impact."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two possibilities — which one correctly reflects the passage’s statement about meteoroid impact?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They are usually small enough to burn up quickly in the atmosphere, so they rarely reach the surface."
+          },
+          {
+            "key": "B",
+            "text": "They are often large and survive the atmospheric entry, frequently striking the ground."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage says meteoroids are small and burn up, making ground impact unlikely.",
+        "why_wrong": "The passage does not describe meteoroids as large or frequently reaching the surface."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the full cause-effect chain that creates a meteor shower and explains why the visible streaks’ tails appear to converge.",
+      "watch_for": "Connect the comet’s debris release, Earth’s orbital crossing, atmospheric entry, and the perspective effect described in the passage.",
+      "target_clue": "As a comet gets closer to the sun, some of its icy surface boils off, releasing lots of particles of dust and rock. ... Then, several times each year as Earth makes its journey around the sun, its orbit crosses the orbit of a comet, which means Earth smacks into a bunch of comet debris. ... What we see is a \"shooting star.\" That bright streak is not actually the rock, but rather the glowing hot air as the hot rock zips through the atmosphere. ... That's because all the meteors are coming at us at the same angle, and as they get closer to Earth the effect of perspective makes them seem to get farther apart.",
+      "coaching_guidance": "Accept answers that mention: (1) comet heating releases debris, (2) Earth’s orbit intersecting that debris creates many meteoroids, (3) the meteoroids burn up producing glowing streaks, and (4) because they travel toward Earth from the same angle, perspective makes their tails point to a single spot. If a student omits any of these steps, prompt them to look back at the relevant part of the passage.",
+      "grading": {
+        "core_idea": "A comet releases dust and rock as it heats; Earth’s orbit crossing that debris creates a shower of meteoroids that burn up as glowing streaks, and because they travel from the same angle, perspective makes their tails converge to one point.",
+        "accept_ideas": [
+          "The comet’s icy surface boils off, leaving a trail; Earth runs into that trail, the particles burn up as shooting stars, and their common travel angle creates the converging-tail effect.",
+          "When a comet nears the sun it sheds particles, Earth’s path meets the particle stream, the meteoroids glow as they burn, and perspective makes all tails point to the same spot."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "source of meteoroids",
+            "terms": [
+              "boils off",
+              "debris",
+              "orbit crosses",
+              "smacks into",
+              "particles",
+              "dust",
+              "rock"
+            ]
+          },
+          {
+            "label": "reason tails converge",
+            "terms": [
+              "same angle",
+              "perspective",
+              "railroad",
+              "point back",
+              "appear"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "warm sleeping bag",
+              "alarm clock"
+            ],
+            "note": "These details describe how to watch a shower but are unrelated to the cause-effect chain."
+          }
+        ],
+        "not_required": [
+          "the phrase \"shooting star\"",
+          "the analogy about railroad tracks"
+        ],
+        "confirm": "Correct. The passage links comet debris, Earth’s orbital crossing, atmospheric burning, and perspective to explain the whole phenomenon.",
+        "miss_explanation": "The passage explains that a comet’s heated surface releases debris, Earth’s orbit intersecting that debris creates a meteor shower, the meteoroids burn up producing glowing streaks, and because they travel toward Earth from the same angle, perspective makes their tails appear to converge."
+      },
+      "two_choices": {
+        "prompt": "Weigh these two summaries — which one accurately captures the full cause-effect sequence described in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The tails seem to converge because the meteors that are moving faster appear brighter, so the brighter streaks line up toward a common point, and because our eyes track the brightest paths together, not due to perspective."
+          },
+          {
+            "key": "B",
+            "text": "A comet releases dust and rock as it heats, Earth’s orbit crosses that debris stream creating many meteoroids that burn up as glowing streaks, and because they travel toward Earth at the same angle, perspective makes their tails appear to point to a single spot."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B follows the passage’s explanation of comet debris, orbital crossing, atmospheric burning, and perspective.",
+        "why_wrong": "Option A introduces speed and brightness as the reason for convergence, which is not mentioned in the passage."
+      }
+    }
+  ]
+}

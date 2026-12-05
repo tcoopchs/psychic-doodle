@@ -1,0 +1,362 @@
+{
+  "schema_version": 5,
+  "lesson_id": "craft_and_perspective_band_5_2_0110",
+  "meta": {
+    "title": "From \"The Call of the Wild\": The Law of Club and Fang",
+    "skill": "craft_and_perspective",
+    "skill_name": "Author's Craft, Character & Perspective",
+    "target_grade": 5,
+    "band_label": "Band 5.2",
+    "learning_goal": "Students will explain how vivid sensory details and Buck’s limited perspective reveal the harsh survival rule the narrator calls the “law of club and fang.”",
+    "skill_frame": "Author's craft: analyze how description and character perspective convey a survival lesson.",
+    "attribution": "London, Jack. The Call of the Wild (1903), Chapter 2. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/The_Call_of_the_Wild_(London)/Chapter_2",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "He had never seen dogs fight as these wolfish creatures fought, and his first experience taught him an unforgetable lesson. It is true, it was a vicarious experience, else he would not have lived to profit by it. Curly was the victim. They were camped near the log store, where she, in her friendly way, made advances to a husky dog the size of a full-grown wolf, though not half so large as she. There was no warning, only a leap in like a flash, a metallic clip of teeth, a leap out equally swift, and Curly's face was ripped open from eye to jaw.",
+    "part_2": "It was the wolf manner of fighting, to strike and leap away; but there was more to it than this. Thirty or forty huskies ran to the spot and surrounded the combatants in an intent and silent circle. Buck did not comprehend that silent intentness, nor the eager way with which they were licking their chops. Curly rushed her antagonist, who struck again and leaped aside. He met her next rush with his chest, in a peculiar fashion that tumbled her off her feet. She never regained them. This was what the onlooking huskies had waited for. They closed in upon her, snarling and yelping, and she was buried, screaming with agony, beneath the bristling mass of bodies.",
+    "part_3": "So sudden was it, and so unexpected, that Buck was taken aback. He saw Spitz run out his scarlet tongue in a way he had of laughing; and he saw François, swinging an axe, spring into the mess of dogs. Three men with clubs were helping him to scatter them. It did not take long. Two minutes from the time Curly went down, the last of her assailants were clubbed off. But she lay there limp and lifeless in the bloody, trampled snow, almost literally torn to pieces, the swart half-breed standing over her and cursing horribly. The scene often came back to Buck to trouble him in his sleep. So that was the way. No fair play. Once down, that was the end of you. Well, he would see to it that he never went down. Spitz ran out his tongue and laughed again, and from that moment Buck hated him with a bitter and deathless hatred."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does Buck observe about Curly’s death in the opening passage, and what lesson does this observation give him?",
+      "watch_for": "Notice the description of the sudden attack and its graphic result.",
+      "target_clue": "There was no warning, only a leap in like a flash, a metallic clip of teeth, a leap out equally swift, and Curly's face was ripped open from eye to jaw.",
+      "coaching_guidance": "Guide the student to link the vivid visual of the attack to the idea that Buck learns a harsh survival lesson.",
+      "grading": {
+        "core_idea": "Buck sees Curly killed in a sudden, brutal attack, which teaches him an unforgettable lesson about the harsh reality of survival.",
+        "accept_ideas": [
+          "He witnesses a flash attack that rips Curly’s face open, showing him how quickly death can come.",
+          "The graphic description of Curly’s death makes Buck realize that survival is a matter of sudden, violent danger.",
+          "Seeing Curly’s ripped face teaches Buck that the world can be brutally unforgiving."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "brutal attack that teaches a lesson",
+            "terms": [
+              "leap",
+              "teeth",
+              "ripped",
+              "face",
+              "lesson",
+              "survival"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "friendly way",
+              "advances",
+              "husky dog"
+            ],
+            "note": "These details describe Curly’s behavior before the fight but do not explain the lesson Buck learns."
+          }
+        ],
+        "not_required": [
+          "the exact location near the log store",
+          "the fact that the experience was vicarious"
+        ],
+        "confirm": "Buck witnesses a sudden, graphic killing of Curly, learning a harsh lesson about survival.",
+        "miss_explanation": "By describing the flash attack and Curly’s ripped face, the author shows Buck the brutal reality that becomes his lesson."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best reflects Buck’s takeaway from Curly’s death?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He learns that a sudden, violent attack can end a life instantly, underscoring a harsh survival reality."
+          },
+          {
+            "key": "B",
+            "text": "He sees that Curly’s friendly advances caused the fight, highlighting the danger of being sociable."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A directly connects the graphic attack to the lesson about survival that Buck internalizes.",
+        "why_wrong": "Option B misreads the cause of the fight; the passage does not link Curly’s friendliness to the violence."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does the author convey the huskies’ anticipation before Curly is overwhelmed?",
+      "watch_for": "Look for the description of the circle and the dogs’ behavior.",
+      "target_clue": "Thirty or forty huskies ran to the spot and surrounded the combatants in an intent and silent circle. Buck did not comprehend that silent intentness, nor the eager way with which they were licking their chops.",
+      "coaching_guidance": "Guide the student to notice the silent circle and licking as signs of eager anticipation that Buck fails to grasp.",
+      "grading": {
+        "core_idea": "The huskies form a silent, intent circle and lick their chops, showing collective eagerness for the kill, which Buck does not understand.",
+        "accept_ideas": [
+          "The huskies gather in a quiet, purposeful ring and eagerly lick their mouths, signaling they are waiting for the kill.",
+          "Their silent circle and hungry licking reveal a shared anticipation that Buck cannot read.",
+          "The description of a silent circle and eager licking shows the dogs’ readiness, a detail Buck misses."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "silent, intent circle",
+            "terms": [
+              "silent",
+              "circle",
+              "intent",
+              "husky",
+              "gather"
+            ]
+          },
+          {
+            "label": "eager licking of chops",
+            "terms": [
+              "licking",
+              "chops",
+              "eager",
+              "mouth"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Curly rushed her antagonist",
+              "tumbled her off her feet"
+            ],
+            "note": "These actions describe the fight itself, not the huskies’ anticipatory behavior."
+          }
+        ],
+        "not_required": [
+          "the exact number of huskies present",
+          "the specific sound of their yelps"
+        ],
+        "confirm": "The huskies’ silent circle and eager licking signal their anticipation, which Buck does not grasp.",
+        "miss_explanation": "The description of the huskies’ silent intent and licking chops signals a collective desire for the kill, highlighting Buck’s limited perspective."
+      },
+      "two_choices": {
+        "prompt": "What does the huskies’ behavior reveal?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They are silently waiting and eagerly anticipating the kill, a fact Buck does not understand."
+          },
+          {
+            "key": "B",
+            "text": "They are confused and hesitant, unsure how to act."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly interprets the silent circle and licking as signs of eager anticipation that Buck misses.",
+        "why_wrong": "Option B invents confusion that the passage does not describe."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What rule about survival does Buck infer from the men’s use of clubs after Curly’s fall?",
+      "watch_for": "Observe the passage describing the clubs and the explicit statement about being down.",
+      "target_clue": "Two minutes from the time Curly went down, the last of her assailants were clubbed off. ... Once down, that was the end of you.",
+      "coaching_guidance": "Help the student connect the quick clubbing of the assailants and the line ‘Once down, that was the end of you’ to a survival rule.",
+      "grading": {
+        "core_idea": "Buck learns that once a dog is down it is finished, so he resolves never to be down himself.",
+        "accept_ideas": [
+          "He realizes that being knocked down means certain death, prompting him to vow never to be down.",
+          "The men’s clubs end the fight quickly, and the statement about ‘once down’ teaches Buck that down equals death.",
+          "Buck concludes that a downed dog will be killed, so he decides to avoid that fate."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "down = finality and vow",
+            "terms": [
+              "once",
+              "down",
+              "end",
+              "you",
+              "never",
+              "vow"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Spitz ran out his scarlet tongue",
+              "laughed again"
+            ],
+            "note": "These details describe Spitz’s reaction, not the survival rule Buck extracts."
+          }
+        ],
+        "not_required": [
+          "the exact color of Spitz’s tongue",
+          "the number of men with clubs"
+        ],
+        "confirm": "Buck concludes that being down means certain death and decides to avoid it.",
+        "miss_explanation": "The passage’s description of the clubs ending the fight and the line ‘Once down, that was the end of you’ teaches Buck the survival rule that being down equals death."
+      },
+      "two_choices": {
+        "prompt": "Which statement best captures the survival rule Buck extracts?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He thinks the clubs are only for protecting the men, not a sign of finality."
+          },
+          {
+            "key": "B",
+            "text": "He realizes that once a dog is down it will be finished, so he vows never to be down."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B directly reflects the passage’s explicit claim that ‘once down, that was the end of you’ and Buck’s resolve.",
+        "why_wrong": "Option A misreads the purpose of the clubs and ignores the explicit statement about being down."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "In what ways do the author’s visual and auditory details across the fight shape Buck’s perception of the event?",
+      "watch_for": "Identify the vivid descriptions of movement, sound, and blood.",
+      "target_clue": "There was no warning, only a leap in like a flash, a metallic clip of teeth, a leap out equally swift, and Curly's face was ripped open from eye to jaw. ... They closed in upon her, snarling and yelping, and she was buried, screaming with agony, beneath the bristling mass of bodies. ... Two minutes from the time Curly went down, the last of her assailants were clubbed off.",
+      "coaching_guidance": "Guide the student to see how the fast leaps, teeth, snarling, yelping, and clubbing create a sensory storm that informs Buck’s understanding.",
+      "grading": {
+        "core_idea": "The rapid visual strikes, the snarling and yelping sounds, and the sudden clubbing create a brutal sensory tableau that impresses upon Buck the ferocity of the fight.",
+        "accept_ideas": [
+          "The flash attacks, the dogs’ snarls and yelps, and the men’s clubs paint a vivid picture of brutality that Buck absorbs.",
+          "By describing the swift leaps, the metallic bite, the screaming yelps, and the clubbing, the author shows Buck a savage scene.",
+          "The combination of graphic visuals and harsh sounds conveys the fight’s violence to Buck."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "sensory brutality",
+            "terms": [
+              "leap",
+              "teeth",
+              "ripped",
+              "snarling",
+              "yelp",
+              "clubbed",
+              "blood"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Spitz ran out his scarlet tongue",
+              "laughed again"
+            ],
+            "note": "These describe Spitz’s reaction, not the sensory details shaping Buck’s view."
+          }
+        ],
+        "not_required": [
+          "the exact temperature of the snow",
+          "the precise shade of the blood"
+        ],
+        "confirm": "The vivid sights and sounds of the fight convey its brutality to Buck.",
+        "miss_explanation": "By detailing the flash attacks, the snarling yelps, and the clubbing, the author paints a sensory picture that shapes Buck’s perception of the savage encounter."
+      },
+      "two_choices": {
+        "prompt": "Which description best reflects how the sensory details affect Buck’s view?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The rapid, graphic visuals and harsh sounds portray a brutal fight that leaves Buck aware of the savage reality."
+          },
+          {
+            "key": "B",
+            "text": "The sensory details mainly highlight Buck’s growing affection for Curly rather than the fight’s brutality."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A accurately links the vivid visual and auditory details to Buck’s perception of a violent encounter.",
+        "why_wrong": "Option B mischaracterizes the purpose of the sensory details, suggesting an emotional focus that the passage does not support."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the whole excerpt, how does the passage illustrate the ‘law of club and fang’ through Buck’s limited perspective and the vivid fight description?",
+      "watch_for": "Connect the brutal canine combat, the huskies’ anticipation, and the men’s clubs with Buck’s internal rule about never being down.",
+      "target_clue": "There was no warning, only a leap in like a flash, a metallic clip of teeth, a leap out equally swift, and Curly's face was ripped open from eye to jaw. ... Thirty or forty huskies ran to the spot and surrounded the combatants in an intent and silent circle. Buck did not comprehend that silent intentness, nor the eager way with which they were licking their chops. ... Once down, that was the end of you.",
+      "coaching_guidance": "Help the student synthesize the sensory imagery and Buck’s inferred survival rule.",
+      "grading": {
+        "core_idea": "The law of club and fang is shown by the savage dog fight, the huskies’ eager anticipation, and the men’s clubs ending the combat, teaching Buck that being down means death, so he resolves never to be down.",
+        "accept_ideas": [
+          "The brutal combat, the silent circle of hungry dogs, and the quick clubbing illustrate that once a dog is down it is finished, a rule Buck internalizes.",
+          "Through vivid fight details and the explicit statement ‘once down, that was the end of you,’ the passage demonstrates the law of club and fang, prompting Buck to vow never to be down."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "brutal combat imagery",
+            "terms": [
+              "leap",
+              "teeth",
+              "snarling",
+              "yelp",
+              "clubbed",
+              "blood",
+              "fight",
+              "savage",
+              "dog",
+              "husky",
+              "anticipation",
+              "eager",
+              "club",
+              "fang"
+            ]
+          },
+          {
+            "label": "survival rule internalized",
+            "terms": [
+              "down",
+              "end",
+              "never",
+              "rule",
+              "survival",
+              "death",
+              "you"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Spitz ran out his scarlet tongue",
+              "laughed again"
+            ],
+            "note": "These describe Spitz’s reaction, not the law of club and fang."
+          }
+        ],
+        "not_required": [
+          "the exact number of huskies that formed the circle",
+          "the precise color of the snow"
+        ],
+        "confirm": "The passage uses vivid fight imagery and the men’s clubs to convey the law that once a dog is down it is finished, which Buck internalizes as a survival rule.",
+        "miss_explanation": "By pairing the graphic description of the fight with the explicit statement about being down, the author demonstrates the law of club and fang and Buck’s resolve to avoid being down."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures how the passage demonstrates the law of club and fang?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The law of club and fang is conveyed solely through Buck’s hatred of Spitz, not the fight descriptions or the \"once down\" rule."
+          },
+          {
+            "key": "B",
+            "text": "The savage fight, the huskies’ eager anticipation, and the men’s clubs together show that once a dog is down it is finished, and Buck decides never to be down."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B directly links the vivid combat details and the ‘once down’ statement to the law of club and fang that Buck internalizes.",
+        "why_wrong": "Option A ignores the central fight and the survival rule, misrepresenting the passage’s focus."
+      }
+    }
+  ]
+}

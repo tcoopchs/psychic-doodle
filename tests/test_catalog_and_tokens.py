@@ -24,30 +24,32 @@ from coach.progression import CarryState, LessonOutcome, evaluate_progression
 
 
 class TestLessonCatalog(unittest.TestCase):
-    def test_loads_all_wave1_rungs_and_legacy_demos(self):
+    def test_loads_all_wave1_and_wave2_rungs_and_legacy_demos(self):
         cat = LessonCatalog.from_dir(REPO_ROOT / "lessons", validate=True)
-        self.assertEqual(cat.rung_count, 54)
+        self.assertEqual(cat.rung_count, 108)
         self.assertEqual(cat.legacy_count, 6)
-        self.assertEqual(cat.total_count, 60)
+        self.assertEqual(cat.total_count, 114)
         self.assertEqual(cat.bands(include_legacy=False), [4, 5, 6, 7, 8, 9, 10, 11, 12])
 
         for band in range(4, 13):
-            self.assertEqual(cat.rung_length_for_band(band), 6)
-            seen_skills = set()
-            for seq in range(1, 7):
+            self.assertEqual(cat.rung_length_for_band(band), 12)
+            rung1_skills = set()
+            rung2_skills = set()
+            for seq in range(1, 13):
                 entry = cat.lesson_for_slot(band, seq)
                 self.assertEqual(entry.target_grade, band)
                 self.assertEqual(entry.rung_seq, seq)
                 self.assertFalse(entry.is_legacy)
-                seen_skills.add(entry.skill)
-            self.assertEqual(len(seen_skills), 6)
+                (rung1_skills if seq <= 6 else rung2_skills).add(entry.skill)
+            self.assertEqual(len(rung1_skills), 6)
+            self.assertEqual(len(rung2_skills), 6)
 
     def test_student_listing_hides_legacy_by_default(self):
         cat = LessonCatalog.from_dir(REPO_ROOT / "lessons")
         default_list = cat.list_entries(include_legacy=False)
         full_list = cat.list_entries(include_legacy=True)
-        self.assertEqual(len(default_list), 54)
-        self.assertEqual(len(full_list), 60)
+        self.assertEqual(len(default_list), 108)
+        self.assertEqual(len(full_list), 114)
         self.assertTrue(all(not item["is_legacy"] for item in default_list))
 
     def test_parse_rung_seq(self):

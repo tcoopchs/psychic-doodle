@@ -1,0 +1,342 @@
+{
+  "schema_version": 5,
+  "lesson_id": "main_idea_band_8_2_0110",
+  "meta": {
+    "title": "What Makes Human Hearing Special?",
+    "skill": "main_idea",
+    "skill_name": "Central Idea & Summarizing",
+    "target_grade": 8,
+    "band_label": "Band 8.2",
+    "learning_goal": "Students will identify the central claim about what makes human hearing special and support it with evidence from the passage.",
+    "skill_frame": "Main idea identification: locate the core claim and summarize it with textual support.",
+    "attribution": "Christian J. Sumner, Christopher Bergevin, Andrew J. Oxenham et al.. \"WHAT MAKES HUMAN HEARING SPECIAL?.\" Frontiers for Young Minds (2022).",
+    "source_url": "https://doi.org/10.3389/frym.2022.708921",
+    "license": "CC BY 4.0 (Frontiers for Young Minds)"
+  },
+  "passage": {
+    "part_1": "The sounds that travel as vibrations to the inner ear vary a lot—that is why they sound different! One important way that vibrations vary is in how fast the air is vibrating (). Imagine a piano keyboard (). The notes on the left side of the keyboard cause the strings inside the piano (and therefore the air around them) to vibrate slowly. To us, those notes sound “low.” The notes on the right of the keyboard produce fast vibrations and sound “high” to us. We call the speed of these vibrations the frequency of the sound. We measure frequency in Hertz (abbreviated Hz), which is the number of vibrations per second. We are remarkably sensitive to the frequency of vibration, and we perceive different frequencies as different musical notes, or “pitches.” How do we do that?\n\nThe rate of vibration of sound waves in the air. The number of times per second that air molecules complete a cycle of being squashed together, expand out, and back.\n\nIncredibly, our ears sort out sounds from low to high, much like a piano keyboard! This important discovery was made almost 100 years ago by the Hungarian scientist Georg von Bekesy. It won him a Nobel Prize in 1961. The inner ear, or cochlea, is a spiral tube, shaped like a snail shell. Along the spiral is a sound frequency map, laid out like a piano keyboard. shows what the cochlear spiral would look like if it were pulled straight.",
+    "part_2": "The spiral shaped structure of the inner ear, where sounds are detected and organized according to frequency.\n\nResponses to sound are physically organized along the length of the cochlea, or across the surface of the brain, with orderly increasing sound frequency, like a graph (see ).\n\nOf course, the job of the cochlea is to detect sounds, not to make sounds like a piano. Instead of piano strings that make sounds of varying frequencies, the cochlea has locations along its spiral that detect vibrations of specific frequencies. Each location is most sensitive to a particular frequency and is connected to specific nerve fibers that send signals to the brain. The brain then works out the frequencies of the sounds we hear by determining which set of nerves is sending the signal.\n\nThe cochlea sends a constant chatter of electrical signals to the brain, telling us about the frequencies of sounds in the air as they change over time. The sound from an orchestra, or from human speech, is a complex combination of vibrations—lots of frequencies all at once! Somehow, we make sense of these complex sounds most of the time.",
+    "part_3": "Comparing ourselves to other animals can help us better understand how hearing works. There are a few ways to measure how “good” our hearing is. One way is to look at the range of low to high sounds we can hear. Although humans cannot hear all frequencies, we can hear sounds both higher and lower in frequency than the notes on the piano. In fact, a keyboard covering the entire frequency range that a young human ear can hear (from 20 to 20,000 Hz, or roughly 10 octaves) would require about 120 keys instead of the 88 found on a grand piano (32 more—you would need long arms!). However, some animals can hear much higher frequencies than people can. Cats and dogs can hear frequencies twice as high as humans (about 40,000 Hz). Mice hear in the ultrasonic range (up to about 80,000 Hz) but cannot really hear frequencies below 1,000 Hz, which are the frequencies important for human speech and music (look back to to see how much of the piano keyboard that is)."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the passage define “frequency” and tell us the unit used to measure it?",
+      "watch_for": "Find the sentence that links vibration speed to the word “frequency” and the unit that follows.",
+      "target_clue": "We call the speed of these vibrations the frequency of the sound. We measure frequency in Hertz (abbreviated Hz), which is the number of vibrations per second.",
+      "coaching_guidance": "Accept any concise answer that states frequency is the speed of air vibrations and that it is measured in Hertz as vibrations per second. Extra details from the piano analogy are optional.",
+      "grading": {
+        "core_idea": "Frequency is the speed of air vibrations and is measured in Hertz, the number of vibrations per second.",
+        "accept_ideas": [
+          "frequency = vibration speed, measured in Hz",
+          "Hz means vibrations per second",
+          "frequency is counted in Hertz"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "definition details",
+            "terms": [
+              "Hz",
+              "vibrations per second"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "piano",
+              "low",
+              "high"
+            ],
+            "note": "The piano analogy appears in the same paragraph but does not answer the definition question."
+          }
+        ],
+        "not_required": [
+          "the Nobel Prize awarded to Georg von Bekesy"
+        ],
+        "confirm": "Correct. The passage explicitly defines frequency as vibration speed and says it is measured in Hertz (vibrations per second).",
+        "miss_explanation": "Mentioning only the piano analogy would miss the core definition of frequency and its unit."
+      },
+      "two_choices": {
+        "prompt": "Which statement best captures the passage’s definition of frequency?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Frequency is the number of air vibrations per second, measured in Hertz."
+          },
+          {
+            "key": "B",
+            "text": "Pitch is how loud a sound is, measured in decibels."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage directly says frequency is measured in Hertz, the number of vibrations per second.",
+        "why_wrong": "Decibels measure loudness, not vibration speed; the passage never links frequency to decibels."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Explain how the cochlea turns specific sound frequencies into signals the brain can interpret.",
+      "watch_for": "Look for the description of locations along the spiral that are tuned to particular frequencies and their connection to nerve fibers.",
+      "target_clue": "Each location is most sensitive to a particular frequency and is connected to specific nerve fibers that send signals to the brain. The brain then works out the frequencies of the sounds we hear by determining which set of nerves is sending the signal.",
+      "coaching_guidance": "Accept any answer that mentions (1) distinct spots on the cochlea tuned to particular frequencies and (2) nerve fibers carrying those signals to the brain for interpretation.",
+      "grading": {
+        "core_idea": "Specific spots on the cochlea are tuned to particular frequencies and relay that information via nerve fibers to the brain, which decodes the frequency from the pattern of active nerves.",
+        "accept_ideas": [
+          "cochlea locations detect certain frequencies",
+          "nerve fibers carry the info to the brain",
+          "brain determines pitch from which nerves fire"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "frequency-specific locations",
+            "terms": [
+              "location",
+              "frequency",
+              "sensitive"
+            ]
+          },
+          {
+            "label": "neural signaling",
+            "terms": [
+              "nerve",
+              "fibers",
+              "signal"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "graph",
+              "spiral shaped structure"
+            ],
+            "note": "These describe the cochlea’s shape but do not explain the signal-transmission process."
+          }
+        ],
+        "not_required": [
+          "the comparison to a piano keyboard"
+        ],
+        "confirm": "Right. The passage explains that each cochlear spot is tuned to a frequency and sends a signal through nerve fibers to the brain.",
+        "miss_explanation": "Mentioning only the shape of the cochlea or the piano analogy would miss the core mechanism of frequency-specific detection and neural signaling."
+      },
+      "two_choices": {
+        "prompt": "Which summary accurately reflects how the cochlea processes sound frequencies?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Sound vibrations travel straight to the brain without any intermediate processing."
+          },
+          {
+            "key": "B",
+            "text": "Different points on the cochlea are tuned to specific frequencies and relay that information through nerve fibers to the brain."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage states that each location is most sensitive to a particular frequency and sends signals via nerve fibers to the brain.",
+        "why_wrong": "The cochlea does not bypass intermediate processing; it detects vibrations and sends neural signals."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "According to the passage, roughly how many piano keys would be needed to represent the full frequency range a young human ear can hear?",
+      "watch_for": "Find the sentence that compares the human hearing range to a piano keyboard.",
+      "target_clue": "a keyboard covering the entire frequency range that a young human ear can hear (from 20 to 20,000 Hz, or roughly 10 octaves) would require about 120 keys instead of the 88 found on a grand piano (32 more—you would need long arms!).",
+      "coaching_guidance": "Accept any answer that includes the figure of about 120 keys (or notes the 32-key difference) as the required number to span the human hearing range.",
+      "grading": {
+        "core_idea": "Representing the full human hearing range would need roughly 120 piano keys, about 32 more than the 88 keys of a standard piano.",
+        "accept_ideas": [
+          "about 120 keys",
+          "32 more than a normal piano",
+          "human range needs ~120 keys"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "key count details",
+            "terms": [
+              "120",
+              "32"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "cats",
+              "dogs",
+              "mice"
+            ],
+            "note": "These animal comparisons appear later in the same part but do not answer the key-count question."
+          }
+        ],
+        "not_required": [
+          "the exact frequency limits 20 Hz to 20,000 Hz"
+        ],
+        "confirm": "Exactly. The passage says a full-range keyboard would need about 120 keys, 32 more than a standard piano.",
+        "miss_explanation": "Citing only the piano’s 88 keys or the animal hearing ranges would miss the specific figure the passage provides."
+      },
+      "two_choices": {
+        "prompt": "Which statement correctly reflects the passage’s estimate of how many keys a human-range keyboard would need?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A keyboard with the same 88 keys as a standard piano would be sufficient."
+          },
+          {
+            "key": "B",
+            "text": "About 120 keys are required, which is roughly 32 more than a standard piano."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly states that about 120 keys would be required, 32 more than the usual 88.",
+        "why_wrong": "The passage does not say the human range fits on an 88-key piano; it says a larger keyboard is needed."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How do the hearing limits of cats, dogs, and mice differ from those of humans, as described in the passage?",
+      "watch_for": "Identify the sentences that give the maximum frequencies each animal can hear and note any low-frequency limitation.",
+      "target_clue": "Cats and dogs can hear frequencies twice as high as humans (about 40,000 Hz). Mice hear in the ultrasonic range (up to about 80,000 Hz) but cannot really hear frequencies below 1,000 Hz, which are the frequencies important for human speech and music (look back to to see how much of the piano keyboard that is).",
+      "coaching_guidance": "Accept any answer that mentions (1) cats and dogs hearing up to ~40 kHz (twice human) and (2) mice hearing up to ~80 kHz but lacking sensitivity below 1 kHz.",
+      "grading": {
+        "core_idea": "Cats and dogs detect frequencies up to roughly 40 kHz—about twice the human high limit—while mice can detect up to about 80 kHz but are unable to hear low frequencies below 1 kHz that are crucial for human speech and music.",
+        "accept_ideas": [
+          "cats/dogs hear twice as high as humans",
+          "mice hear higher but miss low sounds",
+          "mice limit at 1 kHz low end"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "cats and dogs",
+            "terms": [
+              "cats",
+              "dogs",
+              "40,000"
+            ]
+          },
+          {
+            "label": "mice",
+            "terms": [
+              "mice",
+              "80,000",
+              "1,000"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "120 keys",
+              "human range"
+            ],
+            "note": "These details relate to human hearing but do not address the animal comparisons."
+          }
+        ],
+        "not_required": [
+          "the exact number of octaves humans can hear"
+        ],
+        "confirm": "Correct. The passage notes cats and dogs hear up to ~40 kHz and mice up to ~80 kHz, though mice miss frequencies below 1 kHz.",
+        "miss_explanation": "Mentioning only the human range or the piano-key comparison would miss the specific animal hearing limits."
+      },
+      "two_choices": {
+        "prompt": "Which option accurately summarizes the animal hearing differences presented?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Cats and dogs hear up to ~40 kHz; mice hear up to ~80 kHz but cannot hear below 1 kHz."
+          },
+          {
+            "key": "B",
+            "text": "All three animals hear the same frequency range as humans, with no notable differences."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage provides those exact figures for cats, dogs, and mice.",
+        "why_wrong": "The passage clearly states the animal ranges differ from the human range; option B contradicts the text."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the central claim the passage makes about what makes human hearing special compared to other animals.",
+      "watch_for": "Combine the ideas about the cochlear frequency map and the breadth of the human audible range.",
+      "target_clue": "Incredibly, our ears sort out sounds from low to high, much like a piano keyboard! ... Each location is most sensitive to a particular frequency and is connected to specific nerve fibers that send signals to the brain. ... a keyboard covering the entire frequency range that a young human ear can hear (from 20 to 20,000 Hz, or roughly 10 octaves) would require about 120 keys instead of the 88 found on a grand piano (32 more—you would need long arms!).",
+      "coaching_guidance": "Accept any concise answer that (1) notes the cochlea provides a piano-keyboard-like map of frequencies, and (2) highlights that humans have a uniquely wide 20-20 kHz range, even though some animals hear higher pitches.",
+      "grading": {
+        "core_idea": "Human hearing is special because the cochlea creates a piano-keyboard-like frequency map and lets us detect a broad 20-20 kHz range, whereas other animals may hear higher pitches but lack this organized low-to-high mapping.",
+        "accept_ideas": [
+          "cochlea maps frequencies like a keyboard and covers a wide range",
+          "humans have a large audible span and a structured map, unlike animals",
+          "the organized low-to-high mapping makes human hearing distinctive"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "cochlear mapping",
+            "terms": [
+              "cochlea",
+              "map",
+              "keyboard",
+              "frequency",
+              "piano"
+            ]
+          },
+          {
+            "label": "human range vs animals",
+            "terms": [
+              "20-20k",
+              "20,000",
+              "120",
+              "keys",
+              "human",
+              "range"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Nobel Prize",
+              "Georg von Bekesy"
+            ],
+            "note": "These historical details appear in part 1 but do not address the central claim about what makes human hearing special."
+          }
+        ],
+        "not_required": [
+          "the exact number of octaves (10) needed to span the range"
+        ],
+        "confirm": "Exactly. The passage argues that the cochlea’s keyboard-like map and the unusually wide human audible range together make human hearing special, even though some animals hear higher frequencies.",
+        "miss_explanation": "Focusing only on the animal comparisons or only on the cochlear map would miss the combined claim that both the mapping and the broad range are essential to what makes human hearing special."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the passage’s overall claim about human hearing?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Human hearing is special because the cochlea maps frequencies like a piano keyboard and covers a wide 20-20 kHz range, while other animals may hear higher pitches but lack this organized low-to-high map."
+          },
+          {
+            "key": "B",
+            "text": "Human hearing is not unique; it works the same way as in cats, dogs, and mice, with no special frequency mapping."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage links the cochlear frequency map with the wide human audible span and notes that animals differ mainly in high-frequency limits.",
+        "why_wrong": "The passage provides clear evidence that human hearing involves a unique mapping and range, contradicting the claim of identical hearing."
+      }
+    }
+  ]
+}

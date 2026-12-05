@@ -1,0 +1,346 @@
+{
+  "schema_version": 5,
+  "lesson_id": "craft_and_perspective_band_12_2_0108",
+  "meta": {
+    "title": "From Plutarch's \"Lives\": Alexander at the River Granicus",
+    "skill": "craft_and_perspective",
+    "skill_name": "Author's Craft, Character & Perspective",
+    "target_grade": 12,
+    "band_label": "Band 12.2",
+    "learning_goal": "Analyze how Plutarch’s vivid battle description and later orderly distribution of spoils shape a complex portrait of Alexander.",
+    "skill_frame": "Author's craft: examine description and perspective to reveal character.",
+    "attribution": "Plutarch. Parallel Lives: Life of Alexander (Section 16). Translated by Bernadotte Perrin, Loeb Classical Library Vol. VII (1919). Public domain in the United States, via LacusCurtius.",
+    "source_url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Alexander*/3.html",
+    "license": "Public Domain (U.S., pre-1930 Loeb edition)"
+  },
+  "passage": {
+    "part_1": "Meanwhile the generals of Dareius had assembled a large force and set it in array at the crossing of the river Granicus, so that it was practically\n\nnecessary to fight, as it were at the gates of Asia, for entrance and dominion there. But most of the Macedonian officers were afraid of the depth of the river, and of the roughness and unevenness of the farther banks, up which they would have to climb while fighting. Some, too, thought they ought to observe carefully the customary practice in regard to the month (in the month of Daesius the kings of Macedonia were not wont to take the field with an army). This objection Alexander removed by bidding them call the month a second Artemisius; and when Parmenio, on the ground that it was too late in the day, objected to their risking the passage, he declared that the Hellespont would blush for shame, if, after having crossed that strait, he should be afraid of the Granicus, and plunged into the stream with thirteen troops of horsemen. And since he was charging against hostile missiles and precipitous positions covered with infantry and cavalry, and through a stream that swept men off their feet and surged about them, he seemed to be acting like a frenzied and foolish commander rather than a wise one. However, he persisted in his attempt to cross, gained the opposite banks with difficulty and much ado, though they were moist and slippery with mud, and was at once compelled to fight pell-mell and engage his assailants man by man, before his troops who were crossing could form into any order. For the enemy pressed upon them with loud shouts, and matching horse with horse, plied their lances, and their swords when their lances were shattered. Many rushed upon Alexander, for he was conspicuous by his buckler and by his helmet's crest, on either side of which was fixed a plume of wonder ful size and",
+    "part_2": "whiteness. But although a javelin pierced the joint of his breastplate, he was not wounded; and when Rhoesaces and Spithridates, two Persian commanders, made at him together, he avoided the one, and smote Rhoesaces, who wore a breastplate, with his spear; and when this weapon snapped in two with the blow, he took to his sword. Then, while he was thus engaged with Rhoesaces, Spithridates rode up from one side, raised himself up on his horse, and with all his might came down with a barbarian battle-axe upon Alexander's head. Alexander's crest was broken off, together with one of its plumes, and his helmet could barely and with difficulty resist the blow, so that the edge of the battle-axe touched the topmost hair of his head. But while Spithridates was raising his arm again for another stroke, Cleitus, \"Black Cleitus,\" got the start of him and ran him through the body with his spear. At the same time Rhoesaces also fell, smitten by Alexander's sword.",
+    "part_3": "While Alexander's cavalry were making such a dangerous and furious fight, the Macedonian phalanx crossed the river and the infantry forces on both sides engaged. The enemy, however, did not resist vigorously, nor for a long time, but fled in a rout, all except the Greek mercenaries. These made a stand at a certain eminence, and asked that Alexander should promise them quarter. But he, influenced by anger more than by reason, charged foremost upon them and lost his horse, which was smitten through the ribs with a sword (it was not Bucephalas, but another); and most of the Macedonians who were slain or wounded fought or fell there, since they came to close quarters with men who knew how to fight and were desperate.\n\nOf the Barbarians, we are told, twenty thousand footmen fell, and twenty-five hundred horsemen. But on Alexander's side, Aristobulus says there were thirty-four dead in all, of whom nine were footmen. Of these, then, Alexander ordered statues to be set up in bronze, and Lysippus wrought them. Moreover, desiring to make the Greeks partners in his victory, he sent to the Athenians in particular three hundred of the captured shields, and upon the rest of the spoils in general he ordered a most ambitious inscription to be wrought: \"Alexander the son of Philip and all the Greeks except the Lacedaemonians from the Barbarians who dwell in Asia.\" But the drinking vessels and the purple robes and whatever things of this nature he took from the Persians, all these, except a few, he sent to his mother."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What language does the narrator use to portray Alexander’s attitude as he attempts the crossing?",
+      "watch_for": "Look for the adjectives that describe his behavior during the charge.",
+      "target_clue": "he seemed to be acting like a frenzied and foolish commander rather than a wise one.",
+      "coaching_guidance": "Prompt the student to connect the chosen adjectives with the surrounding description of the river and enemy missiles.",
+      "grading": {
+        "core_idea": "The narrator labels Alexander as “frenzied and foolish,” using those adjectives to depict him as reckless rather than prudent.",
+        "accept_ideas": [
+          "The passage calls him frenzied and foolish amid dangerous terrain, showing impulsive bravery.",
+          "By emphasizing the chaotic stream and enemy missiles, the author paints Alexander as impulsive rather than strategic."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "characterization of Alexander as reckless",
+            "terms": [
+              "frenzied",
+              "foolish",
+              "reckless",
+              "impulsive",
+              "chaotic",
+              "dangerous"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "generals",
+              "Dareius",
+              "large force",
+              "crossing",
+              "Granics"
+            ],
+            "note": "These details describe the army’s position but do not explain how Alexander is characterized."
+          }
+        ],
+        "not_required": [
+          "the month of Daesius",
+          "the Hellespont would blush for shame"
+        ],
+        "confirm": "The narrator’s use of “frenzied and foolish” directly portrays Alexander as reckless.",
+        "miss_explanation": "The author’s choice of “frenzied and foolish” signals a reckless attitude, contrasting with the expectation of wisdom."
+      },
+      "two_choices": {
+        "prompt": "Which statement best reflects how the author describes Alexander’s conduct during the crossing?",
+        "options": [
+          {
+            "key": "A",
+            "text": "He is depicted as frenzied and foolish, suggesting reckless bravery."
+          },
+          {
+            "key": "B",
+            "text": "He is portrayed as a cautious and methodical leader, carefully planning each step."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A matches the passage’s description of Alexander as “frenzied and foolish.”",
+        "why_wrong": "Option B misreads the passage; the language emphasizes impulsiveness, not caution."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does the passage convey the closeness of Alexander’s encounter with the battle-axe?",
+      "watch_for": "Identify the physical details that describe the axe’s contact with his head.",
+      "target_clue": "Alexander's crest was broken off, together with one of its plumes, and his helmet could barely and with difficulty resist the blow, so that the edge of the battle-axe touched the topmost hair of his head.",
+      "coaching_guidance": "Encourage the student to note the specific body parts and objects that illustrate how narrowly he escaped death.",
+      "grading": {
+        "core_idea": "The author shows a near-fatal moment by describing the axe reaching the top of his hair and breaking his crest, indicating how narrowly Alexander avoided being killed.",
+        "accept_ideas": [
+          "The edge of the battle-axe touched his hair and snapped his crest, highlighting a close call.",
+          "His helmet barely held the blow and the plume was lost, demonstrating the danger he faced."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "near-miss detail",
+            "terms": [
+              "battle-axe",
+              "head",
+              "crest",
+              "plume",
+              "hair",
+              "blow"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Rhoesaces",
+              "breastplate",
+              "spear",
+              "snapped"
+            ],
+            "note": "These refer to the earlier combat with Rhoesaces, not the near-miss with the axe."
+          }
+        ],
+        "not_required": [
+          "the spear snapping in two",
+          "the exact number of Persian commanders"
+        ],
+        "confirm": "The description of the axe touching his hair and breaking his crest shows a narrowly avoided death.",
+        "miss_explanation": "By noting the axe’s contact with his hair and the broken crest, the passage emphasizes how close Alexander came to being killed."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best captures the significance of the battle-axe description?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It shows that Alexander’s armor fully protected him, leaving him unharmed."
+          },
+          {
+            "key": "B",
+            "text": "It illustrates a hair-breadth escape, with his crest broken and the axe grazing his hair."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B correctly reflects the passage’s detail that the axe touched his hair and broke his crest.",
+        "why_wrong": "Option A ignores the explicit mention of the near-miss and the damage to his crest."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "In what way does Cleitus’ action heighten the tension of the combat scene?",
+      "watch_for": "Observe the sequence of movements between Spithridates and Cleitus.",
+      "target_clue": "But while Spithridates was raising his arm again for another stroke, Cleitus, \"Black Cleitus,\" got the start of him and ran him through the body with his spear.",
+      "coaching_guidance": "Ask the student to explain how the timing of Cleitus’ strike relative to the second blow creates suspense.",
+      "grading": {
+        "core_idea": "Cleitus intervenes just before Spithridates can strike again, and the author emphasizes this timing to increase dramatic tension.",
+        "accept_ideas": [
+          "The passage notes that Cleitus acted before the second blow, heightening suspense.",
+          "By describing the rapid succession—Spithridates raising his arm and Cleitus striking first—the author builds tension."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "intervention timing",
+            "terms": [
+              "Cleitus",
+              "intervenes",
+              "spear",
+              "stroke",
+              "timing",
+              "tension"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Spithridates",
+              "rode up",
+              "from one side",
+              "raised himself up on his horse"
+            ],
+            "note": "These describe Spithridates’ approach but do not explain the tension created by Cleitus’ action."
+          }
+        ],
+        "not_required": [
+          "the size of the plume on Alexander’s crest",
+          "the exact weight of the battle-axe"
+        ],
+        "confirm": "Cleitus’ timely strike before the second blow creates heightened tension.",
+        "miss_explanation": "The author stresses that Cleitus acted first, using the close timing to amplify the drama of the fight."
+      },
+      "two_choices": {
+        "prompt": "Which reading best explains how Cleitus’ move affects the scene’s intensity?",
+        "options": [
+          {
+            "key": "A",
+            "text": "His quick spear thrust before the second axe blow adds urgency and suspense."
+          },
+          {
+            "key": "B",
+            "text": "His action merely confirms that Spithridates was already defeated."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A captures the author’s emphasis on the narrow window before the second strike.",
+        "why_wrong": "Option B overlooks the described timing and the resulting tension."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How does the description of the post-battle spoils contrast with the earlier battle narrative?",
+      "watch_for": "Notice the shift from violent action to orderly distribution.",
+      "target_clue": "he sent to the Athenians in particular three hundred of the captured shields, and upon the rest of the spoils in general he ordered a most ambitious inscription to be wrought: \"Alexander the son of Philip and all the Greeks except the Lacedaemonians from the Barbarians who dwell in Asia.\"",
+      "coaching_guidance": "Guide the student to compare the chaotic fighting language with the measured, political language of the inscription and gifts.",
+      "grading": {
+        "core_idea": "After the chaotic battle, Plutarch shifts to a calm, political description of Alexander’s distribution of spoils, highlighting statues, inscriptions, and gifts, which contrasts with the earlier frenzy.",
+        "accept_ideas": [
+          "The passage details bronze statues, an inscription, and shields, showing an orderly, diplomatic act after the violence.",
+          "By focusing on the systematic allocation of loot, the author creates a clear contrast with the earlier frenzied combat."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "ordered distribution",
+            "terms": [
+              "statues",
+              "inscription",
+              "shields",
+              "spoils",
+              "gift",
+              "measured",
+              "political"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "twenty thousand footmen fell",
+              "twenty-five hundred horsemen",
+              "thirty-four dead"
+            ],
+            "note": "These casualty figures are factual details but do not illustrate the contrast in tone."
+          }
+        ],
+        "not_required": [
+          "the exact number of Greek mercenaries who made a stand",
+          "the specific wording of the inscription beyond the quoted phrase"
+        ],
+        "confirm": "The orderly description of statues, inscriptions, and shield gifts contrasts sharply with the earlier chaotic battle.",
+        "miss_explanation": "Plutarch moves from vivid, violent combat to a measured, political distribution of spoils, highlighting a contrast in tone."
+      },
+      "two_choices": {
+        "prompt": "Which statement best captures the effect of the spoils description on the overall narrative?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It continues the chaotic tone of the battle, emphasizing further violence."
+          },
+          {
+            "key": "B",
+            "text": "It introduces a calm, organized portrayal of Alexander’s political actions after the fight."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B reflects the shift to orderly, diplomatic language about statues and inscriptions.",
+        "why_wrong": "Option A misreads the passage; the spoils description is measured, not chaotic."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the entire excerpt, how do Plutarch’s vivid battle details and his later orderly distribution of spoils together shape our view of Alexander?",
+      "watch_for": "Connect the chaotic combat imagery with the calm political actions that follow.",
+      "target_clue": "he seemed to be acting like a frenzied and foolish commander rather than a wise one ... he sent to the Athenians in particular three hundred of the captured shields, and upon the rest of the spoils in general he ordered a most ambitious inscription to be wrought: \"Alexander the son of Philip and all the Greeks except the Lacedaemonians from the Barbarians who dwell in Asia.\"",
+      "coaching_guidance": "Prompt the student to explain how the contrast between the reckless battle portrayal and the measured post-battle actions creates a complex portrait of Alexander as both a daring warrior and a strategic ruler.",
+      "grading": {
+        "core_idea": "Plutarch juxtaposes Alexander’s reckless, frenzied combat with his calm, political distribution of spoils, presenting him as both a daring warrior and a calculated leader.",
+        "accept_ideas": [
+          "The vivid, chaotic battle scene followed by the orderly inscription and gifts shows a dual nature—impulsive in war, strategic in peace.",
+          "By contrasting the frenzied charge with the measured allocation of loot, the author paints Alexander as a complex figure who excels both on the battlefield and in statecraft."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "battle vividness",
+            "terms": [
+              "frenzied",
+              "battle-axe",
+              "helmets",
+              "danger",
+              "blood"
+            ]
+          },
+          {
+            "label": "political distribution",
+            "terms": [
+              "statues",
+              "inscription",
+              "shields",
+              "spoils",
+              "gift"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Greek mercenaries made a stand",
+              "the enemy fled in a rout"
+            ],
+            "note": "These describe the battle’s outcome but do not address the contrast with the later distribution."
+          }
+        ],
+        "not_required": [
+          "the exact number of Persian footmen who fell",
+          "the identity of the Greek city that received the shields"
+        ],
+        "confirm": "The contrast between chaotic battle details and orderly spoils distribution creates a portrait of Alexander as both daring and strategic.",
+        "miss_explanation": "Plutarch’s vivid combat imagery combined with the calm, political handling of loot highlights Alexander’s dual character as a fearless commander and a shrewd ruler."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best reflects how the two sections of the passage work together to shape Alexander’s image?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The frantic battle description and the calm distribution of spoils together portray Alexander as both a bold warrior and a calculated leader."
+          },
+          {
+            "key": "B",
+            "text": "The passage solely emphasizes Alexander’s reckless bravery, ignoring any later political actions."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A captures the deliberate contrast between the chaotic combat and the measured post-battle actions.",
+        "why_wrong": "Option B overlooks the detailed description of statues, inscriptions, and shield gifts that show political calculation."
+      }
+    }
+  ]
+}

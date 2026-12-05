@@ -1,0 +1,369 @@
+{
+  "schema_version": 5,
+  "lesson_id": "vocab_band_9_2_0107",
+  "meta": {
+    "title": "Curiosity Blog, Sols 5050-5055: It’s Nazca, Our 49th Drill Hole",
+    "skill": "vocab",
+    "skill_name": "Word Meaning in Context",
+    "target_grade": 9,
+    "band_label": "Band 9.2",
+    "learning_goal": "Use surrounding sentences to infer the meanings of technical terms and rover acronyms in the passage.",
+    "skill_frame": "Derive word meanings from contextual clues",
+    "attribution": "NASA Science. \"Curiosity Blog, Sols 5050-5055: It’s Nazca, Our 49th Drill Hole\" (2026-11-09). U.S. Government work (public domain).",
+    "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5050-5055-its-nazca-our-49th-drill-hole/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "Written by Susanne P. Schwenzer, Professor of Planetary Mineralogy at The Open University, UK\n\nAs regular readers of this blog will know, we returned to the area where we found disc shaped inclusions in the rocks, which we interpreted as potential crystals. If they are indeed crystals, and we compare them to Earth, they could be very interesting indicators of the environmental conditions. Hence, the excitement in the team is high that we found a good block to drill. Good means first and foremost that it contains abundant potential crystals, but of course there is more before we drill. We passed the rover’s stability test, as all wheels have to be on solid ground before we extend the arm. Then we passed the preload test, which tests the stability of the rock and the forces the arm experiences when the drill bit presses into the rock.\n\nWith all those tests passed, we successfully drilled our 49th drill hole, called “Nazca.”",
+    "part_2": "The drill campaign comes with many investigations before and after the drilling itself. Before the drill, we investigated the block with APXS, MAHLI and ChemCam – all on the target Nazca. After drilling, the sample was dropped off to CheMin, with the results still making their way from Mars to Earth. They are eagerly anticipated to reach us over the coming weekend. ChemCam obtained both passive spectral and active LIBS of the tailings and a LIBS measurement down the drill hole wall.\n\nOther ChemCam activities this week included a LIBS investigation of “Palpala,” which is a dark pebble. We are on the lookout for those pebbles for a while and find that not all of them have the same composition. To make sure we understand their origin, we are measuring them when there are some in reach that are big enough. If a pebble is too small, it can move when it is being hit by the laser. Hence, we need to look out for some that are big enough.",
+    "part_3": "Another such pebble was the target “Puna” identified in Friday’s planning. ChemCam LIBS on the target “Llama” is to get another depth profile to check whether our observations in the first such depth profile are consistently observed or whether they vary between locations.\n\nThe target “Pacaya” is another measurement of the disc shaped forms that drew us back to this region. In addition to the LIBS measurements, ChemCam has several long distance RMIs in the plan. They are all focused on the two buttes that have drawn a long-standing interest of the team for the various sedimentary structures and textures they reveal: Mishe Mokwa and Cordillera.\n\nMars is the fourth planet from the Sun, and the seventh largest. It’s the only planet we know of inhabited…\n\nExplore this collection of Mars images, videos, resources, PDFs, and toolkits. Discover valuable content designed to inform, educate, and inspire,…\n\nEach robotic explorer sent to the Red Planet has its own unique capabilities driven by science. Many attributes of a…\n\nThe key to understanding the past, present or future potential for life on Mars can be found in NASA’s four…"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does the passage tell us about the purpose of the rover’s stability test in Part 1, and which phrase signals this purpose?",
+      "watch_for": "Notice the clause that explains why the test is needed before the arm moves.",
+      "target_clue": "We passed the rover’s stability test, as all wheels have to be on solid ground before we extend the arm.",
+      "coaching_guidance": "Accept any answer that states the test checks that every wheel is on solid ground before the arm is extended. If a response mentions only the name of the test, point them to the clause “as all wheels have to be on solid ground before we extend the arm.”",
+      "grading": {
+        "core_idea": "The stability test confirms that all wheels are on solid ground before the rover extends its arm.",
+        "accept_ideas": [
+          "It verifies that the rover’s wheels are on firm ground before the arm can be moved.",
+          "The test makes sure the rover is on solid ground prior to arm extension.",
+          "It checks wheel contact with solid ground before the arm is deployed."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the condition being verified",
+            "terms": [
+              "wheels",
+              "ground",
+              "solid"
+            ]
+          },
+          {
+            "label": "the action that follows the test",
+            "terms": [
+              "extend",
+              "arm"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "excitement",
+              "team",
+              "high"
+            ],
+            "note": "These words appear in Part 1 but describe the team’s mood, not the test purpose."
+          }
+        ],
+        "not_required": [
+          "the phrase “rover’s stability test” itself",
+          "the word “passed”"
+        ],
+        "confirm": "Correct. The stability test checks that all wheels are on solid ground before the arm is extended.",
+        "miss_explanation": "The sentence says the test is needed because all wheels must be on solid ground before the arm is extended."
+      },
+      "two_choices": {
+        "prompt": "Which of the following best captures the meaning of the stability test in Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A test that confirms all wheels are on solid ground before the arm is extended."
+          },
+          {
+            "key": "B",
+            "text": "A test that checks the chemical composition of rocks before drilling."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A directly reflects the clause “as all wheels have to be on solid ground before we extend the arm.”",
+        "why_wrong": "Option B introduces a purpose not mentioned in the passage."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "Explain, using the text, what the preload test assesses before drilling.",
+      "watch_for": "Focus on the description of what the test evaluates about the rock and the arm.",
+      "target_clue": "Then we passed the preload test, which tests the stability of the rock and the forces the arm experiences when the drill bit presses into the rock.",
+      "coaching_guidance": "Accept any answer that says the preload test checks rock stability and the forces on the arm during drilling. If a student mentions only “stability” without the force aspect, ask them to include both parts.",
+      "grading": {
+        "core_idea": "The preload test evaluates both the stability of the rock and the forces the arm experiences when the drill bit presses into the rock.",
+        "accept_ideas": [
+          "It measures how stable the rock is and the load on the arm during drilling.",
+          "The test checks rock stability and the arm’s force when the drill bit engages the rock.",
+          "It assesses rock steadiness and the mechanical forces on the arm during the drill-press."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the rock characteristic examined",
+            "terms": [
+              "rock",
+              "stability"
+            ]
+          },
+          {
+            "label": "the mechanical aspect on the arm",
+            "terms": [
+              "forces",
+              "arm",
+              "presses"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "excitement",
+              "team",
+              "high"
+            ],
+            "note": "These describe team morale, not the test’s purpose."
+          }
+        ],
+        "not_required": [
+          "the word “preload” itself",
+          "the phrase “passed the preload test”"
+        ],
+        "confirm": "Exactly. The preload test checks rock stability and the forces on the arm when the drill bit presses into the rock.",
+        "miss_explanation": "The passage says the preload test evaluates the stability of the rock and the forces the arm experiences during drilling."
+      },
+      "two_choices": {
+        "prompt": "What does the preload test examine according to Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It evaluates the rock’s stability and the forces on the arm when the drill bit presses into the rock."
+          },
+          {
+            "key": "B",
+            "text": "It measures the temperature of the rover’s batteries during operation."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A matches the passage’s description of the preload test, which checks both rock stability and arm forces.",
+        "why_wrong": "Option B introduces an unrelated measurement not mentioned in the text."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Based on Part 2, how are APXS, MAHLI, and ChemCam described in terms of their role on the rover?",
+      "watch_for": "Look for the sentence that lists these names together with the activity they performed.",
+      "target_clue": "Before the drill, we investigated the block with APXS, MAHLI and ChemCam – all on the target Nazca.",
+      "coaching_guidance": "Accept any answer that identifies these as scientific instruments used to investigate the rock block. If a student calls them “tools” without noting the investigative role, prompt them to mention the investigation of the block.",
+      "grading": {
+        "core_idea": "APXS, MAHLI, and ChemCam are scientific instruments that the rover used to investigate the block on the target Nazca.",
+        "accept_ideas": [
+          "They are instruments employed to examine the rock before drilling.",
+          "APXS, MAHLI and ChemCam are tools the rover uses to investigate the target block.",
+          "These names refer to the rover’s analytical instruments that studied the block."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the type of devices mentioned",
+            "terms": [
+              "instrument",
+              "tool",
+              "device"
+            ]
+          },
+          {
+            "label": "the activity they performed",
+            "terms": [
+              "investigated",
+              "block",
+              "target"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "sample",
+              "dropped",
+              "CheMin"
+            ],
+            "note": "These details describe post-drill processing, not the role of the three names."
+          }
+        ],
+        "not_required": [
+          "the dash “- all on the target Nazca.”",
+          "the word “Before”"
+        ],
+        "confirm": "Correct. APXS, MAHLI, and ChemCam are instruments the rover used to investigate the block on Nazca.",
+        "miss_explanation": "The passage says the rover investigated the block with APXS, MAHLI and ChemCam."
+      },
+      "two_choices": {
+        "prompt": "What do APXS, MAHLI, and ChemCam represent in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Scientific instruments used to examine the rock target."
+          },
+          {
+            "key": "B",
+            "text": "Names of the drill holes the rover plans to explore."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A matches the clause that the rover investigated the block with these names.",
+        "why_wrong": "Option B invents a meaning not present in the text."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "In Part 2, what kind of measurement does LIBS represent, and what clues indicate this?",
+      "watch_for": "Pay attention to the adjectives that qualify LIBS and the way it is paired with “spectral.”",
+      "target_clue": "ChemCam obtained both passive spectral and active LIBS of the tailings and a LIBS measurement down the drill hole wall.",
+      "coaching_guidance": "Accept any answer that identifies LIBS as a laser-based spectroscopy measurement used in both passive and active modes. If a student mentions only “measurement” without the laser aspect, ask them to note the “active” qualifier as a hint toward a laser technique.",
+      "grading": {
+        "core_idea": "LIBS is a laser-based spectroscopy measurement that ChemCam uses in both passive and active modes to analyze material.",
+        "accept_ideas": [
+          "It is a spectroscopy technique using a laser, employed actively and passively by ChemCam.",
+          "LIBS is a laser-induced breakdown spectroscopy measurement used to study the tailings and drill-hole wall.",
+          "The passage describes LIBS as an active and passive laser spectroscopy method."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "the technique’s physical basis",
+            "terms": [
+              "laser",
+              "spectral",
+              "active",
+              "passive"
+            ]
+          },
+          {
+            "label": "the purpose of the measurement",
+            "terms": [
+              "measurement",
+              "tailings",
+              "drill",
+              "hole"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "tailings",
+              "drill",
+              "hole"
+            ],
+            "note": "These refer to what is being measured, not to the nature of LIBS itself."
+          }
+        ],
+        "not_required": [
+          "the word “ChemCam”",
+          "the phrase “obtained both”"
+        ],
+        "confirm": "Exactly. LIBS is a laser-based spectroscopy measurement used by ChemCam in active and passive modes.",
+        "miss_explanation": "The passage says ChemCam obtained passive spectral and active LIBS measurements."
+      },
+      "two_choices": {
+        "prompt": "What does LIBS refer to in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A visual imaging method that captures high-resolution photographs of the rock surface."
+          },
+          {
+            "key": "B",
+            "text": "A laser-based spectroscopy technique used in both passive and active modes to analyze material."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B aligns with the description of passive spectral and active LIBS measurements.",
+        "why_wrong": "Option A describes a camera function not mentioned in the text."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the entire passage, what are buttes, and why does the team focus on them?",
+      "watch_for": "Combine the definition of buttes with the reason given for studying them.",
+      "target_clue": "They are all focused on the two buttes that have drawn a long-standing interest of the team for the various sedimentary structures and textures they reveal: Mishe Mokwa and Cordillera.",
+      "coaching_guidance": "Accept any answer that says buttes are elevated landforms and that the team studies them because they expose sedimentary structures and textures. If a response mentions only one of those ideas, prompt them to include the other.",
+      "grading": {
+        "core_idea": "Buttes are elevated landforms, and the team focuses on them because they reveal sedimentary structures and textures.",
+        "accept_ideas": [
+          "They are raised geological features that the team examines for the sedimentary structures and textures they display.",
+          "Buttes are high-standing landforms; the team studies them to learn about the sedimentary layers and surface textures they expose.",
+          "The passage describes buttes as prominent landforms of interest because they show various sedimentary structures and textures."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the nature of the feature",
+            "terms": [
+              "buttes",
+              "elevated",
+              "landform"
+            ]
+          },
+          {
+            "label": "the scientific interest",
+            "terms": [
+              "sedimentary",
+              "structures",
+              "textures"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "target “Pacaya”",
+              "measurement"
+            ],
+            "note": "These refer to a different measurement target, not to buttes."
+          },
+          {
+            "terms": [
+              "LIBS",
+              "measurements"
+            ],
+            "note": "These describe a technique, not the reason for studying buttes."
+          }
+        ],
+        "not_required": [
+          "the specific names Mishe Mokwa and Cordillera",
+          "the phrase “long-standing interest of the team”"
+        ],
+        "confirm": "Correct. Buttes are elevated landforms, and the team studies them because they reveal sedimentary structures and textures.",
+        "miss_explanation": "The passage says the team focuses on the two buttes because they show various sedimentary structures and textures."
+      },
+      "two_choices": {
+        "prompt": "Which statement best captures the meaning of “buttes” and the team’s reason for studying them?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Buttes are elevated landforms, and the team examines them because they expose sedimentary structures and textures."
+          },
+          {
+            "key": "B",
+            "text": "Buttes are small pebbles, and the team collects them to test their composition."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A directly reflects the passage’s description of buttes and why they are of interest.",
+        "why_wrong": "Option B mischaracterizes buttes as pebbles, which is not supported by the text."
+      }
+    }
+  ]
+}

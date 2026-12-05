@@ -179,6 +179,53 @@ class TestSourceRanker(unittest.TestCase):
                 self.assertTrue(src["license"])
                 self.assertTrue(src["source_url"].startswith("https://"))
 
+    def test_locked_wave1_exports_disjoint_rung2_slots(self):
+        from coach.catalog import parse_rung_seq
+
+        raw = _sample_paragraphs()
+        parts = slice_paragraphs_into_parts(raw, num_parts=3)
+        entry_w1 = {
+            "candidate_id": "cid_w1",
+            "title": "Wave One Passage",
+            "attribution": "NOAA Ocean Service (2024).",
+            "source_url": "https://oceanservice.noaa.gov/w1",
+            "license": "Public Domain (U.S. Government Work)",
+            "genre": "science",
+            "author_key": "noaa",
+            "matching_bands": [7],
+            "recommended_band": 7,
+            "recommended_skills": ["vocab"],
+            "keep": True,
+            "composite_score": 4.6,
+            "skill_focus": "Context clues.",
+            "passage": parts,
+        }
+        entry_w2 = {
+            **entry_w1,
+            "candidate_id": "cid_w2",
+            "title": "Wave Two Passage",
+            "source_url": "https://oceanservice.noaa.gov/w2",
+            "author_key": "nasa",
+            "composite_score": 4.4,
+        }
+        m1, _ = build_wave_manifest([entry_w1, entry_w2], wave=1, bands=(7,))
+        self.assertEqual(len(m1["sources"]), 1)
+        self.assertEqual(m1["sources"][0]["title"], "Wave One Passage")
+
+        m2, counts2 = build_wave_manifest(
+            [entry_w1, entry_w2],
+            wave=2,
+            bands=(7,),
+            locked_wave1_sources=m1["sources"],
+        )
+        self.assertEqual(len(m2["sources"]), 1)
+        s2 = m2["sources"][0]
+        self.assertEqual(s2["title"], "Wave Two Passage")
+        self.assertEqual(s2["band_label"], "Band 7.2")
+        self.assertEqual(s2["lesson_id"], "vocab_band_7_2_0107")
+        self.assertEqual(parse_rung_seq(s2["lesson_id"]), 7)
+        self.assertEqual(counts2[(7, "vocab")], 1)
+
     def test_format_source_notice_displays_cc_license_without_duplicating_pd(self):
         cc_notice = format_source_notice({
             "attribution": "Smith, A. 'How Coral Reefs Heal.' Frontiers for Young Minds (2023).",

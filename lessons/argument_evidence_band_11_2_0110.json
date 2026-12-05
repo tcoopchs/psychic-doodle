@@ -1,0 +1,363 @@
+{
+  "schema_version": 5,
+  "lesson_id": "argument_evidence_band_11_2_0110",
+  "meta": {
+    "title": "From Tacitus's \"Agricola\" (Calgacus's Speech Before Mons Graupius)",
+    "skill": "argument_evidence",
+    "skill_name": "Evaluating Claims & Evidence",
+    "target_grade": 11,
+    "band_label": "Band 11.2",
+    "learning_goal": "Students will identify the speaker’s central claim about Roman oppression and locate the textual evidence that supports it across the three passages.",
+    "skill_frame": "Evaluating Claims & Evidence: pinpoint a claim and the concrete details that back it up.",
+    "attribution": "Tacitus, Publius Cornelius. Agricola. Translated by Alfred John Church and William Jackson Brodribb (1877). Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/Agricola",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "\"Whenever I consider the origin of this war and the necessities of our position, I have a sure confidence that this day, and this union of yours, will be the beginning of freedom to the whole of Britain. To all of us slavery is a thing unknown; there are no lands beyond us, and even the sea is not safe, menaced as we are by a Roman fleet. And thus in war and battle, in which the brave find glory, even the coward will find safety. Former contests, in which, with varying fortune, the Romans were resisted, still left in us a last hope of succour, inasmuch as being the most renowned nation of Britain, dwelling in the very heart of the country, and out of sight of the shores of the conquered, we could keep even our eyes unpolluted by the contagion of slavery. To us who dwell on the uttermost confines of the earth and of freedom, this remote sanctuary of Britain's glory has up to this time been a defence. Now, however, the furthest limits of Britain are thrown open, and the unknown always passes for the marvellous. But there are no tribes beyond us, nothing indeed but waves and rocks, and the yet more terrible Romans, from whose oppression escape is vainly sought by obedience and submission. Robbers of the world, having by their universal plunder exhausted the land, they rifle the deep. If the enemy be rich, they are rapacious; if he be poor, they lust for dominion; neither the east nor the west has been able to satisfy them. Alone among men they covet with equal eagerness poverty and riches. To robbery, slaughter, plunder, they give the lying name of empire; they make a solitude and call it peace. (Latin)",
+    "part_2": "\"Nature has willed that every man's children and kindred should be his dearest objects. Yet these are torn from us by conscriptions to be slaves elsewhere. Our wives and our sisters, even though they may escape violation from the enemy, are dishonoured under the names of friendship and hospitality. Our goods and fortunes they collect for their tribute, our harvests for their granaries. Our very hands and bodies, under the lash and in the midst of insult, are worn down by the toil of clearing forests and morasses. Creatures born to slavery are sold once for all, and are, moreover, fed by their masters; but Britain is daily purchasing, is daily feeding, her own enslaved people. And as in a household the last comer among the slaves is always the butt of his companions, so we in a world long used to slavery, as the newest and the most contemptible, are marked out for destruction. We have neither fruitful plains, nor mines, nor harbours, for the working of which we may be spared. Valour, too, and high spirit in subjects, are offensive to rulers; besides, remoteness and seclusion, while they give safety, provoke suspicion. Since then you cannot hope for quarter, take courage, I beseech you, whether it be safety or renown that you hold most precious. Under a woman's leadership the Brigantes were able to burn a colony, to storm a camp, and had not success ended in supineness, might have thrown off the yoke. Let us, then, a fresh and unconquered people, never likely to abuse our freedom, show forthwith at the very first onset what heroes Caledonia has in reserve. (Latin)",
+    "part_3": "\"Do you suppose that the Romans will be as brave in war as they are licentious in peace? To our strifes and discords they owe their fame, and they turn the errors of an enemy to the renown of their own army, an army which, composed as it is of every variety of nations, is held together by success and will be broken up by disaster. These Gauls and Germans, and, I blush to say, these numerous Britons, who, though they lend their lives to support a stranger's rule, have been its enemies longer than its subjects, you cannot imagine to be bound by fidelity and affection. Fear and terror there certainly are, feeble bonds of attachment; remove them, and those who have ceased to fear will begin to hate. All the incentives to victory are on our side. The Romans have no wives to kindle their courage; no parents to taunt them with flight; many have either no country or one far away. Few in number, dismayed by their ignorance, looking around upon a sky, a sea, and forests which are all unfamiliar to them; hemmed in, as it were, and enmeshed, the gods have delivered them into our hands. Be not frightened by idle display, by the glitter of gold and of silver, which can neither protect nor wound. In the very ranks of the enemy we shall find our own forces. Britons will acknowledge their own cause; Gauls will remember past freedom; the other Germans will abandon them, as but lately did the Usipii. Behind them there is nothing to dread. The forts are ungarrisoned; the colonies in the hands of aged men; what with disloyal subjects and oppressive rulers, the towns are ill-affected and rife with discord. On the one side you have a general and an army; on the other, tribute, the mines, and all the other penalties of an enslaved people. Whether you endure these for ever, or instantly avenge them, this field is to decide. Think, therefore, as you advance to battle, at once of your ancestors and of your posterity.\" (Latin)"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does the speaker assert about the Romans’ character, and which passage sentences supply the evidence for that assertion?",
+      "watch_for": "Look for a statement that labels the Romans and the descriptive language that follows it.",
+      "target_clue": "Robbers of the world, having by their universal plunder exhausted the land, they rifle the deep. ... To robbery, slaughter, plunder, they give the lying name of empire; they make a solitude and call it peace.",
+      "coaching_guidance": "If a student mentions only the label or only the descriptive details, acknowledge what they found and ask them to locate the missing half in the same paragraph.",
+      "grading": {
+        "core_idea": "The speaker claims the Romans are rapacious plunderers, and backs that claim by describing them as world-robbers who disguise robbery as empire and call their oppression peace.",
+        "accept_ideas": [
+          "The speech says the Romans are greedy robbers, and the evidence is the line about them exhausting the land and calling robbery ‘empire’ while calling their solitude peace.",
+          "It asserts that Romans are rapacious, supported by the description of them as world-robbers who label their plunder ‘empire’ and call it peace."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the claim that Romans are rapacious plunderers",
+            "terms": [
+              "rapacious",
+              "plunder",
+              "robbers"
+            ]
+          },
+          {
+            "label": "the evidence that they disguise robbery as empire",
+            "terms": [
+              "empire",
+              "peace",
+              "robbery"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "slaves",
+              "freedom",
+              "Britain"
+            ],
+            "note": "These ideas appear elsewhere in the speech but do not answer the question about the Romans’ character in part 1."
+          }
+        ],
+        "not_required": [
+          "The reference to “the unknown always passes for the marvellous.”",
+          "The phrase “Alone among men they covet with equal eagerness poverty and riches.”"
+        ],
+        "confirm": "You identified the claim that the Romans are rapacious plunderers and the supporting description of them as world-robbers who call their robbery ‘empire’ and label their oppression peace.",
+        "miss_explanation": "The passage says the Romans are rapacious plunderers, and the evidence is the language describing them as world-robbers who disguise robbery as empire and call their oppression peace."
+      },
+      "two_choices": {
+        "prompt": "Which statement captures both the speaker’s claim about the Romans and the textual evidence for it?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The Romans are portrayed as rapacious plunderers; the passage calls them “Robbers of the world… they give the lying name of empire; they make a solitude and call it peace.”"
+          },
+          {
+            "key": "B",
+            "text": "The passage suggests Romans are restrained because the unknown always passes for the marvelous, indicating they limit their aggression."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A repeats the claim that Romans are rapacious plunderers and cites the exact evidence about robbers, empire, and peace.",
+        "why_wrong": "Choice B over-weights the “unknown always passes for the marvellous” sentence as evidence of Roman restraint, which does not reflect the speaker’s claim."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does the speaker describe the way Roman rule affects Caledonian families and labor, and which lines illustrate those effects?",
+      "watch_for": "Find the sentences that talk about conscription, tribute, and forced toil.",
+      "target_clue": "Yet these are torn from us by conscriptions to be slaves elsewhere. ... Our goods and fortunes they collect for their tribute, our harvests for their granaries. ... Our very hands and bodies, under the lash and in the midst of insult, are worn down by the toil of clearing forests and morasses.",
+      "coaching_guidance": "Validate any mention of family loss or forced labor, then prompt the student to add the missing detail from the same paragraph.",
+      "grading": {
+        "core_idea": "The speaker says Roman domination tears families apart, seizes goods as tribute, and forces Caledonians into hard labor, and he supports this with examples of conscription, tribute collection, and forest-clearing toil.",
+        "accept_ideas": [
+          "He claims Romans enslave people, take their possessions for tribute, and make them clear forests; the passage cites conscriptions, tribute on goods and harvests, and labor under the lash.",
+          "The speech states that Roman rule separates families, confiscates wealth, and imposes exhausting work, as shown by the lines about conscriptions, tribute, and forced forest clearing."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the claim about family loss and forced labor",
+            "terms": [
+              "conscriptions",
+              "slaves",
+              "labor"
+            ]
+          },
+          {
+            "label": "the evidence of tribute and toil",
+            "terms": [
+              "tribute",
+              "granaries",
+              "forest",
+              "lash"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Brigantes",
+              "woman's leadership",
+              "burn a colony"
+            ],
+            "note": "These refer to a later example of resistance, not the specific Roman exploitation described in part 2."
+          }
+        ],
+        "not_required": [
+          "The statement that Britain is “daily purchasing, is daily feeding, her own enslaved people.”",
+          "The observation that “the last comer among the slaves is always the butt of his companions.”"
+        ],
+        "confirm": "You noted the claim that Romans tear families apart, seize tribute, and force hard labor, and you pointed to the lines about conscriptions, tribute on goods and harvests, and the toil of clearing forests under the lash.",
+        "miss_explanation": "The passage says Roman rule tears families from conscription, takes goods for tribute, and forces Caledonians to labor clearing forests, as shown by the quoted sentences."
+      },
+      "two_choices": {
+        "prompt": "Which answer correctly combines the speaker’s claim about Roman exploitation with the textual support?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The speaker points to the Brigantes burning a colony under a woman's leadership as the main proof of Roman exploitation."
+          },
+          {
+            "key": "B",
+            "text": "The Romans tear families from conscription, seize tribute, and force hard labor; the passage cites conscriptions, tribute on goods and harvests, and toil clearing forests under the lash."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B accurately repeats the claim and the supporting lines about conscriptions, tribute, and forced forest work.",
+        "why_wrong": "Choice A treats the Brigantes example as the primary evidence, which misreads the passage."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What criticism does the speaker levy against the Romans’ courage in war versus peace, and which excerpts back that criticism?",
+      "watch_for": "Locate the rhetorical question about Roman bravery and the description of their personal ties (or lack thereof).",
+      "target_clue": "Do you suppose that the Romans will be as brave in war as they are licentious in peace? ... The Romans have no wives to kindle their courage; no parents to taunt them with flight; many have either no country or one far away.",
+      "coaching_guidance": "If a student mentions only the rhetorical question or only the lack-of-ties detail, acknowledge it and ask for the other piece from the same paragraph.",
+      "grading": {
+        "core_idea": "The speaker questions whether Romans can be brave in war when they are licentious in peace, and supports this by noting that they lack wives, parents, and a homeland to motivate them.",
+        "accept_ideas": [
+          "He asks if Romans will be as brave in battle as they are indulgent in peace, then points out they have no wives, parents, or country to spur courage.",
+          "The speech challenges Roman bravery by contrasting their licentious peace with war, citing their lack of family ties and homeland as evidence."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the claim about Roman bravery versus licentious peace",
+            "terms": [
+              "brave",
+              "licentious",
+              "peace"
+            ]
+          },
+          {
+            "label": "the evidence of missing family and homeland",
+            "terms": [
+              "wives",
+              "parents",
+              "country"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Gauls",
+              "Germans",
+              "Usipii"
+            ],
+            "note": "These groups are mentioned later in the passage but do not directly support the claim about Roman courage."
+          }
+        ],
+        "not_required": [
+          "The line about “the forts are ungarrisoned.”",
+          "The description of “the gods have delivered them into our hands.”"
+        ],
+        "confirm": "You identified the speaker’s challenge to Roman bravery and the supporting detail that Romans lack wives, parents, and a country to inspire courage.",
+        "miss_explanation": "The passage questions Roman bravery in war versus licentious peace and backs it with the claim that Romans have no wives, parents, or homeland to motivate them."
+      },
+      "two_choices": {
+        "prompt": "Which statement accurately reflects the speaker’s criticism of Roman courage and its supporting evidence?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The speaker doubts Roman bravery in war because they are licentious in peace, noting they have no wives, parents, or country to spur them."
+          },
+          {
+            "key": "B",
+            "text": "The speaker cites the line “the gods have delivered them into our hands” as proof that Romans are cowardly."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A repeats the rhetorical question about bravery versus licentious peace and cites the lack of wives, parents, and country as evidence.",
+        "why_wrong": "Choice B misreads the passage by using the “gods have delivered them” line as evidence of cowardice."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How does the speaker portray the Romans’ military organization, and which lines from the passage illustrate that portrayal?",
+      "watch_for": "Find the description of the army’s composition and its vulnerability.",
+      "target_clue": "an army which, composed as it is of every variety of nations, is held together by success and will be broken up by disaster. ... The forts are ungarrisoned; the colonies in the hands of aged men; what with disloyal subjects and oppressive rulers, the towns are ill-affected and rife with discord.",
+      "coaching_guidance": "If a student mentions only the mixed-nation composition or only the fort weakness, prompt them to add the other detail from the same paragraph.",
+      "grading": {
+        "core_idea": "The speaker depicts the Roman army as a patchwork of many peoples that stays together only while successful and will collapse under disaster, and he backs this with the observation that forts are unmanned and colonies are poorly governed.",
+        "accept_ideas": [
+          "He says the Roman army is made of many nations, held together by success and liable to break, and notes the forts are ungarrisoned and colonies are run by aged men.",
+          "The speech describes the army as a mixed-nation force that depends on victory and will fall apart, supported by the fact that forts are empty and colonies are mismanaged."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the claim about the army’s mixed composition and fragility",
+            "terms": [
+              "variety",
+              "nations",
+              "disaster",
+              "army",
+              "mixed"
+            ]
+          },
+          {
+            "label": "the evidence of unmanned forts and weak colonies",
+            "terms": [
+              "ungarrisoned",
+              "aged",
+              "discord",
+              "forts",
+              "colonies"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Britons",
+              "Gauls",
+              "Germans"
+            ],
+            "note": "These groups are listed as potential allies, not as evidence of Roman military weakness."
+          }
+        ],
+        "not_required": [
+          "The statement that “the gods have delivered them into our hands.”",
+          "The remark about “the forts are ungarrisoned” alone without the army composition."
+        ],
+        "confirm": "You captured the speaker’s view that the Roman army is a fragile mix of peoples and the supporting detail that forts are unmanned and colonies are run by aged men, creating discord.",
+        "miss_explanation": "The passage says the Roman army is a mixed-nation force held together by success and prone to collapse, and it points to unmanned forts and poorly governed colonies as evidence."
+      },
+      "two_choices": {
+        "prompt": "Which option correctly combines the claim about the Roman army’s composition with the supporting detail about its forts and colonies?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The mixed-nation composition of the Roman army proves its strength and loyalty, showing that diverse troops unite under a common cause."
+          },
+          {
+            "key": "B",
+            "text": "The Roman army is a mixed-nation force that stays together only while successful; the forts are ungarrisoned and colonies are run by aged men, creating discord."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B repeats the claim about a mixed-nation army and the evidence of empty forts and weak colonies.",
+        "why_wrong": "Choice A misreads the passage by claiming the mixed composition demonstrates strength and loyalty."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the overall argument the Caledonian speaker makes about Roman rule and Caledonian resistance, and cite at least one piece of evidence from each part of the passage that supports this argument.",
+      "watch_for": "Identify the central claim about Roman oppression and the call for Caledonian unity, then locate a supporting detail from part 1, part 2, and part 3.",
+      "target_clue": "Robbers of the world, having by their universal plunder exhausted the land, they rifle the deep. ... Yet these are torn from us by conscriptions to be slaves elsewhere. ... Do you suppose that the Romans will be as brave in war as they are licentious in peace? ... The Romans have no wives to kindle their courage; no parents to taunt them with flight; many have either no country or one far away.",
+      "coaching_guidance": "If a student mentions only the claim or only a subset of the evidence, praise the part they have and ask them to add the missing pieces from the other sections.",
+      "grading": {
+        "core_idea": "The speaker argues that Roman rule is a violent, enslaving empire that robs and oppresses the Britons, and therefore the Caledonians must unite and fight to secure freedom, a point illustrated by examples of Roman plunder (part 1), forced conscription and tribute (part 2), and Roman cowardice and lack of ties (part 3).",
+        "accept_ideas": [
+          "He says Romans are rapacious plunderers who enslave Britons, and calls for Caledonian unity; evidence includes the “robbers of the world” line, the conscription and tribute description, and the note that Romans have no wives or country.",
+          "The speech claims Roman oppression—plunder, slavery, and fear—demands Caledonian resistance; supporting details are the robbery-as-empire passage, the conscription-and-tribute excerpt, and the criticism of Roman courage and missing family ties."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the claim that Roman rule is an oppressive, enslaving empire",
+            "terms": [
+              "plunder",
+              "slaves",
+              "oppression"
+            ]
+          },
+          {
+            "label": "the claim that Caledonians must unite to achieve freedom",
+            "terms": [
+              "union",
+              "freedom",
+              "courage"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Brigantes",
+              "woman's leadership",
+              "burn a colony"
+            ],
+            "note": "These detail a specific resistance episode but do not serve as the overarching argument about Roman oppression."
+          }
+        ],
+        "not_required": [
+          "The line about “the unknown always passes for the marvellous.”",
+          "The observation that “the forts are ungarrisoned.”"
+        ],
+        "confirm": "You identified the central argument that Roman rule is an oppressive empire and that Caledonians must unite for freedom, and you supplied evidence from each part of the passage.",
+        "miss_explanation": "The passage argues that Roman rule is a violent, enslaving empire and calls for Caledonian unity to secure freedom, supported by the robbery-as-empire line (part 1), the conscription-and-tribute description (part 2), and the criticism of Roman cowardice and lack of ties (part 3)."
+      },
+      "two_choices": {
+        "prompt": "Which answer best reflects the speaker’s overall argument and the three pieces of textual support?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The speech claims Roman rule is a rapacious, enslaving empire and urges Caledonian unity for freedom; evidence includes the “robbers of the world” line, the conscription-and-tribute passage, and the note that Romans lack wives, parents, and a country."
+          },
+          {
+            "key": "B",
+            "text": "The central claim is that Roman rule is a remote sanctuary, as the passage says the furthest limits of Britain are thrown open, providing safety."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A restates the claim about Roman oppression and the call for unity, and it cites the robbery, conscription/tribute, and lack-of-ties evidence from the three parts.",
+        "why_wrong": "Choice B misreads the passage by using only the “remotest sanctuary” sentence as the central claim."
+      }
+    }
+  ]
+}

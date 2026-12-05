@@ -1,0 +1,352 @@
+{
+  "schema_version": 5,
+  "lesson_id": "main_idea_band_10_2_0111",
+  "meta": {
+    "title": "Boosting Brain Waves Improves Memory",
+    "skill": "main_idea",
+    "skill_name": "Central Idea & Summarizing",
+    "target_grade": 10,
+    "band_label": "Band 10.2",
+    "learning_goal": "Students will identify how the passage builds a claim that entraining theta brainwaves can improve memory, using evidence from the text.",
+    "skill_frame": "Main-idea synthesis: trace definitions, method, prior finding, and hypothesis.",
+    "attribution": "Richard J. Addante, Mairy Yousif, Rosemarie Valencia et al.. \"BOOSTING BRAIN WAVES IMPROVES MEMORY.\" Frontiers for Young Minds (2021).",
+    "source_url": "https://doi.org/10.3389/frym.2021.605677",
+    "license": "CC BY 4.0 (Frontiers for Young Minds)"
+  },
+  "passage": {
+    "part_1": "Remembering is important for everyday life. It helps us with lots of things, such as remembering to do homework or knowing the answers for a test. Most times forgetting is normal, but occasionally it can be caused by damage to the brain or certain diseases. Our experiments studied the long-term version of memory, which includes things like remembering your first day of school or a friend’s birthday party. These memories happen in the brain due to the activity patterns of brain cells in different brain areas, working together to remember. The brain cells, called neurons, send electrical signals back and forth in just the right sequences, like friends throwing a ball back and forth. The brain is made of millions of neurons, and their patterns of electrical activity are called brainwaves. Brain waves are like waves at the beach: they can be big or small, and fast or slow. The speed of the brain waves is called frequency, measured in a unit called hertz (Hz). Hertz tells us how many times the brain waves happen in 1 s. But to make it easier, brain waves are usually referred to by names. One of the slowest brainwaves is called theta and it occurs four to eight times per second (4–8 Hz). Theta happens while people are very relaxed or during sleep. A faster brainwave, called beta, occurs twelve to sixteen times per second (12–16 Hz). Beta is usually found when people are awake and conscious.",
+    "part_2": "Cells within the nervous system, including cells in the brain and the spinal cord, that send (and receive) electrical messages with other cells.\n\nThe basic unit of measure for frequency, or how many times a signal (or wave) happens in a second. It is abbreviated as (Hz).\n\nSlow brainwaves, with a frequency of 4–6 Hz, which are common in sleep, relaxation, and deep meditation.\n\nFast brainwaves, with a frequency of 12–16 Hz, which are commonly associated with being awake and conscious.\n\nThe rhythmic patterns of brain activity can be changed through a process known as entrainment. That is, we can train the brain to work at different frequencies. This is like getting a musical band to play together at a faster or slower speed, or like tuning into a specific radio station. Entrainment works by giving the brain inputs, like sounds and lights, at the frequency we want it to be in. We can do this using goggles that flicker lights at the exact frequencies that we want the brain to be in, or we can use headphones to play sounds (beeps) at just the right frequency. These methods can entrain the brain without hurting it.",
+    "part_3": "Synchronization of brainwaves with external stimuli, which can include pulses of light and sound at specific frequencies. Entrainment guides the brain gently and safely into specific brain wave patterns.\n\nIn our study, we wanted to see if entrainment could improve memory by boosting the theta waves. We got the idea to do this because our prior studies had shown that theta waves happen just before a person remembers something correctly []. This was surprising and exciting to scientists, because our finding meant it could be possible to improve a person’s memory by changing the brain activity happening right before remembering—imagine that! Could boosting theta waves actually improve what people remember? We predicted that boosting theta waves by audio-visual entrainment would result in improved memory."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the passage define neurons and their role in creating brainwaves?",
+      "watch_for": "Notice the description of cells that send electrical signals and how their activity becomes brainwaves.",
+      "target_clue": "The brain cells, called neurons, send electrical signals back and forth in just the right sequences, like friends throwing a ball back and forth. ... One of the slowest brainwaves is called theta and it occurs four to eight times per second (4–8 Hz).",
+      "coaching_guidance": "Accept any concise answer that says neurons are brain cells that send electrical signals and that the coordinated activity of many neurons forms brainwaves such as theta and beta. If a response only mentions the beach-wave analogy, mark it off-target and prompt the student to address the definition of neurons and brainwaves.",
+      "grading": {
+        "core_idea": "Neurons are brain cells that send electrical signals, and their coordinated activity creates brainwaves.",
+        "accept_ideas": [
+          "neurons send electrical signals",
+          "their coordinated activity forms brainwaves",
+          "brainwaves like theta and beta arise from many neurons"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "neurons send signals",
+            "terms": [
+              "neuron",
+              "electrical",
+              "signal",
+              "send"
+            ]
+          },
+          {
+            "label": "brainwave examples",
+            "terms": [
+              "theta",
+              "beta",
+              "frequency"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "relaxed",
+              "sleep"
+            ],
+            "note": "These describe a state of theta activity but do not answer how neurons create brainwaves."
+          }
+        ],
+        "not_required": [
+          "brainwaves are like waves at the beach"
+        ],
+        "confirm": "Correct. The passage explains that neurons send electrical signals and their collective activity is called brainwaves.",
+        "miss_explanation": "The focus of Part 1 is the definition of neurons and the concept of brainwaves, not the specific functions of theta or beta."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the main point of Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Neurons send electrical signals, and their coordinated activity forms brainwaves like theta and beta."
+          },
+          {
+            "key": "B",
+            "text": "Brainwaves are only important when a person is sleeping."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A reflects the passage’s definition of neurons and the formation of brainwaves.",
+        "why_wrong": "Option B limits brainwaves to sleep, which misrepresents the broader definition."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What is entrainment, and how does the passage say it can be achieved?",
+      "watch_for": "Look for the explanation of changing rhythmic brain activity with external inputs.",
+      "target_clue": "The rhythmic patterns of brain activity can be changed through a process known as entrainment. ... Entrainment works by giving the brain inputs, like sounds and lights, at the frequency we want it to be in. We can do this using goggles that flicker lights at the exact frequencies that we want the brain to be in, or we can use headphones to play sounds (beeps) at just the right frequency.",
+      "coaching_guidance": "Accept any answer that identifies entrainment as a method for altering brainwave rhythms by delivering light or sound at a target frequency. If a student only mentions the musical band analogy, note that they need to include the concrete method (goggles or headphones).",
+      "grading": {
+        "core_idea": "Entrainment is the process of changing brainwave rhythms by providing external light or sound stimuli at a desired frequency.",
+        "accept_ideas": [
+          "changing rhythmic patterns with inputs",
+          "using goggles or headphones to deliver specific frequencies",
+          "training the brain to work at a new frequency"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "process definition",
+            "terms": [
+              "change",
+              "rhythmic",
+              "patterns"
+            ]
+          },
+          {
+            "label": "method",
+            "terms": [
+              "light",
+              "sound",
+              "goggles",
+              "headphones",
+              "frequency"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "musical band",
+              "radio station"
+            ],
+            "note": "These analogies illustrate entrainment but are not the concrete method described."
+          }
+        ],
+        "not_required": [
+          "the basic unit of measure for frequency"
+        ],
+        "confirm": "Right. The passage describes entrainment as altering brain activity with light or sound at a target frequency.",
+        "miss_explanation": "Part 2 focuses on defining entrainment and the practical ways (goggles, headphones) to achieve it."
+      },
+      "two_choices": {
+        "prompt": "Which statement best reflects the author’s description of entrainment?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Entrainment is a natural process that occurs without any external inputs."
+          },
+          {
+            "key": "B",
+            "text": "Entrainment changes brainwave rhythms by delivering light or sound at the desired frequency, using tools such as flickering goggles or beeping headphones."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B accurately captures the definition and method; Option A incorrectly claims entrainment needs no external input.",
+        "why_wrong": "Option A contradicts the passage, which explicitly states that entrainment works by giving the brain external light or sound inputs."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "According to the authors, what prior observation links theta waves to memory performance?",
+      "watch_for": "Identify the earlier study result that connects theta activity with successful recall.",
+      "target_clue": "our prior studies had shown that theta waves happen just before a person remembers something correctly [].",
+      "coaching_guidance": "Accept any answer that notes the earlier finding: theta waves appear immediately before a correct memory retrieval. If a response focuses only on the prediction, prompt the student to reference the prior observation.",
+      "grading": {
+        "core_idea": "Earlier research found that theta waves occur right before a person successfully remembers something.",
+        "accept_ideas": [
+          "theta appears before correct recall",
+          "theta waves happen just before remembering",
+          "theta precedes successful memory"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "theta precedes recall",
+            "terms": [
+              "theta",
+              "before",
+              "remember",
+              "correct",
+              "recall"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "boosting theta waves could improve memory"
+            ],
+            "note": "This is the hypothesis, not the prior observation linking theta to recall."
+          }
+        ],
+        "not_required": [
+          "the surprise and excitement of scientists"
+        ],
+        "confirm": "Correct. The passage cites a previous finding that theta waves happen just before a correct memory.",
+        "miss_explanation": "Part 3 first notes the earlier observation that theta activity precedes successful recall."
+      },
+      "two_choices": {
+        "prompt": "Which sentence best states the earlier finding about theta waves?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Previous studies showed theta waves occur just before a person remembers something correctly."
+          },
+          {
+            "key": "B",
+            "text": "Earlier work demonstrated that beta waves increase during deep sleep."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A directly mirrors the passage’s statement about theta preceding correct recall.",
+        "why_wrong": "Option B introduces beta waves and deep sleep, which are not mentioned in the prior observation."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What hypothesis do the researchers formulate about theta-wave entrainment and memory?",
+      "watch_for": "Focus on the prediction that manipulating theta activity will affect memory outcomes.",
+      "target_clue": "We predicted that boosting theta waves by audio-visual entrainment would result in improved memory.",
+      "coaching_guidance": "Accept any concise statement that the researchers predict that enhancing theta waves through audio-visual entrainment will lead to better memory performance. If a student mentions only the method without the predicted outcome, ask them to include the improvement claim.",
+      "grading": {
+        "core_idea": "The researchers predict that boosting theta waves with audio-visual entrainment will improve memory.",
+        "accept_ideas": [
+          "boosting theta via entrainment improves memory",
+          "enhancing theta waves leads to better recall",
+          "audio-visual entrainment of theta will increase memory performance"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "hypothesis",
+            "terms": [
+              "predict",
+              "boosting",
+              "theta",
+              "improved",
+              "memory"
+            ]
+          },
+          {
+            "label": "method",
+            "terms": [
+              "audio-visual",
+              "entrainment"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "theta waves happen before recall"
+            ],
+            "note": "That is the prior observation, not the new hypothesis."
+          }
+        ],
+        "not_required": [
+          "the rhetorical question \"Could boosting theta waves actually improve what people remember?\""
+        ],
+        "confirm": "Right. The passage states the authors predict that theta-wave boosting via entrainment will enhance memory.",
+        "miss_explanation": "Part 3 moves from the prior observation to a forward-looking prediction about theta entrainment."
+      },
+      "two_choices": {
+        "prompt": "Which of the following captures the researchers’ prediction?",
+        "options": [
+          {
+            "key": "A",
+            "text": "They expect that increasing theta activity with light and sound will lead to better memory performance."
+          },
+          {
+            "key": "B",
+            "text": "They anticipate that altering beta waves will improve attention."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A accurately reflects the hypothesis that boosting theta via audio-visual entrainment should improve memory.",
+        "why_wrong": "Option B introduces beta waves and attention, which are not part of the authors’ claim."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the overall main idea of the passage regarding how the authors argue that boosting brain waves could enhance memory.",
+      "watch_for": "Identify both the foundational explanation of brainwaves and the link between theta entrainment and memory improvement.",
+      "target_clue": "The brain cells, called neurons, send electrical signals back and forth in just the right sequences ... One of the slowest brainwaves is called theta ... The rhythmic patterns of brain activity can be changed through a process known as entrainment ... Entrainment works by giving the brain inputs, like sounds and lights, at the frequency we want it to be in ... our prior studies had shown that theta waves happen just before a person remembers something correctly ... We predicted that boosting theta waves by audio-visual entrainment would result in improved memory.",
+      "coaching_guidance": "Accept any answer that (1) notes that neurons generate brainwaves such as theta, (2) explains that entrainment can adjust these waves with light or sound, (3) cites the prior finding that theta precedes successful recall, and (4) states the prediction that enhancing theta through entrainment should improve memory. Responses missing any of these components should be marked incomplete.",
+      "grading": {
+        "core_idea": "The passage argues that because neurons produce brainwaves, entrainment can deliberately boost theta waves using light and sound, and since theta activity precedes correct recall, enhancing theta should improve memory.",
+        "accept_ideas": [
+          "neurons create brainwaves; entrainment can modify them; theta appears before recall; boosting theta via entrainment is predicted to improve memory",
+          "the authors define brainwaves, describe entrainment with audio-visual cues, link theta to successful remembering, and hypothesize that increasing theta will enhance memory"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "brainwave basics",
+            "terms": [
+              "neuron",
+              "brainwave",
+              "theta",
+              "frequency"
+            ]
+          },
+          {
+            "label": "entrainment hypothesis",
+            "terms": [
+              "entrainment",
+              "boosting",
+              "theta",
+              "memory",
+              "improve"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "beta",
+              "awake",
+              "conscious"
+            ],
+            "note": "Details about beta waves are true but not central to the main argument about theta."
+          }
+        ],
+        "not_required": [
+          "the beach analogy for brainwaves"
+        ],
+        "confirm": "Exactly. The passage builds a case that defining brainwaves, showing how entrainment works, and noting theta’s role before recall together support the prediction that boosting theta will improve memory.",
+        "miss_explanation": "Across all three parts, the authors move from basic definitions to a testable hypothesis linking theta-wave entrainment with better memory."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the passage’s overall claim?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Because neurons generate brainwaves, and entrainment can raise theta activity with light and sound, the authors predict that boosting theta waves will improve memory."
+          },
+          {
+            "key": "B",
+            "text": "The passage suggests that only beta waves are relevant to memory, and entrainment cannot affect theta waves."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A includes the definition of brainwaves, the method of entrainment, the link between theta and recall, and the prediction of memory improvement.",
+        "why_wrong": "Option B misrepresents the passage by focusing on beta waves and denying any effect of entrainment on theta."
+      }
+    }
+  ]
+}

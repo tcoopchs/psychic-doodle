@@ -1,0 +1,334 @@
+{
+  "schema_version": 5,
+  "lesson_id": "main_idea_band_11_2_0111",
+  "meta": {
+    "title": "A Global Rebound for Mangroves",
+    "skill": "main_idea",
+    "skill_name": "Central Idea & Summarizing",
+    "target_grade": 11,
+    "band_label": "Band 11.2",
+    "learning_goal": "Students will locate and articulate the passage’s central claim about the recent global mangrove rebound, its drivers, and its ecological significance.",
+    "skill_frame": "Main-idea identification: pinpoint the core claim and support it with explicit textual evidence.",
+    "attribution": "NASA Science. \"A Global Rebound for Mangroves\" (2026-11-13). U.S. Government work (public domain).",
+    "source_url": "https://science.nasa.gov/earth/earth-observatory/a-global-rebound-for-mangroves/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "Scientists began using satellites to map mangrove forests in the 1970s after the launch of the first Landsat satellite. For decades, the story they told about mangroves was dominated by loss and decline. Research published in Science suggests that the tide has turned.\n\nA global rebound began around 2010, the scientists found, led by the expansion of mangrove forests in Asia, Australia, and South America. The researchers analyzed Landsat imagery collected between 1984 and 2023, looking for signs of changes in the extent and density of mangrove canopy.\n\nThey tallied losses of nearly 3,000 square kilometers (1,200 square miles) between 1984 and 2010, followed by an unexpected increase of nearly 2,000 square kilometers (770 square miles) of mangroves after 2010. They also found that many of today’s mangrove forests have denser, more closed canopies than they did in 2010, a sign of healthier, less degraded forests, particularly in South America.\n\n“Other research groups have mapped and analyzed long-term changes in select regions, but these are the first global mangrove maps that cover such a long period,” said Zhen Zhang, an environmental scientist at Tulane University. “About two-thirds of the expansion was due to mangroves colonizing new areas and the other third due to restoration and regrowth in degraded areas,” he added.",
+    "part_2": "One of the most notable reversals occurred in Southeast Asia—especially Burma. The country lost mangroves rapidly in the 1980s and 1990s due to the expansion of agriculture, aquaculture, and firewood harvesting in coastal areas, but the trend reversed around 2010, when mangrove area began expanding in many places. The authors attribute the turnaround to increased awareness and restoration efforts after the devastating Indian Ocean tsunami in 2004, strengthened legal protections for forests, and high rates of sedimentation that opened up new mudflats for colonization.\n\nThe pair of Landsat images above shows expansion of mangrove forests in Palaw Township in Burma’s Myeik District—an area that has seen both significant regeneration of degraded mangrove forests and the spread of trees into new areas since 2010. In this region, much of the regeneration appears to be occurring in abandoned rice fields (brown) south of the village of Kyauktaung. People on nearby Pyin Bukyi Island, meanwhile, have experimented with conservation projects and tree planting efforts to support mangroves. Despite the gains, deforestation remains a common challenge in Burma, which lost 28.6 percent of its mangrove area between the 1980s and 2010. Since then, the country’s mangrove area has grown about 10 percent.",
+    "part_3": "Mangrove trees are relatively small—averaging about 13 meters (43 feet)—but mighty from an ecological perspective, with mangrove ecosystems storing up to four times as much carbon as taller inland tropical forests. The trees play an important role in protecting coastal communities from erosion and storm surges, and their distinctive stilt-like roots provide habitat and vital nursery grounds for fish, shrimp, crabs, and other marine life.\n\nIn several areas, such as around the mouth of the Amazon River and in northern Australia, extensive deposition of sediment has created new mudflats that mangroves have successfully colonized, contributing to steady increases in each of these regions since the 1990s. At the northern and southern edges of their range, including the southeastern U.S., warming temperatures and fewer freezes have also allowed mangroves to push into areas that were previously too cold, Zhang explained."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "According to the study, how did mangrove area change after 2010?",
+      "watch_for": "Find the figure that describes growth rather than loss.",
+      "target_clue": "They tallied losses of nearly 3,000 square kilometers (1,200 square miles) between 1984 and 2010, followed by an unexpected increase of nearly 2,000 square kilometers (770 square miles) of mangroves after 2010.",
+      "coaching_guidance": "Accept any concise answer that notes an increase of about 2,000 km² of mangrove forest after 2010. Responses that focus only on the earlier loss are off-target.",
+      "grading": {
+        "core_idea": "Mangrove area grew by roughly 2,000 km² after 2010 following earlier losses.",
+        "accept_ideas": [
+          "increase after 2010",
+          "post-2010 rebound of about 2,000 km²",
+          "gain of nearly 2,000 km²"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "post-2010 increase",
+            "terms": [
+              "increase",
+              "2,000",
+              "km²",
+              "post-2010"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "loss",
+              "3,000",
+              "kilometers"
+            ],
+            "note": "The earlier loss is mentioned but does not answer the question about the change after 2010."
+          }
+        ],
+        "not_required": [
+          "the exact years 1984 and 2010"
+        ],
+        "confirm": "Correct. The passage reports an unexpected increase of nearly 2,000 km² of mangroves after 2010.",
+        "miss_explanation": "The focus of Part 1 is the shift from loss to growth, not the magnitude of the earlier loss."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the main change in mangrove area reported for the period after 2010?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Mangrove area grew by about 2,000 km² after 2010 following earlier losses."
+          },
+          {
+            "key": "B",
+            "text": "Mangrove area remained roughly the same after 2010, with no notable change."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "All evidence in Part 1 points to a post-2010 increase of nearly 2,000 km².",
+        "why_wrong": "The passage states the opposite—that mangroves expanded—not that they stayed the same."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What factors do the authors attribute to the mangrove turnaround in Burma?",
+      "watch_for": "Identify the combination of social and physical factors mentioned after 2004.",
+      "target_clue": "The authors attribute the turnaround to increased awareness and restoration efforts after the devastating Indian Ocean tsunami in 2004, strengthened legal protections for forests, and high rates of sedimentation that opened up new mudflats for colonization.",
+      "coaching_guidance": "Accept any answer that cites the post-tsunami awareness, new legal safeguards, and sediment-driven mudflat creation. Answers that mention only one of these elements miss part of the claim.",
+      "grading": {
+        "core_idea": "The reversal in Burma is linked to post-2004 tsunami awareness, stronger forest laws, and sedimentation that created new colonization sites.",
+        "accept_ideas": [
+          "awareness after the 2004 tsunami plus legal protection and sediment-driven mudflats",
+          "post-tsunami restoration, stricter laws, and new mudflats from sediment"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "causes of reversal",
+            "terms": [
+              "awareness",
+              "tsunami",
+              "legal",
+              "protection",
+              "sedimentation",
+              "mudflats"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "deforestation",
+              "28.6",
+              "percent",
+              "lost"
+            ],
+            "note": "The statistic about past loss is factual but does not explain the recent turnaround."
+          }
+        ],
+        "not_required": [
+          "the color of abandoned rice fields (brown)"
+        ],
+        "confirm": "Right. The passage cites tsunami-driven awareness, stronger legal safeguards, and sediment-created mudflats as the main drivers of Burma’s mangrove recovery.",
+        "miss_explanation": "While the passage also notes ongoing deforestation, the central claim about the reversal focuses on awareness, law, and sedimentation."
+      },
+      "two_choices": {
+        "prompt": "What primary factors do the authors cite for the mangrove recovery in Burma?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Recovery resulted mainly from increased logging and coastal development."
+          },
+          {
+            "key": "B",
+            "text": "Increased awareness after the 2004 tsunami, strengthened legal protections, and sediment-driven new mudflats."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B directly reflects the three factors listed in Part 2.",
+        "why_wrong": "Option A contradicts the passage, which describes loss from agriculture and firewood, not recovery."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "List the ecological benefits of mangrove forests mentioned in the passage.",
+      "watch_for": "Focus on the specific functions and comparisons the author makes.",
+      "target_clue": "mangrove ecosystems storing up to four times as much carbon as taller inland tropical forests. ... The trees play an important role in protecting coastal communities from erosion and storm surges, and their distinctive stilt-like roots provide habitat and vital nursery grounds for fish, shrimp, crabs, and other marine life.",
+      "coaching_guidance": "Accept any answer that mentions high carbon storage and the protective/habitat roles. Details about tree height alone are not sufficient.",
+      "grading": {
+        "core_idea": "Mangroves store up to four times more carbon than inland forests and protect coasts while providing nursery habitat for marine species.",
+        "accept_ideas": [
+          "high carbon storage and coastal protection",
+          "four-fold carbon storage plus habitat for fish and shrimp"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "ecological benefits",
+            "terms": [
+              "four times",
+              "up to four times",
+              "protecting",
+              "nursery"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "average",
+              "13 meters",
+              "43 feet"
+            ],
+            "note": "The average height of mangrove trees is factual but does not address the ecological advantages asked for."
+          }
+        ],
+        "not_required": [
+          "the exact height measurement of 13 meters (43 feet)"
+        ],
+        "confirm": "Correct. The passage emphasizes mangroves’ exceptional carbon storage and their role in coastal protection and marine nursery habitats.",
+        "miss_explanation": "Mentioning only the trees’ size misses the core ecological functions described."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the ecological advantages of mangroves described in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Mangroves store less carbon than inland forests but provide some habitat."
+          },
+          {
+            "key": "B",
+            "text": "They store up to four times more carbon than inland forests and protect coasts while offering nursery habitats for marine life."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B directly reflects the carbon-storage comparison and the protective/habitat functions.",
+        "why_wrong": "Option A misstates the carbon storage claim and understates the habitat role."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "How do the scientists quantify the contributions to global mangrove expansion?",
+      "watch_for": "Identify the proportionate contributions mentioned.",
+      "target_clue": "About two-thirds of the expansion was due to mangroves colonizing new areas and the other third due to restoration and regrowth in degraded areas,” he added.",
+      "coaching_guidance": "Accept any answer that notes roughly two-thirds from new colonization and one-third from restoration. Answers that give only one component are incomplete.",
+      "grading": {
+        "core_idea": "Approximately two-thirds of the expansion comes from colonizing new areas, while one-third results from restoration.",
+        "accept_ideas": [
+          "most expansion from new colonization, rest from restoration",
+          "two-thirds new areas, one-third restored degraded sites"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "expansion sources",
+            "terms": [
+              "two-thirds",
+              "colonizing",
+              "new areas",
+              "one-third",
+              "restoration"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "story",
+              "loss",
+              "decline"
+            ],
+            "note": "The earlier narrative about loss and decline is true but does not answer the question about sources of expansion."
+          }
+        ],
+        "not_required": [
+          "the launch of the first Landsat satellite"
+        ],
+        "confirm": "Right. The passage splits the expansion into roughly two-thirds new colonization and one-third restoration.",
+        "miss_explanation": "Focusing only on the total increase ignores the important breakdown of its causes."
+      },
+      "two_choices": {
+        "prompt": "Which statement accurately reflects how the expansion is apportioned?",
+        "options": [
+          {
+            "key": "A",
+            "text": "About two-thirds of the expansion came from colonizing new areas and the remaining third from restoration."
+          },
+          {
+            "key": "B",
+            "text": "The expansion was entirely due to natural regrowth in previously degraded mangrove forests."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A mirrors the exact proportion given by the researchers.",
+        "why_wrong": "Option B ignores the colonization component and contradicts the passage."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the passage’s central claim about the recent global mangrove trend, its drivers, and its broader significance.",
+      "watch_for": "Combine the rebound, the mechanisms behind it, and the ecological outcomes described.",
+      "target_clue": "A global rebound began around 2010, the scientists found, led by the expansion of mangrove forests in Asia, Australia, and South America. ... About two-thirds of the expansion was due to mangroves colonizing new areas and the other third due to restoration and regrowth in degraded areas,” he added. ... mangrove ecosystems storing up to four times as much carbon as taller inland tropical forests. ... The trees play an important role in protecting coastal communities from erosion and storm surges, and their distinctive stilt-like roots provide habitat and vital nursery grounds for fish, shrimp, crabs, and other marine life.",
+      "coaching_guidance": "Accept any concise synthesis that mentions (1) a post-2010 global increase, (2) colonization of new sites plus restoration as the main drivers, and (3) benefits such as denser canopies, high carbon storage, and coastal protection.",
+      "grading": {
+        "core_idea": "Since about 2010, mangrove forests have expanded worldwide, driven mainly by colonizing new areas and by restoration, producing denser canopies and delivering major ecological benefits like high carbon storage and coastal protection.",
+        "accept_ideas": [
+          "post-2010 global rebound fueled by new colonization and restoration, yielding healthier forests and ecosystem services",
+          "the recent increase is due to both expansion into fresh habitats and regrowth in degraded sites, with added carbon and protection benefits"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "drivers of expansion",
+            "terms": [
+              "colonizing",
+              "new",
+              "areas",
+              "restoration",
+              "post-2010"
+            ]
+          },
+          {
+            "label": "ecological benefits",
+            "terms": [
+              "carbon",
+              "storage",
+              "protection",
+              "nursery",
+              "habitat"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "satellites",
+              "1970s",
+              "Landsat"
+            ],
+            "note": "The historical note about satellite mapping is factual but does not address the central claim about recent rebound and its impacts."
+          }
+        ],
+        "not_required": [
+          "the exact percentage of loss between 1984 and 2010"
+        ],
+        "confirm": "Correct. The passage’s main idea is the post-2010 global mangrove rebound driven by colonization and restoration, which creates denser forests and provides carbon storage and coastal protection.",
+        "miss_explanation": "Answers that mention only the increase or only the benefits miss the required two-part synthesis."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the overall claim of the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Since around 2010 mangrove forests have expanded worldwide, driven mainly by colonizing new sites and restoration, resulting in denser canopies, high carbon storage, and coastal protection."
+          },
+          {
+            "key": "B",
+            "text": "Mangrove loss continues globally with few benefits, despite some local planting projects."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A reflects the rebound, its drivers, and the ecological outcomes described across all three parts.",
+        "why_wrong": "Option B contradicts the passage’s evidence of a global rebound and the listed benefits."
+      }
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "schema_version": 5,
+  "lesson_id": "argument_evidence_band_6_2_0107",
+  "meta": {
+    "title": "How Do We Measure Sea Level?",
+    "skill": "argument_evidence",
+    "skill_name": "Evaluating Claims & Evidence",
+    "target_grade": 6,
+    "band_label": "Band 6.2",
+    "learning_goal": "Students will explain how scientists determine global sea-level change, the causes and amount of rise, and the strengths and limits of measurement methods using evidence from the passage.",
+    "skill_frame": "Evaluating Claims & Evidence: locate and connect explicit statements to articulate a complete scientific claim.",
+    "attribution": "NASA Climate Kids. \"How Do We Measure Sea Level?.\" NASA Jet Propulsion Laboratory / NASA Science. U.S. Government work (public domain).",
+    "source_url": "https://climatekids.nasa.gov/sea-level/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "For over 30 years, NASA and its partners have measured sea level around the world using satellites. These satellites use an instrument called an altimeter, which measures the height of the ocean’s surface. Scientists then combine this data with information from tidal gauges, or instruments near the shore that track sea level in specific places. Using this data from land and from orbit, scientists can create a global view of sea level and how it is changing.\n\nScientists think about sea level in two different ways. The local sea level is what the sea level is at a specific place compared to the height of the land. The second is the global sea level, which is the average sea level across the entire planet.",
+    "part_2": "Global sea level is linked to Earth’s temperature. When the planet warms, glaciers and ice sheets on land melt and flow into the ocean. This adds water to the ocean, making the sea level rise.\n\nAlso, water expands as it gets warmer. So warm water takes up more space in the ocean – also making the sea level rise.\n\nThese two things combined have raised sea level about 7 to 8 inches (about 16 to 21 centimeters) since 1900.\n\nHowever, global sea level rise impacts each location differently. That’s because other factors change local sea level. These include things like, if the land is slowly moving up or down, or if there are changes in ocean currents. Another factor is how close the location is to melting glaciers and ice sheets. These changes can mean that local sea levels may be rising more or less than the global sea level.",
+    "part_3": "There are two main ways that sea level is measured. Local sea levels are often measured by instruments called tide gauges. These measure changes in sea level compared to the land next to it. They are very accurate, but are limited to that specific location.\n\nAnother way to measure sea level is from space. These observations are used to measure the sea level across the entire planet, including in hard-to-reach places. NASA and its partners have been using satellites to measure sea level from space for over 30 years. They have done this through a series of satellites. The latest satellites taking measurements are Jason-3 and Sentinel-6 Michael Freilich."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How do scientists create a global view of sea level change according to the first paragraph?",
+      "watch_for": "Find the sentence that tells you what data sources are combined and what result that combination produces.",
+      "target_clue": "Scientists then combine this data with information from tidal gauges, or instruments near the shore that track sea level in specific places. Using this data from land and from orbit, scientists can create a global view of sea level and how it is changing.",
+      "coaching_guidance": "If a student mentions only the data sources or only the global view, acknowledge that part and prompt them to locate the missing piece in the same paragraph.",
+      "grading": {
+        "core_idea": "Scientists merge satellite altimeter data with tidal-gauge measurements to produce a global view of sea-level change.",
+        "accept_ideas": [
+          "The passage says scientists combine satellite data and tide-gauge records to make a worldwide picture of sea-level change.",
+          "By joining information from orbiting altimeters and shore-based tidal gauges, researchers can see how sea level is changing globally."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "data sources that are combined",
+            "terms": [
+              "satellite",
+              "tide gauge"
+            ]
+          },
+          {
+            "label": "purpose of combining the data",
+            "terms": [
+              "global",
+              "change"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "altimeter",
+              "height",
+              "ocean’s surface"
+            ],
+            "note": "These details describe how the satellite works but do not state the combination that creates the global view."
+          }
+        ],
+        "not_required": [
+          "For over 30 years, NASA and its partners have measured sea level around the world using satellites."
+        ],
+        "confirm": "You identified that scientists combine satellite altimeter data with tidal-gauge records to build a global picture of sea-level change.",
+        "miss_explanation": "Scientists merge satellite altimeter data with tidal-gauge measurements to produce a global view of sea-level change."
+      },
+      "two_choices": {
+        "prompt": "Which statement accurately captures both the data sources and the result of their combination?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Scientists use only satellite altimeters to map sea level, which gives a complete global picture."
+          },
+          {
+            "key": "B",
+            "text": "Scientists combine satellite data with tidal-gauge measurements, allowing them to create a global view of sea-level change."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B mentions both the satellite and tide-gauge data and the resulting global view, matching the passage.",
+        "why_wrong": "Choice A omits the tide-gauge data and incorrectly claims satellites alone provide the full picture."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What two physical processes cause global sea-level rise, and how much has the level increased since 1900?",
+      "watch_for": "Locate the sentences that explain why warming raises sea level and the quantified rise.",
+      "target_clue": "When the planet warms, glaciers and ice sheets on land melt and flow into the ocean. ... This adds water to the ocean, making the sea level rise. ... Also, water expands as it gets warmer. ... So warm water takes up more space in the ocean – also making the sea level rise. ... These two things combined have raised sea level about 7 to 8 inches (about 16 to 21 centimeters) since 1900.",
+      "coaching_guidance": "If a student cites only one of the processes or only the amount of rise, validate that part and ask them to retrieve the missing detail from the same passage.",
+      "grading": {
+        "core_idea": "Melting ice and thermal expansion together have raised global sea level by about 7-8 inches since 1900.",
+        "accept_ideas": [
+          "The passage says that meltwater from glaciers and the expansion of warm water together caused a rise of roughly 7 to 8 inches since 1900.",
+          "Both ice melt and warmer water expanding have increased sea level by about 7-8 inches (16-21 cm) since the start of the twentieth century."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "physical causes of rise",
+            "terms": [
+              "melting",
+              "expansion"
+            ]
+          },
+          {
+            "label": "measured amount of rise",
+            "terms": [
+              "7",
+              "8",
+              "inches"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "global",
+              "sea",
+              "level",
+              "impacts",
+              "each",
+              "location"
+            ],
+            "note": "This notes that impacts differ locally, but does not describe the causes or the quantified rise."
+          }
+        ],
+        "not_required": [
+          "Global sea level is linked to Earth’s temperature."
+        ],
+        "confirm": "You identified the two causes—melting ice and warm-water expansion—and the 7-to-8-inch rise since 1900.",
+        "miss_explanation": "Melting ice and thermal expansion together have raised global sea level by about 7-8 inches since 1900."
+      },
+      "two_choices": {
+        "prompt": "Which answer includes both the mechanisms and the amount of rise described in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Rising temperatures cause glaciers to melt and water to expand, together adding about 7 to 8 inches to sea level since 1900."
+          },
+          {
+            "key": "B",
+            "text": "Sea level has risen a few centimeters because of increased rainfall, and the passage does not give a specific amount."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A correctly states meltwater, thermal expansion, and the 7-to-8-inch increase.",
+        "why_wrong": "Choice B invents rainfall as a cause and omits the quantified rise, which contradicts the passage."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "According to the passage, what local factors can make sea-level change differ from the global average?",
+      "watch_for": "Find the list that explains why a specific place might experience a different rise.",
+      "target_clue": "These include things like, if the land is slowly moving up or down, or if there are changes in ocean currents. Another factor is how close the location is to melting glaciers and ice sheets.",
+      "coaching_guidance": "If a student mentions only land movement or only proximity to glaciers, acknowledge that and ask them to locate the other factor within the same paragraph.",
+      "grading": {
+        "core_idea": "Local sea-level differences arise from land uplift or subsidence, changes in ocean currents, and proximity to melting glaciers or ice sheets.",
+        "accept_ideas": [
+          "The passage says that land moving up or down, shifts in ocean currents, and how near a place is to melting ice all affect local sea-level change.",
+          "Local variations are caused by vertical land motion, ocean-current changes, and closeness to glaciers that are melting."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "geophysical and oceanic influences",
+            "terms": [
+              "land",
+              "currents"
+            ]
+          },
+          {
+            "label": "proximity to melting ice",
+            "terms": [
+              "glaciers",
+              "proximity"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "global",
+              "sea",
+              "level",
+              "rise",
+              "impacts",
+              "each",
+              "location"
+            ],
+            "note": "This notes that impacts differ but does not list the specific local factors."
+          }
+        ],
+        "not_required": [
+          "These changes can mean that local sea levels may be rising more or less than the global sea level."
+        ],
+        "confirm": "You identified land motion, ocean-current changes, and closeness to melting glaciers as the reasons local sea level can differ from the global average.",
+        "miss_explanation": "Local sea-level differences arise from land uplift or subsidence, changes in ocean currents, and proximity to melting glaciers or ice sheets."
+      },
+      "two_choices": {
+        "prompt": "Which statement correctly reflects the passage’s explanation for local variation in sea-level rise?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Local sea-level change can differ because the land may move up or down, ocean currents can shift, and the site’s distance from melting glaciers matters."
+          },
+          {
+            "key": "B",
+            "text": "Local sea-level rise is always the same as the global rise, regardless of land movement or ocean currents."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A lists the land motion, current changes, and glacier proximity exactly as the passage does.",
+        "why_wrong": "Choice B contradicts the passage, which explicitly says local change can differ."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "Compare the two main ways sea level is measured, noting one advantage and one limitation of each method.",
+      "watch_for": "Locate the sentences that describe tide-gauge measurements and the satellite-based observations.",
+      "target_clue": "Local sea levels are often measured by instruments called tide gauges. These measure changes in sea level compared to the land next to it. They are very accurate, but are limited to that specific location. ... Another way to measure sea level is from space. These observations are used to measure the sea level across the entire planet, including in hard-to-reach places.",
+      "coaching_guidance": "If a student gives only the advantage of one method or only the limitation of the other, validate that part and ask for the missing piece from the same paragraph.",
+      "grading": {
+        "core_idea": "Tide gauges give very accurate local measurements but only at their specific sites, while satellite observations provide global coverage, including remote areas.",
+        "accept_ideas": [
+          "The passage says tide gauges are precise for a single location, whereas satellites can measure sea level everywhere, even where gauges aren’t placed.",
+          "Tide-gauge data are highly accurate but limited to one spot; satellite data cover the whole planet, reaching hard-to-access places."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "strengths/limits of tide gauges",
+            "terms": [
+              "accurate",
+              "limited"
+            ]
+          },
+          {
+            "label": "strengths of satellite measurements",
+            "terms": [
+              "global",
+              "hard-to-reach"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "over",
+              "30",
+              "years",
+              "NASA",
+              "partners"
+            ],
+            "note": "These details give background on the program’s duration but do not compare the two measurement methods."
+          }
+        ],
+        "not_required": [
+          "The latest satellites taking measurements are Jason-3 and Sentinel-6 Michael Freilich."
+        ],
+        "confirm": "You noted that tide gauges are very accurate but site-specific, while satellites give worldwide coverage, even in remote regions.",
+        "miss_explanation": "Tide gauges provide precise local data but are limited to their locations; satellite observations deliver global coverage, including hard-to-reach places."
+      },
+      "two_choices": {
+        "prompt": "Which answer accurately reflects both an advantage and a limitation for each measurement method?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Tide gauges are very accurate but only measure at their specific sites; satellites can measure sea level everywhere, even in remote areas."
+          },
+          {
+            "key": "B",
+            "text": "Tide gauges cover the whole planet but are less precise, while satellites give exact readings only near coastlines."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A matches the passage’s description of accuracy and site limitation for gauges and global reach for satellites.",
+        "why_wrong": "Choice B reverses the strengths and adds inaccuracies not mentioned in the passage."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the passage’s overall claim about how much sea level has risen and how scientists know this amount.",
+      "watch_for": "Combine the evidence about the measured rise with the description of the data sources used to obtain that measurement.",
+      "target_clue": "Scientists then combine this data with information from tidal gauges, or instruments near the shore that track sea level in specific places. Using this data from land and from orbit, scientists can create a global view of sea level and how it is changing. ... These two things combined have raised sea level about 7 to 8 inches (about 16 to 21 centimeters) since 1900.",
+      "coaching_guidance": "If a student mentions only the amount of rise or only the measurement approach, acknowledge that part and prompt them to add the missing piece from the passage.",
+      "grading": {
+        "core_idea": "Sea level has risen about 7-8 inches since 1900, and this figure comes from combining satellite altimeter data with tide-gauge records to produce a global view of change.",
+        "accept_ideas": [
+          "The passage says sea level is up roughly 7 to 8 inches since 1900, a result of merging satellite and tide-gauge measurements into a worldwide picture.",
+          "Scientists determine that sea level rose about 7-8 inches since 1900 by fusing data from orbiting altimeters and shore-based tide gauges."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "quantified rise in sea level",
+            "terms": [
+              "7",
+              "8",
+              "inches"
+            ]
+          },
+          {
+            "label": "method for determining the rise",
+            "terms": [
+              "satellite",
+              "tide gauge"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "local",
+              "sea",
+              "level",
+              "specific",
+              "place"
+            ],
+            "note": "This describes the definition of local sea level but does not give the global rise amount or measurement method."
+          }
+        ],
+        "not_required": [
+          "Scientists think about sea level in two different ways."
+        ],
+        "confirm": "You identified the 7-to-8-inch rise since 1900 and explained that scientists arrived at this number by combining satellite and tide-gauge data into a global view.",
+        "miss_explanation": "Sea level has risen about 7-8 inches since 1900, and this figure comes from combining satellite altimeter data with tide-gauge records to produce a global view of change."
+      },
+      "two_choices": {
+        "prompt": "Which statement correctly captures both the amount of sea-level rise and how scientists determined it?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Sea level has risen about 7 to 8 inches since 1900, a figure derived from merging satellite altimeter data with tide-gauge measurements to create a global view."
+          },
+          {
+            "key": "B",
+            "text": "Sea level has risen a few centimeters, and scientists know this only from local tide-gauge records."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A includes both the 7-to-8-inch increase and the combined satellite-plus-tide-gauge method, matching the passage.",
+        "why_wrong": "Choice B understates the rise and omits the satellite data, contradicting the passage."
+      }
+    }
+  ]
+}

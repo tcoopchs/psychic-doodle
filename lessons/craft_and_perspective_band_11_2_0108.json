@@ -1,0 +1,353 @@
+{
+  "schema_version": 5,
+  "lesson_id": "craft_and_perspective_band_11_2_0108",
+  "meta": {
+    "title": "From Livy's \"History of Rome,\" Book XXI (Hannibal Crosses the Alps)",
+    "skill": "craft_and_perspective",
+    "skill_name": "Author's Craft, Character & Perspective",
+    "target_grade": 11,
+    "band_label": "Band 11.2",
+    "learning_goal": "Analyze how Livy’s use of reported uncertainty, exact casualty figures, and shifting military actions reveals his narrative perspective and underlying Roman motives.",
+    "skill_frame": "Author's craft: examine how uncertainty, numbers, and power dynamics shape perspective.",
+    "attribution": "Livy (Titus Livius). From the Founding of the City (Ab Urbe Condita), Book XXI. Translated by Rev. Canon Roberts (1912). Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "No intelligence, meanwhile, had reached Rome beyond the fact reported by the Massilian envoys, namely that Hannibal had crossed the Ebro. No sooner was this known than the Boii, who had been tampering with the Insubres, rose in revolt, just as though he had already crossed the Alps, not so much in consequence of their old standing enmity against Rome as of her recent aggressions. Bodies of colonists were being settled on Gaulish territory in the valley of the Po, at Placentia and Cremona, and intense irritation was produced. Seizing their arms they made an attack on the land, which was being actually surveyed at the time, and created such terror and confusion that not only the agricultural population, but even the three Roman commissioners who were engaged in marking out the holdings, fled to Mutina, not feeling themselves safe behind the walls of Placentia. The commissioners were C. Lutatius, C. Servilius, and M. Annius. There is no doubt as to the name Lutatius, but instead of Annius and Servilius some annalists have Manlius Acilius and C. Herennius, whilst others give P. Cornelius Asina and C. Papirius Maso. There is also doubt as to whether it was the envoys who had been sent to the Boii to remonstrate with them that were maltreated, or the commissioners upon whom an attack was made whilst surveying the ground. The Gauls invested Mutina, but as they were strangers to the art of conducting sieges, and far too indolent to set about the construction of military works, they contented themselves with blockading the town without inflicting any injury on the walls. At last they pretended that they were ready to discuss terms of peace, and the envoys were invited by the Gaulish chieftains to a conference. Here they were arrested, in direct violation not only of international law but of the safe-conduct which had been granted for the occasion. Having made them prisoners the Gauls declared that they would not release them until their hostages were restored to them.",
+    "part_2": "When news came that the envoys were prisoners and Mutina and its garrison in jeopardy, L. Manlius, the praetor, burning with anger, led his army in separate divisions to Mutina. Most of the country was uncultivated at that time and the road went through a forest. He advanced without throwing out scouting parties and fell into an ambush, out of which, after sustaining considerable loss, he made his way with difficulty on to more open ground. Here he entrenched himself, and as the Gauls felt it would be hopeless to attack him there, the courage of his men revived, though it was tolerably certain that as many as 500 had fallen. They recommenced their march, and as long as they were going through open country there was no enemy in view; when they re-entered the forest their rear was attacked and great confusion and panic created. They lost 700 men and six standards. When they at last got out of the trackless and entangled forest there was an end to the terrifying tactics of the Gauls and the wild alarm of the Romans. There was no difficulty in repelling attacks when they reached the open country and made their way to Tannetum, a place near the Po. Here they hastily entrenched themselves, and, helped by the windings of the river and assisted by the Brixian Gauls, they held their ground against an enemy whose numbers were daily increasing.",
+    "part_3": "When the intelligence of this sudden outbreak reached Rome and the senate became aware that they had a Gaulish war to face in addition to the war with Carthage, they ordered C. Atilius, the praetor, to go to the relief of Manlius with a Roman legion and 5000 men who had been recently enlisted by the consul from among the allies. As the enemy, afraid to meet these reinforcements, had retired, Atilius reached Tannetum without any fighting. After raising a fresh legion in place of the one which had been sent away with the praetor, P. Cornelius Scipio set sail with sixty warships and coasted along by the shores of Etruria and Liguria, and from there past the mountains of the Salyes until he reached Marseilles. Here he disembarked his troops at the first mouth of the Rhone to which he came - the river flows into the sea through several mouths - and formed his entrenched camp, hardly able yet to believe that Hannibal had surmounted the obstacle of the Pyrenees. When, however, he understood that he was already contemplating crossing the Rhone, feeling uncertain as to where he would meet him and anxious to give his men time to recover from the effects of the voyage, he sent forward a picked force of 300 cavalry accompanied by Massilian guides and friendly Gauls to explore the country in all directions and if possible to discover the enemy."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does Livy’s inclusion of conflicting names and the doubt about who was attacked reveal about his narrative stance?",
+      "watch_for": "Notice the phrases that list alternate names for the commissioners and the sentence that questions whether envoys or commissioners were harmed.",
+      "target_clue": "There is no doubt as to the name Lutatius, but instead of Annius and Servilius some annalists have Manlius Acilius and C. Herennius, whilst others give P. Cornelius Asina and C. Papirius Maso ... There is also doubt as to whether it was the envoys who had been sent to the Boii to remonstrate with them that were maltreated, or the commissioners upon whom an attack was made whilst surveying the ground.",
+      "coaching_guidance": "Guide the student to see that Livy deliberately presents multiple versions of the facts, signaling that the historian is aware of contradictory sources and therefore adopts a cautious tone.",
+      "grading": {
+        "core_idea": "Livy signals that the historical record is uncertain by presenting conflicting names and questioning who was attacked, which shows a cautious, critical narrator.",
+        "accept_ideas": [
+          "He highlights the existence of different accounts, indicating that the facts are not settled and the narrator is careful.",
+          "The mention of alternate names and the doubt about the victims shows Livy’s awareness of contradictory sources and a restrained perspective.",
+          "By noting the uncertainty, Livy conveys a sense of historiographic caution rather than absolute certainty."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "reported uncertainty",
+            "terms": [
+              "uncertainty",
+              "doubt",
+              "conflicting",
+              "names",
+              "sources"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Boii",
+              "revolt",
+              "aggressions"
+            ],
+            "note": "These details describe the political context but do not address the narrator’s stance on source reliability."
+          }
+        ],
+        "not_required": [
+          "the exact list of alternate names",
+          "the location of Mutina"
+        ],
+        "confirm": "Livy’s mention of differing names and the doubt about the victims shows his awareness of conflicting reports and a cautious narrative stance.",
+        "miss_explanation": "Livy’s inclusion of multiple versions of names and the uncertainty about who was attacked signals that he does not present a single, unquestioned version of events, revealing a careful, critical perspective."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures the effect of Livy’s presentation of conflicting names and doubtful victims?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It shows Livy is aware of conflicting reports and therefore presents the events with caution."
+          },
+          {
+            "key": "B",
+            "text": "It proves that Livy knows exactly who was attacked and provides a definitive account."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly identifies that Livy’s mention of multiple names and the doubt about victims signals his awareness of uncertainty.",
+        "why_wrong": "Option B misreads the passage; Livy does not give a definitive answer, he highlights the lack of certainty."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How do the specific casualty figures reported for Manlius’s forces shape the reader’s perception of the battle’s severity?",
+      "watch_for": "Look for the exact numbers of fallen soldiers and lost standards that Livy records.",
+      "target_clue": "as many as 500 had fallen. ... They lost 700 men and six standards.",
+      "coaching_guidance": "Prompt the student to consider why Livy chooses to give precise numbers and how that emphasis affects the sense of loss and danger in the narrative.",
+      "grading": {
+        "core_idea": "The precise figures of 500 and 700 casualties, plus the loss of six standards, underline the heavy Roman losses and make the battle appear especially brutal.",
+        "accept_ideas": [
+          "Livy’s exact numbers highlight the scale of Roman suffering, emphasizing the battle’s harshness.",
+          "By stating that 500 and then 700 men fell, Livy makes the conflict seem severe and costly for Rome.",
+          "The detailed loss counts draw attention to the seriousness of the encounter and the Romans’ endurance."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "precise casualty figures",
+            "terms": [
+              "500",
+              "700",
+              "standards",
+              "casualties",
+              "losses"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "forest",
+              "road",
+              "trackless"
+            ],
+            "note": "These describe the terrain but do not explain the impact of the casualty numbers."
+          }
+        ],
+        "not_required": [
+          "the fact that the road went through a forest",
+          "the description of the windings of the river"
+        ],
+        "confirm": "The specific counts of 500 and 700 dead, plus six lost standards, make the battle seem especially severe.",
+        "miss_explanation": "Livy’s detailed casualty numbers stress the heavy losses suffered by the Romans, which heightens the perceived severity of the conflict."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best reflects the role of the casualty numbers in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The numbers are vague, so the battle seems minor."
+          },
+          {
+            "key": "B",
+            "text": "The specific figures of 500 and 700 casualties highlight the heavy losses, making the battle appear severe."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B correctly notes that Livy’s precise numbers underscore the seriousness of the fighting.",
+        "why_wrong": "Option A ignores the exact figures Livy provides and mischaracterizes the battle’s impact."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "In what way does Livy portray the Gauls’ siege tactics versus the Romans’ defensive actions, and what does this suggest about the balance of power?",
+      "watch_for": "Observe the description of the Gauls blockading Mutina and the Romans’ entrenched positions.",
+      "target_clue": "The Gauls invested Mutina, but as they were strangers to the art of conducting sieges, and far too indolent to set about the construction of military works, they contented themselves with blockading the town without inflicting any injury on the walls ... they held their ground against an enemy whose numbers were daily increasing.",
+      "coaching_guidance": "Encourage the student to compare the Gauls’ limited siege abilities with the Romans’ ability to entrench and resist, noting what this contrast implies about who holds the advantage.",
+      "grading": {
+        "core_idea": "Livy shows the Gauls lacking siege expertise and limiting themselves to a blockade, while the Romans use entrenchments and resist, indicating a shift toward Roman tactical advantage.",
+        "accept_ideas": [
+          "The passage depicts the Gauls as unable to conduct a proper siege, whereas the Romans’ entrenched defense shows growing Roman strength.",
+          "By highlighting the Gauls’ indolence and the Romans’ ability to hold ground, Livy suggests the balance of power is moving in Rome’s favor.",
+          "Livy’s contrast between the Gauls’ simple blockade and the Romans’ fortified stance signals a strategic edge for Rome."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Gaulish siege limitations vs Roman defense",
+            "terms": [
+              "blockade",
+              "siege",
+              "indolent",
+              "entrench",
+              "ground"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "river",
+              "windings",
+              "Brixian"
+            ],
+            "note": "These geographic details are mentioned later but do not address the contrast in tactics."
+          }
+        ],
+        "not_required": [
+          "the exact location of Mutina",
+          "the name of the Boii"
+        ],
+        "confirm": "Livy’s depiction of the Gauls’ simple blockade and the Romans’ entrenched defense suggests a shift toward Roman tactical advantage.",
+        "miss_explanation": "By contrasting the Gauls’ lack of siege skill with the Romans’ fortified resistance, Livy signals that the Romans are gaining the upper hand."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures the implication of the Gauls’ blockade and the Romans’ entrenched defense?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The Gauls’ lack of siege skill and the Romans’ entrenched defense indicate the Romans are gaining the upper hand."
+          },
+          {
+            "key": "B",
+            "text": "Both sides use identical tactics, showing no change in power."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly interprets the contrast as indicating a Roman advantage.",
+        "why_wrong": "Option B ignores the clear differences in tactics described by Livy."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How does Livy describe the Roman response after the initial setbacks, and what does this reveal about their strategic priorities?",
+      "watch_for": "Find the passages about ordering reinforcements and Scipio’s cautious scouting mission.",
+      "target_clue": "they ordered C. Atilius, the praetor, to go to the relief of Manlius with a Roman legion and 5000 men who had been recently enlisted by the consul from among the allies ... P. Cornelius Scipio ... sent forward a picked force of 300 cavalry accompanied by Massilian guides and friendly Gauls to explore the country in all directions and if possible to discover the enemy.",
+      "coaching_guidance": "Prompt the student to note the organized nature of the reinforcements and the deliberate scouting, linking these actions to a broader Roman strategy of preparation and intelligence gathering.",
+      "grading": {
+        "core_idea": "Livy depicts Romans sending a sizable relief force and a carefully chosen cavalry scouting party, showing a strategic focus on reinforcement, preparation, and gathering information.",
+        "accept_ideas": [
+          "The passage highlights a coordinated Roman effort to bolster Manlius’s army and to scout ahead, reflecting a priority on strategic preparation.",
+          "Livy’s description of ordered reinforcements and a cautious cavalry expedition reveals Roman emphasis on organized response and intelligence.",
+          "By emphasizing the dispatch of 5,000 men and a 300-cavalry scouting group, Livy shows Roman strategic planning after setbacks."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "Roman strategic response",
+            "terms": [
+              "reinforcement",
+              "strategy",
+              "caution",
+              "scouting",
+              "preparation",
+              "intelligence"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "river",
+              "mouths",
+              "sea"
+            ],
+            "note": "These geographic details describe the Rhone’s mouths but are unrelated to the strategic response."
+          }
+        ],
+        "not_required": [
+          "the exact number of warships",
+          "the name of the port Marseilles"
+        ],
+        "confirm": "Livy’s account of ordered reinforcements and a cautious scouting force shows a Roman focus on preparation and intelligence.",
+        "miss_explanation": "The organized relief and scouting missions illustrate that Roman strategic priorities centered on strengthening forces and gathering information after early difficulties."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation best reflects Livy’s portrayal of the Roman reaction?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Livy depicts Romans as disorganized and reacting without plan."
+          },
+          {
+            "key": "B",
+            "text": "Livy describes a coordinated reinforcement and cautious scouting, showing strategic planning."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B accurately captures the organized and strategic nature of the Roman response described by Livy.",
+        "why_wrong": "Option A contradicts the passage, which details a deliberate and organized Roman effort."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Considering the entire excerpt, how do Livy’s reports of uncertainty, precise loss numbers, and shifting military actions together convey his perspective on the Roman-Gaulish conflict?",
+      "watch_for": "Connect the doubts about sources, the casualty counts, and the descriptions of strategic moves.",
+      "target_clue": "There is also doubt as to whether it was the envoys who had been sent to the Boii to remonstrate with them that were maltreated, or the commissioners upon whom an attack was made whilst surveying the ground ... as many as 500 had fallen. ... They lost 700 men and six standards. ... they ordered C. Atilius, the praetor, to go to the relief of Manlius with a Roman legion and 5000 men who had been recently enlisted by the consul from among the allies",
+      "coaching_guidance": "Guide the student to synthesize how Livy’s acknowledgment of conflicting reports, his detailed casualty figures, and his focus on Roman strategic actions together shape a narrator who stresses Roman resilience while admitting gaps in knowledge.",
+      "grading": {
+        "core_idea": "Livy blends acknowledged uncertainties, exact loss figures, and descriptions of evolving tactics to portray a cautious yet resilient Roman perspective, emphasizing both the precariousness of the war and Roman strategic competence.",
+        "accept_ideas": [
+          "By noting doubts, giving precise casualty numbers, and detailing Roman reinforcements, Livy presents a narrator who is aware of the war’s uncertainty but highlights Roman endurance and planning.",
+          "Livy’s mix of reported uncertainty, specific loss counts, and shifting military actions creates a perspective that legitimizes Roman actions while underscoring the conflict’s instability.",
+          "The combination of source doubt, exact figures, and strategic moves shows Livy’s intent to convey a Roman viewpoint that is realistic about risks yet confident in Roman capability."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "reported uncertainty",
+            "terms": [
+              "uncertainty",
+              "doubt",
+              "conflicting",
+              "sources",
+              "question",
+              "cautious",
+              "Roman"
+            ]
+          },
+          {
+            "label": "casualty figures and strategic moves",
+            "terms": [
+              "500",
+              "700",
+              "standards",
+              "casualties",
+              "losses",
+              "reinforcement",
+              "reinforcements",
+              "5000",
+              "scouting",
+              "cavalry",
+              "strategy",
+              "strategic",
+              "resilient"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Gauls invested Mutina",
+              "blockading"
+            ],
+            "note": "These describe the Gauls’ actions but do not directly address the synthesis of uncertainty, numbers, and strategy."
+          }
+        ],
+        "not_required": [
+          "the exact number of cavalry sent",
+          "the name of the river Rhone"
+        ],
+        "confirm": "Livy’s mix of doubts, exact loss numbers, and evolving tactics paints a picture of a cautious yet resilient Roman perspective amid an uncertain war.",
+        "miss_explanation": "By combining reported uncertainty, precise casualty figures, and shifting military actions, Livy conveys a narrator who acknowledges the war’s precariousness while emphasizing Roman resilience and strategic foresight."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures how Livy’s blend of uncertainty, numbers, and tactics shapes the overall perspective?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Livy’s mix of doubts, exact loss numbers, and evolving tactics paints a picture of a cautious yet resilient Roman perspective amid an uncertain war."
+          },
+          {
+            "key": "B",
+            "text": "Livy focuses only on the heroism of individual soldiers, ignoring any strategic context."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly synthesizes the three elements Livy uses to convey his perspective.",
+        "why_wrong": "Option B overlooks the explicit discussion of uncertainty, casualty figures, and strategic actions."
+      }
+    }
+  ]
+}

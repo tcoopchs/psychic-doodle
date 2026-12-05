@@ -1,0 +1,373 @@
+{
+  "schema_version": 5,
+  "lesson_id": "argument_evidence_band_10_2_0110",
+  "meta": {
+    "title": "Women in World War I",
+    "skill": "argument_evidence",
+    "skill_name": "Evaluating Claims & Evidence",
+    "target_grade": 10,
+    "band_label": "Band 10.2",
+    "learning_goal": "Students will explain how the passage uses statistics, organizational actions, and public messaging as evidence to support the claim that women’s wartime labor was indispensable to victory.",
+    "skill_frame": "Evaluating Claims & Evidence: identify a claim and locate the specific details that back it up.",
+    "attribution": "National Park Service (NPS). \"Women in World War I (U.S. National Park Service).\" U.S. Department of the Interior. U.S. Government work (public domain).",
+    "source_url": "https://www.nps.gov/articles/women-in-world-war-i.htm",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "The contributions made by American women during the First World War are often overlooked, yet women played a crucial and defining role in America’s success and the Allied victory. Without their efforts, tens of thousands of men needed at the front would have remained tied to jobs in agriculture, industry, and home-front military roles—placing the nation’s wartime success in jeopardy.\n\nThe year 1917 was a watershed moment for the United States. Militarily and economically, America was cementing its position as a world power. Industry was booming in the run-up to mobilization, and American agriculture was shipping enormous quantities of food to allied nations in Europe.\n\nAt the same time, the women’s suffrage movement stood on the brink of a historic breakthrough: the possibility of full citizenship through the right to vote for twenty million American women. Though far from assured, enfranchisement seemed closer than ever before.\n\nThe movement’s two major organizations pursued distinctly different strategies. The National American Woman Suffrage Association (NAWSA), led by Carrie Chapman Catt, believed that full participation in the war effort would demonstrate women’s patriotism and strengthen the case for suffrage. The National Woman’s Party (NWP), under Alice Paul, focused solely on securing the vote. Paul supported wartime participation only insofar as it advanced suffrage; if it did not, she was willing to challenge the government directly. Her group’s picketing of the White House—seen by many as unpatriotic or even treasonous—led to the imprisonment of 168 NWP members.",
+    "part_2": "With America’s entry into the conflict, wartime production surged. Hundreds of warships were built and outfitted, factories converted to producing airplanes, tanks, rifles, uniforms, and countless other necessities for a rapidly growing military. Agriculture was also pushed to full capacity, now tasked with feeding a vast army and navy in addition to civilians at home and allies abroad. Looming over all of this was a critical concern: as men left farms, factories, and offices for military service, who would fill the gap?\n\nWhen the United States entered the war in April 1917, former NAWSA president Anna Howard Shaw became a driving force in mobilizing American women for the national effort. She established the Women’s Committee of the Council of National Defense to organize the millions of women eager to serve and to match their skills with the nation’s needs.\n\nIt is important to remember that at the time, the prevailing belief was that “a woman’s place is in the home.” To calm concerns about women stepping beyond traditional roles, Shaw’s organization—and many others—went to great lengths to reassure the public that women would not become “masculinized” by taking on jobs normally held by men.",
+    "part_3": "Newspapers and magazines, especially women’s publications, strongly encouraged women to join the war effort. Illustrations and articles depicted determined—but always stylish and unmistakably “feminine”—women taking up work on farms, in factories, in munitions plants, and even in military settings.\n\n“All over America today suffragists are leading a back to the land movement… they have put their hand to the plow and are not turning back,” proclaimed The Woman’s Journal. Tens of thousands joined the Women’s Land Army, working in fields, orchards, and farms to free men for military service. They embraced the work and brought in the nation’s wartime harvests, supplying food for civilians, troops, and allies.\n\nEight million women volunteered for the American Red Cross in countless roles: making surgical dressings, masks, and gowns; operating servicemen’s canteens; assisting in veterans’ hospitals; and providing recreation for recovering service members. The Red Cross also trained and supplied nearly 20,000 nurses to the Army, Navy, and U.S. Public Health Service.\n\nThe Red Cross Motor Service, composed almost entirely of women—many using their own vehicles and trained as mechanics—provided transportation to canteens, hospitals, and camps. Some served as motorcycle messengers. By the end of the war, more than 12,000 drivers had logged over 3.5 million miles."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What claim does the opening paragraph make about women’s role in the war, and what specific consequence does it cite if that role had been missing?",
+      "watch_for": "Notice the statement that names women’s contribution and the follow-up that describes what would have happened without it.",
+      "target_clue": "The contributions made by American women during the First World War are often overlooked, yet women played a crucial and defining role in America’s success and the Allied victory. ... Without their efforts, tens of thousands of men needed at the front would have remained tied to jobs in agriculture, industry, and home-front military roles—placing the nation’s wartime success in jeopardy.",
+      "coaching_guidance": "If a student mentions only the claim or only the consequence, acknowledge that part and prompt them to locate the missing half within the same paragraph.",
+      "grading": {
+        "core_idea": "The passage claims women were crucial to America’s success and the Allied victory, and warns that without them tens of thousands of men would have stayed in civilian jobs, endangering the war effort.",
+        "accept_ideas": [
+          "Women’s work was essential to victory, and the text says that without it tens of thousands of men would have remained in agriculture, industry, or home-front roles, threatening success.",
+          "The author states that women played a defining role, and that lacking their effort would have left tens of thousands of men tied to civilian jobs, putting the war effort in jeopardy."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the claim about women’s essential role",
+            "terms": [
+              "crucial",
+              "defining",
+              "success",
+              "victory"
+            ]
+          },
+          {
+            "label": "the consequence if women had not contributed",
+            "terms": [
+              "tens of thousands",
+              "men",
+              "agriculture",
+              "industry",
+              "jeopardy"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "1917",
+              "watershed",
+              "world power",
+              "industry booming"
+            ],
+            "note": "These details set the historical context but do not address the claim or its consequence."
+          }
+        ],
+        "not_required": [
+          "The mention of the suffrage movement’s proximity to a historic breakthrough",
+          "The description of Carrie Chapman Catt’s leadership of NAWSA"
+        ],
+        "confirm": "You identified both the claim that women were crucial to victory and the consequence that without them tens of thousands of men would have stayed in civilian jobs, endangering the war effort.",
+        "miss_explanation": "The passage asserts that women’s contributions were crucial to success and warns that without them tens of thousands of men would have remained in agriculture, industry, or home-front roles, jeopardizing the nation’s wartime success."
+      },
+      "two_choices": {
+        "prompt": "Which statement captures both the claim about women’s importance and the specific risk mentioned if they were absent?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Women’s work was praised, but the passage says the war would have proceeded the same way even without them."
+          },
+          {
+            "key": "B",
+            "text": "Women played a crucial, defining role in America’s success, and without them tens of thousands of men would have stayed in civilian jobs, placing wartime success in jeopardy."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B names the claim of women’s crucial role and the specific consequence of men remaining in civilian jobs.",
+        "why_wrong": "Choice A omits the claim of indispensability and the concrete consequence, misrepresenting the passage."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How did Anna Howard Shaw’s organization aim to address the labor shortage created by men’s enlistment?",
+      "watch_for": "Find the description of the committee she created and its purpose for matching women’s skills to national needs.",
+      "target_clue": "She established the Women’s Committee of the Council of National Defense to organize the millions of women eager to serve and to match their skills with the nation’s needs.",
+      "coaching_guidance": "If a response mentions only the committee’s name or only its purpose, confirm that part and ask the student to add the missing detail from the same sentence.",
+      "grading": {
+        "core_idea": "Shaw’s Women’s Committee was created to organize millions of willing women and align their abilities with the nation’s labor demands caused by men leaving for military service.",
+        "accept_ideas": [
+          "The passage says Shaw set up the Women’s Committee of the Council of National Defense to coordinate women volunteers and match their skills to the country’s needs.",
+          "Shaw’s organization aimed to fill the gap by organizing eager women and pairing their talents with the nation’s wartime labor requirements."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the creation of a coordinating body",
+            "terms": [
+              "Women’s Committee",
+              "Council of National Defense",
+              "established"
+            ]
+          },
+          {
+            "label": "the purpose of matching women’s skills to needs",
+            "terms": [
+              "organize",
+              "millions",
+              "match",
+              "nation’s needs"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "warships",
+              "airplanes",
+              "tanks",
+              "rifles"
+            ],
+            "note": "These production details describe the broader war effort but do not explain Shaw’s specific strategy."
+          }
+        ],
+        "not_required": [
+          "The statement that agriculture was pushed to full capacity",
+          "The reference to the prevailing belief that “a woman’s place is in the home.”"
+        ],
+        "confirm": "You noted that Shaw formed the Women’s Committee to organize millions of women and to match their skills with the nation’s wartime labor needs.",
+        "miss_explanation": "Shaw’s Women’s Committee was established to organize the millions of women eager to serve and to match their skills with the nation’s needs, addressing the labor gap caused by men’s enlistment."
+      },
+      "two_choices": {
+        "prompt": "Which option correctly describes the committee’s role in solving the labor shortage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The Women’s Committee was created to promote the suffrage agenda of NAWSA by encouraging women to vote for war measures."
+          },
+          {
+            "key": "B",
+            "text": "The Women’s Committee organized millions of women volunteers and matched their abilities to the nation’s wartime labor needs."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B accurately reflects the passage’s description of the committee’s purpose and function.",
+        "why_wrong": "Choice A invents a role for the committee that the passage never mentions."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What quantitative evidence does the passage provide to illustrate the scale of women’s wartime contributions?",
+      "watch_for": "Look for the numbers that describe women’s volunteer work, driving, and other service activities.",
+      "target_clue": "Eight million women volunteered for the American Red Cross in countless roles ... The Red Cross Motor Service, composed almost entirely of women—many using their own vehicles and trained as mechanics— ... By the end of the war, more than 12,000 drivers had logged over 3.5 million miles.",
+      "coaching_guidance": "If a student cites only one of the figures, acknowledge it and prompt them to add the other numbers from the same passage segment.",
+      "grading": {
+        "core_idea": "The passage quantifies women’s contributions with figures such as eight million Red Cross volunteers, a motor service made up almost entirely of women, and over 12,000 drivers who logged more than 3.5 million miles.",
+        "accept_ideas": [
+          "Eight million women served with the Red Cross, and more than 12,000 women drivers logged over 3.5 million miles for the Motor Service.",
+          "The text notes eight million female Red Cross volunteers and a motor service where over 12,000 women drove a combined 3.5 million miles."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "volunteer numbers",
+            "terms": [
+              "eight million",
+              "Red Cross",
+              "volunteered"
+            ]
+          },
+          {
+            "label": "driver statistics",
+            "terms": [
+              "12,000",
+              "drivers",
+              "3.5 million miles"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "women’s land army",
+              "tens of thousands",
+              "plow"
+            ],
+            "note": "These details describe another form of service but do not give the specific quantitative figures asked for."
+          }
+        ],
+        "not_required": [
+          "The description of women’s stylish and feminine appearance in factories",
+          "The quote about “a woman’s place is in the home.”"
+        ],
+        "confirm": "You identified the eight-million Red Cross volunteers and the more-than-12,000 women drivers who together logged over 3.5 million miles.",
+        "miss_explanation": "The passage gives quantitative evidence of women’s scale of service: eight million Red Cross volunteers and over 12,000 drivers who logged more than 3.5 million miles."
+      },
+      "two_choices": {
+        "prompt": "Which statement accurately reflects the numerical evidence of women’s wartime service?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Eight million women served with the Red Cross, and over 12,000 women drivers logged more than 3.5 million miles for the Motor Service."
+          },
+          {
+            "key": "B",
+            "text": "Eight million women served as nurses for the Red Cross, but the passage gives no information about drivers or mileage."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A repeats the exact figures given in the passage.",
+        "why_wrong": "Choice B misattributes the numbers solely to nurses and omits the driver mileage, contradicting the passage."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How did newspapers and women’s magazines portray women’s wartime work, and why was that portrayal important according to the passage?",
+      "watch_for": "Find the description of the visual and textual portrayal and the explanation that it was meant to reassure the public.",
+      "target_clue": "Illustrations and articles depicted determined—but always stylish and unmistakably “feminine”—women taking up work on farms, in factories, in munitions plants, and even in military settings. ... To calm concerns about women stepping beyond traditional roles, Shaw’s organization—and many others—went to great lengths to reassure the public that women would not become “masculinized” by taking on jobs normally held by men.",
+      "coaching_guidance": "If a response mentions only the portrayal or only the purpose, validate that part and ask the student to add the missing element from the same excerpt.",
+      "grading": {
+        "core_idea": "The media presented women as determined yet stylishly feminine workers, a framing intended to ease public anxiety that women might become “masculinized” by entering traditionally male jobs.",
+        "accept_ideas": [
+          "Newspapers showed women as both industrious and unmistakably feminine, and the passage says this was meant to reassure the public that women would not lose their traditional femininity.",
+          "The text notes that illustrations depicted women as determined but stylishly feminine, and that this portrayal helped calm fears about women becoming “masculinized.”"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the media’s depiction of women",
+            "terms": [
+              "stylish",
+              "feminine",
+              "determined",
+              "illustrations"
+            ]
+          },
+          {
+            "label": "the purpose of that depiction",
+            "terms": [
+              "reassure",
+              "public",
+              "masculinized",
+              "traditional roles"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "back to the land movement",
+              "hand to the plow",
+              "not turning back"
+            ],
+            "note": "These quotes show women’s participation but do not describe the media’s visual framing or its purpose."
+          }
+        ],
+        "not_required": [
+          "The statistic that tens of thousands of men would have remained in civilian jobs",
+          "The detail that the Red Cross Motor Service used women’s own vehicles"
+        ],
+        "confirm": "You noted that the media showed women as determined yet stylishly feminine, and that this image was used to reassure the public that women would not become “masculinized” by taking on traditionally male work.",
+        "miss_explanation": "The passage explains that illustrations depicted women as determined but unmistakably feminine, and that this portrayal was intended to calm public concerns about women becoming “masculinized” by entering traditionally male roles."
+      },
+      "two_choices": {
+        "prompt": "Which option best captures both how the press depicted women’s work and why that depiction mattered?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The press showed women as determined yet unmistakably feminine, a portrayal meant to reassure the public that women would not become “masculinized” by taking on traditionally male jobs."
+          },
+          {
+            "key": "B",
+            "text": "Newspapers ignored women’s contributions entirely, focusing only on men’s battlefield heroics."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A reflects the passage’s description of the visual framing and its purpose.",
+        "why_wrong": "Choice B contradicts the passage, which explicitly discusses media coverage of women’s work."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize how the passage combines statistics, organizational actions, and public messaging to argue that women’s wartime labor was indispensable to victory.",
+      "watch_for": "Gather the claim from part 1, the mobilizing committee from part 2, the quantitative figures from part 3, and the media framing also from part 3.",
+      "target_clue": "The contributions made by American women during the First World War are often overlooked, yet women played a crucial and defining role in America’s success and the Allied victory. ... She established the Women’s Committee of the Council of National Defense to organize the millions of women eager to serve and to match their skills with the nation’s needs. ... Eight million women volunteered for the American Red Cross ... By the end of the war, more than 12,000 drivers had logged over 3.5 million miles. ... Illustrations and articles depicted determined—but always stylish and unmistakably “feminine”—women taking up work on farms, in factories, in munitions plants, and even in military settings.",
+      "coaching_guidance": "If a student includes only two of the three evidence types, praise that portion and prompt them to add the missing element from the passage.",
+      "grading": {
+        "core_idea": "The passage argues that women’s labor was indispensable by first stating the claim of their crucial role, then showing how the Women’s Committee organized millions of volunteers, providing massive quantitative evidence (e.g., eight million Red Cross volunteers, 12,000 drivers logging 3.5 million miles), and finally describing media portrayals that framed women’s work as both patriotic and feminine to gain public support.",
+        "accept_ideas": [
+          "The author claims women were essential to victory, backs it up with the creation of a national committee that mobilized millions, cites huge numbers of Red Cross volunteers and drivers, and notes that newspapers presented women as determined yet feminine to reassure the public.",
+          "The text says women’s contributions were crucial, points to Shaw’s committee that matched women’s skills to national needs, gives statistics like eight million volunteers and 12,000 drivers covering 3.5 million miles, and explains that media depictions emphasized femininity to ease public concerns."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the overarching claim of indispensability",
+            "terms": [
+              "crucial",
+              "defining",
+              "victory",
+              "indispensable"
+            ]
+          },
+          {
+            "label": "the three strands of evidence (statistics, organization, messaging)",
+            "terms": [
+              "Women’s Committee",
+              "eight million",
+              "12,000",
+              "3.5 million miles",
+              "stylish",
+              "feminine",
+              "illustrations"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "1917 watershed moment",
+              "industrial boom",
+              "suffrage movement",
+              "NAWSA",
+              "NWP"
+            ],
+            "note": "These provide context but are not the specific evidence strands the question asks to synthesize."
+          }
+        ],
+        "not_required": [
+          "The specific quote that “a woman’s place is in the home.”",
+          "The detail that 168 NWP members were imprisoned for picketing."
+        ],
+        "confirm": "You combined the claim of women’s crucial role, the committee’s mobilization of millions, the large volunteer and driver statistics, and the media’s feminine framing to show how the passage argues women’s labor was indispensable.",
+        "miss_explanation": "The passage marshals a claim of women’s crucial role, evidence from the Women’s Committee that organized millions, quantitative data such as eight million Red Cross volunteers and over 12,000 drivers logging 3.5 million miles, and media portrayals that emphasized femininity to reassure the public, together arguing that women’s wartime labor was indispensable to victory."
+      },
+      "two_choices": {
+        "prompt": "Which answer best captures the way the passage builds its argument that women’s wartime labor was indispensable?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The passage claims women were essential, shows how a national committee organized millions of volunteers, provides large-scale statistics (e.g., eight million Red Cross volunteers, 12,000 drivers covering 3.5 million miles), and notes that media depictions emphasized femininity to gain public support."
+          },
+          {
+            "key": "B",
+            "text": "The passage relies solely on newspaper illustrations that depict women as feminine workers, using this portrayal as the only proof of their importance, without mentioning statistics or the Women’s Committee."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A accurately reflects the claim, the organizing committee, the quantitative figures, and the media framing described in the passage.",
+        "why_wrong": "Choice B misrepresents the passage, which emphasizes large-scale organization, statistics, and purposeful media portrayals."
+      }
+    }
+  ]
+}

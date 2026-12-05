@@ -1,0 +1,407 @@
+{
+  "schema_version": 5,
+  "lesson_id": "argument_evidence_band_9_2_0108",
+  "meta": {
+    "title": "From FDR's \"Arsenal of Democracy\" Fireside Chat (1940)",
+    "skill": "argument_evidence",
+    "skill_name": "Evaluating Claims & Evidence",
+    "target_grade": 9,
+    "band_label": "Band 9.2",
+    "learning_goal": "Students will explain how Roosevelt blends historical precedent, Axis statements, and projected threats to argue that the United States must aid Britain.",
+    "skill_frame": "Evaluating Claims & Evidence: identify a claim and the textual evidence that supports it.",
+    "attribution": "Roosevelt, Franklin D. Fireside Chat 16: \"On the Arsenal of Democracy\" (December 29, 1940). U.S. Government work (public domain), via Wikisource.",
+    "source_url": "https://en.wikisource.org/wiki/Roosevelt%27s_Fireside_Chat,_29_December_1940",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "We face this new crisis—this new threat to the security of our nation—with the same courage and realism.\n\nNever before since Jamestown and Plymouth Rock has our American civilization been in such danger as now.\n\nFor, on September 27, 1940 -- this year -- by an agreement signed in Berlin, three powerful nations, two in Europe and one in Asia, joined themselves together in the threat that if the United States of America interfered with or blocked the expansion program of these three nations -- a program aimed at world control —- they would unite in ultimate action against the United States.\n\nThe Nazi masters of Germany have made it clear that they intend not only to dominate all life and thought in their own country, but also to enslave the whole of Europe, and then to use the resources of Europe to dominate the rest of the world.\n\nIt was only three weeks ago that their leader stated this: \"There are two worlds that stand opposed to each other.\" And then in defiant reply to his opponents, he said this: \"Others are correct when they say: With this world we cannot ever reconcile ourselves. . . . I can beat any other power in the world.\" So said the leader of the Nazis.\n\nIn other words, the Axis not merely admits but the Axis proclaims that there can be no ultimate peace between their philosophy -- their philosophy of government -- and our philosophy of government.",
+    "part_2": "In view of the nature of this undeniable threat, it can be asserted, properly and categorically, that the United States has no right or reason to encourage talk of peace, until the day shall come when there is a clear intention on the part of the aggressor nations to abandon all thought of dominating or conquering the world.\n\nAt this moment, the forces of the states that are leagued against all peoples who live in freedom, are being held away from our shores. The Germans and the Italians are being blocked on the other side of the Atlantic by the British, and by the Greeks, and by thousands of soldiers and sailors who were able to escape from subjugated countries. In Asia, the Japanese are being engaged by the Chinese nation in another great defense. In the Pacific Ocean is our fleet.\n\nSome of our people like to believe that wars in Europe and in Asia are of no concern to us. But it is a matter of most vital concern to us that European and Asiatic war-makers should not gain control of the oceans which lead to this hemisphere.\n\nOne hundred and seventeen years ago, the Monroe Doctrine was conceived by our Government as a measure of defense in the face of a threat against this hemisphere by an alliance in Continental Europe. Thereafter, we stood guard in the Atlantic, with the British as neighbors. There was no treaty. There was no \"unwritten agreement.\"",
+    "part_3": "And yet, there was the feeling, proven correct by history, that we as neighbors could settle any disputes in peaceful fashion. And the fact is that during the whole of this time the Western Hemisphere has remained free from aggression from Europe or from Asia.\n\nDoes anyone seriously believe that we need to fear attack anywhere in the Americas while a free Britain remains our most powerful naval neighbor in the Atlantic? Does anyone seriously believe, on the other hand, that we could rest easy if the Axis powers were our neighbors there?\n\nIf Great Britain goes down, the Axis powers will control the continents of Europe, Asia, Africa, Australasia, and the high seas—and they will be in a position to bring enormous military and naval resources against this hemisphere. It is no exaggeration to say that all of us, in all the Americas, would be living at the point of a gun—a gun loaded with explosive bullets, economic as well as military.\n\nWe should enter upon a new and terrible era in which the whole world, our hemisphere included, would be run by threats of brute force. And to survive in such a world, we would have to convert ourselves permanently into a militaristic power on the basis of war economy."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What claim does Roosevelt attribute to the Axis about peace, and which quotation from the passage illustrates that claim?",
+      "watch_for": "Locate the statement that names the Axis’s view of peace and the exact wording that conveys it.",
+      "target_clue": "In other words, the Axis not merely admits but the Axis proclaims that there can be no ultimate peace between their philosophy -- their philosophy of government -- and our philosophy of government.",
+      "coaching_guidance": "If a student mentions only the claim or only the quotation, acknowledge the part they captured and prompt them to retrieve the missing half from the same paragraph.",
+      "grading": {
+        "core_idea": "Roosevelt says the Axis declares that there can be no ultimate peace between their government philosophy and that of the United States.",
+        "accept_ideas": [
+          "The passage reports that the Axis proclaims there is no ultimate peace between their philosophy of government and ours.",
+          "Roosevelt cites the Axis claim that peace is impossible because their governmental philosophy opposes ours."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the Axis claim about peace",
+            "terms": [
+              "no",
+              "peace",
+              "Axis",
+              "philosophy",
+              "government"
+            ]
+          },
+          {
+            "label": "the supporting quotation",
+            "terms": [
+              "In",
+              "other",
+              "words",
+              "proclaims",
+              "peace",
+              "philosophy"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Jamestown",
+              "Plymouth",
+              "danger"
+            ],
+            "note": "These details appear in part_1 but do not address the Axis claim about peace."
+          }
+        ],
+        "not_required": [
+          "the specific date September 27, 1940",
+          "the reference to three powerful nations"
+        ],
+        "confirm": "You identified both the Axis claim that there can be no ultimate peace and the exact quotation that states it.",
+        "miss_explanation": "Roosevelt says the Axis proclaims that there can be no ultimate peace between their philosophy of government and our philosophy of government."
+      },
+      "two_choices": {
+        "prompt": "Which of these statements captures both the Axis’s claim and the exact wording Roosevelt uses?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The Axis says there are two worlds opposed, implying inevitable conflict, but does not mention peace."
+          },
+          {
+            "key": "B",
+            "text": "The Axis proclaims that there can be no ultimate peace between their philosophy of government and our philosophy of government."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B repeats the claim and the precise phrasing from the passage.",
+        "why_wrong": "Choice A mentions opposition but omits the explicit statement about the impossibility of peace."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "According to the passage, why does Roosevelt argue the United States should not promote peace talks right now?",
+      "watch_for": "Find the sentence that explains why the U.S. lacks the right to encourage peace at this moment.",
+      "target_clue": "In view of the nature of this undeniable threat, it can be asserted, properly and categorically, that the United States has no right or reason to encourage talk of peace, until the day shall come when there is a clear intention on the part of the aggressor nations to abandon all thought of dominating or conquering the world.",
+      "coaching_guidance": "If a response mentions only the lack of right or only the aggressors’ intention, validate that part and ask the student to locate the missing element in the same sentence.",
+      "grading": {
+        "core_idea": "Roosevelt says the U.S. cannot encourage peace because the aggressor nations have not shown any intention to stop their domination.",
+        "accept_ideas": [
+          "He argues the United States has no right to push for peace until the Axis powers demonstrate a clear intention to abandon world conquest.",
+          "The passage states that because the aggressors have not indicated they will stop trying to dominate, the U.S. should not promote peace talks."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "lack of aggressor intention",
+            "terms": [
+              "no",
+              "clear",
+              "intention",
+              "abandon",
+              "dominating",
+              "conquering",
+              "aggressor",
+              "nations"
+            ]
+          },
+          {
+            "label": "U.S. right to encourage peace",
+            "terms": [
+              "no",
+              "right",
+              "encourage",
+              "peace",
+              "U.S."
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "British",
+              "blocked",
+              "Germans"
+            ],
+            "note": "These details describe current defenses but do not explain why peace talks are off-limits."
+          }
+        ],
+        "not_required": [
+          "the mention of the September 27, 1940 agreement",
+          "the reference to three powerful nations"
+        ],
+        "confirm": "You noted that the United States lacks the right to promote peace because the aggressor nations have not shown a willingness to abandon their domination.",
+        "miss_explanation": "Roosevelt asserts the United States has no right to encourage peace until the aggressor nations clearly intend to abandon their domination."
+      },
+      "two_choices": {
+        "prompt": "Which statement accurately reflects Roosevelt’s reasoning for postponing peace negotiations?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Roosevelt says the U.S. should wait for the aggressors to show a willingness to stop their domination before promoting peace."
+          },
+          {
+            "key": "B",
+            "text": "Roosevelt believes the U.S. can push for peace now because the threat is already clear."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A directly mirrors the passage’s claim that the U.S. lacks the right to encourage peace until the aggressors abandon domination.",
+        "why_wrong": "Choice B contradicts the passage, which says the U.S. should not encourage peace at this time."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What evidence does Roosevelt give that Britain is already helping to keep the Axis powers away from American shores?",
+      "watch_for": "Look for the description of how German and Italian forces are being blocked.",
+      "target_clue": "The Germans and the Italians are being blocked on the other side of the Atlantic by the British, and by the Greeks, and by thousands of soldiers and sailors who were able to escape from subjugated countries.",
+      "coaching_guidance": "If a student mentions only the British or only the blocking, acknowledge that piece and ask them to supply the missing detail from the same sentence.",
+      "grading": {
+        "core_idea": "Roosevelt points out that the British, together with Greeks and refugees, are blocking German and Italian forces on the Atlantic side of the ocean.",
+        "accept_ideas": [
+          "He notes that British forces, aided by Greeks and escaped soldiers, are preventing the Germans and Italians from crossing the Atlantic.",
+          "The passage says the British, along with Greeks and thousands of refugees, are blocking German and Italian expansion on the other side of the Atlantic."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "British blocking Germans and Italians",
+            "terms": [
+              "blocked",
+              "British",
+              "Germans",
+              "Italians",
+              "Greeks",
+              "soldiers",
+              "sailors",
+              "escaped",
+              "refugees"
+            ]
+          },
+          {
+            "label": "location of the blocking",
+            "terms": [
+              "other",
+              "side",
+              "Atlantic"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Monroe",
+              "Doctrine",
+              "defense",
+              "hemisphere"
+            ],
+            "note": "These historical references appear later in part_2 but do not serve as evidence of current British action."
+          }
+        ],
+        "not_required": [
+          "the mention of Chinese engagement with Japan",
+          "the reference to the Pacific Ocean fleet"
+        ],
+        "confirm": "You identified that the British, together with Greeks and escaped soldiers, are blocking German and Italian forces on the other side of the Atlantic.",
+        "miss_explanation": "Roosevelt states that the British, aided by Greeks and refugees, are blocking the Germans and Italians on the other side of the Atlantic."
+      },
+      "two_choices": {
+        "prompt": "Which option correctly reflects the passage’s evidence of Britain’s role?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Roosevelt notes that British forces, together with Greeks and refugees, are preventing German and Italian expansion across the Atlantic."
+          },
+          {
+            "key": "B",
+            "text": "Roosevelt claims that the United States Navy alone is holding back the Axis in the Pacific."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A repeats the exact evidence that the British, Greeks, and escaped soldiers are blocking the Germans and Italians on the Atlantic.",
+        "why_wrong": "Choice B invents a claim about the U.S. Navy that does not appear in the passage."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "How does Roosevelt describe the potential consequences for the Americas if Great Britain were defeated?",
+      "watch_for": "Find the passage that outlines the Axis’s possible control of continents and the specific threat to the hemisphere.",
+      "target_clue": "If Great Britain goes down, the Axis powers will control the continents of Europe, Asia, Africa, Australasia, and the high seas—and they will be in a position to bring enormous military and naval resources against this hemisphere. ... It is no exaggeration to say that all of us, in all the Americas, would be living at the point of a gun—a gun loaded with explosive bullets, economic as well as military.",
+      "coaching_guidance": "If a response mentions only the territorial control or only the gun metaphor, validate that part and ask the student to add the missing detail from the same passage.",
+      "grading": {
+        "core_idea": "Roosevelt warns that a British defeat would let the Axis dominate multiple continents and the high seas, putting the Americas in immediate military and economic danger.",
+        "accept_ideas": [
+          "He says that if Britain falls, the Axis will control Europe, Asia, Africa, Australasia, and the seas, allowing them to threaten the Americas with overwhelming force.",
+          "Roosevelt predicts that a British loss would give the Axis control of the world’s continents and high seas, leaving the Americas vulnerable to a gun loaded with explosive economic and military bullets."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "Axis control of continents and seas",
+            "terms": [
+              "control",
+              "continents",
+              "high",
+              "seas",
+              "Europe",
+              "Asia",
+              "Africa",
+              "Australasia"
+            ]
+          },
+          {
+            "label": "threat to the Americas",
+            "terms": [
+              "point",
+              "gun",
+              "explosive",
+              "bullets",
+              "economic",
+              "military",
+              "Americas",
+              "hemisphere"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "free",
+              "Britain",
+              "most",
+              "powerful",
+              "naval",
+              "neighbor"
+            ],
+            "note": "These rhetorical questions appear in part_3 but do not describe the concrete consequences."
+          }
+        ],
+        "not_required": [
+          "the question about fearing attack while Britain remains a neighbor",
+          "the phrase \"new and terrible era\""
+        ],
+        "confirm": "You captured both the Axis’s potential world-wide domination and the specific image of the Americas living at the point of a gun loaded with explosive economic and military bullets.",
+        "miss_explanation": "Roosevelt warns that if Britain falls, the Axis will control continents and the high seas, putting the Americas at the point of a gun loaded with explosive economic and military bullets."
+      },
+      "two_choices": {
+        "prompt": "Which statement accurately reflects Roosevelt’s description of what would happen to the Americas if Britain fell?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Roosevelt warns that a British defeat would let the Axis dominate multiple continents and bring overwhelming military and economic threats to the Americas."
+          },
+          {
+            "key": "B",
+            "text": "Roosevelt suggests that even if Britain fell, the Americas would remain safe because the Axis lacks naval power."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A mirrors the passage’s claim about Axis control and the gun-metaphor threat to the hemisphere.",
+        "why_wrong": "Choice B contradicts the passage, which predicts severe danger to the Americas."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize how Roosevelt weaves together the Monroe Doctrine, the Axis’s claim about peace, and the projected consequences of a British defeat to argue that the United States must aid Britain.",
+      "watch_for": "Locate the three pieces: the historical reference to the Monroe Doctrine, the Axis’s statement that peace is impossible, and the warning about continental domination and the gun metaphor.",
+      "target_clue": "One hundred and seventeen years ago, the Monroe Doctrine was conceived by our Government as a measure of defense in the face of a threat against this hemisphere by an alliance in Continental Europe. ... In other words, the Axis not merely admits but the Axis proclaims that there can be no ultimate peace between their philosophy -- their philosophy of government -- and our philosophy of government. ... If Great Britain goes down, the Axis powers will control the continents of Europe, Asia, Africa, Australasia, and the high seas—and they will be in a position to bring enormous military and naval resources against this hemisphere.",
+      "coaching_guidance": "If a student mentions only two of the three elements, acknowledge what they have and prompt them to add the missing piece from the passage.",
+      "grading": {
+        "core_idea": "Roosevelt links the historic Monroe Doctrine defense, the Axis’s claim that peace is impossible, and the dire consequence of Axis world domination to argue that the United States must support Britain.",
+        "accept_ideas": [
+          "He argues that because the Monroe Doctrine once called for guarding the Atlantic with Britain, and the Axis says peace cannot exist while threatening global control, the U.S. must aid Britain.",
+          "Roosevelt combines the precedent of the Monroe Doctrine, the Axis proclamation that there can be no peace, and the warning that a British loss would let the Axis dominate continents, to demand American assistance to Britain."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "historical precedent (Monroe Doctrine)",
+            "terms": [
+              "Monroe",
+              "Doctrine",
+              "defense",
+              "hemisphere",
+              "history",
+              "guard",
+              "Atlantic"
+            ]
+          },
+          {
+            "label": "Axis claim and projected consequence",
+            "terms": [
+              "peace",
+              "impossible",
+              "Axis",
+              "control",
+              "continents",
+              "seas",
+              "threat",
+              "gun",
+              "bullets",
+              "economic",
+              "military",
+              "domination",
+              "support",
+              "Britain"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "September",
+              "27",
+              "1940",
+              "agreement",
+              "Berlin"
+            ],
+            "note": "These details give context but are not part of the argumentative trio asked for."
+          }
+        ],
+        "not_required": [
+          "the mention of Greeks and escaped soldiers",
+          "the rhetorical question about fearing attack"
+        ],
+        "confirm": "You identified the Monroe Doctrine reference, the Axis’s claim that peace is impossible, and the warning that a British defeat would let the Axis dominate continents and threaten the hemisphere, showing why Roosevelt urges aid to Britain.",
+        "miss_explanation": "Roosevelt combines the Monroe Doctrine’s historic defense, the Axis proclamation that there can be no ultimate peace, and the dire consequence of Axis world domination to argue that the United States must aid Britain."
+      },
+      "two_choices": {
+        "prompt": "Which option best reflects Roosevelt’s combined use of history, Axis statements, and projected outcomes to make his case for aiding Britain?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Roosevelt argues that because the Monroe Doctrine historically called for defending the hemisphere with Britain, and the Axis says peace is impossible while a British defeat would let them dominate the world, the United States must support Britain."
+          },
+          {
+            "key": "B",
+            "text": "Roosevelt claims that the Monroe Doctrine is outdated, the Axis is willing to negotiate peace, and therefore the United States should stay neutral."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A accurately combines the Monroe Doctrine reference, the Axis’s claim about peace, and the warning about global domination, matching the passage.",
+        "why_wrong": "Choice B misrepresents the passage by stating the Axis is willing to negotiate and that the Monroe Doctrine is outdated."
+      }
+    }
+  ]
+}

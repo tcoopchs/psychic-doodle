@@ -47,7 +47,7 @@ class TestWebServer(unittest.TestCase):
         self.assertEqual(hz.status_code, 200)
         body = hz.json()
         self.assertEqual(body["status"], "ok")
-        self.assertEqual(body["lessons_rung"], 54)
+        self.assertEqual(body["lessons_rung"], 108)
         self.assertEqual(body["lessons_legacy"], 6)
         self.assertEqual(body["backend"], "local")
         self.assertEqual(hz.headers.get("x-content-type-options"), "nosniff")
@@ -65,9 +65,9 @@ class TestWebServer(unittest.TestCase):
         self.assertEqual(self.client.get("/teacher").status_code, 200)
 
         cat = self.client.get("/api/catalog").json()
-        self.assertEqual(len(cat["lessons"]), 54)
+        self.assertEqual(len(cat["lessons"]), 108)
         cat_all = self.client.get("/api/catalog?include_legacy=1").json()
-        self.assertEqual(len(cat_all["lessons"]), 60)
+        self.assertEqual(len(cat_all["lessons"]), 114)
 
     def test_full_student_lesson_and_progression_routing(self):
         start = self.client.post("/api/start", json={"lesson_id": "vocab_band_4_1_0103"}).json()

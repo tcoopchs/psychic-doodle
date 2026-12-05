@@ -1,0 +1,341 @@
+{
+  "schema_version": 5,
+  "lesson_id": "text_structure_band_12_2_0112",
+  "meta": {
+    "title": "NASA’s Webb Shows How Supernova Dust Chronicles Star Evolution",
+    "skill": "text_structure",
+    "skill_name": "Text Structure, Sequence & Cause-Effect",
+    "target_grade": 12,
+    "band_label": "Band 12.2",
+    "learning_goal": "Follow the sequential stages of stellar fusion, shell merger, and dust formation to see how each stage causes the next and how astronomers use dust evidence to reconstruct a star’s interior.",
+    "skill_frame": "Trace a cause-effect chain across a scientific description of stellar evolution.",
+    "attribution": "NASA Science. \"NASA’s Webb Shows How Supernova Dust Chronicles Star Evolution\" (2026-11-23). U.S. Government work (public domain).",
+    "source_url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "NASA’s James Webb Space Telescope has painted a vibrant tapestry of the legendary supernova remnant Cassiopeia A (Cas A). Remnants like these are the clouds of gas and dust that remain following the explosion of a massive star and will eventually seed a new generation of stars and planets.\n\nThis high-resolution, mid-infrared observation from Webb reveals new details that are helping astronomers chronicle the structure and evolution of Cas A’s original star. The Webb data supports a scenario in which the interior of the star underwent a dramatic change, possibly just hours before its demise. These results published Monday in The Astrophysical Journal Letters.\n\nStars begin their lives as large clouds of mostly hydrogen gas and cosmic dust called molecular clouds. Eventually, gravity causes these molecular clouds to collapse, the material heats up, and protostars — infant stars — form. Under the constant pressure of gravity, hydrogen within a protostar begins to fuse into helium, which marks the point where protostars evolve into full-fledged stars like our Sun.\n\nAs hydrogen in the core runs out, the core contracts and heats until helium begins to fuse into heavier elements. This process repeats as stars like Cas A’s original star evolve, with increasingly heavier elements fusing in the core (eventually stopping at iron) and lighter elements fusing in surrounding layers. This leads to multiple shells of elements that provide a record of a star’s evolutionary history. When a star goes supernova, these elements are scattered into the surrounding space, where some of them condense to form dust grains, which can clump together. By studying and mapping the composition of these individual, solar-system-sized dust clumps in Cas A, Webb found evidence of a shell merger, a process in which the layers inside a star mix before the explosion.",
+    "part_2": "“Material within these shells churns and circulates, which can cause the shells to merge shortly before the supernova explosion,” said Tea Temim, lead author of the study and research scientist from Columbia University in New York. “So, for example, the oxygen- and carbon-burning shells in a star merge together and change the structure of the star significantly. And that would then change the chemical abundances that you would see after a supernova explosion in the ejecta of a supernova remnant.”\n\nFor the researchers to know where to look with Webb, they also leveraged data from NASA’s retired Spitzer Space Telescope. Although it couldn’t resolve the minute details of the region during its observation, Spitzer identified three specific regions to observe with Webb’s keen eye.\n\nTwo of the targets were inside Cas A’s reverse-shocked region, where an inward-moving shock wave collides with debris thrown outward by the supernova. Webb observed that the ejecta in one of the two contained mostly silica dust, while the other was dominated by carbon dust. The third target was the “Green Monster,” a structure first discovered by Webb, which was found to be rich in complex magnesium silicates. Unlike the other two regions, the Green Monster originated from material the star shed before it exploded, rather than from the supernova’s ejecta.",
+    "part_3": "Building on the X-ray observations of NASA’s Chandra X-ray Observatory and the JAXA-led XRISM, Webb mapped the dust composition of Cas A across the entire remnant, providing crucial insight into the shell merger phenomenon. Together, these observations indicate that the merger was underway very shortly before the supernova explosion.\n\n“With Webb, the vast improvement in being able to resolve at the individual clump level helps us do more sophisticated dust chemistry,” said Dan Milisavljevic, associate professor and co-author of the study from Purdue University in West Lafayette, Indiana. “As a result, we can tie the explosion back to the makeup of the progenitor star hundreds of years afterward. It’s telling us about what was happening, we think, in the hours leading up to core collapse. Understanding this process is essential to explaining which elements the supernova explosion will release into the galaxy and how those elements enrich future generations of stars and planets.”\n\nThe dust map from Webb also reveals that the merger signatures are present throughout much of the supernova remnant. These efforts provide a new method for other astronomers who want to infer characteristics about an originating star’s structure by using the dust of a supernova remnant."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "How does the passage explain the creation of the layered shells of elements inside a massive star?",
+      "watch_for": "Look for the description of what happens in the core versus the surrounding material as the star ages.",
+      "target_clue": "This process repeats as stars like Cas A’s original star evolve, with increasingly heavier elements fusing in the core (eventually stopping at iron) and lighter elements fusing in surrounding layers. This leads to multiple shells of elements that provide a record of a star’s evolutionary history.",
+      "coaching_guidance": "Accept answers that mention heavier-element fusion in the core and lighter-element fusion in outer layers producing distinct shells. If a student talks only about the star’s birth or about the supernova itself, point them back to the part describing core and surrounding fusion.",
+      "grading": {
+        "core_idea": "Heavier elements fuse in the core while lighter elements fuse in surrounding layers, creating multiple shells that record the star’s history.",
+        "accept_ideas": [
+          "The core fuses heavier elements and the outer layers fuse lighter ones, forming shells.",
+          "Fusion in the core and in surrounding layers makes layered shells of elements.",
+          "Heavier-element fusion in the center and lighter-element fusion outside produce shells."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "what creates the shells",
+            "terms": [
+              "fusion",
+              "core",
+              "layers",
+              "shells",
+              "elements",
+              "heavier",
+              "lighter"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "massive star",
+              "Cassiopeia A",
+              "remnant"
+            ],
+            "note": "These are mentioned in the passage but do not answer how the shells form."
+          }
+        ],
+        "not_required": [
+          "the phrase \"record of a star’s evolutionary history\"",
+          "the specific element iron"
+        ],
+        "confirm": "Exactly. Fusion in the core and in surrounding layers builds the layered shells of elements.",
+        "miss_explanation": "The passage says that as the star ages, heavier elements fuse in the core while lighter elements fuse in outer layers, and this creates multiple shells that record the star’s evolution."
+      },
+      "two_choices": {
+        "prompt": "Which statement best captures why the star develops multiple shells of elements?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Because heavier elements fuse in the core while lighter elements fuse in surrounding layers, producing distinct shells."
+          },
+          {
+            "key": "B",
+            "text": "Because the star’s magnetic field pushes dust outward, forming concentric rings."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The passage links core fusion of heavy elements and outer-layer fusion of light elements to the formation of shells.",
+        "why_wrong": "Magnetic fields and dust rings are not mentioned as the cause of the shells in the excerpt."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "According to the lead author’s quote, what happens when the oxygen- and carbon-burning shells merge?",
+      "watch_for": "Notice the cause-effect language that connects the merger to changes in the star’s makeup.",
+      "target_clue": "“So, for example, the oxygen- and carbon-burning shells in a star merge together and change the structure of the star significantly. And that would then change the chemical abundances that you would see after a supernova explosion in the ejecta of a supernova remnant.”",
+      "coaching_guidance": "Accept answers that mention the merger altering the star’s structure and consequently the chemical abundances seen after the explosion. If a student only mentions the merger without the abundance effect, prompt them to consider the second sentence of the quote.",
+      "grading": {
+        "core_idea": "Merging the oxygen- and carbon-burning shells reshapes the star and changes the chemical abundances observed in the supernova ejecta.",
+        "accept_ideas": [
+          "The merger changes the star’s structure and therefore the abundances in the ejecta.",
+          "When those shells combine, the star’s makeup is altered, leading to different chemical signatures after the explosion.",
+          "Shell merging modifies the star and the resulting supernova material’s chemistry."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "effect of shell merger",
+            "terms": [
+              "abundances",
+              "ejecta",
+              "chemical"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "lead author",
+              "Tea Temim",
+              "Columbia University"
+            ],
+            "note": "These identify the speaker but do not explain the scientific effect."
+          }
+        ],
+        "not_required": [
+          "the phrase \"significantly\"",
+          "the exact words \"oxygen- and carbon-burning\""
+        ],
+        "confirm": "Right. The quote says the merger reshapes the star and alters the chemical abundances seen after the supernova.",
+        "miss_explanation": "The passage explains that when the oxygen-and carbon-burning shells merge, the star’s structure changes, which in turn changes the chemical abundances observed in the supernova remnant’s ejecta."
+      },
+      "two_choices": {
+        "prompt": "What is the main consequence of the oxygen-and carbon-shell merger described by the researcher?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It changes the star’s structure and therefore the chemical abundances in the supernova ejecta."
+          },
+          {
+            "key": "B",
+            "text": "It causes the merged shells to produce larger dust grains without changing the star’s structure."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A directly reflects the quoted cause-effect relationship.",
+        "why_wrong": "Option B introduces a change to dust grain size that is not mentioned in the passage."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "What distinct types of dust were found in the two reverse-shocked regions, and how does the “Green Monster” differ in origin?",
+      "watch_for": "Identify the specific dust compositions mentioned for each region and note the statement about when the Green Monster’s material was shed.",
+      "target_clue": "Webb observed that the ejecta in one of the two contained mostly silica dust, while the other was dominated by carbon dust. The third target was the “Green Monster,” a structure first discovered by Webb, which was found to be rich in complex magnesium silicates. Unlike the other two regions, the Green Monster originated from material the star shed before it exploded, rather than from the supernova’s ejecta.",
+      "coaching_guidance": "Accept answers that name silica dust for one region, carbon dust for the other, and magnesium silicates for the Green Monster, plus the fact that the Green Monster’s material was expelled before the explosion. If a student mentions only the dust types but omits the pre-explosion origin, ask them to look back at the last sentence.",
+      "grading": {
+        "core_idea": "One reverse-shocked region showed silica dust, the other carbon dust, while the Green Monster contained magnesium silicates and came from pre-explosion material.",
+        "accept_ideas": [
+          "Silica dust in one region, carbon dust in the other, and magnesium-rich silicates in the Green Monster, which was shed before the supernova.",
+          "The two ejecta spots had mostly silica and mostly carbon dust; the Green Monster had complex magnesium silicates and originated prior to the explosion."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "dust composition differences",
+            "terms": [
+              "silica",
+              "carbon",
+              "magnesium",
+              "silicates",
+              "pre-explosion"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Spitzer",
+              "three specific regions",
+              "NASA"
+            ],
+            "note": "These refer to the instruments and selection process, not the dust composition."
+          }
+        ],
+        "not_required": [
+          "the nickname \"Green Monster\"",
+          "the phrase \"complex magnesium silicates\""
+        ],
+        "confirm": "Correct. The passage distinguishes silica, carbon, and magnesium-silicate dust, and notes the Green Monster’s material came from before the explosion.",
+        "miss_explanation": "The two reverse-shocked regions contained mostly silica dust in one and carbon dust in the other, while the Green Monster was rich in magnesium silicates and originated from material the star shed before it exploded."
+      },
+      "two_choices": {
+        "prompt": "Which description matches the dust findings across the three observed targets?",
+        "options": [
+          {
+            "key": "A",
+            "text": "One region had silica dust, another carbon dust, and the Green Monster showed magnesium silicates that came from material shed before the supernova."
+          },
+          {
+            "key": "B",
+            "text": "All three regions contain dust formed after the supernova, with similar compositions across them."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A reflects the specific dust types and the pre-explosion origin described in the passage.",
+        "why_wrong": "Option B invents uniform post-explosion dust, which is not mentioned."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What does Webb’s dust map indicate about the timing of the shell merger relative to the supernova event?",
+      "watch_for": "Find the sentence that links the merger signatures to a specific moment before the explosion.",
+      "target_clue": "Together, these observations indicate that the merger was underway very shortly before the supernova explosion.",
+      "coaching_guidance": "Accept answers that state the merger was happening shortly before the explosion. If a student says the merger occurred long after the explosion, redirect them to the phrase “very shortly before.”",
+      "grading": {
+        "core_idea": "The dust map shows the shell merger was already underway shortly before the supernova exploded.",
+        "accept_ideas": [
+          "The merger was happening just before the star exploded.",
+          "Observations place the merger very shortly before the supernova event."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "timing of merger",
+            "terms": [
+              "shortly",
+              "before",
+              "merger",
+              "underway",
+              "explosion"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "dust map",
+              "entire remnant",
+              "signatures"
+            ],
+            "note": "These describe the map’s coverage but do not answer the timing question."
+          }
+        ],
+        "not_required": [
+          "the phrase \"very shortly\"",
+          "the word \"underway\""
+        ],
+        "confirm": "Exactly. The passage says the merger was underway very shortly before the supernova explosion.",
+        "miss_explanation": "Webb’s dust map indicates that the shell merger was already in progress just moments before the supernova exploded."
+      },
+      "two_choices": {
+        "prompt": "When, according to Webb’s observations, did the shell merger occur?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Long after the supernova, as the remnant cooled."
+          },
+          {
+            "key": "B",
+            "text": "Very shortly before the supernova explosion."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The passage explicitly says the merger was underway very shortly before the explosion.",
+        "why_wrong": "Option A contradicts the timing stated in the passage."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Explain how the sequence of shell fusion, shell merger, and the resulting dust composition enables astronomers to reconstruct the original star’s interior structure.",
+      "watch_for": "Connect the layered-shell description, the merger’s effect on abundances, and the dust-map evidence that ties those changes back to the progenitor.",
+      "target_clue": "This process repeats as stars like Cas A’s original star evolve, with increasingly heavier elements fusing in the core (eventually stopping at iron) and lighter elements fusing in surrounding layers. This leads to multiple shells of elements that provide a record of a star’s evolutionary history. ... “So, for example, the oxygen- and carbon-burning shells in a star merge together and change the structure of the star significantly. And that would then change the chemical abundances that you would see after a supernova explosion in the ejecta of a supernova remnant.” ... Together, these observations indicate that the merger was underway very shortly before the supernova explosion.",
+      "coaching_guidance": "Accept answers that (1) describe how fusion creates layered shells that record the star’s life, (2) note that merging those shells alters the chemical makeup of the ejecta, and (3) explain that Webb’s dust map of the altered compositions lets scientists infer the star’s pre-explosion structure. If a response mentions only one of these steps, prompt them to add the missing link.",
+      "grading": {
+        "core_idea": "Fusion creates layered shells that record a star’s history; merging those shells changes the chemical abundances, and Webb’s dust map of the altered dust lets astronomers infer the original interior structure.",
+        "accept_ideas": [
+          "The layered shells from fusion act as a record; when they merge, the abundances shift, and the dust composition Webb maps reveals those shifts, allowing reconstruction of the star’s interior.",
+          "Fusion builds shells, merger mixes them and changes the ejecta chemistry, and the dust clumps observed by Webb reflect that mix, so scientists can work backward to the star’s original layers."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "fusion creates record",
+            "terms": [
+              "fusion",
+              "layers",
+              "shells",
+              "record",
+              "history"
+            ]
+          },
+          {
+            "label": "merger alters dust evidence",
+            "terms": [
+              "merge",
+              "abundances",
+              "dust",
+              "map",
+              "reconstruct",
+              "interior"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Spitzer",
+              "three regions",
+              "Green Monster"
+            ],
+            "note": "These are specific observations but do not explain the full cause-effect chain."
+          }
+        ],
+        "not_required": [
+          "the exact phrase \"very shortly before\"",
+          "the name \"Tea Temim\""
+        ],
+        "confirm": "Correct. The passage shows that fusion builds shells, merger changes their chemistry, and Webb’s dust map of those changes lets astronomers piece together the star’s original interior.",
+        "miss_explanation": "By mapping the dust composition that reflects merged shells, scientists can trace back through the layered-shell record created by fusion and infer the star’s pre-explosion structure."
+      },
+      "two_choices": {
+        "prompt": "Why does the dust composition observed by Webb help scientists infer the original star’s interior?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Because the dust records the altered chemical abundances caused by shell merger, which in turn reflects the layered fusion history of the star."
+          },
+          {
+            "key": "B",
+            "text": "Because the dust directly images the core layers, making the merger evidence unnecessary for reconstruction."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A links the dust’s chemical signatures to the merger and the prior fusion layers, matching the passage’s explanation.",
+        "why_wrong": "Option B suggests the dust shows core layers directly, which the passage does not claim."
+      }
+    }
+  ]
+}

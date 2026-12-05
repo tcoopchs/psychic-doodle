@@ -1,0 +1,356 @@
+{
+  "schema_version": 5,
+  "lesson_id": "argument_evidence_band_5_2_0107",
+  "meta": {
+    "title": "What Is the Greenhouse Effect?",
+    "skill": "argument_evidence",
+    "skill_name": "Evaluating Claims & Evidence",
+    "target_grade": 5,
+    "band_label": "Band 5.2",
+    "learning_goal": "Students will use evidence from the passage to explain how the greenhouse effect works, why human activities intensify it, and how Earth naturally reduces greenhouse gases.",
+    "skill_frame": "Evaluating Claims & Evidence: locate, interpret, and combine textual evidence to support a multi-part explanation.",
+    "attribution": "NASA Climate Kids. \"What Is the Greenhouse Effect?.\" NASA Jet Propulsion Laboratory / NASA Science. U.S. Government work (public domain).",
+    "source_url": "https://climatekids.nasa.gov/greenhouse-effect/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "The greenhouse effect is a process that occurs when certain gases in Earth's atmosphere trap the heat from the sun near the surface. This process keeps Earth’s surface warmer than it would be without it. It is similar to how a glass greenhouse keeps plants warm.\n\nAs you might expect from the name, the greenhouse effect works … like a greenhouse! A greenhouse is a building with glass walls and a glass roof. Greenhouses are used to grow plants, such as tomatoes and tropical flowers. They are often used in places that are colder than a plant's natural environment.\n\nA greenhouse stays warm inside, even during the winter. In the daytime, sunlight passes through the glass into the greenhouse. It warms the soil, plants, and air inside. At night, the soil and plants slowly release this heat. But the glass traps it in, making the greenhouse warmer than it is outside.",
+    "part_2": "The greenhouse effect on Earth works much the same way. Certain gases in the atmosphere trap heat like the glass of a greenhouse. These heat-trapping gases are called greenhouse gases.\n\nDuring the day, sunlight travels through the atmosphere and warms Earth’s surface. Some of that sunlight bounces, or reflects, off the surface back into space. The rest of it gets absorbed and heats up the surface. At night, Earth's surface cools, releasing this heat back into the air. But some of the heat is trapped by the greenhouse gases in the atmosphere. That's what keeps our Earth warm enough to support life as we know it.",
+    "part_3": "The greenhouse effect increases on Earth when greenhouse gases are added to the atmosphere. They can be added to the air by a variety of sources.\n\nScientists have found that over the last 100 years extra greenhouse gases have mainly come from a few sources. These are things like burning coal and oil for energy or burning gasoline to run cars and planes. Other sources, such as erupting volcanoes, have also added some greenhouse gases to the air. But those natural additions have been too small to account for the amount of greenhouse gases we measure in the air today.\n\nTo reduce the greenhouse effect, greenhouse gases need to be taken out of the atmosphere. Earth has a few ways it does this with plants, soil, and oceans."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "Describe the two steps the passage gives for how a greenhouse stays warm, and explain how these steps illustrate the greenhouse effect on Earth.",
+      "watch_for": "Find the sentences that tell what happens to sunlight during the day and what happens to heat at night inside a greenhouse.",
+      "target_clue": "In the daytime, sunlight passes through the glass into the greenhouse. ... At night, the soil and plants slowly release this heat. But the glass traps it in, making the greenhouse warmer than it is outside.",
+      "coaching_guidance": "If a student mentions only the daytime warming or only the nighttime trapping, acknowledge that part and ask them to locate the missing half in the same paragraph.",
+      "grading": {
+        "core_idea": "During the day sunlight enters the greenhouse and warms the interior; at night the interior releases heat but the glass traps it, keeping the greenhouse warmer—paralleling how greenhouse gases let sunlight in and retain heat on Earth.",
+        "accept_ideas": [
+          "Sunlight comes through the glass and heats the greenhouse during the day, and at night the glass holds back the released heat, so the greenhouse stays warmer, just like greenhouse gases on Earth.",
+          "The passage says the greenhouse is warmed by daytime sunlight and at night the glass prevents the heat from escaping, which mirrors the way atmospheric gases trap heat on our planet."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "daytime warming",
+            "terms": [
+              "daytime",
+              "sunlight",
+              "warm"
+            ]
+          },
+          {
+            "label": "nighttime heat trapping",
+            "terms": [
+              "night",
+              "heat",
+              "traps"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "tomatoes",
+              "tropical flowers",
+              "colder than a plant's natural environment"
+            ],
+            "note": "These details describe why greenhouses are used, but they do not explain the heat-trapping process asked for."
+          }
+        ],
+        "not_required": [
+          "The greenhouse is a building with glass walls and a glass roof.",
+          "Greenhouses are often used in places that are colder than a plant's natural environment."
+        ],
+        "confirm": "You identified both the daytime warming from sunlight and the nighttime heat trapping by the glass, showing how the greenhouse effect works.",
+        "miss_explanation": "During the day sunlight enters the greenhouse and warms the interior; at night the interior releases heat but the glass traps it, keeping the greenhouse warmer—paralleling how greenhouse gases let sunlight in and retain heat on Earth."
+      },
+      "two_choices": {
+        "prompt": "Which statement captures both the daytime and nighttime processes described in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The greenhouse lets sunlight in during the day but releases all the heat at night, keeping it the same temperature as outside."
+          },
+          {
+            "key": "B",
+            "text": "Sunlight enters the greenhouse during the day and warms it, and at night the glass traps the released heat, keeping the interior warmer than outside."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B names the daytime warming and the nighttime trapping, matching the passage.",
+        "why_wrong": "Choice A says all heat escapes at night, which contradicts the passage’s description of heat being trapped."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Explain how sunlight interacts with Earth’s surface during the day and night, and what role greenhouse gases play in this cycle.",
+      "watch_for": "Look for the sentences about sunlight traveling through the atmosphere, reflecting, being absorbed, and the nighttime heat-trapping by greenhouse gases.",
+      "target_clue": "During the day, sunlight travels through the atmosphere and warms Earth’s surface. Some of that sunlight bounces, or reflects, off the surface back into space. The rest of it gets absorbed and heats up the surface. At night, Earth's surface cools, releasing this heat back into the air. But some of the heat is trapped by the greenhouse gases in the atmosphere.",
+      "coaching_guidance": "If a student mentions only the daytime or only the nighttime part, validate that piece and prompt them to add the missing half from the same paragraph.",
+      "grading": {
+        "core_idea": "During the day sunlight passes through the atmosphere, warming the surface; some reflects, some is absorbed. At night the surface releases heat, and greenhouse gases trap part of that heat, keeping Earth warm.",
+        "accept_ideas": [
+          "The passage says sunlight reaches Earth and warms it, while some reflects back; at night the surface gives off heat, and greenhouse gases hold back some of that heat.",
+          "Sunlight travels through the atmosphere and heats the ground during the day, and when the ground cools at night, greenhouse gases keep part of the released heat from escaping."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "daylight interaction",
+            "terms": [
+              "day",
+              "sunlight",
+              "warm"
+            ]
+          },
+          {
+            "label": "nighttime heat trapping",
+            "terms": [
+              "night",
+              "heat",
+              "trapped"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "support life as we know it",
+              "enough to support life"
+            ],
+            "note": "These phrases appear later in the paragraph but are not needed to answer the question about the sunlight-heat cycle."
+          }
+        ],
+        "not_required": [
+          "The phrase \"as we know it\" after describing why Earth stays warm.",
+          "The mention that some sunlight bounces off the surface."
+        ],
+        "confirm": "You noted how sunlight warms Earth during the day, how some reflects, and how at night greenhouse gases trap part of the heat released by the surface.",
+        "miss_explanation": "During the day sunlight passes through the atmosphere, warming the surface; some reflects, some is absorbed. At night the surface releases heat, and greenhouse gases trap part of that heat, keeping Earth warm."
+      },
+      "two_choices": {
+        "prompt": "Which answer accurately reflects both the daytime and nighttime processes described?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Sunlight passes through the atmosphere, warming the surface, and at night the released heat is partially trapped by greenhouse gases."
+          },
+          {
+            "key": "B",
+            "text": "Sunlight is blocked by the atmosphere during the day, and at night all heat escapes because greenhouse gases disappear."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A includes the daytime warming and the nighttime trapping by greenhouse gases, exactly as the passage states.",
+        "why_wrong": "Choice B contradicts the passage by saying sunlight is blocked and that greenhouse gases disappear at night."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "Identify the human activities and natural events the passage cites as sources of greenhouse gases, and state how the passage compares their relative contributions.",
+      "watch_for": "Find the sentences that list burning coal, oil, gasoline, and erupting volcanoes, and the sentence that says natural additions are too small.",
+      "target_clue": "These are things like burning coal and oil for energy or burning gasoline to run cars and planes. Other sources, such as erupting volcanoes, have also added some greenhouse gases to the air. But those natural additions have been too small to account for the amount of greenhouse gases we measure in the air today.",
+      "coaching_guidance": "If a student mentions only the human sources or only the natural comparison, acknowledge that part and ask them to locate the missing detail in the same paragraph.",
+      "grading": {
+        "core_idea": "Human sources—burning coal, oil, and gasoline—add most greenhouse gases; natural sources like volcanic eruptions add some, but their contribution is far smaller.",
+        "accept_ideas": [
+          "The passage says burning coal, oil, and gasoline are the main contributors, while volcanoes add greenhouse gases only in small amounts.",
+          "Human activities such as fossil-fuel combustion dominate greenhouse-gas emissions, and volcanic eruptions contribute only a tiny fraction."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "human sources",
+            "terms": [
+              "coal",
+              "oil",
+              "gasoline"
+            ]
+          },
+          {
+            "label": "natural vs magnitude",
+            "terms": [
+              "volcano",
+              "small",
+              "compare"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "last 100 years",
+              "extra greenhouse gases"
+            ],
+            "note": "These details give a time frame but do not answer which sources are compared."
+          }
+        ],
+        "not_required": [
+          "The phrase \"over the last 100 years\" that introduces the discussion of sources.",
+          "The mention that scientists have found the sources."
+        ],
+        "confirm": "You identified the human activities—burning coal, oil, and gasoline—as the main sources, and noted that volcanic eruptions add greenhouse gases but in much smaller amounts.",
+        "miss_explanation": "Human sources—burning coal, oil, and gasoline—add most greenhouse gases; natural sources like volcanic eruptions add some, but their contribution is far smaller."
+      },
+      "two_choices": {
+        "prompt": "Which statement correctly reflects the passage’s comparison of human and natural greenhouse-gas sources?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The passage says volcanoes add more greenhouse gases than human activities, making them the primary cause."
+          },
+          {
+            "key": "B",
+            "text": "Human activities like burning coal, oil, and gasoline add most greenhouse gases, while volcanic eruptions add some but far less."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B matches the passage’s claim that human emissions dominate and natural volcanic emissions are comparatively small.",
+        "why_wrong": "Choice A reverses the passage’s comparison, incorrectly stating volcanoes are the main source."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What natural mechanisms does the passage say Earth uses to remove greenhouse gases from the atmosphere?",
+      "watch_for": "Locate the sentence that mentions plants, soil, and oceans as ways Earth takes gases out of the air.",
+      "target_clue": "Earth has a few ways it does this with plants, soil, and oceans.",
+      "coaching_guidance": "If a student mentions only one of the three components, prompt them to include the others mentioned in the same sentence.",
+      "grading": {
+        "core_idea": "Plants, soil, and oceans help take greenhouse gases out of the atmosphere.",
+        "accept_ideas": [
+          "The passage says Earth removes gases through plants, soil, and oceans.",
+          "Natural removal occurs via vegetation, the ground, and oceanic processes."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "removal mechanisms",
+            "terms": [
+              "plants",
+              "soil",
+              "oceans"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "added to the atmosphere",
+              "extra greenhouse gases"
+            ],
+            "note": "These refer to sources, not removal."
+          }
+        ],
+        "not_required": [
+          "The phrase \"a few ways\" that introduces the mechanisms.",
+          "The word \"does\" in \"Earth has a few ways it does this\"."
+        ],
+        "confirm": "You listed plants, soil, and oceans as the natural ways Earth reduces atmospheric greenhouse gases.",
+        "miss_explanation": "Plants, soil, and oceans help take greenhouse gases out of the atmosphere."
+      },
+      "two_choices": {
+        "prompt": "Which answer accurately describes Earth’s natural ways of reducing greenhouse gases?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Plants, soil, and oceans absorb greenhouse gases, helping to lower atmospheric levels."
+          },
+          {
+            "key": "B",
+            "text": "Only human technology can remove greenhouse gases; natural processes have no effect."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A directly repeats the passage’s statement about plants, soil, and oceans removing gases.",
+        "why_wrong": "Choice B contradicts the passage, which explicitly mentions natural removal mechanisms."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the passage’s overall explanation of the greenhouse effect, including the analogy, the role of human emissions versus natural sources, and how Earth naturally mitigates excess gases.",
+      "watch_for": "Gather the analogy sentence, the daytime-nighttime cycle, the human-vs-natural source comparison, and the removal mechanisms.",
+      "target_clue": "It is similar to how a glass greenhouse keeps plants warm. ... During the day, sunlight travels through the atmosphere and warms Earth’s surface. ... But some of the heat is trapped by the greenhouse gases in the atmosphere. ... These are things like burning coal and oil for energy or burning gasoline to run cars and planes. ... Other sources, such as erupting volcanoes, have also added some greenhouse gases to the air. ... But those natural additions have been too small to account for the amount of greenhouse gases we measure in the air today. ... Earth has a few ways it does this with plants, soil, and oceans.",
+      "coaching_guidance": "If a student includes only the analogy or only the source comparison, praise that part and ask them to add the missing pieces from the other sections of the passage.",
+      "grading": {
+        "core_idea": "The passage likens the greenhouse effect to a glass greenhouse that lets sunlight in and traps heat; human activities such as burning coal, oil, and gasoline add most greenhouse gases, while natural sources like volcanoes add far less; Earth can remove gases through plants, soil, and oceans.",
+        "accept_ideas": [
+          "Like a glass greenhouse, Earth lets sunlight in and keeps heat from escaping; most added gases come from burning fossil fuels, volcanic eruptions add only a little, and plants, soil, and oceans help pull gases out of the air.",
+          "The analogy shows sunlight entering and heat being trapped, human fossil-fuel use dominates emissions, natural volcanic emissions are minor, and natural systems—plants, soil, oceans—reduce atmospheric greenhouse gases."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "analogy of heat trapping",
+            "terms": [
+              "greenhouse",
+              "glass",
+              "trap"
+            ]
+          },
+          {
+            "label": "human vs natural sources",
+            "terms": [
+              "coal",
+              "oil",
+              "gasoline",
+              "volcano",
+              "small"
+            ]
+          },
+          {
+            "label": "natural removal",
+            "terms": [
+              "plants",
+              "soil",
+              "oceans"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "support life as we know it",
+              "enough to support life"
+            ],
+            "note": "These phrases appear in part_2 but are not needed for the overall summary asked."
+          }
+        ],
+        "not_required": [
+          "The phrase \"as we know it\" after describing why Earth stays warm.",
+          "The introductory sentence \"The greenhouse effect is a process that occurs when certain gases...\""
+        ],
+        "confirm": "You combined the greenhouse analogy, the human-dominant emissions versus minor volcanic contributions, and the role of plants, soil, and oceans in removing excess gases.",
+        "miss_explanation": "The passage likens the greenhouse effect to a glass greenhouse that lets sunlight in and traps heat; human activities such as burning coal, oil, and gasoline add most greenhouse gases, while natural sources like volcanoes add far less; Earth can remove gases through plants, soil, and oceans."
+      },
+      "two_choices": {
+        "prompt": "Which answer accurately reflects the full explanation given in the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Like a glass greenhouse, Earth lets sunlight in and traps heat; human burning of coal, oil, and gasoline adds most gases, while volcanoes add little, and plants, soil, and oceans help remove excess gases."
+          },
+          {
+            "key": "B",
+            "text": "The greenhouse effect is caused only by natural volcanoes, and Earth cannot remove any of the gases once they are in the atmosphere."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A includes the analogy, the dominant human sources, the minor natural contribution, and the natural removal processes—all present in the passage.",
+        "why_wrong": "Choice B misstates the source balance and ignores the passage’s description of natural removal."
+      }
+    }
+  ]
+}

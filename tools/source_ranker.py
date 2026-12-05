@@ -629,16 +629,19 @@ def build_wave_manifest(
     bands: tuple[int, ...] = tuple(range(4, 13)),
     min_score: float = 3.25,
     manifest_name: str | None = None,
+    locked_wave1_sources: list[dict[str, Any]] | None = None,
+    priority_boost_ids: set[str] | None = None,
 ) -> tuple[dict[str, Any], dict[tuple[int, str], int]]:
-    """Greedily fill (band, skill) slots for Wave 1 (1/cell=60) or Wave 2 (2/cell=120).
+    """Greedily fill (band, skill) slots for Wave 1 (1/cell) or Wave 2 (2/cell, or Rung 2 only when locked_wave1_sources is provided).
 
     Maximizes composite_score while enforcing:
-      - Unique candidate_id across the whole manifest
+      - Unique candidate_id across the whole manifest (and disjoint from locked_wave1_sources)
       - Author diversity within each band (prefers distinct authors)
       - Balanced genre mix (~4 nonfiction/science/history + ~2 literary/memoir/translation per 6-slot rung)
       - Byte-for-byte preservation of verbatim human passages and legal notices
     """
-    slots_per_cell = 1 if wave == 1 else 2
+    rung2_only = bool(locked_wave1_sources) and wave == 2
+    slots_per_cell = 1 if (wave == 1 or rung2_only) else 2
     target_literary_per_band = 2 * slots_per_cell
     eligible = [
         e for e in ranked_entries
@@ -650,9 +653,22 @@ def build_wave_manifest(
     used_titles: set[str] = set()
     band_authors: dict[int, set[str]] = {b: set() for b in bands}
     band_literary_count: dict[int, int] = {b: 0 for b in bands}
-    band_slot_seq: dict[int, int] = {b: 0 for b in bands}
+    band_slot_seq: dict[int, int] = {b: (6 if rung2_only else 0) for b in bands}
     cell_counts: dict[tuple[int, str], int] = {(b, s): 0 for b in bands for s in SKILL_ORDER}
     selected_sources: list[dict[str, Any]] = []
+    boost_ids = priority_boost_ids or set()
+
+    if locked_wave1_sources:
+        for src in locked_wave1_sources:
+            u = str(src.get("source_url", "")).strip().lower()
+            t = normalize_title(str(src.get("title", ""))).lower()
+            if u:
+                used_urls.add(u)
+            if t:
+                used_titles.add(t)
+            b = int(src.get("target_grade", 0) or 0)
+            if b in band_authors:
+                band_authors[b].add(extract_author_key(str(src.get("attribution", ""))))
 
     # Fill scarcest (band, skill) cells first so hard bands (4-6) get first pick
     # of candidates that fit multiple bands.
@@ -695,7 +711,15 @@ def build_wave_manifest(
                     genre_bonus = 0.15
                 elif is_lit and band_literary_count[band] >= target_literary_per_band:
                     genre_bonus = -0.35
-                effective = score + genre_bonus + (0.20 * is_primary_skill) + (0.15 * is_preferred_band) + (0.25 * new_author)
+                theme_bonus = 0.35 if e["candidate_id"] in boost_ids else 0.0
+                effective = (
+                    score
+                    + genre_bonus
+                    + theme_bonus
+                    + (0.20 * is_primary_skill)
+                    + (0.15 * is_preferred_band)
+                    + (0.25 * new_author)
+                )
                 return (effective, is_primary_skill, new_author, score)
 
             best = max(pool, key=_rank_key)
@@ -708,8 +732,8 @@ def build_wave_manifest(
             band_slot_seq[band] += 1
             cell_counts[(band, skill)] += 1
 
-            seq_num = 100 + band_slot_seq[band]  # 0101..0112 convention matching human_pilot_sources.json
-            rung_num = rung_round + 1
+            seq_num = 100 + band_slot_seq[band]  # 0101..0106 (Wave 1) / 0107..0112 (Wave 2)
+            rung_num = 2 if rung2_only else (rung_round + 1)
             lesson_id = f"{skill}_band_{band}_{rung_num}_{seq_num:04d}"
 
             passage_copy = {k: normalize_display_text(v) for k, v in best["passage"].items()}
@@ -801,7 +825,8 @@ def main() -> None:
     ap.add_argument("--check", action="store_true", help="Run live API health check and exit")
     ap.add_argument("--screen-only", action="store_true", help="Run $0 deterministic screening + token estimate only")
     ap.add_argument("--export-manifest", default="", help="Write selected Wave manifest JSON to this path")
-    ap.add_argument("--wave", type=int, default=1, choices=[1, 2], help="1 = 54 slots (Bands 4-12, 1/cell), 2 = 108 slots (2/cell)")
+    ap.add_argument("--wave", type=int, default=1, choices=[1, 2], help="1 = 54 slots (Bands 4-12, 1/cell), 2 = 108 slots (2/cell) or 54 Rung 2 slots with --lock-wave1")
+    ap.add_argument("--lock-wave1", default="", help="Path to existing wave1_sources.json to exclude and export only fresh Rung 2 slots (0107..0112)")
     ap.add_argument("--bands", default="4-12", help="Band range to target (default: 4-12)")
     ap.add_argument("--min-score", type=float, default=3.25, help="Minimum composite score (1-5) for export")
     args = ap.parse_args()
@@ -903,17 +928,23 @@ def main() -> None:
             )
 
     if args.export_manifest:
+        locked_sources: list[dict[str, Any]] | None = None
+        if args.lock_wave1:
+            locked_data = json.loads(Path(args.lock_wave1).read_text(encoding="utf-8"))
+            locked_sources = list(locked_data.get("sources") or [])
         manifest, cell_counts = build_wave_manifest(
             list(cache.values()),
             wave=args.wave,
             bands=bands,
             min_score=args.min_score,
+            locked_wave1_sources=locked_sources,
         )
         out_path = Path(args.export_manifest)
         out_path.parent.mkdir(parents=True, exist_ok=True)
         out_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"\nExported Wave {args.wave} manifest -> {out_path} ({len(manifest['sources'])} sources)")
-        print(format_coverage_matrix(cell_counts, bands=bands, target_per_cell=1 if args.wave == 1 else 2))
+        target_per_cell = 1 if (args.wave == 1 or locked_sources) else 2
+        print(format_coverage_matrix(cell_counts, bands=bands, target_per_cell=target_per_cell))
 
 
 if __name__ == "__main__":

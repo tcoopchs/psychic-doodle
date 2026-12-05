@@ -1,0 +1,378 @@
+{
+  "schema_version": 5,
+  "lesson_id": "vocab_band_10_2_0107",
+  "meta": {
+    "title": "From \"Fighting the Flying Circus\": First Patrol Over the Lines (WWI)",
+    "skill": "vocab",
+    "skill_name": "Word Meaning in Context",
+    "target_grade": 10,
+    "band_label": "Band 10.2",
+    "learning_goal": "Use contextual clues in the passage to infer the meanings of specialized aviation and military terms.",
+    "skill_frame": "Derive word meanings from surrounding sentences and analogies",
+    "attribution": "Rickenbacker, Edward V. Fighting the Flying Circus (1919), Chapter 3. Wikisource, public domain in the United States.",
+    "source_url": "https://en.wikisource.org/wiki/Fighting_the_Flying_Circus/Chapter_3",
+    "license": "Public Domain (U.S.)"
+  },
+  "passage": {
+    "part_1": "Picture the map of these French towns, as every pilot in our Squadron 94 had it indelibly pressed into his memory. While flying in the vicinity of enemy territory it is quite essential that one should know every landmark on the horizon. Every river, every railroad, highway and village must be as familiar to the airman as are the positions of first, second and third bases to the homerunner.\n\nToul is 18 miles almost directly south of Pont-à-Mousson, St. Mihiel is directly west of Pont-à-Mousson about the same distance. The battle lines ran straight between Pont-à-Mousson and St. Mihiel; then they turned north to run another 18 miles to the edge of Verdun. Straight north of Pont-à-Mousson some 20 miles Metz is situated. And around Metz several squadrons of Hun bombing aeroplanes and fighting machines had their lairs on a hilltop, from which they surveyed the lines which we were to patrol this 13th day of April. In short, the sector from Pont-à-Mousson to St. Mihiel was fairly alive with air activity when weather conditions permitted the use of aeroplanes at all.",
+    "part_2": "This was the beat on which Captain Peterson, Chambers and I would find ourselves to-morrow at six. Lieutenant Douglas Campbell and Lieutenant Alan Winslow were directed in the same order to stand by on the alert at the hangar from six o'clock until ten the same morning. This \"alert\" was provided for any sudden emergency; such as an enemy bombing raid in our direction or a sudden call for help against an enemy aeroplane within our lines.\n\nImmediately after dinner that night Reed Chambers and I retired with Captain Peterson to his room, where we talked over the coming event. The Captain gave us some curt directions about the precautions we should take in case of an attack, instructed me particularly that I was to lead the flight if anything happened to him or his motor, and under these circumstances I was to continue our patrol until the time was up. Then he summoned an orderly and gave orders to call all five of us at 5.00 A.M. Advising Reed and me to sleep tight and try not to dream about Fokker aeroplanes, off he went to bed.",
+    "part_3": "We knew very well what we would dream about. Try as I might, I could not get to sleep that night for hours. I thought over everything I had ever read or heard about aeroplane fighting. I imagined the enemies coming at me from every direction. I pictured to myself the various ways I would circumvent them and finally bring them tumbling down to their final crash. At last I dropped off to sleep and continued dreaming the same maneuvers. Just as I was shooting down the last of a good-sized number, the orderly punched my elbow and woke me up. It was five o'clock."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What does the word “lairs” refer to in the passage, and which phrase tells you this?",
+      "watch_for": "Notice the description of where the enemy aircraft are positioned.",
+      "target_clue": "had their lairs on a hilltop",
+      "coaching_guidance": "Accept any answer that identifies “lairs” as a place where the enemy planes are stationed or stay, based on the hilltop description. If a student only says “a place” without linking it to the hilltop, point them to the phrase “on a hilltop”.",
+      "grading": {
+        "core_idea": "Lairs are the places where the enemy squadrons keep their aircraft, i.e., a stationed base on a hilltop.",
+        "accept_ideas": [
+          "Lairs are the enemy’s base or hideout on the hill.",
+          "The term refers to the spot where the planes are housed, a hilltop station.",
+          "It means the location where the squadrons are quartered, situated on a hill."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "type of place being described",
+            "terms": [
+              "enemy base",
+              "aircraft station",
+              "plane hideout",
+              "enemy quarters",
+              "stationed base",
+              "aircraft base",
+              "keep aircraft"
+            ]
+          },
+          {
+            "label": "physical setting of that place",
+            "terms": [
+              "hilltop station",
+              "elevated base",
+              "on a hilltop"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "French towns",
+              "river",
+              "railroad"
+            ],
+            "note": "These details describe the geography of the area but do not explain the meaning of “lairs”."
+          }
+        ],
+        "not_required": [
+          "the exact distance between Pont-à-Mousson and St. Mihiel",
+          "the fact that the sector was \"fairly alive with air activity\""
+        ],
+        "confirm": "Correct. “Lairs” are the enemy’s stationed bases on the hilltop.",
+        "miss_explanation": "The passage says the squadrons “had their lairs on a hilltop,” indicating a place where they stay."
+      },
+      "two_choices": {
+        "prompt": "Which reading best captures the meaning of “lairs” in Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A location where the enemy aircraft are stationed, situated on a hilltop."
+          },
+          {
+            "key": "B",
+            "text": "the familiar landmarks on the horizon for pilots."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A matches the phrase “had their lairs on a hilltop,” showing it is a place of station.",
+        "why_wrong": "Option B invents a meaning not supported by the passage."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does the author explain the meaning of the term “alert” in Part 2, and which sentence provides that clue?",
+      "watch_for": "Look for the sentence that defines the purpose of the alert.",
+      "target_clue": "This \"alert\" was provided for any sudden emergency; such as an enemy bombing raid in our direction or a sudden call for help against an enemy aeroplane within our lines.",
+      "coaching_guidance": "Accept any answer that says “alert” means a state of readiness for an emergency, as indicated by the description of sudden raids or calls for help. If a response mentions only “watchful” without the emergency context, refer them back to the defining sentence.",
+      "grading": {
+        "core_idea": "Alert refers to a state of readiness for any sudden emergency, such as an enemy raid or a call for help.",
+        "accept_ideas": [
+          "It is a prepared condition for unexpected attacks.",
+          "The term means being on standby for emergencies like bombing raids.",
+          "Alert is a readiness posture for sudden enemy action."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "state of readiness",
+            "terms": [
+              "ready",
+              "standby",
+              "prepared",
+              "alert"
+            ]
+          },
+          {
+            "label": "type of situations it covers",
+            "terms": [
+              "emergency",
+              "bombing raid",
+              "call for help",
+              "enemy aeroplane"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Captain Peterson",
+              "Reed Chambers",
+              "hangar"
+            ],
+            "note": "These names and locations are mentioned elsewhere in Part 2 but do not define “alert”."
+          }
+        ],
+        "not_required": [
+          "the exact time the alert begins (six o'clock)",
+          "the instruction to sleep tight"
+        ],
+        "confirm": "Exactly. The passage defines “alert” as a readiness for any sudden emergency, like a bombing raid.",
+        "miss_explanation": "The sentence says the alert is provided for any sudden emergency, such as an enemy bombing raid or a call for help."
+      },
+      "two_choices": {
+        "prompt": "Which interpretation of “alert” fits the passage’s description in Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A state of readiness for sudden emergencies, like enemy raids."
+          },
+          {
+            "key": "B",
+            "text": "the daily schedule of patrol flights starting at six o'clock"
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A reflects the passage’s definition of alert as a readiness condition for emergencies.",
+        "why_wrong": "Option B invents a meaning not supported by the text."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What does the narrator mean by “circumvent” in Part 3, and which fragment shows that meaning?",
+      "watch_for": "Find the clause that describes the narrator’s imagined actions against the enemies.",
+      "target_clue": "I pictured to myself the various ways I would circumvent them",
+      "coaching_guidance": "Accept any answer that explains “circumvent” as finding ways to get around or avoid the enemies. If a student says it means “attack directly,” point them to the phrase “various ways I would circumvent them.”",
+      "grading": {
+        "core_idea": "Circumvent means to find ways to get around or avoid the enemies.",
+        "accept_ideas": [
+          "It refers to maneuvering around the enemy rather than confronting them head-on.",
+          "The word means to evade or bypass the opponents.",
+          "It indicates looking for routes that avoid the enemy’s position."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "meaning of circumvent",
+            "terms": [
+              "bypass",
+              "evade",
+              "avoid",
+              "get around",
+              "go around",
+              "sidestep",
+              "elude"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "shooting down",
+              "good-sized number"
+            ],
+            "note": "These describe the narrator’s combat dreams but do not define “circumvent.”"
+          }
+        ],
+        "not_required": [
+          "the exact time the orderly punched his elbow",
+          "the fact that he tried not to dream about Fokker aeroplanes"
+        ],
+        "confirm": "Correct. “Circumvent” means to find ways to get around or avoid the enemies.",
+        "miss_explanation": "The passage says the narrator imagined “various ways I would circumvent them,” indicating avoidance."
+      },
+      "two_choices": {
+        "prompt": "Which definition of “circumvent” matches the passage’s usage in Part 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "To find ways to get around or avoid the enemies."
+          },
+          {
+            "key": "B",
+            "text": "To attack the enemies directly with full force."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A reflects the phrase “various ways I would circumvent them,” showing avoidance.",
+        "why_wrong": "Option B contradicts the idea of “various ways” and is not supported by the text."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "In the context of the passage, what does the word “maneuvers” refer to, and which line gives you that clue?",
+      "watch_for": "Identify the sentence that mentions the narrator’s repeated dreaming activity.",
+      "target_clue": "continued dreaming the same maneuvers",
+      "coaching_guidance": "Accept any answer that says “maneuvers” are the planned combat actions or tactics the narrator rehearses in his dreams. If a student only says “dreams,” ask them to connect the word to the combat actions being imagined.",
+      "grading": {
+        "core_idea": "Maneuvers are the combat tactics or actions the narrator practices in his dreams.",
+        "accept_ideas": [
+          "It refers to the fighting tactics he envisions.",
+          "The term means the series of combat actions he rehearses.",
+          "Maneuvers are the planned moves against the enemy."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "type of activity",
+            "terms": [
+              "tactics",
+              "actions",
+              "moves",
+              "combat",
+              "fighting"
+            ]
+          },
+          {
+            "label": "context of rehearsal",
+            "terms": [
+              "dreaming",
+              "rehearsal",
+              "practice",
+              "imagining"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "orderly punched my elbow",
+              "five o'clock"
+            ],
+            "note": "These describe the wake-up moment, not the meaning of “maneuvers.”"
+          }
+        ],
+        "not_required": [
+          "the exact number of enemies imagined",
+          "the captain’s directions about precautions"
+        ],
+        "confirm": "Exactly. “Maneuvers” are the combat tactics the narrator rehearses in his dreams.",
+        "miss_explanation": "The passage says he “continued dreaming the same maneuvers,” indicating they are the combat actions he practices."
+      },
+      "two_choices": {
+        "prompt": "What does “maneuvers” mean in the narrator’s dream sequence in Part 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "the imagined enemy planes the narrator sees in his dreams"
+          },
+          {
+            "key": "B",
+            "text": "The combat tactics the narrator rehearses in his dreams."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B matches the passage’s reference to dreaming the same maneuvers as combat tactics.",
+        "why_wrong": "Option A invents a meaning not mentioned in the text."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Combine the clues from the whole passage to explain what “patrol” means for the squadron, and cite the passages that support each part of your answer.",
+      "watch_for": "Integrate the description of the area to be watched and the instruction to keep flying until the time is up.",
+      "target_clue": "we were to patrol this 13th day of April ... continue our patrol until the time was up",
+      "coaching_guidance": "Accept any answer that states patrol is a scheduled flight over a designated sector to monitor enemy activity, supported by the map-reading description (Part 1) and the captain’s orders (Part 2). If a student mentions only one part, prompt them to add the other.",
+      "grading": {
+        "core_idea": "Patrol is a scheduled flight over a specific sector to monitor and protect the lines, as the squadron is assigned to fly over the area and continue the mission until the allotted time ends.",
+        "accept_ideas": [
+          "It is a regular flight that watches a designated area for enemy activity until the mission time expires.",
+          "Patrol means the squadron’s assigned duty to fly over the sector, keeping an eye on the lines until the end of the shift.",
+          "The term denotes a scheduled monitoring flight over the battle lines that continues until the set time is reached."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "the activity of flying over a sector",
+            "terms": [
+              "flight",
+              "fly",
+              "sector",
+              "area",
+              "over"
+            ]
+          },
+          {
+            "label": "the purpose and time limit of that activity",
+            "terms": [
+              "monitor",
+              "watch",
+              "enemy activity",
+              "until the time was up",
+              "scheduled",
+              "mission"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Fokker aeroplanes",
+              "dream",
+              "circumvent"
+            ],
+            "note": "These relate to the narrator’s anxiety, not the definition of patrol."
+          },
+          {
+            "terms": [
+              "lairs on a hilltop",
+              "Hun bombing aeroplanes"
+            ],
+            "note": "These describe enemy positions, not the squadron’s patrol duty."
+          }
+        ],
+        "not_required": [
+          "the exact date (13th day of April)",
+          "the captain’s personal directions about leading the flight"
+        ],
+        "confirm": "Correct. Patrol is a scheduled flight over a specific sector to monitor enemy activity until the mission’s time ends.",
+        "miss_explanation": "The passage notes the squadron “was to patrol this 13th day of April” and later “continue our patrol until the time was up,” indicating a monitoring flight with a set time limit."
+      },
+      "two_choices": {
+        "prompt": "Which statement best captures the meaning of “patrol” as used throughout the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "A scheduled flight over a designated sector to watch for enemy activity until the allotted time ends."
+          },
+          {
+            "key": "B",
+            "text": "the map of landmarks pilots must memorize before flying"
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A aligns with the passages that describe flying over the sector and continuing the patrol until the time is up.",
+        "why_wrong": "Option B invents a meaning not supported by any part of the text."
+      }
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "schema_version": 5,
+  "lesson_id": "main_idea_band_6_2_0111",
+  "meta": {
+    "title": "Scotland’s Flow Country",
+    "skill": "main_idea",
+    "skill_name": "Central Idea & Summarizing",
+    "target_grade": 6,
+    "band_label": "Band 6.2",
+    "learning_goal": "Students will identify the passage’s central claim about how water-logged peat in Scotland’s Flow Country sequesters carbon and why that makes the bogs globally significant.",
+    "skill_frame": "Main-idea identification: pinpoint the core claim and support it with textual evidence.",
+    "attribution": "NASA Science. \"Scotland’s Flow Country\" (2026-11-12). U.S. Government work (public domain).",
+    "source_url": "https://science.nasa.gov/earth/earth-observatory/scotlands-flow-country/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "Compared to ecosystems in many other parts of the world, the blanket bogs of the Flow Country in northern Scotland are unassuming—soggy, treeless landscapes dominated by hummocky mosses, grasses, and heathers. Yet, to ecologists, the seemingly desolate areas are nothing short of extraordinary.\n\nThe bogs store tremendous quantities of carbon. That’s because their soils are so waterlogged that microbes cannot fully break down dead plant material, a process that would otherwise release carbon dioxide. Instead, partially decayed plant matter accumulates into thick layers of spongy, crumbly, carbon-rich material called peat.\n\nThe unusual ecosystems, also called blanket mires and featherbed bogs, only occur in places with abundant rainfall, poor drainage, and low levels of evapotranspiration. These types of bogs cover just 120,000 square kilometers (46,000 square miles) globally, less than one-tenth of one percent of Earth’s land surface. The image above, captured by the OLI (Operational Land Imager) on Landsat 8, is centered on blanket bogs in the Scottish Highlands, home to the largest such ecosystem in Europe. This peatland is also the first of its type to be inscribed as a UNESCO World Heritage Site.",
+    "part_2": "The peat bogs of northern Scotland, home to more than 30 species of sphagnum moss, are spread across some 1,900 square kilometers (730 square miles) of the country’s Highlands region. In this image, boggy areas appear dark brown and are sprinkled with lakes. The light green area on the right side around Thurso is farmland. The darker green geometric patterns in the center are conifer plantations. The image was captured in the spring, the part of the year when the land surface is most waterlogged and peat bogs begin to accumulate large amounts of new biomass.\n\nWhile forests store most of their carbon in living trees—which eventually release it back into the atmosphere when they burn or die—peat bogs often store carbon for many thousands of years. Some parts of the Flow Country have been accumulating peat for more than 9,000 years, building deposits exceeding eight meters thick, according to UNESCO. Overall, scientists estimate that all of the world’s peatlands cover just 3 percent of Earth’s land surface but store more than 600 gigatons of carbon—about twice as much as all the world’s forests combined.",
+    "part_3": "NASA Earth Observatory images by Michala Garrison, using Landsat data from the U.S. Geological Survey. Story by Adam Voiland.\n\nAitkenhead, M.J. (2016) Mapping peat in Scotland with remote sensing and site characteristics. European Journal of Soil Science, 68(1), 28-38.\n\nBBC (2020, August 3) Scotland’s 10,000-year-old wild heartland. Accessed November 10, 2026.\n\nLindsay, R. & Anderson, R. (2016) Blanket Mires of Caithness and Sutherland, Scotland’s Great Flow Country (UK). The Wetland Book. (Springer: Dordrecht).\n\nMichigan Tech (2019) Peatlands cover 3 percent of land and store 30 percent of soil carbon. Accessed November 10, 2026.\n\nNatureScot (2024, July 26) Scotland’s The Flow Country secures World Heritage Site status. Accessed November 10, 2026.\n\nWarren, C. (2008) Birds, bogs and forestry’ revisited: The significance of the flow country controversy. Scottish Geographical Journal, 116(4), 315-337.\n\nStay up-to-date with the latest content from NASA as we explore the universe and discover more about our home planet.\n\nThe rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act…"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What cause does the passage give for the bogs’ ability to store huge amounts of carbon?",
+      "watch_for": "Look for the description of soil conditions that limit microbial activity.",
+      "target_clue": "The bogs store tremendous quantities of carbon. That’s because their soils are so waterlogged that microbes cannot fully break down dead plant material, a process that would otherwise release carbon dioxide.",
+      "coaching_guidance": "Accept any concise answer that says water-logged soils stop microbes from fully decomposing dead plant material, so carbon remains stored as peat.",
+      "grading": {
+        "core_idea": "Water-logged soils inhibit microbes from fully breaking down dead plant material, causing carbon to accumulate as peat.",
+        "accept_ideas": [
+          "waterlogged soils stop microbes",
+          "microbes can't break down plant matter",
+          "carbon stays as peat"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "soil waterlogging effect",
+            "terms": [
+              "waterlogged",
+              "soil",
+              "microbes",
+              "decompose",
+              "peat"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "unassuming—soggy, treeless landscapes",
+              "hummocky mosses",
+              "grasses",
+              "heathers"
+            ],
+            "note": "These describe the appearance of the bogs but do not explain carbon storage."
+          }
+        ],
+        "not_required": [
+          "the comparison to ecosystems in many other parts of the world"
+        ],
+        "confirm": "Right. The passage explains that water-logged soils keep microbes from fully breaking down plant material, so carbon accumulates as peat.",
+        "miss_explanation": "Part 1 focuses on the cause of carbon storage: water-logged soils prevent microbial decomposition, leading to peat formation."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures why the Flow Country bogs store large amounts of carbon?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Their water-logged soils prevent microbes from fully decomposing dead plant material, so carbon remains trapped as peat."
+          },
+          {
+            "key": "B",
+            "text": "They cover a huge area of land, so the sheer size accounts for the carbon they hold."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "The correct choice restates the cause given in the passage—water-logged soils inhibit microbial breakdown, leading to carbon accumulation.",
+        "why_wrong": "The wrong choice misattributes the carbon storage to area size, which the passage does not claim."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does the passage compare the longevity of carbon storage in peat bogs to that in forests?",
+      "watch_for": "Notice the contrast between living trees and peat accumulation over millennia.",
+      "target_clue": "While forests store most of their carbon in living trees—which eventually release it back into the atmosphere when they burn or die—peat bogs often store carbon for many thousands of years.",
+      "coaching_guidance": "Accept any answer that notes peat bogs keep carbon for thousands of years, whereas forests store carbon in trees that can release it when the trees die or burn.",
+      "grading": {
+        "core_idea": "Peat bogs retain carbon for many thousands of years, while forests keep carbon in trees that can release it when they die or burn.",
+        "accept_ideas": [
+          "peat stores carbon long term",
+          "forests release carbon when trees die",
+          "thousands of years vs trees"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "carbon storage contrast",
+            "terms": [
+              "thousands",
+              "trees",
+              "release"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "The image was captured in the spring",
+              "land surface is most waterlogged"
+            ],
+            "note": "These describe the timing of the photograph, not carbon storage."
+          }
+        ],
+        "not_required": [
+          "the exact area of the Highlands region covered by peat bogs"
+        ],
+        "confirm": "Correct. The passage contrasts peat’s millennial carbon storage with forests’ tree-based carbon that can be released.",
+        "miss_explanation": "Part 2 explains that peat bogs keep carbon for many thousands of years, unlike forests whose carbon is stored in living trees that may later release it."
+      },
+      "two_choices": {
+        "prompt": "Which statement best reflects the passage’s comparison of carbon storage in peat bogs versus forests?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Both forests and peat bogs keep carbon for the same length of time, but peat does it in soil."
+          },
+          {
+            "key": "B",
+            "text": "Peat bogs keep carbon for many thousands of years, while forests store carbon in trees that can release it when they die or burn."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B accurately restates the passage’s contrast between long-term peat storage and the release potential of forest carbon.",
+        "why_wrong": "Option A incorrectly claims the storage duration is the same for both ecosystems."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "Why does the passage argue that peatlands are globally important even though they cover only a small fraction of Earth’s land surface?",
+      "watch_for": "Look for the comparison of land-area percentage to the amount of carbon stored.",
+      "target_clue": "Overall, scientists estimate that all of the world’s peatlands cover just 3 percent of Earth’s land surface but store more than 600 gigatons of carbon—about twice as much as all the world’s forests combined.",
+      "coaching_guidance": "Accept an answer that notes peatlands occupy about 3 % of land yet hold over 600 gigatons of carbon, roughly twice the amount stored in all forests.",
+      "grading": {
+        "core_idea": "Peatlands cover only about 3 % of Earth’s land but store more than 600 gigatons of carbon—about twice as much as all forests—making them globally significant.",
+        "accept_ideas": [
+          "small area, huge carbon storage",
+          "3 percent land, 600 gigatons, twice forests",
+          "disproportionate carbon sink"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "global significance",
+            "terms": [
+              "3 percent",
+              "600 gigatons",
+              "twice forests"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "The image was captured in the spring",
+              "the land surface is most waterlogged"
+            ],
+            "note": "These describe the photograph timing, not the global importance claim."
+          }
+        ],
+        "not_required": [
+          "the exact size of the Flow Country in square kilometers"
+        ],
+        "confirm": "Right. The passage points out that despite covering only a few percent of land, peatlands store a massive amount of carbon—about twice as much as all forests—making them crucial to the global carbon budget.",
+        "miss_explanation": "Part 2 highlights the contrast between the modest land coverage of peatlands and their outsized role in carbon storage."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the passage’s reason for peatlands’ global importance?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Peatlands are globally important because they store a huge amount of carbon relative to their small land coverage."
+          },
+          {
+            "key": "B",
+            "text": "Peatlands are not especially important globally because they cover only a tiny portion of Earth’s surface."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A accurately restates the passage’s emphasis on massive carbon storage despite small land area.",
+        "why_wrong": "Option B wrongly concludes the bogs lack global importance."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does the passage connect the 9,000-year peat accumulation in the Flow Country to its central claim about long-term global carbon storage?",
+      "watch_for": "Link the multi-millennial buildup to the contrast with forests and the overall scale of carbon held.",
+      "target_clue": "Some parts of the Flow Country have been accumulating peat for more than 9,000 years, building deposits exceeding eight meters thick, according to UNESCO.",
+      "coaching_guidance": "Accept any answer that ties the 9,000-year span to the idea that peat bogs store carbon far longer than forests, supporting their global importance.",
+      "grading": {
+        "core_idea": "The 9,000-year accumulation shows peat bogs store carbon for millennia—far longer than forests—reinforcing their role as a major global carbon reservoir.",
+        "accept_ideas": [
+          "long accumulation proves millennial storage",
+          "9,000 years shows carbon stays locked away",
+          "supports global importance versus forests"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "long-term storage evidence",
+            "terms": [
+              "9,000 years",
+              "millennia",
+              "forests"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "home to more than 30 species of sphagnum moss"
+            ],
+            "note": "This mentions biodiversity but does not address the link to long-term carbon storage."
+          }
+        ],
+        "not_required": [
+          "the exact thickness of the peat deposits"
+        ],
+        "confirm": "Correct. The passage uses the 9,000-year record to illustrate that peat keeps carbon locked away for thousands of years, unlike forests.",
+        "miss_explanation": "Part 2 uses the long accumulation period to underscore that peat bogs provide far more enduring carbon storage than forests."
+      },
+      "two_choices": {
+        "prompt": "Which statement best captures how the 9,000-year accumulation supports the passage’s main claim?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The long accumulation period demonstrates that peat bogs store carbon for thousands of years, far longer than forests, strengthening their global importance."
+          },
+          {
+            "key": "B",
+            "text": "The 9,000-year figure simply shows the bogs are old, without connecting to carbon storage or global significance."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A correctly links the time span to the central claim of enduring carbon storage versus forests.",
+        "why_wrong": "Option B treats the figure as isolated fact and ignores its role in the main idea."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the passage’s overall claim about why the Flow Country’s peatlands are globally important.",
+      "watch_for": "Combine the cause (water-logged peat prevents decomposition) with the scale comparison to forests and the amount of carbon stored.",
+      "target_clue": "The bogs store tremendous quantities of carbon. That’s because their soils are so waterlogged that microbes cannot fully break down dead plant material, a process that would otherwise release carbon dioxide. ... While forests store most of their carbon in living trees—which eventually release it back into the atmosphere when they burn or die—peat bogs often store carbon for many thousands of years. ... scientists estimate that all of the world’s peatlands cover just 3 percent of Earth’s land surface but store more than 600 gigatons of carbon—about twice as much as all the world’s forests combined.",
+      "coaching_guidance": "Accept any concise answer that states water-logged soils stop microbes from decomposing plant matter, so carbon builds up as peat, and although peatlands cover only a few percent of land, they hold over 600 gigatons of carbon—roughly twice the amount stored in all forests—making the Flow Country a crucial global carbon sink.",
+      "grading": {
+        "core_idea": "Because water-logged soils prevent microbes from fully breaking down plant material, carbon accumulates as peat; despite covering only a few percent of land, peatlands store over 600 gigatons of carbon—about twice as much as all forests—so the Flow Country’s bogs are a vital global carbon reservoir.",
+        "accept_ideas": [
+          "waterlogged soils trap carbon, peat stores massive carbon despite small area",
+          "peatlands hold twice as much carbon as forests, making them globally significant",
+          "the bogs’ carbon storage makes them a crucial global sink"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "cause of carbon storage",
+            "terms": [
+              "waterlogged",
+              "soil",
+              "microbes",
+              "peat",
+              "decompose"
+            ]
+          },
+          {
+            "label": "global significance",
+            "terms": [
+              "600 gigatons",
+              "twice",
+              "forests",
+              "percent",
+              "global",
+              "important"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "The image above, captured by the OLI on Landsat 8, is centered on blanket bogs in the Scottish Highlands"
+            ],
+            "note": "Describes the photograph, not the central claim about carbon significance."
+          }
+        ],
+        "not_required": [
+          "the exact size of the Flow Country in square kilometers"
+        ],
+        "confirm": "Right. The passage links water-logged peat’s inhibition of decomposition to massive carbon storage, and notes that peatlands, though covering a small land fraction, store about twice the carbon of all forests, underscoring their global importance.",
+        "miss_explanation": "Across the whole text, the central claim is that water-logged peat prevents decay, leading to extraordinary carbon storage that is disproportionate to the peatlands’ area, making the Flow Country a key global carbon sink."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the overall claim of the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The water-logged conditions prevent decomposition, allowing peat to lock away massive amounts of carbon—over 600 gigatons, roughly twice the carbon stored in all forests—so the Flow Country’s bogs are a crucial global carbon sink."
+          },
+          {
+            "key": "B",
+            "text": "The bogs are simply large, soggy areas that happen to be located in Scotland, with no particular relevance to global carbon cycles."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A accurately combines the cause (water-logged soils stop decay) with the consequence (enormous carbon storage compared to forests).",
+        "why_wrong": "Option B ignores the passage’s evidence about carbon sequestration and its global significance."
+      }
+    }
+  ]
+}

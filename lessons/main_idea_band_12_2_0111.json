@@ -1,0 +1,331 @@
+{
+  "schema_version": 5,
+  "lesson_id": "main_idea_band_12_2_0111",
+  "meta": {
+    "title": "NASA’s Hubble Views Ocean of Stars in Groundwork for Roman",
+    "skill": "main_idea",
+    "skill_name": "Central Idea & Summarizing",
+    "target_grade": 12,
+    "band_label": "Band 12.2",
+    "learning_goal": "Students will identify how Hubble’s observations of the Milky Way bulge are positioned to support the Roman Space Telescope’s future microlensing and exoplanet studies.",
+    "skill_frame": "Main-idea identification: extract the central claim and its supporting evidence from a scientific passage.",
+    "attribution": "NASA Science. \"NASA’s Hubble Views Ocean of Stars in Groundwork for Roman\" (2026-11-25). U.S. Government work (public domain).",
+    "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-views-ocean-of-stars-in-groundwork-for-roman/",
+    "license": "Public Domain (U.S. Government Work)"
+  },
+  "passage": {
+    "part_1": "An expanse of stars gleams in a rainbow of colors in these NASA Hubble Space Telescope images of the Milky Way. The images focus on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations are part of a survey that will help researchers better interpret upcoming Nancy Grace Roman Space Telescope observations as they seek to characterize the stars and search for exoplanets in this busy region of our galaxy.\n\nAstronomers study the Milky Way’s galactic bulge because it holds nearly a quarter of the galaxy’s stellar mass, and its proximity allows them to examine the region in greater detail. Although we can see the glow from these crowded spheres of stars in other galaxies, they are too jam-packed and far away to resolve individual stars. By studying the Milky Way’s galactic bulge, researchers hope to find new planets and better understand how galaxies form, evolve, and interact over billions of years.\n\nHubble views the universe primarily in ultraviolet, visible, and near-infrared light, while Roman collects data in near-infrared light and some visible light. Because researchers wish to compare Hubble’s observations to future Roman observations, Hubble looked at the region in wavelengths that overlap with Roman’s areas of sensitivity, the red end of the visible spectrum and near-infrared wavelengths.",
+    "part_2": "Hubble’s high resolution allows its instruments to collect data on the brightness, ages, composition, and motion of stars over time. With this knowledge, astronomers can search for potential exoplanets, determine the location of black holes or dark matter, and better understand our galaxy’s environment and evolution.\n\nA key component of Roman’s future observations is the search for exoplanets by capturing microlensing events, a type of gravitational lensing that occurs when light from a more distant object is magnified and distorted by the mass of a closer object along the line of sight. The way light from the distant star is distorted and magnified can reveal clues to the nature of the foreground star and any planets it may have. Hubble’s observations will help characterize stars in the region before they undergo a lensing event. Months or years in the future, when Roman captures a microlensing event, researchers can compare Hubble data to Roman data of the event, making it easer to interpret. These microlensing events are on a much smaller scale, that of stars and planets, than larger gravitational lenses that occur around galaxies and galaxy clusters.",
+    "part_3": "Over Hubble’s lifetime, it has observed our galaxy’s central bulge many times. These legacy surveys include the WFC3 Galactic Bulge Treasury Program that used Hubble’s Wide Field Camera 3 to study the brightness, precise positions, and motions of stars in this congested part of our galaxy. It also includes the Sagittarius Window Eclipsing Extrasolar Planet Search (SWEEPS) that used Hubble’s Advanced Camera for Surveys to look at 180,000 stars in the bulge of our galaxy. These new observations come from an observing program (#17776: S. Terry) designed to aid Roman in its search for exoplanets, black holes, neutron stars, and more. The data also adds to Hubble’s continuing legacy of high-precision observations of stars in the galactic bulge.\n\nSince its 1990 launch, the Hubble Space Telescope has changed our fundamental understanding of the universe.\n\nHubble's most notable scientific discoveries reflect the broad range of research and the breakthroughs it has achieved.\n\nNASA's Hubble and Roman space telescopes will work together to broaden our perspective of the universe.\n\nThe Nancy Grace Roman Space Telescope will settle essential questions in the areas of dark energy, exoplanets, and astrophysics."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "type": "short_answer",
+      "show_part": "part_1",
+      "prompt": "What primary purpose do the Hubble observations described in Part 1 serve with respect to the upcoming Roman mission?",
+      "watch_for": "Notice how the passage links Hubble’s wavelength choices to Roman’s future needs.",
+      "target_clue": "These Hubble observations are part of a survey that will help researchers better interpret upcoming Nancy Grace Roman Space Telescope observations ... Because researchers wish to compare Hubble’s observations to future Roman observations, Hubble looked at the region in wavelengths that overlap with Roman’s areas of sensitivity, the red end of the visible spectrum and near-infrared wavelengths.",
+      "coaching_guidance": "Accept any concise answer that states Hubble is collecting data to aid Roman’s later observations, emphasizing the intentional overlap of wavelengths.",
+      "grading": {
+        "core_idea": "Hubble is gathering data in overlapping wavelengths so that Roman can later interpret its observations of the same region.",
+        "accept_ideas": [
+          "Hubble provides a baseline for Roman",
+          "the observations are meant to help Roman interpret the bulge",
+          "overlapping wavelengths enable future comparison"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "overlap evidence",
+            "terms": [
+              "overlap",
+              "wavelength",
+              "reference",
+              "survey"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "nearly a quarter",
+              "stellar mass"
+            ],
+            "note": "These details describe the bulge’s mass but do not explain why Hubble is observing it."
+          }
+        ],
+        "not_required": [
+          "rainbow of colors"
+        ],
+        "confirm": "Correct. The passage explains that Hubble’s observations are designed to overlap with Roman’s sensitivity so they can be compared later.",
+        "miss_explanation": "Part 1 focuses on Hubble’s choice of wavelengths and its role as a preparatory survey for Roman, not on the visual beauty of the images."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the main point of Part 1?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The Hubble survey gathers data in wavelengths that overlap Roman’s, creating a reference set for Roman’s future observations of the galactic bulge."
+          },
+          {
+            "key": "B",
+            "text": "The observations aim to map the Milky Way’s spiral arms so Roman can later image them in ultraviolet light."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A mirrors the explicit statement that Hubble chose overlapping wavelengths to help interpret Roman’s upcoming data.",
+        "why_wrong": "Option B introduces a goal—mapping spiral arms in ultraviolet—that is not mentioned in the passage."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "How does Part 2 describe the role of Hubble’s data when Roman later detects a microlensing event?",
+      "watch_for": "Look for the connection between Hubble’s pre-event characterizations and Roman’s future measurements.",
+      "target_clue": "A key component of Roman’s future observations is the search for exoplanets by capturing microlensing events ... Hubble’s observations will help characterize stars in the region before they undergo a lensing event. Months or years in the future, when Roman captures a microlensing event, researchers can compare Hubble data to Roman data of the event, making it easer to interpret.",
+      "coaching_guidance": "Accept any answer that notes Hubble provides a baseline characterization of stars, which Roman can later compare to during microlensing events.",
+      "grading": {
+        "core_idea": "Hubble’s pre-event characterizations give a baseline that Roman can compare to when it observes microlensing, easing interpretation of those events.",
+        "accept_ideas": [
+          "Hubble creates reference data for future microlensing",
+          "Roman will use Hubble’s baseline to interpret events",
+          "the comparison speeds up analysis"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "pre-event reference",
+            "terms": [
+              "pre-event",
+              "characterize",
+              "reference",
+              "compare"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "determine the location of black holes",
+              "dark matter"
+            ],
+            "note": "These are mentioned as possible research goals but are not the central role of Hubble’s data for microlensing."
+          }
+        ],
+        "not_required": [
+          "larger gravitational lenses that occur around galaxies"
+        ],
+        "confirm": "Right. The passage makes clear that Hubble’s earlier star characterizations serve as a reference for Roman’s later microlensing observations.",
+        "miss_explanation": "Part 2 emphasizes Hubble’s high-resolution baseline and its use for interpreting Roman’s future microlensing detections, not the broader scientific goals."
+      },
+      "two_choices": {
+        "prompt": "Which statement best reflects the relationship between Hubble and Roman described in Part 2?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Hubble will directly detect exoplanets during the microlensing events, so Roman will no longer need to observe them."
+          },
+          {
+            "key": "B",
+            "text": "Hubble supplies pre-event star characterizations that Roman can compare to when it observes microlensing events, aiding interpretation."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B matches the passage’s description of Hubble’s preparatory role for Roman’s microlensing observations.",
+        "why_wrong": "Option A misstates the passage; Hubble is not described as detecting exoplanets during the events."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "According to Part 3, what contributions do previous Hubble surveys and the new observing program make toward Roman’s scientific goals?",
+      "watch_for": "Identify how the legacy work and the current program are positioned as support for Roman.",
+      "target_clue": "Over Hubble’s lifetime, it has observed our galaxy’s central bulge many times. These legacy surveys include the WFC3 Galactic Bulge Treasury Program ... It also includes the Sagittarius Window Eclipsing Extrasolar Planet Search (SWEEPS) ... These new observations come from an observing program (#17776: S. Terry) designed to aid Roman in its search for exoplanets, black holes, neutron stars, and more.",
+      "coaching_guidance": "Accept any answer that mentions the legacy surveys and the new program provide data that will help Roman’s searches for exoplanets and other objects.",
+      "grading": {
+        "core_idea": "Legacy Hubble surveys and the new program add detailed bulge data that directly support Roman’s upcoming searches for exoplanets and related phenomena.",
+        "accept_ideas": [
+          "the surveys give a data foundation for Roman",
+          "the new program is designed to aid Roman’s exoplanet hunt",
+          "both past and present Hubble work feed Roman’s goals"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "legacy support",
+            "terms": [
+              "legacy surveys",
+              "bulge data",
+              "aid Roman"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Since its 1990 launch",
+              "changed our fundamental understanding"
+            ],
+            "note": "These historical statements are true but do not explain how the surveys help Roman."
+          }
+        ],
+        "not_required": [
+          "the specific program number #17776"
+        ],
+        "confirm": "Exactly. The passage links Hubble’s past and present bulge observations to Roman’s future searches for exoplanets and related phenomena.",
+        "miss_explanation": "Part 3 highlights the continuity of Hubble’s bulge work and its explicit design to assist Roman, not just a general statement about Hubble’s legacy."
+      },
+      "two_choices": {
+        "prompt": "Which option best captures the contribution of Hubble’s legacy work as described in Part 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Both the historic surveys and the new program supply detailed bulge data that will help Roman locate exoplanets, black holes, and neutron stars."
+          },
+          {
+            "key": "B",
+            "text": "The program is solely focused on studying black holes and has no connection to Roman’s exoplanet objectives."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Option A reflects the passage’s statement that the legacy surveys and the new program are designed to aid Roman in searching for exoplanets, black holes, neutron stars, and more.",
+        "why_wrong": "Option B incorrectly limits the program to black holes and denies the link to exoplanet goals, which the passage explicitly mentions."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "What does the passage say about the overall relationship between the Hubble and Roman space telescopes?",
+      "watch_for": "Focus on the explicit statement describing how the two missions will operate together.",
+      "target_clue": "NASA's Hubble and Roman space telescopes will work together to broaden our perspective of the universe.",
+      "coaching_guidance": "Accept any concise answer that notes the two telescopes are intended to collaborate and expand scientific understanding.",
+      "grading": {
+        "core_idea": "Hubble and Roman are described as working together to broaden humanity’s view of the universe.",
+        "accept_ideas": [
+          "the telescopes will collaborate",
+          "they will jointly broaden perspective",
+          "joint effort expands understanding"
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "collaboration statement",
+            "terms": [
+              "work",
+              "together",
+              "broaden",
+              "perspective",
+              "universe"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "settle essential questions",
+              "dark energy",
+              "exoplanets",
+              "astrophysics"
+            ],
+            "note": "These are goals of Roman but do not describe the collaborative relationship."
+          }
+        ],
+        "not_required": [
+          "dark energy"
+        ],
+        "confirm": "Right. The passage explicitly states that Hubble and Roman will work together to broaden our perspective of the universe.",
+        "miss_explanation": "Part 3 contains a clear sentence about the two telescopes collaborating, which is the central idea for this question."
+      },
+      "two_choices": {
+        "prompt": "Which summary best reflects the passage’s view of the two telescopes’ partnership?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Roman will replace Hubble because Hubble’s data are now obsolete."
+          },
+          {
+            "key": "B",
+            "text": "NASA’s Hubble and Roman telescopes will work together, expanding our view of the cosmos."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B directly mirrors the passage’s statement that the telescopes will work together to broaden perspective.",
+        "why_wrong": "Option A contradicts the passage, which emphasizes collaboration rather than replacement."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Summarize the central claim of the entire passage about how Hubble’s observations support the Roman Space Telescope’s future science.",
+      "watch_for": "Identify both the baseline data Hubble provides and the way Roman will use that data for its microlensing and exoplanet investigations.",
+      "target_clue": "These Hubble observations are part of a survey that will help researchers better interpret upcoming Nancy Grace Roman Space Telescope observations ... Hubble looked at the region in wavelengths that overlap with Roman’s areas of sensitivity ... Hubble’s observations will help characterize stars in the region before they undergo a lensing event. Months or years in the future, when Roman captures a microlensing event, researchers can compare Hubble data to Roman data of the event, making it easer to interpret ... Over Hubble’s lifetime, it has observed our galaxy’s central bulge many times. These legacy surveys ... designed to aid Roman in its search for exoplanets, black holes, neutron stars, and more ... NASA's Hubble and Roman space telescopes will work together to broaden our perspective of the universe.",
+      "coaching_guidance": "Accept any answer that mentions (1) Hubble’s high-resolution, overlapping-wavelength observations create a baseline reference for the galactic bulge, and (2) Roman will draw on that baseline when it conducts microlensing and exoplanet searches, extending the collaborative effort to broaden our view of the universe.",
+      "grading": {
+        "core_idea": "Hubble’s detailed, overlapping-wavelength observations of the galactic bulge create a baseline that Roman will use to interpret microlensing events and pursue exoplanet searches, continuing a collaborative effort to broaden our view of the universe.",
+        "accept_ideas": [
+          "Hubble provides baseline data that Roman will compare to during microlensing",
+          "the overlapping wavelengths enable direct comparison for exoplanet work",
+          "the partnership expands scientific perspective"
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "baseline data",
+            "terms": [
+              "baseline",
+              "overlap",
+              "bulge",
+              "reference",
+              "data"
+            ]
+          },
+          {
+            "label": "Roman science",
+            "terms": [
+              "microlensing",
+              "exoplanet",
+              "Roman",
+              "interpretation",
+              "search"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "most notable scientific discoveries",
+              "broad range of research"
+            ],
+            "note": "These statements praise Hubble’s achievements but do not explain how they support Roman’s specific future work."
+          }
+        ],
+        "not_required": [
+          "the red end of the visible spectrum"
+        ],
+        "confirm": "Exactly. The passage ties Hubble’s high-resolution, overlapping-wavelength bulge data to Roman’s upcoming microlensing and exoplanet investigations, framing it as a collaborative effort to broaden our view of the universe.",
+        "miss_explanation": "Across all three parts, the central claim is that Hubble’s detailed observations lay the groundwork—through baseline data and overlapping wavelengths—for Roman’s future microlensing and exoplanet science, reinforcing a joint mission to broaden our cosmic perspective."
+      },
+      "two_choices": {
+        "prompt": "Which summary best captures the overall claim of the passage?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The passage argues that Roman will duplicate Hubble’s work, making Hubble’s observations unnecessary for future science."
+          },
+          {
+            "key": "B",
+            "text": "Hubble’s high-resolution, overlapping-wavelength observations of the galactic bulge create a baseline that Roman will use to interpret microlensing events and search for exoplanets, extending a collaborative effort to broaden our view of the universe."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B accurately reflects the passage’s claim that Hubble’s data serve as a reference for Roman’s future microlensing and exoplanet investigations, emphasizing collaboration.",
+        "why_wrong": "Option A misrepresents the passage by suggesting redundancy rather than a supportive partnership."
+      }
+    }
+  ]
+}
