@@ -320,6 +320,12 @@ input:focus, select:focus, textarea:focus {
   color: #fff;
 }
 
+button.chip-btn.active:hover:not(:disabled) {
+  background: #1e40af;
+  border-color: #1e40af;
+  color: #fff;
+}
+
 .lesson-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
@@ -772,6 +778,12 @@ main.workspace {
   color: #fff;
 }
 
+button.copy-ticket-btn.copied:hover:not(:disabled) {
+  background: #166534;
+  border-color: #166534;
+  color: #fff;
+}
+
 /* Right-hand Question Progress Rail */
 .rail-head {
   padding: 12px 14px;
@@ -881,6 +893,12 @@ pre.code-block {
 .tab-btn.active {
   background: var(--accent);
   border-color: var(--accent);
+  color: #fff;
+}
+
+button.tab-btn.active:hover:not(:disabled) {
+  background: #1e40af;
+  border-color: #1e40af;
   color: #fff;
 }
 
