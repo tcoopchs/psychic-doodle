@@ -65,12 +65,23 @@ class TestWebServer(unittest.TestCase):
         self.assertEqual(self.client.get("/teacher").status_code, 200)
 
         cat = self.client.get("/api/catalog").json()
-        self.assertEqual(len(cat["lessons"]), 108)
-        cat_all = self.client.get("/api/catalog?include_legacy=1").json()
+        self.assertEqual(len(cat["lessons"]), 9)
+        self.assertTrue(cat["starting_only"])
+        self.assertTrue(all(item["rung_seq"] == 1 for item in cat["lessons"]))
+        cat_full = self.client.get("/api/catalog?starting_only=0").json()
+        self.assertEqual(len(cat_full["lessons"]), 108)
+        cat_all = self.client.get("/api/catalog?starting_only=0&include_legacy=1").json()
         self.assertEqual(len(cat_all["lessons"]), 114)
 
-    def test_full_student_lesson_and_progression_routing(self):
-        start = self.client.post("/api/start", json={"lesson_id": "vocab_band_4_1_0103"}).json()
+    def test_full_student_lesson_gating_and_next_day_progression(self):
+        # Direct start of Lessons 2-12 without a launch token is rejected (403)
+        blocked = self.client.post("/api/start", json={"lesson_id": "vocab_band_4_1_0103"})
+        self.assertEqual(blocked.status_code, 403)
+        blocked_b6 = self.client.post("/api/start", json={"lesson_id": "vocab_band_6_1_0102"})
+        self.assertEqual(blocked_b6.status_code, 403)
+
+        # Direct start of Lesson 1 of any band succeeds
+        start = self.client.post("/api/start", json={"lesson_id": "craft_and_perspective_band_4_1_0101"}).json()
         self.assertEqual(start["phase"], "READY")
         self.assertEqual(start["revealed_passages"], [])
         self.assertNotIn("inspector", start)
@@ -80,8 +91,8 @@ class TestWebServer(unittest.TestCase):
         self.assertEqual([p["key"] for p in r["revealed_passages"]], ["part_1"])
         self.assertNotIn("inspector", r)
 
-        lesson = self.app.state.runtime.catalog.get("vocab_band_4_1_0103")
-        from coach.engine import is_passage_copy
+        lesson = self.app.state.runtime.catalog.get("craft_and_perspective_band_4_1_0101")
+        from coach.engine import SessionState, is_passage_copy
 
         full_passage = "\n\n".join(lesson["passage"].values())
         for item in lesson["items"]:
@@ -95,20 +106,92 @@ class TestWebServer(unittest.TestCase):
 
         self.assertEqual(r["phase"], "DONE")
         self.assertEqual(r["summary"]["unaided"], 5)
-        self.assertTrue(r["ticket"].startswith("v5|from=vocab_band_4_1_0103|"))
+        self.assertTrue(r["ticket"].startswith("v5|from=craft_and_perspective_band_4_1_0101|"))
+        self.assertIn("|t=", r["ticket"])
         self.assertIsNotNone(r["next_step"])
         self.assertEqual(r["next_step"]["progression"]["decision"], "STAY")
         self.assertEqual(r["next_step"]["progression"]["next_band"], 4)
         self.assertEqual(r["next_step"]["progression"]["next_seq"], 2)
-        self.assertTrue(r["next_step"]["next_launch_token"])
+        # Same calendar day -> locked until tomorrow (no immediate launch token)
+        self.assertEqual(r["next_step"]["cooldown"]["status"], "cooldown")
+        self.assertTrue(r["next_step"]["cooldown"]["active"])
+        self.assertIsNone(r["next_step"]["next_launch_token"])
 
-        # Route ticket directly via /api/route-ticket
-        routed = self.client.post("/api/route-ticket", json={"ticket": r["ticket"]}).json()
-        self.assertEqual(routed["progression"]["next_seq"], 2)
-        self.assertEqual(routed["next_lesson"]["rung_seq"], 2)
+        # Pasting same-day ticket into /api/route-ticket stays locked
+        routed_same_day = self.client.post("/api/route-ticket", json={"ticket": r["ticket"]}).json()
+        self.assertEqual(routed_same_day["progression"]["next_seq"], 2)
+        self.assertEqual(routed_same_day["next_lesson"]["rung_seq"], 2)
+        self.assertTrue(routed_same_day["cooldown"]["active"])
+        self.assertIsNone(routed_same_day["next_launch_token"])
+
+        # Teacher PIN override unlocks same-day cooldown directly to Lesson 2 without setting teacher cookie
+        student_client = TestClient(self.app)
+        try:
+            ov = student_client.post(
+                "/api/teacher/override",
+                json={"pin": "9876", "ticket": r["ticket"], "mode": "cooldown"},
+            )
+            self.assertEqual(ov.status_code, 200)
+            ov_body = ov.json()
+            self.assertEqual(ov_body["mode"], "cooldown")
+            self.assertEqual(ov_body["target_band"], 4)
+            self.assertEqual(ov_body["target_seq"], 2)
+            self.assertFalse(student_client.get("/api/teacher/session").json()["authenticated"])
+            started_l2 = student_client.post("/api/start", json={"launch_token": ov_body["launch_token"]})
+            self.assertEqual(started_l2.status_code, 200)
+            self.assertEqual(started_l2.json()["lesson_meta"]["lesson_id"], routed_same_day["next_lesson"]["lesson_id"])
+        finally:
+            student_client.close()
+
+        # Ticket completed on a previous calendar day unlocks Lesson 2 cleanly
+        rt = self.app.state.runtime
+        import time
+
+        yesterday_ts = int(time.time()) - 86400
+        st_prev = SessionState(
+            lesson_id="craft_and_perspective_band_4_1_0101",
+            phase="DONE",
+            results=["unaided", "unaided", "unaided", "guided", "guided"],
+            carry="s1,w-,d0,m0,wc0,yc0,ld-,h-",
+        )
+        prev_ticket = rt.signer.sign_ticket(st_prev, timestamp=yesterday_ts)
+        routed_next_day = self.client.post("/api/route-ticket", json={"ticket": prev_ticket}).json()
+        self.assertEqual(routed_next_day["cooldown"]["status"], "ready")
+        self.assertFalse(routed_next_day["cooldown"]["active"])
+        self.assertTrue(routed_next_day["next_launch_token"])
+        self.assertEqual(routed_next_day["next_lesson"]["rung_seq"], 2)
+
+        l2_start = self.client.post("/api/start", json={"launch_token": routed_next_day["next_launch_token"]})
+        self.assertEqual(l2_start.status_code, 200)
+        self.assertEqual(l2_start.json()["lesson_meta"]["lesson_id"], routed_next_day["next_lesson"]["lesson_id"])
+
+        # Regression: a Lesson 2 ticket even with carry=s1 advances to Lesson 3, never looping back to Lesson 2
+        st_l2_stale = SessionState(
+            lesson_id="vocab_band_6_1_0102",
+            phase="DONE",
+            results=["unaided", "guided", "unaided", "guided", "unaided"],
+            carry="s1,w-,d0,m0,wc0,yc0,ld-,h-",
+        )
+        l2_ticket = rt.signer.sign_ticket(st_l2_stale, timestamp=yesterday_ts)
+        routed_l3 = self.client.post("/api/route-ticket", json={"ticket": l2_ticket}).json()
+        self.assertEqual(routed_l3["progression"]["next_band"], 6)
+        self.assertEqual(routed_l3["progression"]["next_seq"], 3)
+        self.assertEqual(routed_l3["next_lesson"]["lesson_id"], "craft_and_perspective_band_6_1_0103")
+
+        # Stopped/incomplete ticket cannot unlock Lessons 2-12 even on a later day
+        st_stopped = SessionState(
+            lesson_id="craft_and_perspective_band_4_1_0101",
+            phase="STOPPED",
+            results=["unaided", "guided"],
+            carry="s1,w-,d0,m0,wc0,yc0,ld-,h-",
+        )
+        stopped_ticket = rt.signer.sign_ticket(st_stopped, stopped=True, timestamp=yesterday_ts)
+        routed_stopped = self.client.post("/api/route-ticket", json={"ticket": stopped_ticket}).json()
+        self.assertEqual(routed_stopped["cooldown"]["status"], "incomplete")
+        self.assertIsNone(routed_stopped["next_launch_token"])
 
     def test_challenge_endpoint_enforces_rules_and_strips_inspector(self):
-        start = self.client.post("/api/start", json={"lesson_id": "vocab_band_4_1_0103"}).json()
+        start = self.client.post("/api/start", json={"lesson_id": "craft_and_perspective_band_4_1_0101"}).json()
         r = self.client.post("/api/step", json={"state_token": start["state_token"], "answer": "read"}).json()
         r = self.client.post("/api/step", json={"state_token": r["state_token"], "answer": "Completely wrong guess one."}).json()
         r = self.client.post("/api/step", json={"state_token": r["state_token"], "answer": "Completely wrong guess two."}).json()
@@ -142,12 +225,13 @@ class TestWebServer(unittest.TestCase):
         self.assertEqual(login.status_code, 200)
         self.assertTrue(login.json()["authenticated"])
 
-        # Mint locked launch link
+        # Mint locked launch link for Lesson 5 -> carry automatically aligns to s5 (not s1)
         minted = self.client.post(
             "/api/teacher/mint-link",
             json={"lesson_id": "main_idea_band_7_1_0105", "lock_lesson": True, "expires_days": 7},
         )
         self.assertEqual(minted.status_code, 200)
+        self.assertTrue(minted.json()["carry"].startswith("s5,"))
         tok = minted.json()["launch_token"]
 
         # Student launches from signed link

@@ -24,6 +24,7 @@
   let stateToken = null;
   let currentLessonId = null;
   let currentCarry = null;
+  let currentLaunchToken = null;
   let isLessonLocked = false;
   let activeQuestionNumber = null;
   let lastStudentMessageEl = null;
@@ -171,8 +172,8 @@
       return true;
     });
     document.getElementById("catalogStats").textContent =
-      `Showing ${filtered.length} of ${catalogLessons.length} readings` +
-      (selectedBand !== null ? ` in Band ${selectedBand}` : " across Bands 4–12");
+      `Showing ${filtered.length} of ${catalogLessons.length} starting lessons` +
+      (selectedBand !== null ? ` in Band ${selectedBand}` : " (Lesson 1 across Bands 4–12)");
 
     for (const item of filtered) {
       const card = document.createElement("div");
@@ -288,16 +289,99 @@
     container.appendChild(wrap);
   }
 
-  function renderRouteResult(box, data, rawTicket) {
+  function renderCooldownOverrideBox(container, ticket) {
+    if (!appConfig.teacher_enabled) return;
+    const details = document.createElement("details");
+    details.style.marginTop = "10px";
+
+    const sum = document.createElement("summary");
+    sum.className = "muted";
+    sum.style.cursor = "pointer";
+    sum.style.fontSize = "0.84rem";
+    sum.textContent = "Teacher Override (Unlock Today)";
+    details.appendChild(sum);
+
+    const wrap = document.createElement("div");
+    wrap.className = "override-box";
+    wrap.style.marginTop = "6px";
+
+    const row = document.createElement("div");
+    row.className = "ticket-form-row";
+
+    const pinInput = document.createElement("input");
+    pinInput.type = "password";
+    pinInput.placeholder = "Teacher PIN";
+    pinInput.style.flex = "0 1 160px";
+
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "primary";
+    btn.textContent = "Unlock Next Lesson";
+
+    const err = document.createElement("div");
+    err.className = "muted";
+    err.style.color = "#9a3412";
+    err.style.marginTop = "6px";
+
+    btn.addEventListener("click", async () => {
+      err.textContent = "";
+      btn.disabled = true;
+      try {
+        const res = await apiJson("/api/teacher/override", {
+          method: "POST",
+          body: JSON.stringify({
+            pin: pinInput.value,
+            ticket,
+            mode: "cooldown",
+          }),
+        });
+        await startLesson({ launchToken: res.launch_token });
+      } catch (e) {
+        err.textContent = e.message;
+        btn.disabled = false;
+      }
+    });
+
+    row.appendChild(pinInput);
+    row.appendChild(btn);
+    wrap.appendChild(row);
+    wrap.appendChild(err);
+    details.appendChild(wrap);
+    container.appendChild(details);
+  }
+
+  function formatCalendarDate(isoDate) {
+    if (!isoDate) return "tomorrow";
+    const parts = String(isoDate).split("-").map(Number);
+    if (parts.length !== 3 || parts.some(Number.isNaN)) return isoDate;
+    const d = new Date(parts[0], parts[1] - 1, parts[2]);
+    return d.toLocaleDateString(undefined, { weekday: "long", month: "short", day: "numeric" });
+  }
+
+  function renderRouteResult(box, data, rawTicket, { inSummary = false } = {}) {
     box.innerHTML = "";
     box.classList.remove("hidden", "hold", "error");
     const prog = data.progression;
-    box.className = "route-result" + (prog.held ? " hold" : "");
+    const cd = data.cooldown || {};
+    const status = cd.status || (prog.held ? "held" : (data.next_launch_token ? "ready" : "cooldown"));
+    box.className = "route-result" + ((status === "held" || status === "cooldown") ? " hold" : status === "incomplete" || status === "missing_timestamp" ? " error" : "");
 
     const head = document.createElement("div");
     head.style.fontWeight = "700";
-    if (prog.held) {
+    if (status === "incomplete") {
+      head.textContent = "This lesson was stopped before finishing and cannot unlock your next reading.";
+    } else if (status === "missing_timestamp") {
+      head.textContent = "This exit ticket does not include a valid completion timestamp.";
+    } else if (status === "held") {
       head.textContent = "Check in with your teacher before starting your next reading.";
+    } else if (status === "cooldown") {
+      if (prog.decision === "UP") {
+        head.textContent = `Strong work! You're moving up to Band ${prog.next_band} — Lesson ${prog.next_seq} tomorrow.`;
+      } else if (prog.decision === "DOWN") {
+        head.textContent = `You're done for today — tomorrow's reading is Band ${prog.next_band} — Lesson ${prog.next_seq}.`;
+      } else {
+        head.textContent = `Nice work! You're done for today.`;
+      }
     } else if (prog.decision === "UP") {
       head.textContent = `Strong work! Moving up to Band ${prog.next_band} — Lesson ${prog.next_seq}.`;
     } else if (prog.decision === "DOWN") {
@@ -313,13 +397,48 @@
     sub.textContent = `Last lesson: ${data.completed_lesson.title} (u=${data.accounting.u}, g=${data.accounting.g}, x=${data.accounting.x})`;
     box.appendChild(sub);
 
-    if (prog.held) {
+    if (status === "incomplete") {
+      const note = document.createElement("div");
+      note.style.marginTop = "6px";
+      note.style.fontSize = "0.88rem";
+      note.textContent = "Complete all 5 questions in a lesson to earn a valid exit ticket for the next reading.";
+      box.appendChild(note);
+    } else if (status === "missing_timestamp") {
+      const note = document.createElement("div");
+      note.style.marginTop = "6px";
+      note.style.fontSize = "0.88rem";
+      note.textContent = "Ask your teacher for a launch link, or start Lesson 1 of a band below.";
+      box.appendChild(note);
+    } else if (status === "held") {
       const note = document.createElement("div");
       note.style.marginTop = "6px";
       note.style.fontSize = "0.88rem";
       note.textContent = "Show this screen (or your exit ticket) to your teacher to pick your next band together.";
       box.appendChild(note);
       renderHoldOverrideBox(box, rawTicket, prog.next_band);
+    } else if (status === "cooldown") {
+      const unlockLabel = formatCalendarDate(cd.unlock_date);
+      const nextLine = document.createElement("div");
+      nextLine.style.marginTop = "8px";
+      nextLine.style.fontSize = "0.9rem";
+      const strong = document.createElement("strong");
+      strong.textContent = `Next up (Band ${prog.next_band} · Lesson ${prog.next_seq}): ${data.next_lesson.title}`;
+      const sk = document.createElement("span");
+      sk.className = "skill-chip";
+      sk.style.marginLeft = "8px";
+      sk.textContent = data.next_lesson.skill_name;
+      nextLine.appendChild(strong);
+      nextLine.appendChild(sk);
+      box.appendChild(nextLine);
+
+      const note = document.createElement("div");
+      note.style.marginTop = "6px";
+      note.style.fontSize = "0.88rem";
+      note.textContent = inSummary
+        ? `Copy and save your exit ticket above. Come back on ${unlockLabel} and paste it on the home page to unlock your next lesson.`
+        : `One lesson per day — this exit ticket unlocks on ${unlockLabel}. Keep it saved and paste it back then!`;
+      box.appendChild(note);
+      renderCooldownOverrideBox(box, rawTicket);
     } else if (data.next_launch_token) {
       const nextInfo = document.createElement("div");
       nextInfo.style.marginTop = "8px";
@@ -768,7 +887,7 @@
 
     if (nextStep && ticket) {
       const nextBox = document.createElement("div");
-      renderRouteResult(nextBox, nextStep, ticket);
+      renderRouteResult(nextBox, nextStep, ticket, { inSummary: true });
       box.appendChild(nextBox);
     }
 
@@ -930,7 +1049,7 @@
       data.phase === "READY" ? "Type 'read' or click Start Reading..." :
       data.phase === "ATTEMPT_2" ? "Try again using the highlighted clue..." :
       data.phase === "TWO_CHOICE" ? "Click Choice A or B above (or type A / B)..." :
-      done ? "Lesson complete. Copy your ticket or continue to the next reading." :
+      done ? "Lesson complete. Copy and save your exit ticket for tomorrow." :
       "Type your answer...";
     if (!done) input.focus();
   }
@@ -1002,6 +1121,7 @@
     });
     currentLessonId = data.lesson_meta.lesson_id;
     currentCarry = carry;
+    currentLaunchToken = launchToken || null;
     isLessonLocked = Boolean(data.lock_lesson);
     showWorkspace();
     renderResponse(data, true);
@@ -1038,7 +1158,11 @@
   });
 
   restartBtn.addEventListener("click", () => {
-    if (currentLessonId) startLesson({ lessonId: currentLessonId, carry: currentCarry });
+    if (currentLaunchToken) {
+      startLesson({ launchToken: currentLaunchToken });
+    } else if (currentLessonId) {
+      startLesson({ lessonId: currentLessonId, carry: currentCarry });
+    }
   });
   lobbyBtn.addEventListener("click", showLobby);
   guideToggleBtn.addEventListener("click", () => {

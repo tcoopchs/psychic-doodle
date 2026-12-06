@@ -119,6 +119,23 @@
     rationale.textContent = prog.rationale;
     card.appendChild(rationale);
 
+    const cd = item.cooldown || {};
+    if (cd.completed_at_iso || cd.status) {
+      const tsLine = document.createElement("div");
+      tsLine.className = "muted";
+      tsLine.style.marginTop = "4px";
+      tsLine.style.fontSize = "0.84rem";
+      const when = cd.completed_at_iso ? new Date(cd.completed_at_iso).toLocaleString() : "No timestamp";
+      const statusText =
+        cd.status === "ready" ? "Unlocked (next calendar day reached)" :
+        cd.status === "cooldown" ? `Locked until tomorrow (${cd.unlock_date})` :
+        cd.status === "held" ? "Teacher Hold active" :
+        cd.status === "incomplete" ? "Incomplete / stopped lesson" :
+        "Missing timestamp";
+      tsLine.textContent = `Completed: ${when} · Status: ${statusText}`;
+      card.appendChild(tsLine);
+    }
+
     if (prog.flag_details && prog.flag_details.length > 0) {
       const fWrap = document.createElement("div");
       fWrap.style.marginTop = "8px";
@@ -144,6 +161,22 @@
       copyBtn.type = "button";
       copyBtn.className = "primary";
       copyBtn.textContent = "Copy Clear-Hold Resume Link";
+      copyBtn.addEventListener("click", () => copyText(fullUrl, copyBtn));
+      row.appendChild(code);
+      row.appendChild(copyBtn);
+      card.appendChild(row);
+    } else if (item.early_unlock_preview) {
+      const fullUrl = window.location.origin + item.early_unlock_preview.launch_path;
+      const row = document.createElement("div");
+      row.className = "ticket-row";
+      row.style.marginTop = "10px";
+      const code = document.createElement("div");
+      code.className = "ticket-code";
+      code.textContent = fullUrl;
+      const copyBtn = document.createElement("button");
+      copyBtn.type = "button";
+      copyBtn.className = "primary";
+      copyBtn.textContent = "Copy Same-Day Override Link";
       copyBtn.addEventListener("click", () => copyText(fullUrl, copyBtn));
       row.appendChild(code);
       row.appendChild(copyBtn);

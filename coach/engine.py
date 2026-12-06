@@ -252,7 +252,31 @@ class TokenSigner:
         raw = base64.urlsafe_b64decode(b64.encode("ascii"))
         return SessionState.from_dict(json.loads(raw.decode("utf-8")))
 
-    def sign_ticket(self, state: SessionState, stopped: bool = False) -> str:
+    def _timestamp_mask(self, *, lesson_id: str, item_seq: str, carry: str) -> int:
+        digest = hmac.new(
+            self._secret,
+            f"ts:{lesson_id}:{item_seq}:{carry}".encode("utf-8"),
+            hashlib.sha256,
+        ).digest()
+        return int.from_bytes(digest[:5], "big")
+
+    def encode_timestamp(self, timestamp: int, *, lesson_id: str, item_seq: str, carry: str) -> str:
+        """Encode a Unix timestamp (seconds) into a 10-char opaque per-ticket hex code."""
+        ts = int(timestamp)
+        if ts < 0 or ts > 0xFFFFFFFFFF:
+            raise ValueError(f"Timestamp out of 40-bit range: {ts}")
+        masked = ts ^ self._timestamp_mask(lesson_id=lesson_id, item_seq=item_seq, carry=carry)
+        return f"{masked:010x}"
+
+    def decode_timestamp(self, encoded: str, *, lesson_id: str, item_seq: str, carry: str) -> int:
+        """Decode a 10-char opaque per-ticket hex timestamp back to Unix seconds."""
+        raw = str(encoded).strip().lower()
+        if len(raw) != 10 or any(ch not in "0123456789abcdef" for ch in raw):
+            raise ValueError("Malformed opaque ticket timestamp.")
+        masked = int(raw, 16)
+        return masked ^ self._timestamp_mask(lesson_id=lesson_id, item_seq=item_seq, carry=carry)
+
+    def sign_ticket(self, state: SessionState, stopped: bool = False, *, timestamp: int | None = None) -> str:
         u = sum(1 for r in state.results if r == "unaided")
         g = sum(1 for r in state.results if r == "guided")
         x = sum(1 for r in state.results if r == "miss")
@@ -260,9 +284,11 @@ class TokenSigner:
         assert u + g + x == done  # Guaranteed by construction
         anchor = anchor_code(state.results)
         item_seq = items_code(state.results)
+        ts = int(time.time()) if timestamp is None else int(timestamp)
+        t_hex = self.encode_timestamp(ts, lesson_id=state.lesson_id, item_seq=item_seq, carry=state.carry)
         body = (
             f"v5|from={state.lesson_id}|done={done}|u={u}|g={g}|x={x}"
-            f"|wc={state.weigh_in_caught}|yc={state.yellow_cards}|an={anchor}|items={item_seq}|carry={state.carry}"
+            f"|wc={state.weigh_in_caught}|yc={state.yellow_cards}|an={anchor}|items={item_seq}|carry={state.carry}|t={t_hex}"
         )
         if stopped:
             body += "|stop=1"
@@ -277,10 +303,17 @@ class TokenSigner:
         if not hmac.compare_digest(sig, expected):
             raise ValueError("Ticket signature mismatch.")
         parts = body.split("|")
-        fields: dict[str, str] = {"version": parts[0]}
+        fields: dict[str, Any] = {"version": parts[0]}
         for part in parts[1:]:
             k, v = part.split("=", 1)
             fields[k] = v
+        if "t" in fields:
+            fields["completed_at"] = self.decode_timestamp(
+                str(fields["t"]),
+                lesson_id=str(fields.get("from", "")),
+                item_seq=str(fields.get("items", "-")),
+                carry=str(fields.get("carry", DEFAULT_CARRY)),
+            )
         return fields
 
     def sign_launch(self, payload: dict[str, Any], *, ttl_seconds: int | None = None) -> str:
@@ -294,7 +327,7 @@ class TokenSigner:
         return f"l1.{b64}.{sig}"
 
     def verify_launch(self, token: str, *, now: int | None = None) -> dict[str, Any]:
-        """Verify a signed launch token and enforce optional expiry."""
+        """Verify a signed launch token and enforce optional expiry and not-before timestamps."""
         parts = token.strip().split(".")
         if len(parts) != 3 or parts[0] != "l1":
             raise ValueError("Malformed launch token.")
@@ -305,11 +338,13 @@ class TokenSigner:
         data = json.loads(base64.urlsafe_b64decode(b64.encode("ascii")).decode("utf-8"))
         if not isinstance(data, dict):
             raise ValueError("Invalid launch payload.")
+        current_ts = int(time.time()) if now is None else int(now)
+        nbf = data.get("nbf")
+        if nbf is not None and current_ts < int(nbf):
+            raise ValueError("Launch link is not active yet.")
         exp = data.get("exp")
-        if exp is not None:
-            current_ts = int(time.time()) if now is None else int(now)
-            if current_ts > int(exp):
-                raise ValueError("Launch link has expired.")
+        if exp is not None and current_ts > int(exp):
+            raise ValueError("Launch link has expired.")
         return data
 
     def sign_teacher_cookie(self, *, ttl_seconds: int = 8 * 3600) -> str:

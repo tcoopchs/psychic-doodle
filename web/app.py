@@ -24,10 +24,11 @@ import time
 from collections import defaultdict, deque
 from contextlib import asynccontextmanager
 from dataclasses import dataclass
-from datetime import date
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
+from zoneinfo import ZoneInfo
 
 import httpx
 from fastapi import FastAPI, HTTPException, Request, Response
@@ -99,6 +100,7 @@ class AppRuntime:
     app_env: str
     show_inspector: bool
     cookie_secure: str  # "auto" | "true" | "false"
+    tz: Any
     catalog: LessonCatalog
     signer: TokenSigner
     teacher_pin: str
@@ -106,6 +108,26 @@ class AppRuntime:
     http_client: httpx.Client
     rate_limiter: _RateLimiter
     grader_lock: threading.Lock
+
+
+def _resolve_timezone(tz_name: str | None = None):
+    name = (tz_name if tz_name is not None else os.environ.get("APP_TIMEZONE", "")).strip()
+    if name:
+        return ZoneInfo(name)
+    return datetime.now().astimezone().tzinfo
+
+
+def _local_now(rt: AppRuntime, now_ts: int | None = None) -> datetime:
+    if now_ts is None:
+        return datetime.now(rt.tz)
+    return datetime.fromtimestamp(int(now_ts), tz=rt.tz)
+
+
+def _initial_carry_for_entry(catalog: LessonCatalog, entry: CatalogEntry) -> str:
+    rung_len = catalog.rung_length_for_band(entry.target_grade)
+    seq = entry.rung_seq if entry.rung_seq is not None else 1
+    seq = max(1, min(rung_len, seq))
+    return CarryState(seq=seq, max_seq=rung_len).serialize()
 
 
 def _is_cookie_secure(request: Request, rt: AppRuntime) -> bool:
@@ -170,9 +192,19 @@ def _build_route_payload(
     ticket: str,
     *,
     today: date | str | None = None,
+    now_ts: int | None = None,
 ) -> dict[str, Any]:
     fields = rt.signer.verify_ticket(ticket.strip())
     outcome = LessonOutcome.from_ticket_fields(fields)
+
+    now_dt = _local_now(rt, now_ts=now_ts)
+    if today is None:
+        current_day = now_dt.date()
+    elif isinstance(today, date):
+        current_day = today
+    else:
+        raw_day = str(today).strip().replace("-", "")
+        current_day = date(int(raw_day[:4]), int(raw_day[4:6]), int(raw_day[6:8]))
 
     completed_entry: CatalogEntry | None = None
     try:
@@ -182,18 +214,61 @@ def _build_route_payload(
         current_band = _extract_band_fallback(outcome.lesson_id, default_band=rt.catalog.min_band)
 
     rung_length = rt.catalog.rung_length_for_band(current_band)
+    carry_before = CarryState.parse(outcome.carry, max_seq=rung_length)
+    carry_override: CarryState | None = None
+    if (
+        completed_entry is not None
+        and completed_entry.rung_seq is not None
+        and carry_before.seq < completed_entry.rung_seq
+    ):
+        synced_seq = min(rung_length, completed_entry.rung_seq)
+        carry_override = CarryState(
+            seq=synced_seq,
+            window=carry_before.window,
+            downs=carry_before.downs,
+            m_streak=carry_before.m_streak,
+            wc_streak=carry_before.wc_streak,
+            yc_streak=carry_before.yc_streak,
+            last_move_day=carry_before.last_move_day,
+            hold=carry_before.hold,
+            max_seq=rung_length,
+        )
+
     prog = evaluate_progression(
         outcome,
         current_band=current_band,
         min_band=rt.catalog.min_band,
         max_band=rt.catalog.max_band,
         rung_length=rung_length,
-        today=today if today is not None else date.today(),
+        today=current_day,
+        carry_override=carry_override,
     )
 
     next_entry = rt.catalog.lesson_for_slot(prog.next_band, prog.next_seq)
+
+    completed_at_raw = fields.get("completed_at")
+    completed_at: int | None = int(completed_at_raw) if completed_at_raw is not None else None
+    completed_dt = datetime.fromtimestamp(completed_at, tz=rt.tz) if completed_at is not None else None
+    completed_date = completed_dt.date() if completed_dt is not None else None
+    unlock_date = (completed_date + timedelta(days=1)) if completed_date is not None else None
+
+    incomplete_ticket = bool(outcome.stopped or outcome.done < outcome.expected_items)
+    missing_timestamp = completed_date is None
+    cooldown_active = False
+    if incomplete_ticket:
+        unlock_status = "incomplete"
+    elif prog.held:
+        unlock_status = "held"
+    elif missing_timestamp:
+        unlock_status = "missing_timestamp"
+    elif unlock_date is not None and current_day < unlock_date:
+        cooldown_active = True
+        unlock_status = "cooldown"
+    else:
+        unlock_status = "ready"
+
     next_launch_token: str | None = None
-    if not prog.held:
+    if unlock_status == "ready":
         next_launch_token = rt.signer.sign_launch(
             {
                 "lesson_id": next_entry.lesson_id,
@@ -203,7 +278,6 @@ def _build_route_payload(
             ttl_seconds=DEFAULT_LAUNCH_TTL_DAYS * 86400,
         )
 
-    carry_before = CarryState.parse(outcome.carry, max_seq=rung_length)
     return {
         "valid": True,
         "fields": fields,
@@ -227,7 +301,7 @@ def _build_route_payload(
         },
         "carry_before": {
             "raw": outcome.carry,
-            "seq": carry_before.seq,
+            "seq": (carry_override or carry_before).seq,
             "window": carry_before.window or "-",
             "downs": carry_before.downs,
             "m_streak": carry_before.m_streak,
@@ -252,6 +326,17 @@ def _build_route_payload(
                 for f in prog.flags
             ],
             "rationale": prog.rationale,
+        },
+        "cooldown": {
+            "status": unlock_status,
+            "active": cooldown_active,
+            "completed_at": completed_at,
+            "completed_at_iso": completed_dt.isoformat() if completed_dt else None,
+            "completed_date": completed_date.isoformat() if completed_date else None,
+            "unlock_date": unlock_date.isoformat() if unlock_date else None,
+            "today": current_day.isoformat(),
+            "incomplete": incomplete_ticket,
+            "missing_timestamp": missing_timestamp,
         },
         "next_lesson": next_entry.summary(),
         "next_launch_token": next_launch_token,
@@ -302,6 +387,7 @@ def create_app(
     app_env: str | None = None,
     show_inspector: bool | None = None,
     cookie_secure: str | None = None,
+    app_timezone: str | None = None,
     load_env_file: bool = True,
 ) -> FastAPI:
     if load_env_file:
@@ -358,6 +444,7 @@ def create_app(
         app_env="production" if is_prod else "dev",
         show_inspector=resolved_inspector,
         cookie_secure=resolved_cookie_secure,
+        tz=_resolve_timezone(app_timezone),
         catalog=catalog,
         signer=signer,
         teacher_pin=resolved_pin,
@@ -486,14 +573,18 @@ def create_app(
         include_legacy: bool = False,
         band: int | None = None,
         skill: str | None = None,
+        starting_only: bool = True,
     ):
         allow_legacy = bool(include_legacy and rt.app_env != "production")
         entries = rt.catalog.list_entries(include_legacy=allow_legacy, band=band, skill=skill)
+        if starting_only:
+            entries = [e for e in entries if e.get("is_legacy") or e.get("rung_seq") == 1]
         return {
             "lessons": entries,
             "bands": rt.catalog.bands(include_legacy=allow_legacy),
             "skills": [{"id": k, "name": v} for k, v in CANONICAL_SKILLS.items()],
             "include_legacy": allow_legacy,
+            "starting_only": starting_only,
         }
 
     @app.post("/api/route-ticket")
@@ -535,10 +626,23 @@ def create_app(
                     band = int(body.get("band", rt.catalog.min_band))
                     seq = int(body.get("seq", 1))
                     lesson_id = rt.catalog.lesson_for_slot(band, seq).lesson_id
-                carry = str(body.get("carry", DEFAULT_CARRY) or DEFAULT_CARRY)
                 entry = rt.catalog.get_entry(lesson_id)
+                if entry.is_legacy and rt.app_env == "production":
+                    raise HTTPException(status_code=403, detail="Legacy demo lessons are disabled in production.")
+                if not entry.is_legacy and entry.rung_seq != 1:
+                    raise HTTPException(
+                        status_code=403,
+                        detail=(
+                            "Lessons 2–12 require a completed exit ticket from a previous calendar day "
+                            "(or a teacher launch link). Choose Lesson 1 of any band to begin, or paste your exit ticket."
+                        ),
+                    )
+                raw_carry = str(body.get("carry") or "").strip()
+                carry = raw_carry if raw_carry else _initial_carry_for_entry(rt.catalog, entry)
                 CarryState.parse(carry, max_seq=rt.catalog.rung_length_for_band(entry.target_grade))
             lesson = rt.catalog.get(lesson_id)
+        except HTTPException:
+            raise
         except (ValueError, KeyError) as exc:
             raise HTTPException(status_code=400, detail=str(exc)) from exc
 
@@ -692,6 +796,23 @@ def create_app(
                         "launch_token": clear_tok,
                         "launch_path": f"/?launch={clear_tok}",
                     }
+                elif info["cooldown"]["active"]:
+                    early_tok = rt.signer.sign_launch(
+                        {
+                            "lesson_id": info["next_lesson"]["lesson_id"],
+                            "carry": info["progression"]["next_carry"],
+                            "lock_lesson": False,
+                        },
+                        ttl_seconds=DEFAULT_LAUNCH_TTL_DAYS * 86400,
+                    )
+                    info["early_unlock_preview"] = {
+                        "band": info["progression"]["next_band"],
+                        "seq": info["progression"]["next_seq"],
+                        "lesson": info["next_lesson"],
+                        "carry": info["progression"]["next_carry"],
+                        "launch_token": early_tok,
+                        "launch_path": f"/?launch={early_tok}",
+                    }
                 decoded.append(info)
             except (ValueError, KeyError) as exc:
                 decoded.append({"valid": False, "raw": raw[:80], "error": str(exc)})
@@ -710,9 +831,10 @@ def create_app(
                 if days > 0:
                     ttl_seconds = min(days, 365) * 86400
 
-            carry_str = str(body.get("carry") or DEFAULT_CARRY)
+            explicit_carry = str(body.get("carry") or "").strip()
             from_ticket = str(body.get("from_ticket") or "").strip()
             clear_hold = bool(body.get("clear_hold", False))
+            carry_str: str | None = explicit_carry or None
             if from_ticket:
                 routed = _build_route_payload(rt, from_ticket)
                 carry_str = routed["progression"]["next_carry"]
@@ -733,6 +855,8 @@ def create_app(
                 seq = int(body.get("seq") or default_seq)
                 entry = rt.catalog.lesson_for_slot(band, seq)
 
+            if not carry_str:
+                carry_str = _initial_carry_for_entry(rt.catalog, entry)
             CarryState.parse(carry_str, max_seq=rt.catalog.rung_length_for_band(entry.target_grade))
             token = rt.signer.sign_launch(
                 {
@@ -755,7 +879,7 @@ def create_app(
 
     @app.post("/api/teacher/override")
     async def teacher_override_hold(request: Request):
-        """In-class over-the-shoulder PIN unlock for a student hold (never sets a teacher cookie)."""
+        """In-class over-the-shoulder PIN unlock for a student hold or same-day lock (never sets a teacher cookie)."""
         if not rt.teacher_pin:
             raise HTTPException(status_code=503, detail="Teacher override disabled (TEACHER_PIN not set).")
         if not rt.rate_limiter.allow("teacher_pin", _client_ip(request), limit=10, window_sec=300.0):
@@ -769,25 +893,42 @@ def create_app(
             raise HTTPException(status_code=400, detail="Missing student ticket to override.")
         try:
             routed = _build_route_payload(rt, ticket)
-            target_band = int(body.get("target_band") or routed["progression"]["next_band"])
-            target_band = max(rt.catalog.min_band, min(rt.catalog.max_band, target_band))
-            cleared = CarryState.parse(
-                routed["progression"]["next_carry"],
-                max_seq=rt.catalog.rung_length_for_band(target_band),
-            ).clear_hold(reset_seq=True)
-            entry = rt.catalog.lesson_for_slot(target_band, 1)
+            if routed["cooldown"]["incomplete"]:
+                raise ValueError("Cannot override an incomplete/stopped ticket.")
+            mode = str(body.get("mode") or "").strip().lower()
+            requested_band = body.get("target_band")
+            is_cooldown_only = (
+                (mode == "cooldown" or (not routed["progression"]["held"] and routed["cooldown"]["active"]))
+                and requested_band in (None, "")
+            )
+            if is_cooldown_only:
+                target_band = routed["progression"]["next_band"]
+                target_seq = routed["progression"]["next_seq"]
+                next_carry = routed["progression"]["next_carry"]
+                entry = rt.catalog.lesson_for_slot(target_band, target_seq)
+            else:
+                target_band = int(requested_band or routed["progression"]["next_band"])
+                target_band = max(rt.catalog.min_band, min(rt.catalog.max_band, target_band))
+                cleared = CarryState.parse(
+                    routed["progression"]["next_carry"],
+                    max_seq=rt.catalog.rung_length_for_band(target_band),
+                ).clear_hold(reset_seq=True)
+                next_carry = cleared.serialize()
+                entry = rt.catalog.lesson_for_slot(target_band, 1)
             token = rt.signer.sign_launch(
                 {
                     "lesson_id": entry.lesson_id,
-                    "carry": cleared.serialize(),
+                    "carry": next_carry,
                     "lock_lesson": False,
                 },
                 ttl_seconds=DEFAULT_LAUNCH_TTL_DAYS * 86400,
             )
             return {
                 "cleared": True,
+                "mode": "cooldown" if is_cooldown_only else "hold",
                 "target_band": target_band,
-                "carry": cleared.serialize(),
+                "target_seq": entry.rung_seq or 1,
+                "carry": next_carry,
                 "lesson": entry.summary(),
                 "launch_token": token,
             }

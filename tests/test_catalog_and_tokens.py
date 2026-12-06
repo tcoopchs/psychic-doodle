@@ -82,6 +82,40 @@ class TestDynamicRungProgression(unittest.TestCase):
 
 
 class TestLaunchTokensAndRevealedPassages(unittest.TestCase):
+    def test_opaque_ticket_timestamp_round_trip_and_tamper(self):
+        from coach.engine import SessionState
+
+        signer = TokenSigner("opaque-ts-secret-key")
+        ts = 1796594400
+        st1 = SessionState(
+            lesson_id="argument_evidence_band_6_1_0101",
+            phase="DONE",
+            results=["unaided", "guided", "unaided", "guided", "unaided"],
+            carry="s1,w-,d0,m0,wc0,yc0,ld-,h-",
+        )
+        st2 = SessionState(
+            lesson_id="vocab_band_6_1_0102",
+            phase="DONE",
+            results=["unaided", "guided", "unaided", "guided", "unaided"],
+            carry="s2,wm,d0,m1,wc0,yc0,ld-,h-",
+        )
+        t1 = signer.sign_ticket(st1, timestamp=ts)
+        t2 = signer.sign_ticket(st2, timestamp=ts)
+        f1 = signer.verify_ticket(t1)
+        f2 = signer.verify_ticket(t2)
+
+        self.assertEqual(f1["completed_at"], ts)
+        self.assertEqual(f2["completed_at"], ts)
+        self.assertEqual(len(f1["t"]), 10)
+        # Must not equal plain hex of the Unix timestamp and must differ per-ticket even at the same second
+        self.assertNotEqual(f1["t"], f"{ts:010x}")
+        self.assertNotEqual(f1["t"], f2["t"])
+
+        # Tampering with opaque timestamp fails HMAC verification
+        bad_t = t1.replace(f"|t={f1['t']}|", "|t=0000000000|")
+        with self.assertRaises(ValueError):
+            signer.verify_ticket(bad_t)
+
     def test_launch_token_sign_verify_expiry_and_tamper(self):
         signer = TokenSigner("super-secret-key-for-tests")
         tok = signer.sign_launch({"lesson_id": "vocab_band_4_1_0103", "lock_lesson": True}, ttl_seconds=60)
