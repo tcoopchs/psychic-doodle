@@ -86,29 +86,43 @@
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "How does the narrator describe the condition of his aircraft and what does that reveal about his attitude toward the flight?",
-      "watch_for": "Look for the mechanic’s reassurance and the narrator’s mutter about running the plane out.",
+      "prompt": "How does the contrast between the mechanic's report and the narrator's muttered reply convey the narrator's grim unease about the mission?",
+      "watch_for": "Compare the mechanic's proud claim about scratches with what the narrator mutters right after.",
       "target_clue": "\"Best machine in the shop, sir,\" the mechanic replied. \"She's been all tuned up since you came in last night and there's not a scratch on her.\" ... \"There will be when you see her again,\" I muttered. \"Run her out on the field and warm her up.\"",
-      "coaching_guidance": "Guide the student to connect the mechanic’s confident report with the narrator’s lingering doubt, showing a careful, uneasy preparation.",
+      "coaching_guidance": "Guide the student to notice the contrast between the mechanic's reassurance that 'there's not a scratch on her' and the narrator's quiet mutter, 'There will be when you see her again,' which predicts battle damage rather than mechanical failure.",
       "grading": {
-        "core_idea": "The narrator notes the plane is freshly tuned and seemingly flawless, yet he still worries and insists on a final test, indicating cautious anxiety.",
+        "core_idea": "While the mechanic boasts that the plane has no scratches, the narrator darkly predicts it will return damaged, revealing his expectation of real danger over enemy lines.",
         "accept_ideas": [
-          "He emphasizes the aircraft’s perfect condition but follows it with a mutter that shows he wants to double-check before flying.",
-          "The description of a “scratch-free” machine paired with his own warning reveals a nervous need for extra assurance.",
-          "Even though the mechanic praises the plane, the narrator’s comment about running it out shows lingering apprehension."
+          "The mechanic proudly says the plane is spotless, but the narrator mutters that it will have scratches when it comes back, showing he expects combat danger.",
+          "By replying to the mechanic's praise with a quiet prediction that the plane will get banged up, the narrator shows he is bracing for a hazardous flight.",
+          "The contrast between the mechanic's claim of a scratch-free plane and the narrator's grim remark that it will soon be damaged shows his fear of what awaits in battle."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "plane condition vs. narrator’s caution",
+            "label": "mechanic's spotless claim",
             "terms": [
-              "tuned",
               "scratch",
-              "muted",
-              "run",
-              "warm",
-              "caution",
-              "anxiety"
+              "scratches",
+              "tuned",
+              "best",
+              "perfect",
+              "spotless",
+              "praise"
+            ]
+          },
+          {
+            "label": "narrator's prediction of damage or danger",
+            "terms": [
+              "damage",
+              "damaged",
+              "banged",
+              "danger",
+              "combat",
+              "battle",
+              "hazardous",
+              "predicts",
+              "again"
             ]
           }
         ],
@@ -117,126 +131,154 @@
             "terms": [
               "Villeneuve",
               "twenty miles",
-              "old aerodrome"
+              "aerodrome"
             ],
-            "note": "These locate the squadron but do not address the narrator’s attitude toward the aircraft."
+            "note": "These details locate the squadron behind the lines but do not explain the exchange with the mechanic."
           }
         ],
         "not_required": [
-          "The exact model of the aircraft (Nieuport)",
-          "The date of the mission"
+          "The exact model name (Nieuport) or rotary motor",
+          "The narrator's concern about Major Lufbery's punctuality"
         ],
-        "confirm": "The narrator’s juxtaposition of the mechanic’s praise with his own mutter shows cautious anxiety about the flight.",
-        "miss_explanation": "By noting the plane’s pristine condition yet insisting on a final run-out, the narrator reveals a nervous need for extra certainty."
+        "confirm": "Contrasting the mechanic's boast of a scratch-free plane with the narrator's dark prediction of damage reveals his grim expectation of combat danger.",
+        "miss_explanation": "Notice how the narrator answers the mechanic's claim that 'there's not a scratch on her' by muttering that there will be when it returns, hinting at battle damage."
       },
       "two_choices": {
-        "prompt": "Which reading best reflects the narrator’s attitude after hearing the mechanic’s report?",
+        "prompt": "Which explanation best shows how this exchange conveys the narrator's grim unease?",
         "options": [
           {
             "key": "A",
-            "text": "He feels reassured and ready, trusting the mechanic’s assessment without further concern."
+            "text": "The narrator doubts the mechanic's tune-up and worries the engine might fail before takeoff."
           },
           {
             "key": "B",
-            "text": "He remains uneasy, insisting on a final test despite the mechanic’s confidence."
+            "text": "After the mechanic calls the plane scratch-free, the narrator quietly predicts it will return damaged from combat."
           }
         ],
         "correct_key": "B",
-        "why_right": "Option B matches the narrator’s mutter about running the plane out, showing lingering unease.",
-        "why_wrong": "Option A ignores the narrator’s additional caution and misinterprets his mutter as complacency."
+        "why_right": "Option B accurately captures the contrast between the mechanic's boast about a scratch-free plane and the narrator's quiet prediction of combat damage.",
+        "why_wrong": "Option A misreads the narrator's remark; he accepts that the plane is well tuned, and his mutter refers to what enemy fire or a crash could do."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "What impression does the narrator give of Major Lufbery’s order and its effect on him?",
-      "watch_for": "Notice the phrase about “seductively cold death” and the narrator’s reaction to the instruction.",
-      "target_clue": "Never before did I realize how seductively cold death beckons a pilot towards his first trip over enemy lines.",
-      "coaching_guidance": "Prompt the student to explain how the stark image of “cold death” intensifies the narrator’s sense of danger.",
+      "prompt": "How do the narrator's dentist comparison and his closing image of 'cold death' convey his dread right before takeoff?",
+      "watch_for": "Look at how he compares waiting for the Major's final words to sitting in a dentist's chair, then notice how he describes death.",
+      "target_clue": "I felt like a man in the chair when the dentist approaches. ... Never before did I realize how seductively cold death beckons a pilot towards his first trip over enemy lines.",
+      "coaching_guidance": "Help the student see how the everyday dread of the dentist's chair makes his helplessness relatable, while personifying 'cold death' as 'beckoning' raises the stakes from ordinary discomfort to mortal danger.",
       "grading": {
-        "core_idea": "The narrator perceives the Major’s simple order as a lure toward death, heightening his awareness of mortal risk.",
+        "core_idea": "Comparing himself to a patient awaiting a dentist shows his helpless, trapped nervousness, while personifying 'cold death' as beckoning elevates that everyday dread into a chilling awareness that he may not survive his first mission.",
         "accept_ideas": [
-          "He sees the instruction as a tempting invitation to danger, underscoring the lethal stakes.",
-          "The line about “seductively cold death” shows the order feels like a pull toward fatality.",
-          "The narrator interprets the Major’s command as a direct path to a possible death."
+          "The dentist comparison captures his tense helplessness as he sits waiting in the cockpit, and the personification of cold death beckoning shows he realizes the flight could be fatal.",
+          "He uses the familiar fear of a dentist approaching to show how uneasy and trapped he feels, then shifts to the image of cold death calling him to emphasize the life-or-death stakes.",
+          "By pairing the relatable dread of sitting in a dentist's chair with death 'beckoning' over enemy lines, he moves from nervous discomfort to a stark sense of mortality."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "order as lure toward death",
+            "label": "dentist simile and trapped helplessness",
             "terms": [
-              "cold",
+              "dentist",
+              "patient",
+              "chair",
+              "trapped",
+              "helpless",
+              "helplessness",
+              "discomfort",
+              "cockpit"
+            ]
+          },
+          {
+            "label": "cold death and mortal stakes",
+            "terms": [
               "death",
+              "beckoning",
               "beckons",
-              "pilot",
-              "first",
-              "trip",
-              "enemy"
+              "survive",
+              "fatal",
+              "mortality",
+              "stakes",
+              "life-or-death"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "cigarette",
-              "eye on the Major's door"
+              "Teddy-Bear",
+              "helmet",
+              "glasses",
+              "ten seconds"
             ],
-            "note": "These describe his actions before the order, not the effect of the order itself."
+            "note": "These details describe how quickly the pilots put on their flight gear, not the narrator's comparison or closing image."
           }
         ],
         "not_required": [
-          "The time it takes to put on the flying gear",
-          "The description of the Teddy-Bear suit"
+          "The Major's instruction to Lieutenant Campbell",
+          "The exact order to stick close and keep formation"
         ],
-        "confirm": "The narrator interprets the Major’s order as a seductive invitation toward death, amplifying his sense of danger.",
-        "miss_explanation": "By describing the order as a lure for “seductively cold death,” the narrator highlights the lethal stakes of the upcoming flight."
+        "confirm": "The dentist comparison conveys helpless, trapped nerves in the cockpit, and personifying 'cold death' as beckoning heightens the sense of fatal danger.",
+        "miss_explanation": "Connect both images: the dentist's chair captures trapped, helpless nervousness, while 'cold death' beckoning turns that fear into a stark awareness of possible death."
       },
       "two_choices": {
-        "prompt": "Which interpretation best captures the narrator’s reaction to the Major’s instruction?",
+        "prompt": "Which explanation best shows how these two comparisons create a sense of dread?",
         "options": [
           {
             "key": "A",
-            "text": "He feels the order is a tempting pull toward death, intensifying his awareness of danger."
+            "text": "The dentist comparison shows his helpless nervousness as he waits, while the image of death beckoning underscores the fatal danger."
           },
           {
             "key": "B",
-            "text": "He sees the order as a routine procedural step with no emotional impact."
+            "text": "The first comparison suggests he is merely annoyed by routine advice, while the closing line shows reckless eagerness to fight."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A directly reflects the phrase about “seductively cold death” and its emotional weight.",
-        "why_wrong": "Option B ignores the vivid metaphor that links the order to mortality."
+        "why_right": "Option A accurately explains both moves: the dentist's chair conveys trapped helplessness, and 'cold death' beckoning highlights the lethal stakes.",
+        "why_wrong": "Option B misreads both images; he is anxious rather than annoyed, and 'seductively cold death' conveys ominous danger rather than eager recklessness."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "How does the narrator depict his fellow pilots’ reactions as he prepares to leave?",
-      "watch_for": "Look for the description of envy, the boys’ “sauntering up,” and their questions about his personal effects.",
-      "target_clue": "All the boys came sauntering up, trying to look as though they were not half mad with envy over my chance to get my head blown off first. ... They wished me well, they said, but they would like to know what to do with my personal effects.",
-      "coaching_guidance": "Encourage the student to note the mixture of envy, bravado, and practical concern, showing the social atmosphere surrounding the narrator.",
+      "prompt": "How does the narrator use dark humor in his fellow pilots' words and behavior to show the tense mix of envy and danger?",
+      "watch_for": "Notice the ironic contrast between wishing him well and what they ask about his 'head' and 'personal effects.'",
+      "target_clue": "All the boys came sauntering up, trying to look as though they were not half mad with envy over my chance to get my head blown off first. They wished me well, they said, but they would like to know what to do with my personal effects.",
+      "coaching_guidance": "Guide the student to recognize the ironic, darkly comic edge in calling a deadly risk a 'chance to get my head blown off first' and in teasingly asking who gets his belongings right after wishing him well.",
       "grading": {
-        "core_idea": "The narrator shows that his comrades display a blend of jealous bravado and genuine concern for his belongings, revealing a tense camaraderie.",
+        "core_idea": "The narrator pairs their casual sauntering and polite well-wishes with morbid jokes about him getting his head blown off and leaving his belongings behind, turning jealousy and fear of death into gallows humor.",
         "accept_ideas": [
-          "He describes the boys as both envious and eager to help, asking about his effects.",
-          "The passage highlights a mix of envy over his risky chance and practical concern for his gear.",
-          "Their behavior combines a half-mad envy with polite wishes and curiosity about his belongings."
+          "By calling combat a 'chance' to lose his head and having the pilots ask for his belongings right after wishing him well, he shows they mask their jealousy and fear with dark teasing.",
+          "The pilots pretend to be casual while teasing him about dying first and dividing up his possessions, blending rivalry with morbid humor.",
+          "He highlights the irony of wishing someone well while asking what to do with their personal effects, using gallows humor to show both envy and lethal risk."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "mixed envy and concern",
+            "label": "ironic envy and morbid teasing",
             "terms": [
-              "envy",
-              "envious",
-              "sauntering",
-              "well",
-              "personal",
+              "teasing",
+              "jokes",
+              "gallows",
+              "irony",
+              "casual",
+              "pretend",
+              "mask",
+              "morbid"
+            ]
+          },
+          {
+            "label": "dying and leaving belongings",
+            "terms": [
+              "belongings",
+              "possessions",
               "effects",
-              "concern",
-              "mad"
+              "head",
+              "dying",
+              "death",
+              "dividing"
             ]
           }
         ],
@@ -244,33 +286,34 @@
           {
             "terms": [
               "cigarette",
-              "eye on the Major's door"
+              "Major's door",
+              "exact minute"
             ],
-            "note": "These actions are about the narrator’s own preparation, not his peers’ reactions."
+            "note": "These details describe the narrator waiting for Major Lufbery rather than how he portrays his fellow pilots."
           }
         ],
         "not_required": [
-          "The exact time the Major entered the hangar",
-          "The description of the Teddy-Bear suit"
+          "The earlier advice from Part 1 about putting a cross over his grave",
+          "The description of Campbell already being in flying clothes"
         ],
-        "confirm": "The narrator portrays his peers as enviously bold yet caring about his belongings, creating a complex social tension.",
-        "miss_explanation": "By noting the boys’ half-mad envy and their questions about his effects, the narrator reveals a mixture of rivalry and camaraderie."
+        "confirm": "Contrasting casual well-wishes with morbid teasing about losing his head and leaving his belongings turns envy and fear of death into dark gallows humor.",
+        "miss_explanation": "Look closely at the irony: calling a fatal risk a 'chance to get my head blown off first' and asking about his belongings right after wishing him well is morbid teasing, not helpfulness."
       },
       "two_choices": {
-        "prompt": "Which reading best reflects the narrator’s view of his comrades’ behavior?",
+        "prompt": "Which explanation best captures how the narrator's dark humor works in this moment?",
         "options": [
           {
             "key": "A",
-            "text": "They are both enviously bold and genuinely concerned about his personal effects."
+            "text": "He contrasts polite well-wishes with morbid teasing about dying and dividing his belongings, exposing both their jealousy and the deadly stakes."
           },
           {
             "key": "B",
-            "text": "They ignore him completely, showing indifference to his departure."
+            "text": "He shows the pilots genuinely trying to help organize his gear so he can focus calmly on the upcoming flight."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A matches the passage’s description of envy, bravado, and concern for his belongings.",
-        "why_wrong": "Option B misstates the passage; the narrator does not portray indifference."
+        "why_right": "Option A recognizes the ironic contrast between wishing him well and joking about inheriting his belongings if he is killed.",
+        "why_wrong": "Option B takes their question literally and misses the sarcastic joke about his 'chance to get my head blown off first.'"
       }
     },
     {

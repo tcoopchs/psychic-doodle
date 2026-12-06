@@ -79,222 +79,249 @@
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "How does the phrase ‘at an angle calculated for distance’ shape our view of Aunt Polly’s character?",
-      "watch_for": "Focus on the description of her voice and the purpose behind it.",
+      "prompt": "How does describing Aunt Polly's shout as \"at an angle calculated for distance\" make her seem determined and practical?",
+      "watch_for": "Notice the words that make shouting sound like careful aiming or measuring.",
       "target_clue": "So she lifted up her voice at an angle calculated for distance, and shouted:",
-      "coaching_guidance": "Prompt the student to consider why the narrator mentions the angle and what it reveals about her practical nature.",
+      "coaching_guidance": "Guide the student to look at the words \"lifted up her voice\" and \"calculated for distance.\" Help them explain how treating a shout like an aimed measurement shows Aunt Polly is purposeful about making her voice carry across the yard.",
       "grading": {
-        "core_idea": "The calculated angle shows Aunt Polly’s purposeful, practical approach to being heard over a distance.",
+        "core_idea": "By describing her shout as something aimed and measured, the narrator shows that Aunt Polly carefully plans how to make her voice carry far across the garden.",
         "accept_ideas": [
-          "It indicates she deliberately shapes her shout to travel far, reflecting a no-nonsense attitude.",
-          "The description reveals she is methodical, using an angle to make her voice carry.",
-          "Her measured shout demonstrates a practical, goal-oriented character."
+          "It compares her shout to aiming at a careful angle so that the sound will travel as far as possible.",
+          "Using words like \"lifted\" and \"calculated\" makes her yelling sound planned out to reach Tom outside.",
+          "She adjusts how she projects her voice like a tool so everyone outdoors can hear her."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "voice description that reveals intent",
+            "label": "aiming or measuring her voice to carry far",
             "terms": [
-              "angle",
-              "calculated",
-              "distance",
-              "shouted"
+              "aim",
+              "measur",
+              "plan",
+              "carry",
+              "far",
+              "reach",
+              "travel",
+              "project"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "There was a slight noise behind her"
+              "tomato vines",
+              "jimpson weeds"
             ],
-            "note": "The noise is mentioned but does not explain the purpose of her voice."
+            "note": "The plants in the garden are mentioned just before she shouts, but they do not explain how the description of her shout works."
           }
         ],
         "not_required": [
-          "She stood in the open door and looked out among the garden."
+          "She went to the open door and stood in it",
+          "There was a slight noise behind her"
         ],
-        "confirm": "The calculated angle of her shout shows a purposeful, practical side to Aunt Polly.",
-        "miss_explanation": "By noting the angle calculated for distance, the author highlights her deliberate, pragmatic method of communication."
+        "confirm": "Right - describing her shout as aimed and measured shows she carefully plans how to make her voice travel far.",
+        "miss_explanation": "Look at words like \"lifted\" and \"calculated\" - they make her shout sound carefully aimed so her voice will carry a long way."
       },
       "two_choices": {
-        "prompt": "Which interpretation best fits the narrator’s description of Aunt Polly’s voice?",
+        "prompt": "Which explanation best shows how this phrase creates that impression of Aunt Polly?",
         "options": [
           {
             "key": "A",
-            "text": "It suggests she is whispering delicately, reflecting a shy nature."
+            "text": "It suggests she is trying out a fancy speaking style to impress anyone watching from the garden."
           },
           {
             "key": "B",
-            "text": "It shows she deliberately shapes her shout to reach a distance, revealing her practical, no-nonsense attitude."
+            "text": "It treats her shout like an aimed measurement, showing she plans her voice to carry far."
           }
         ],
         "correct_key": "B",
-        "why_right": "Option B directly links the calculated angle to a purposeful, practical character trait.",
-        "why_wrong": "Option A misreads the passage; the voice is loud and measured, not a delicate whisper."
+        "why_right": "Option B explains the mechanism: treating a shout like an aimed measurement shows careful planning to make her voice reach far.",
+        "why_wrong": "Option A misreads the reason for the phrasing; Aunt Polly is trying to reach Tom outdoors, not put on a fancy performance."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "What does the child's exclamation ‘Nothing! Look at your hands… What is that truck?’ reveal about his reaction to Aunt Polly?",
-      "watch_for": "Examine the defensive tone and the shift of focus in his words.",
-      "target_clue": "Nothing! Look at your hands. And look at your mouth. What is that truck?",
-      "coaching_guidance": "Encourage the student to notice how the child denies wrongdoing and redirects attention with an odd question.",
+      "prompt": "How do Aunt Polly's exaggeration (\"Forty times\") and quick command (\"Hand me that switch.\") create a strict, impatient tone?",
+      "watch_for": "Pay attention to the big number she uses and the short order she gives at the end.",
+      "target_clue": "Well, I know. It's jam—that's what it is. Forty times I've said if you didn't let that jam alone I'd skin you. Hand me that switch.",
+      "coaching_guidance": "Guide the student to notice how claiming she has warned him \"Forty times\" exaggerates her frustration, while the short command \"Hand me that switch.\" shows she means to act right away.",
       "grading": {
-        "core_idea": "The child’s denial and bizarre question show fear and an attempt to deflect blame.",
+        "core_idea": "Saying \"Forty times\" stretches the truth to show how tired she is of repeating herself, and the brisk command \"Hand me that switch.\" shows she is ready to punish him immediately.",
         "accept_ideas": [
-          "He refuses responsibility and tries to distract Aunt Polly with a strange query.",
-          "His defensive reply indicates panic and a desire to shift focus away from his actions.",
-          "The exclamation reveals a fearful, evasive reaction as he looks for an excuse."
+          "She exaggerates how often she has warned Tom about the jam and ends with a sharp order, showing she is fed up and ready to act.",
+          "The repeated warnings and sudden demand for the switch show her frustration building to immediate punishment.",
+          "Using an overstated number and a blunt command makes her sound fed up and serious about disciplining Tom."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "defensive dialogue that signals fear",
+            "label": "exaggeration showing frustration",
             "terms": [
-              "nothing",
-              "look",
-              "hands",
-              "mouth",
-              "truck",
-              "defensive",
-              "fearful",
-              "evasive",
-              "denial"
+              "warn",
+              "repeat",
+              "stretch",
+              "overstat",
+              "often",
+              "frustrat",
+              "fed up",
+              "tired"
+            ]
+          },
+          {
+            "label": "brisk command showing immediate punishment",
+            "terms": [
+              "order",
+              "demand",
+              "punish",
+              "disciplin",
+              "immediat",
+              "right away",
+              "act",
+              "serious"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "The lad fled, on the instant, scrambled up the high board-fence"
+              "What you been doing in there"
             ],
-            "note": "The fleeing action is true but does not explain the child's spoken reaction."
+            "note": "That question happens earlier when she first catches Tom in the closet, not in the lines where she threatens punishment."
           }
         ],
         "not_required": [
-          "He disappeared over the fence."
+          "The old lady whirled round, and snatched her skirts out of danger.",
+          "The lad fled, on the instant"
         ],
-        "confirm": "The child's denial and odd question reveal a fearful, evasive response.",
-        "miss_explanation": "By refusing and asking a bizarre question, the child shows panic and attempts to divert Aunt Polly’s attention."
+        "confirm": "Exactly - exaggerating how often she has warned him shows her frustration, and the brisk command shows she is ready to punish him right away.",
+        "miss_explanation": "Look at how she stretches the number of warnings to \"Forty times\" and ends with a blunt order for the switch - both show she is fed up and ready to act."
       },
       "two_choices": {
-        "prompt": "Which reading best captures the child’s attitude in this exchange?",
+        "prompt": "Which reading best explains how Aunt Polly's words create that strict, impatient tone?",
         "options": [
           {
             "key": "A",
-            "text": "He denies any mischief and redirects attention with a bizarre question, showing fear."
+            "text": "Exaggerating how often she warned him shows her frustration, and the abrupt order shows she means to punish him right away."
           },
           {
             "key": "B",
-            "text": "He calmly explains what he was doing and apologizes."
+            "text": "Keeping an exact count shows she is calm and patient, and asking for the switch is meant to make Tom laugh."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A correctly identifies the defensive, fearful tone of the child's words.",
-        "why_wrong": "Option B misrepresents the passage; the child is not calm or apologetic."
+        "why_right": "Option A connects the overstated count to her frustration and the blunt order to immediate punishment.",
+        "why_wrong": "Option B misreads both details; \"Forty times\" is an exaggeration rather than a calm count, and calling for the switch is a threat, not a joke."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "How does Aunt Polly’s ‘gentle laugh’ after the boy runs away affect the tone of the scene?",
-      "watch_for": "Look at the description of her reaction following the chase.",
+      "prompt": "Why does Aunt Polly's reaction - standing \"surprised a moment\" and then breaking into \"a gentle laugh\" - soften the mood at the end of the chase?",
+      "watch_for": "Compare this quiet moment with how angry and hurried she seemed just before Tom escaped.",
       "target_clue": "His aunt Polly stood surprised a moment, and then broke into a gentle laugh.",
-      "coaching_guidance": "Prompt the student to think about how a soft laugh contrasts with the frantic chase and adds irony.",
+      "coaching_guidance": "Help the student contrast Aunt Polly's quiet surprise and soft laugh with the noisy threats and frantic escape just before it, showing how her anger fades into amusement.",
       "grading": {
-        "core_idea": "The gentle laugh adds an ironic, light-hearted tone that softens the tension of the chase.",
+        "core_idea": "Her brief surprise and soft laugh replace her earlier anger and loud threats with quiet amusement, easing the tension after Tom escapes.",
         "accept_ideas": [
-          "It shows amused relief, turning a chaotic moment into something comic.",
-          "The laugh conveys bemusement, undercutting the seriousness of the pursuit.",
-          "Her gentle laugh creates a playful, ironic contrast to the frantic action."
+          "Instead of staying furious after threatening to switch Tom, she pauses and feels amused, which calms the scene down.",
+          "The contrast between her harsh warning a moment earlier and her soft chuckle shows she is not truly angry anymore.",
+          "Pausing in surprise and chuckling lightly shifts the mood from a frantic chase to warm amusement."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "ironic reaction that softens tension",
+            "label": "contrast replacing anger with amusement",
             "terms": [
-              "gentle",
-              "laugh",
-              "surprised",
-              "moment"
+              "amus",
+              "chuckl",
+              "soft",
+              "anger",
+              "furious",
+              "tension",
+              "calm",
+              "eas",
+              "warm",
+              "contrast"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "He disappeared over it"
+              "scrambled up the high board-fence"
             ],
-            "note": "The boy’s disappearance is factual but does not explain the tonal effect of the laugh."
+            "note": "Tom climbing over the fence happens right before her laugh, but it describes his escape rather than how her laugh changes the mood."
           }
         ],
         "not_required": [
-          "She lifted her voice at an angle calculated for distance."
+          "The old lady whirled round, and snatched her skirts out of danger.",
+          "He disappeared over it."
         ],
-        "confirm": "The gentle laugh introduces an ironic, light-hearted tone that eases the chase’s tension.",
-        "miss_explanation": "By breaking into a gentle laugh, Aunt Polly injects humor and irony, softening the scene’s intensity."
+        "confirm": "Nice thinking - her brief pause and soft laugh replace her earlier anger with quiet amusement, easing the tension.",
+        "miss_explanation": "Compare this ending with her angry threats right before it; pausing in surprise and chuckling softly shows her anger has turned to amusement."
       },
       "two_choices": {
-        "prompt": "Which interpretation best reflects the effect of Aunt Polly’s laugh?",
+        "prompt": "Which explanation best captures how Aunt Polly's reaction shifts the mood?",
         "options": [
           {
             "key": "A",
-            "text": "It shows she is angry and scolds the boy."
+            "text": "She pauses to catch her breath, and her laugh shows she is planning a harsher punishment for later."
           },
           {
             "key": "B",
-            "text": "It conveys amused relief, softening the tension of the chase."
+            "text": "Her brief pause and soft chuckle replace her earlier anger with quiet amusement, easing the scene's tension."
           }
         ],
         "correct_key": "B",
-        "why_right": "Option B correctly links the gentle laugh to an amused, tension-relieving tone.",
-        "why_wrong": "Option A misreads the passage; the laugh is gentle, not angry."
+        "why_right": "Option B explains the contrast: her quiet amusement replaces her earlier anger and eases the tension of the chase.",
+        "why_wrong": "Option A misreads the tone of a \"gentle laugh\"; nothing in the scene suggests she is plotting harsher punishment."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Considering the whole excerpt, how do the brisk physical actions and the subtly ironic narration together shape our perception of Aunt Polly’s character?",
-      "watch_for": "Connect the rapid actions with the narrator’s lightly mocking tone.",
+      "prompt": "Across the whole passage, how do Aunt Polly's quick physical actions and the narrator's playful wording work together to show she is energetic and caring rather than truly harsh?",
+      "watch_for": "Think about both what Aunt Polly physically does in her search and how her reaction softens at the end.",
       "target_clue": "she was bending down and punching under the bed with the broom, ... lifted up her voice at an angle calculated for distance, ... seize a small boy by the slack of his roundabout and arrest his flight ... His aunt Polly stood surprised a moment, and then broke into a gentle laugh.",
-      "coaching_guidance": "Guide the student to explain how the fast, comic actions paired with the narrator’s understated irony portray Aunt Polly as energetic, practical, and endearingly human.",
+      "coaching_guidance": "Guide the student to connect Aunt Polly's fast, energetic movements (punching with the broom, grabbing Tom) with the narrator's lightly humorous phrasing and her final gentle laugh to show her warmth beneath her strictness.",
       "grading": {
-        "core_idea": "The rapid, comic actions combined with the narrator’s subtly ironic tone present Aunt Polly as a vigorous, practical adult whose humor softens her authority.",
+        "core_idea": "Her brisk movements like punching under the bed and grabbing Tom show her energy and determination, while phrases like \"arrest his flight\" and her final gentle laugh add humor and warmth that soften her strictness.",
         "accept_ideas": [
-          "Her frantic searching, shouted command, and quick laugh, narrated with a light, slightly mocking voice, paint her as energetic yet affectionate.",
-          "The brisk physical verbs and the gently ironic description make Aunt Polly seem both authoritative and warmly human."
+          "The fast verbs show she is active and determined to catch Tom, while the playful descriptions and her soft chuckle at the end show she is affectionate rather than mean.",
+          "Seeing her hurry after Tom alongside the narrator's funny, formal phrasing and her gentle laugh makes her seem lively and warm-hearted despite her threats."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "brisk physical actions",
+            "label": "energetic, determined physical actions",
             "terms": [
-              "bending",
-              "punching",
-              "seize",
-              "arrest",
-              "fled",
-              "scrambled",
-              "laugh",
-              "energetic",
-              "vigorous"
+              "punch",
+              "grab",
+              "hurry",
+              "brisk",
+              "active",
+              "lively",
+              "energy",
+              "determin"
             ]
           },
           {
-            "label": "ironic adult narration",
+            "label": "playful humor and warmth that soften strictness",
             "terms": [
-              "calculated",
-              "gentle",
-              "surprised",
-              "moment",
-              "ironic",
-              "comic",
-              "practical",
-              "humorous"
+              "humor",
+              "warm",
+              "soften",
+              "gentle laugh",
+              "chuckl",
+              "affection",
+              "funny",
+              "strict",
+              "mean",
+              "threat"
             ]
           }
         ],
@@ -304,30 +331,31 @@
               "tomato vines",
               "\"jimpson\" weeds"
             ],
-            "note": "The garden details are true but do not explain Aunt Polly’s character portrayal."
+            "note": "The garden plants are a true setting detail, but they do not explain how Aunt Polly's actions and the narrator's wording shape her character."
           }
         ],
         "not_required": [
-          "The old lady whirled round and snatched her skirts out of danger."
+          "She resurrected nothing but the cat.",
+          "Hand me that switch."
         ],
-        "confirm": "The fast, comic actions and the lightly mocking narration together depict Aunt Polly as vigorous, practical, and endearingly human.",
-        "miss_explanation": "By pairing brisk, physical verbs with a subtly ironic tone, the author shows Aunt Polly as an energetic adult whose humor undercuts the chaos, making her both authoritative and relatable."
+        "confirm": "Well put - her energetic pursuit shows her determination, while the playful phrasing and gentle laugh reveal the warmth beneath her strictness.",
+        "miss_explanation": "Connect both parts: her brisk actions show how determined and lively she is, while the narrator's playful wording and her gentle laugh show her warmth beneath her strict rules."
       },
       "two_choices": {
-        "prompt": "Which reading best captures how action and irony combine to shape Aunt Polly’s character?",
+        "prompt": "Which reading best explains how Aunt Polly's actions and the narrator's wording work together?",
         "options": [
           {
             "key": "A",
-            "text": "The fast, comic actions paired with the narrator’s subtly mocking description make Aunt Polly seem both vigorous and affectionately human."
+            "text": "Her fast movements show her determination to catch Tom, while the narrator's humorous phrasing and her final soft chuckle reveal warmth beneath her strictness."
           },
           {
             "key": "B",
-            "text": "The passage depicts Aunt Polly as a cold, unfeeling authority who never shows any humor."
+            "text": "Her fast movements show she is too clumsy to catch Tom, while the narrator's formal words make her seem cold and uninterested."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A directly links the brisk actions and ironic tone to a nuanced, energetic, and warm portrayal of Aunt Polly.",
-        "why_wrong": "Option B misreads the passage; the gentle laugh and playful descriptions reveal humor, not cold authority."
+        "why_right": "Option A connects her brisk pursuit to determination and links the playful wording and soft chuckle to warmth beneath her strictness.",
+        "why_wrong": "Option B misreads both details; Aunt Polly does catch Tom at the door, and her gentle laugh shows warmth rather than coldness."
       }
     }
   ]

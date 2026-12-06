@@ -55,6 +55,9 @@ class TestLearnLMGraderConfig(unittest.TestCase):
         self.assertIn("target_grade", SYSTEM_PROMPT)
         self.assertIn("previous_attempt", SYSTEM_PROMPT)
         self.assertIn("previous_coaching", SYSTEM_PROMPT)
+        # Attempt 2 must not spoil the A/B weigh-in, and internal "target clue" jargon must never leak
+        self.assertIn("do not spoil the a/b answer", lower)
+        self.assertIn("without ever saying \"target clue\"", lower)
 
     def test_gemini_schema_orders_reason_before_verdict_and_feedback(self):
         self.assertEqual(

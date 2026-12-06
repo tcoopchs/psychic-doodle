@@ -23,62 +23,72 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "What does Livy’s inclusion of conflicting names and the doubt about who was attacked reveal about his narrative stance?",
-      "watch_for": "Notice the phrases that list alternate names for the commissioners and the sentence that questions whether envoys or commissioners were harmed.",
+      "prompt": "How does Livy's discussion of the commissioners' names and the attack in Part 1 establish a cautious, critical historiographical stance?",
+      "watch_for": "Pay attention to how Livy introduces different annalists' versions of the names and distinguishes between what is certain and what remains disputed about the victims.",
       "target_clue": "There is no doubt as to the name Lutatius, but instead of Annius and Servilius some annalists have Manlius Acilius and C. Herennius, whilst others give P. Cornelius Asina and C. Papirius Maso ... There is also doubt as to whether it was the envoys who had been sent to the Boii to remonstrate with them that were maltreated, or the commissioners upon whom an attack was made whilst surveying the ground.",
-      "coaching_guidance": "Guide the student to see that Livy deliberately presents multiple versions of the facts, signaling that the historian is aware of contradictory sources and therefore adopts a cautious tone.",
+      "coaching_guidance": "Guide the student to examine how Livy separates what is settled ('no doubt as to the name Lutatius') from what earlier writers disagree on, as well as the unresolved question of whether envoys or commissioners were attacked. Prompt them to explain how weighing competing accounts rather than choosing one creates the impression of a careful historian.",
       "grading": {
-        "core_idea": "Livy signals that the historical record is uncertain by presenting conflicting names and questioning who was attacked, which shows a cautious, critical narrator.",
+        "core_idea": "By contrasting a single agreed-upon name with conflicting lists from earlier annalists and explicitly noting the unresolved question of whether envoys or commissioners were attacked, Livy shows he is weighing competing sources rather than inventing certainty.",
         "accept_ideas": [
-          "He highlights the existence of different accounts, indicating that the facts are not settled and the narrator is careful.",
-          "The mention of alternate names and the doubt about the victims shows Livy’s awareness of contradictory sources and a restrained perspective.",
-          "By noting the uncertainty, Livy conveys a sense of historiographic caution rather than absolute certainty."
+          "He separates what is agreed upon from what earlier historians dispute, and admits it is unclear who the victims were, which demonstrates he is evaluating multiple accounts carefully.",
+          "Listing alternate names from other annalists alongside the open question about envoys versus commissioners highlights gaps in the historical record instead of smoothing them over.",
+          "Livy explicitly flags disagreements among his sources about both identities and victims, showing that his narrative relies on scrutinizing imperfect reports."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "reported uncertainty",
+            "label": "weighing conflicting sources and unresolved gaps",
             "terms": [
-              "uncertainty",
-              "doubt",
               "conflicting",
-              "names",
-              "sources"
+              "competing",
+              "disagree",
+              "disagreements",
+              "dispute",
+              "unresolved",
+              "unclear",
+              "gaps",
+              "limits",
+              "weighing",
+              "evaluating",
+              "scrutinizing",
+              "multiple",
+              "alternate"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Boii",
-              "revolt",
-              "aggressions"
+              "Placentia",
+              "Cremona",
+              "colonists",
+              "Mutina"
             ],
-            "note": "These details describe the political context but do not address the narrator’s stance on source reliability."
+            "note": "These details describe the Roman colonization and flight that triggered the conflict, not how Livy handles conflicting historical reports."
           }
         ],
         "not_required": [
-          "the exact list of alternate names",
-          "the location of Mutina"
+          "memorizing the exact alternate names of the commissioners",
+          "explaining the legal violation at the peace conference"
         ],
-        "confirm": "Livy’s mention of differing names and the doubt about the victims shows his awareness of conflicting reports and a cautious narrative stance.",
-        "miss_explanation": "Livy’s inclusion of multiple versions of names and the uncertainty about who was attacked signals that he does not present a single, unquestioned version of events, revealing a careful, critical perspective."
+        "confirm": "Livy establishes that cautious stance by separating what is settled from conflicting reports about the commissioners' names and whether envoys or surveyors were attacked.",
+        "miss_explanation": "Notice how Livy explicitly contrasts 'no doubt as to the name Lutatius' with competing annalists' lists and leaves the identity of the victims open; flagging those disagreements shows he is weighing imperfect sources rather than asserting false certainty."
       },
       "two_choices": {
-        "prompt": "Which reading best captures the effect of Livy’s presentation of conflicting names and doubtful victims?",
+        "prompt": "Which explanation best shows how these details establish Livy's cautious stance?",
         "options": [
           {
             "key": "A",
-            "text": "It shows Livy is aware of conflicting reports and therefore presents the events with caution."
+            "text": "He separates what sources agree on from conflicting reports about identities and victims, signaling limits in the record."
           },
           {
             "key": "B",
-            "text": "It proves that Livy knows exactly who was attacked and provides a definitive account."
+            "text": "He cites earlier writers mainly to discredit their accuracy so that readers will trust his own unverified version."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A correctly identifies that Livy’s mention of multiple names and the doubt about victims signals his awareness of uncertainty.",
-        "why_wrong": "Option B misreads the passage; Livy does not give a definitive answer, he highlights the lack of certainty."
+        "why_right": "Option A accurately explains that Livy flags both settled facts and unresolved disagreements across sources.",
+        "why_wrong": "Option B misreads his intent; Livy does not replace the conflicting accounts with a definitive version of his own."
       }
     },
     {
@@ -147,62 +157,71 @@
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "In what way does Livy portray the Gauls’ siege tactics versus the Romans’ defensive actions, and what does this suggest about the balance of power?",
-      "watch_for": "Observe the description of the Gauls blockading Mutina and the Romans’ entrenched positions.",
-      "target_clue": "The Gauls invested Mutina, but as they were strangers to the art of conducting sieges, and far too indolent to set about the construction of military works, they contented themselves with blockading the town without inflicting any injury on the walls ... they held their ground against an enemy whose numbers were daily increasing.",
-      "coaching_guidance": "Encourage the student to compare the Gauls’ limited siege abilities with the Romans’ ability to entrench and resist, noting what this contrast implies about who holds the advantage.",
+      "prompt": "How does Livy's contrast between the Gauls' siege of Mutina and the Romans' actions at Tannetum frame Roman military discipline as superior?",
+      "watch_for": "Compare the descriptive language Livy applies to the Gauls outside Mutina with the defensive steps the Romans take once they reach Tannetum.",
+      "target_clue": "The Gauls invested Mutina, but as they were strangers to the art of conducting sieges, and far too indolent to set about the construction of military works, they contented themselves with blockading the town without inflicting any injury on the walls ... Here they hastily entrenched themselves, and, helped by the windings of the river and assisted by the Brixian Gauls, they held their ground against an enemy whose numbers were daily increasing.",
+      "coaching_guidance": "Direct the student to the judgmental wording Livy uses for the Gauls ('strangers to the art' and 'far too indolent' to build military works) and contrast it with how the battered Romans quickly entrench themselves and hold their position despite growing enemy forces.",
       "grading": {
-        "core_idea": "Livy shows the Gauls lacking siege expertise and limiting themselves to a blockade, while the Romans use entrenchments and resist, indicating a shift toward Roman tactical advantage.",
+        "core_idea": "Livy characterizes the Gauls as inexperienced and 'far too indolent' to build siege works, whereas the Romans rapidly fortify their camp at Tannetum and hold out against growing numbers, portraying Roman engineering and discipline as more resilient.",
         "accept_ideas": [
-          "The passage depicts the Gauls as unable to conduct a proper siege, whereas the Romans’ entrenched defense shows growing Roman strength.",
-          "By highlighting the Gauls’ indolence and the Romans’ ability to hold ground, Livy suggests the balance of power is moving in Rome’s favor.",
-          "Livy’s contrast between the Gauls’ simple blockade and the Romans’ fortified stance signals a strategic edge for Rome."
+          "He contrasts the Gauls' inability and unwillingness to construct military works at Mutina with the Romans' ability to entrench and defend themselves even when outnumbered.",
+          "By calling the Gauls lazy and unskilled at sieges while showing the Romans quickly digging defenses to hold off a swelling force, Livy casts Roman military organization in a stronger light.",
+          "The Gauls settle for a passive blockade instead of building fortifications, while the Romans use rapid entrenchment and terrain to endure an expanding enemy."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "Gaulish siege limitations vs Roman defense",
+            "label": "Gaulish indolence vs Roman entrenchment",
             "terms": [
-              "blockade",
-              "siege",
               "indolent",
+              "inexperienced",
+              "unskilled",
+              "lazy",
+              "unwillingness",
+              "passive",
               "entrench",
-              "ground"
+              "entrenched",
+              "entrenching",
+              "entrenchment",
+              "fortify",
+              "fortifications",
+              "digging"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "river",
+              "Brixian",
               "windings",
-              "Brixian"
+              "river",
+              "Po"
             ],
-            "note": "These geographic details are mentioned later but do not address the contrast in tactics."
+            "note": "These details note the geographic help and allies at Tannetum, but they do not explain the contrast in engineering and siege discipline."
           }
         ],
         "not_required": [
-          "the exact location of Mutina",
-          "the name of the Boii"
+          "the earlier forest ambushes under Manlius",
+          "the truce violation at Mutina"
         ],
-        "confirm": "Livy’s depiction of the Gauls’ simple blockade and the Romans’ entrenched defense suggests a shift toward Roman tactical advantage.",
-        "miss_explanation": "By contrasting the Gauls’ lack of siege skill with the Romans’ fortified resistance, Livy signals that the Romans are gaining the upper hand."
+        "confirm": "By contrasting the Gauls' 'indolent' avoidance of military works with the Romans' rapid entrenchment against an expanding army, Livy highlights superior Roman discipline.",
+        "miss_explanation": "Look closely at Livy's wording: he calls the Gauls 'far too indolent' to construct siege works at Mutina, whereas the Romans quickly entrench themselves at Tannetum and hold out even as enemy numbers grow."
       },
       "two_choices": {
-        "prompt": "Which reading best captures the implication of the Gauls’ blockade and the Romans’ entrenched defense?",
+        "prompt": "Which reading best explains how Livy builds this contrast in military discipline?",
         "options": [
           {
             "key": "A",
-            "text": "The Gauls’ lack of siege skill and the Romans’ entrenched defense indicate the Romans are gaining the upper hand."
+            "text": "He criticizes the Gauls as too indolent to build siege works while showing the Romans rapidly entrenching to hold their ground."
           },
           {
             "key": "B",
-            "text": "Both sides use identical tactics, showing no change in power."
+            "text": "He emphasizes that the Gauls avoided damaging Mutina's walls out of restraint while the Romans panicked at Tannetum."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A correctly interprets the contrast as indicating a Roman advantage.",
-        "why_wrong": "Option B ignores the clear differences in tactics described by Livy."
+        "why_right": "Option A captures the exact contrast between Livy's criticism of Gaulish siege laziness and his depiction of Roman entrenchment.",
+        "why_wrong": "Option B misreads the passage: the Gauls spared the walls due to lack of skill and indolence, and the panic occurred earlier in the forest rather than at Tannetum."
       }
     },
     {
@@ -272,81 +291,84 @@
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Considering the entire excerpt, how do Livy’s reports of uncertainty, precise loss numbers, and shifting military actions together convey his perspective on the Roman-Gaulish conflict?",
-      "watch_for": "Connect the doubts about sources, the casualty counts, and the descriptions of strategic moves.",
+      "prompt": "Across the full excerpt, how do Livy's admissions of historical doubt, exact casualty counts, and accounts of Roman troop movements work together to portray Rome as realistic about danger yet strategically resilient?",
+      "watch_for": "Trace how each element contributes a different side of the picture: what the source doubts and casualty numbers show about the crisis, and what the Senate's and Scipio's actions show about Rome's response.",
       "target_clue": "There is also doubt as to whether it was the envoys who had been sent to the Boii to remonstrate with them that were maltreated, or the commissioners upon whom an attack was made whilst surveying the ground ... as many as 500 had fallen. ... They lost 700 men and six standards. ... they ordered C. Atilius, the praetor, to go to the relief of Manlius with a Roman legion and 5000 men who had been recently enlisted by the consul from among the allies",
-      "coaching_guidance": "Guide the student to synthesize how Livy’s acknowledgment of conflicting reports, his detailed casualty figures, and his focus on Roman strategic actions together shape a narrator who stresses Roman resilience while admitting gaps in knowledge.",
+      "coaching_guidance": "Help the student connect all three narrative choices: the source doubts and precise losses (500 and 700 men, six standards) refuse to minimize the crisis, while the immediate dispatch of Atilius's legion, 5,000 allies, and Scipio's fleet/scouts demonstrates organized recovery rather than panic.",
       "grading": {
-        "core_idea": "Livy blends acknowledged uncertainties, exact loss figures, and descriptions of evolving tactics to portray a cautious yet resilient Roman perspective, emphasizing both the precariousness of the war and Roman strategic competence.",
+        "core_idea": "The unresolved source questions and blunt counts of 500 and 700 dead acknowledge real confusion and heavy setbacks, while the detailed dispatch of Atilius's relief legion and 5,000 allies shows Rome responding with organized strength rather than collapsing.",
         "accept_ideas": [
-          "By noting doubts, giving precise casualty numbers, and detailing Roman reinforcements, Livy presents a narrator who is aware of the war’s uncertainty but highlights Roman endurance and planning.",
-          "Livy’s mix of reported uncertainty, specific loss counts, and shifting military actions creates a perspective that legitimizes Roman actions while underscoring the conflict’s instability.",
-          "The combination of source doubt, exact figures, and strategic moves shows Livy’s intent to convey a Roman viewpoint that is realistic about risks yet confident in Roman capability."
+          "Livy refuses to hide the war's confusion or cost - noting doubts about who was attacked and recording 500 and 700 casualties - but balances those setbacks by detailing how the Senate quickly raises and sends reinforcements.",
+          "Admitting gaps in the records and specifying lost men and six standards conveys the gravity of the crisis, while tracing the coordinated relief forces and scouting expeditions shows Rome adapting methodically.",
+          "He pairs candid admissions of uncertainty and steep Roman losses with concrete evidence of rapid mobilization, framing the Romans as clear-eyed about setbacks yet able to regroup."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "reported uncertainty",
+            "label": "acknowledging confusion and cost",
             "terms": [
-              "uncertainty",
-              "doubt",
-              "conflicting",
-              "sources",
-              "question",
-              "cautious",
-              "Roman"
-            ]
-          },
-          {
-            "label": "casualty figures and strategic moves",
-            "terms": [
+              "confusion",
+              "gravity",
+              "setbacks",
               "500",
               "700",
               "standards",
-              "casualties",
-              "losses",
-              "reinforcement",
+              "gaps",
+              "severity",
+              "steep"
+            ]
+          },
+          {
+            "label": "organized mobilization and recovery",
+            "terms": [
               "reinforcements",
+              "mobilization",
+              "Atilius's",
+              "Atilius",
               "5000",
-              "scouting",
-              "cavalry",
-              "strategy",
-              "strategic",
-              "resilient"
+              "5,000",
+              "organized",
+              "methodically",
+              "regroup",
+              "regrouping",
+              "coordinating",
+              "coordinated",
+              "relief"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Gauls invested Mutina",
-              "blockading"
+              "Pyrenees",
+              "Marseilles",
+              "Etruria"
             ],
-            "note": "These describe the Gauls’ actions but do not directly address the synthesis of uncertainty, numbers, and strategy."
+            "note": "These geographic details trace Scipio's sea route but do not explain how doubt, casualty figures, and mobilization work together."
           }
         ],
         "not_required": [
-          "the exact number of cavalry sent",
-          "the name of the river Rhone"
+          "the sixty warships Scipio sailed with",
+          "the names of the alternate Roman commissioners"
         ],
-        "confirm": "Livy’s mix of doubts, exact loss numbers, and evolving tactics paints a picture of a cautious yet resilient Roman perspective amid an uncertain war.",
-        "miss_explanation": "By combining reported uncertainty, precise casualty figures, and shifting military actions, Livy conveys a narrator who acknowledges the war’s precariousness while emphasizing Roman resilience and strategic foresight."
+        "confirm": "Livy balances candor about source doubts and steep casualties with detailed accounts of rapid mobilization, showing Rome confronting danger with organized resilience.",
+        "miss_explanation": "To connect all three pieces, note that the unresolved doubts and 500/700 casualty counts acknowledge real confusion and heavy losses, while the swift dispatch of Atilius's reinforcements and Scipio's scouts demonstrates organized recovery."
       },
       "two_choices": {
-        "prompt": "Which reading best captures how Livy’s blend of uncertainty, numbers, and tactics shapes the overall perspective?",
+        "prompt": "Which synthesis best captures how these three elements function together in Livy's narrative?",
         "options": [
           {
             "key": "A",
-            "text": "Livy’s mix of doubts, exact loss numbers, and evolving tactics paints a picture of a cautious yet resilient Roman perspective amid an uncertain war."
+            "text": "Source doubts and exact losses underscore the crisis's severity, while rapid reinforcements show Rome regrouping through organized planning."
           },
           {
             "key": "B",
-            "text": "Livy focuses only on the heroism of individual soldiers, ignoring any strategic context."
+            "text": "Source doubts and exact losses excuse Roman defeats, while troop movements show Rome avoiding further combat with the Gauls."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A correctly synthesizes the three elements Livy uses to convey his perspective.",
-        "why_wrong": "Option B overlooks the explicit discussion of uncertainty, casualty figures, and strategic actions."
+        "why_right": "Option A accurately links the candor about source limits and casualties with the evidence of coordinated Roman recovery.",
+        "why_wrong": "Option B misinterprets both sides: Livy records losses to show the gravity of the crisis rather than make excuses, and the reinforcements push the Gauls to withdraw rather than avoid battle."
       }
     }
   ]

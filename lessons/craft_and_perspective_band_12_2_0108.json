@@ -213,133 +213,149 @@
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "How does the description of the post-battle spoils contrast with the earlier battle narrative?",
-      "watch_for": "Notice the shift from violent action to orderly distribution.",
-      "target_clue": "he sent to the Athenians in particular three hundred of the captured shields, and upon the rest of the spoils in general he ordered a most ambitious inscription to be wrought: \"Alexander the son of Philip and all the Greeks except the Lacedaemonians from the Barbarians who dwell in Asia.\"",
-      "coaching_guidance": "Guide the student to compare the chaotic fighting language with the measured, political language of the inscription and gifts.",
+      "prompt": "In the final paragraph, how does Plutarch's account of the captured spoils shift the tone from chaotic combat to deliberate statesmanship?",
+      "watch_for": "Notice what Plutarch emphasizes about Alexander's motives and specific arrangements in distributing the captured items.",
+      "target_clue": "Moreover, desiring to make the Greeks partners in his victory, he sent to the Athenians in particular three hundred of the captured shields, and upon the rest of the spoils in general he ordered a most ambitious inscription to be wrought: \"Alexander the son of Philip and all the Greeks except the Lacedaemonians from the Barbarians who dwell in Asia.\"",
+      "coaching_guidance": "Guide the student to examine how Plutarch moves from fast-paced physical danger to measured clauses about Alexander's motive ('desiring to make the Greeks partners'), his targeted gift of three hundred shields to Athens, and the carefully worded inscription.",
       "grading": {
-        "core_idea": "After the chaotic battle, Plutarch shifts to a calm, political description of Alexander’s distribution of spoils, highlighting statues, inscriptions, and gifts, which contrasts with the earlier frenzy.",
+        "core_idea": "Plutarch highlights Alexander's calculated diplomacy by stating his desire to make the Greeks partners in victory, specifying the three hundred shields sent to Athens, and quoting an inscription that frames the triumph as a shared Greek achievement.",
         "accept_ideas": [
-          "The passage details bronze statues, an inscription, and shields, showing an orderly, diplomatic act after the violence.",
-          "By focusing on the systematic allocation of loot, the author creates a clear contrast with the earlier frenzied combat."
+          "Instead of fast-paced fighting, the passage focuses on measured, ceremonial actions - honoring Athens with shields and crafting a public inscription to unite the Greeks.",
+          "By noting Alexander's goal of winning Greek partnership and recording the exact wording of the inscription and gifts of bronze statues and shields, Plutarch slows the pace to show calculated leadership."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "ordered distribution",
+            "label": "diplomatic craft details",
             "terms": [
-              "statues",
-              "inscription",
+              "partners",
+              "partnership",
+              "diplomacy",
+              "diplomatic",
               "shields",
-              "spoils",
-              "gift",
-              "measured",
-              "political"
+              "inscription",
+              "statues",
+              "Athens",
+              "Athenians",
+              "ceremonial"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "twenty thousand footmen fell",
-              "twenty-five hundred horsemen",
-              "thirty-four dead"
+              "twenty thousand",
+              "twenty-five hundred",
+              "thirty-four",
+              "footmen"
             ],
-            "note": "These casualty figures are factual details but do not illustrate the contrast in tone."
+            "note": "These casualty figures report the cost of the battle but do not explain how Plutarch uses the spoils to convey statesmanship."
           }
         ],
         "not_required": [
-          "the exact number of Greek mercenaries who made a stand",
-          "the specific wording of the inscription beyond the quoted phrase"
+          "the drinking vessels and purple robes sent to his mother",
+          "the exclusion of the Lacedaemonians by name"
         ],
-        "confirm": "The orderly description of statues, inscriptions, and shield gifts contrasts sharply with the earlier chaotic battle.",
-        "miss_explanation": "Plutarch moves from vivid, violent combat to a measured, political distribution of spoils, highlighting a contrast in tone."
+        "confirm": "Highlighting Alexander's aim to partner with the Greeks through the Athenian shields and public inscription shifts the narrative into deliberate statesmanship.",
+        "miss_explanation": "Plutarch creates that shift by detailing Alexander's diplomatic motive, the three hundred shields sent to Athens, and the carefully framed inscription."
       },
       "two_choices": {
-        "prompt": "Which statement best captures the effect of the spoils description on the overall narrative?",
+        "prompt": "Which explanation best shows how Plutarch's details about the spoils create a tone of deliberate statesmanship?",
         "options": [
           {
             "key": "A",
-            "text": "It continues the chaotic tone of the battle, emphasizing further violence."
+            "text": "He emphasizes the sheer wealth of Persian luxury items and casualty counts to show Alexander's personal greed after victory."
           },
           {
             "key": "B",
-            "text": "It introduces a calm, organized portrayal of Alexander’s political actions after the fight."
+            "text": "He highlights Alexander's motive to make the Greeks partners, detailing the shields sent to Athens and the unifying inscription."
           }
         ],
         "correct_key": "B",
-        "why_right": "Option B reflects the shift to orderly, diplomatic language about statues and inscriptions.",
-        "why_wrong": "Option A misreads the passage; the spoils description is measured, not chaotic."
+        "why_right": "Option B identifies the specific craft details - Alexander's stated motive, the Athenian shields, and the public inscription - that establish a diplomatic, statesmanlike tone.",
+        "why_wrong": "Option A misreads the diplomatic framing as mere personal greed and relies on casualty counts that do not explain the shift in tone."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Considering the entire excerpt, how do Plutarch’s vivid battle details and his later orderly distribution of spoils together shape our view of Alexander?",
-      "watch_for": "Connect the chaotic combat imagery with the calm political actions that follow.",
-      "target_clue": "he seemed to be acting like a frenzied and foolish commander rather than a wise one ... he sent to the Athenians in particular three hundred of the captured shields, and upon the rest of the spoils in general he ordered a most ambitious inscription to be wrought: \"Alexander the son of Philip and all the Greeks except the Lacedaemonians from the Barbarians who dwell in Asia.\"",
-      "coaching_guidance": "Prompt the student to explain how the contrast between the reckless battle portrayal and the measured post-battle actions creates a complex portrait of Alexander as both a daring warrior and a strategic ruler.",
+      "prompt": "Across the whole excerpt, how does Plutarch's juxtaposition of Alexander's wild battlefield risk-taking with his orderly distribution of spoils build a dual portrait of him as both impulsive warrior and strategic ruler?",
+      "watch_for": "Compare the narrator's commentary and sensory danger during the river fight with the calculated motives behind the post-battle gifts.",
+      "target_clue": "he seemed to be acting like a frenzied and foolish commander rather than a wise one. ... Moreover, desiring to make the Greeks partners in his victory, he sent to the Athenians in particular three hundred of the captured shields, and upon the rest of the spoils in general he ordered a most ambitious inscription to be wrought: \"Alexander the son of Philip and all the Greeks except the Lacedaemonians from the Barbarians who dwell in Asia.\"",
+      "coaching_guidance": "Prompt the student to cite specific contrasts - such as the narrator calling Alexander 'frenzied and foolish' amid surging water and axe blows versus his measured choice to partner with the Greeks through Athenian shields and an ambitious inscription.",
       "grading": {
-        "core_idea": "Plutarch juxtaposes Alexander’s reckless, frenzied combat with his calm, political distribution of spoils, presenting him as both a daring warrior and a calculated leader.",
+        "core_idea": "Plutarch pairs explicit judgment and mortal danger in combat - calling Alexander 'frenzied and foolish' as an axe grazes his helmet - with calculated post-battle gestures like honoring Athens with shields and framing the inscription to unite the Greeks.",
         "accept_ideas": [
-          "The vivid, chaotic battle scene followed by the orderly inscription and gifts shows a dual nature—impulsive in war, strategic in peace.",
-          "By contrasting the frenzied charge with the measured allocation of loot, the author paints Alexander as a complex figure who excels both on the battlefield and in statecraft."
+          "In battle, Plutarch stresses reckless audacity through the perilous river crossing and narrow escape from Spithridates' axe, then shifts to statecraft by recording how Alexander uses shields and a public inscription to claim Greek partnership.",
+          "By contrasting the chaotic, anger-driven fighting and near-fatal blows with Alexander's deliberate distribution of bronze statues, Athenian shields, and an inclusive inscription, Plutarch balances recklessness with political foresight."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "battle vividness",
+            "label": "battlefield recklessness",
             "terms": [
               "frenzied",
-              "battle-axe",
-              "helmets",
+              "foolish",
+              "axe",
+              "helmet",
+              "crossing",
               "danger",
-              "blood"
+              "audacity",
+              "anger-driven",
+              "near-fatal"
             ]
           },
           {
-            "label": "political distribution",
+            "label": "calculated statecraft",
             "terms": [
-              "statues",
-              "inscription",
               "shields",
-              "spoils",
-              "gift"
+              "inscription",
+              "statues",
+              "Athens",
+              "Athenian",
+              "partnership",
+              "Greek",
+              "Greeks",
+              "unite",
+              "statecraft",
+              "foresight",
+              "calculated"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Greek mercenaries made a stand",
-              "the enemy fled in a rout"
+              "Greek mercenaries",
+              "made a stand",
+              "fled in a rout"
             ],
-            "note": "These describe the battle’s outcome but do not address the contrast with the later distribution."
+            "note": "These details summarize the outcome against the Persian forces and mercenaries but do not explain how Plutarch's contrast builds Alexander's dual portrait."
           }
         ],
         "not_required": [
-          "the exact number of Persian footmen who fell",
-          "the identity of the Greek city that received the shields"
+          "the name of Alexander's horse Bucephalas",
+          "the exact casualty numbers on each side"
         ],
-        "confirm": "The contrast between chaotic battle details and orderly spoils distribution creates a portrait of Alexander as both daring and strategic.",
-        "miss_explanation": "Plutarch’s vivid combat imagery combined with the calm, political handling of loot highlights Alexander’s dual character as a fearless commander and a shrewd ruler."
+        "confirm": "Contrasting Alexander's 'frenzied and foolish' combat risks with his calculated use of Athenian shields and a unifying inscription reveals both his daring and his foresight.",
+        "miss_explanation": "Plutarch builds that dual portrait by pairing vivid details of reckless danger - such as the 'frenzied and foolish' charge and the axe grazing his hair - with calculated statecraft in the Athenian shields and Greek inscription."
       },
       "two_choices": {
-        "prompt": "Which interpretation best reflects how the two sections of the passage work together to shape Alexander’s image?",
+        "prompt": "Which explanation best shows how Plutarch constructs that dual portrait across the passage?",
         "options": [
           {
             "key": "A",
-            "text": "The frantic battle description and the calm distribution of spoils together portray Alexander as both a bold warrior and a calculated leader."
+            "text": "He pairs critical combat details - calling Alexander 'frenzied' and risking a deadly axe blow - with calculated gifts and inscriptions to win Greek support."
           },
           {
             "key": "B",
-            "text": "The passage solely emphasizes Alexander’s reckless bravery, ignoring any later political actions."
+            "text": "He shows Alexander's reckless river charge softening into pure generosity, as he gives away captured weapons and royal robes without political purpose."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A captures the deliberate contrast between the chaotic combat and the measured post-battle actions.",
-        "why_wrong": "Option B overlooks the detailed description of statues, inscriptions, and shield gifts that show political calculation."
+        "why_right": "Option A connects the explicit combat criticism and near-fatal danger with the strategic, politically motivated distribution of spoils.",
+        "why_wrong": "Option B overlooks Plutarch's clear statement that Alexander sent the shields and crafted the inscription specifically to make the Greeks partners in his victory."
       }
     }
   ]

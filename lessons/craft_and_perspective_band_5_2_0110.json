@@ -23,63 +23,74 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "What does Buck observe about Curly’s death in the opening passage, and what lesson does this observation give him?",
-      "watch_for": "Notice the description of the sudden attack and its graphic result.",
+      "prompt": "How does the author's description of the husky's attack make Buck's first lesson about this new world feel so sudden and shocking?",
+      "watch_for": "Notice the contrast between how Curly approaches the husky and the speed and sound of the strike.",
       "target_clue": "There was no warning, only a leap in like a flash, a metallic clip of teeth, a leap out equally swift, and Curly's face was ripped open from eye to jaw.",
-      "coaching_guidance": "Guide the student to link the vivid visual of the attack to the idea that Buck learns a harsh survival lesson.",
+      "coaching_guidance": "Guide the student to point out the specific craft details in the sentence - no warning, the flash-like leap in and out, the 'metallic clip of teeth,' and the graphic injury to Curly's face - and explain how that fast burst makes the violence feel jarring to Buck, who had never seen dogs fight like this.",
       "grading": {
-        "core_idea": "Buck sees Curly killed in a sudden, brutal attack, which teaches him an unforgettable lesson about the harsh reality of survival.",
+        "core_idea": "By contrasting Curly's friendly approach with an attack that has no warning, moves like a flash, sounds like a metallic clip of teeth, and leaves her face ripped open, the author makes the violence feel instant and brutal to Buck.",
         "accept_ideas": [
-          "He witnesses a flash attack that rips Curly’s face open, showing him how quickly death can come.",
-          "The graphic description of Curly’s death makes Buck realize that survival is a matter of sudden, violent danger.",
-          "Seeing Curly’s ripped face teaches Buck that the world can be brutally unforgiving."
+          "The husky strikes without warning in one fast flash of teeth and leaves Curly's face ripped open, showing how quickly a friendly moment turns violent.",
+          "Fast action words like 'leap in like a flash' and the sharp 'metallic clip of teeth' capture a sudden, ruthless strike that shocks Buck.",
+          "Because there is no warning between Curly's friendly greeting and her torn face, the attack feels abrupt and terrifying."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "brutal attack that teaches a lesson",
+            "label": "sudden speed and no warning",
             "terms": [
-              "leap",
+              "warning",
+              "flash",
+              "swift",
+              "instant",
+              "abrupt",
+              "friendly"
+            ]
+          },
+          {
+            "label": "sharp teeth and graphic injury",
+            "terms": [
+              "clip",
               "teeth",
+              "metallic",
               "ripped",
-              "face",
-              "lesson",
-              "survival"
+              "torn",
+              "face"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "friendly way",
-              "advances",
-              "husky dog"
+              "near the log store",
+              "size of a full-grown wolf",
+              "not half so large"
             ],
-            "note": "These details describe Curly’s behavior before the fight but do not explain the lesson Buck learns."
+            "note": "These details describe the camp setting and the husky's size, not how the author makes the attack feel sudden and shocking."
           }
         ],
         "not_required": [
-          "the exact location near the log store",
-          "the fact that the experience was vicarious"
+          "the camp location near the log store",
+          "the exact comparison of Curly's size to the husky's"
         ],
-        "confirm": "Buck witnesses a sudden, graphic killing of Curly, learning a harsh lesson about survival.",
-        "miss_explanation": "By describing the flash attack and Curly’s ripped face, the author shows Buck the brutal reality that becomes his lesson."
+        "confirm": "Exactly - the lack of warning, flash-like speed, and sharp snap of teeth right after Curly's friendly greeting make the attack feel sudden and shocking to Buck.",
+        "miss_explanation": "Notice how the author moves straight from Curly's friendly greeting to an attack with no warning, a flash-like leap, and a 'metallic clip of teeth' that rips her face open."
       },
       "two_choices": {
-        "prompt": "Which interpretation best reflects Buck’s takeaway from Curly’s death?",
+        "prompt": "Which choice best explains how the author creates that sudden, shocking effect?",
         "options": [
           {
             "key": "A",
-            "text": "He learns that a sudden, violent attack can end a life instantly, underscoring a harsh survival reality."
+            "text": "By showing a strike with no warning, a flash-like leap, and a sharp snap of teeth right after Curly's friendly greeting."
           },
           {
             "key": "B",
-            "text": "He sees that Curly’s friendly advances caused the fight, highlighting the danger of being sociable."
+            "text": "By explaining that Curly picked a fight with a much larger wolf-sized husky near the log store."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A directly connects the graphic attack to the lesson about survival that Buck internalizes.",
-        "why_wrong": "Option B misreads the cause of the fight; the passage does not link Curly’s friendliness to the violence."
+        "why_right": "Option A identifies the lack of warning, flash-like speed, and sharp snap of teeth immediately following Curly's friendly approach.",
+        "why_wrong": "Option B misreads the passage: Curly approached in a friendly way rather than picking a fight, and she was more than twice the husky's size."
       }
     },
     {
@@ -156,91 +167,135 @@
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "What rule about survival does Buck infer from the men’s use of clubs after Curly’s fall?",
-      "watch_for": "Observe the passage describing the clubs and the explicit statement about being down.",
-      "target_clue": "Two minutes from the time Curly went down, the last of her assailants were clubbed off. ... Once down, that was the end of you.",
-      "coaching_guidance": "Help the student connect the quick clubbing of the assailants and the line ‘Once down, that was the end of you’ to a survival rule.",
+      "prompt": "How do the short, blunt sentences in Buck's thoughts after Curly is killed show his grim determination to survive?",
+      "watch_for": "Notice the shift in sentence length right after Buck remembers the bloody scene in his sleep.",
+      "target_clue": "But she lay there limp and lifeless in the bloody, trampled snow, almost literally torn to pieces, the swart half-breed standing over her and cursing horribly. The scene often came back to Buck to trouble him in his sleep. So that was the way. No fair play. Once down, that was the end of you. Well, he would see to it that he never went down.",
+      "coaching_guidance": "Guide the student to look at the four short, choppy statements ('So that was the way. No fair play. Once down, that was the end of you. Well, he would see to it that he never went down.') following the long description of Curly's body. Help them explain how these plain, direct thoughts sound like Buck stating a hard rule to himself and making a firm promise.",
       "grading": {
-        "core_idea": "Buck learns that once a dog is down it is finished, so he resolves never to be down himself.",
+        "core_idea": "After the long, gruesome description of Curly's torn body, the clipped, direct sentences sound like Buck summing up a harsh rule - there is no fair play and falling means death - and making a firm vow never to go down.",
         "accept_ideas": [
-          "He realizes that being knocked down means certain death, prompting him to vow never to be down.",
-          "The men’s clubs end the fight quickly, and the statement about ‘once down’ teaches Buck that down equals death.",
-          "Buck concludes that a downed dog will be killed, so he decides to avoid that fate."
+          "The short, plain statements read like Buck's own tough conclusion that there is no fair play, so he resolves never to let himself fall.",
+          "Switching to brief, matter-of-fact sentences makes Buck's rule ('Once down, that was the end of you') sound final and shows he has made up his mind never to go down.",
+          "Using choppy lines right after describing Curly's lifeless body highlights Buck accepting the cruel truth and promising himself he will stay on his feet."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "down = finality and vow",
+            "label": "short, blunt statements of the rule",
             "terms": [
-              "once",
+              "short",
+              "clipped",
+              "choppy",
+              "plain",
+              "plainly",
+              "direct",
+              "matter-of-fact",
+              "brief",
+              "blunt",
+              "rule",
+              "truth",
+              "conclusion"
+            ]
+          },
+          {
+            "label": "vow not to fall or go down",
+            "terms": [
               "down",
-              "end",
-              "you",
-              "never",
-              "vow"
+              "fall",
+              "feet",
+              "vow",
+              "promise",
+              "promising",
+              "resolve",
+              "resolves",
+              "never"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Spitz ran out his scarlet tongue",
-              "laughed again"
+              "Francois",
+              "swinging an axe",
+              "three men with clubs"
             ],
-            "note": "These details describe Spitz’s reaction, not the survival rule Buck extracts."
+            "note": "These details tell how the men scattered the pack afterward, not how Buck's short inner thoughts show his determination."
           }
         ],
         "not_required": [
-          "the exact color of Spitz’s tongue",
-          "the number of men with clubs"
+          "the half-breed standing over Curly",
+          "Buck's hatred of Spitz"
         ],
-        "confirm": "Buck concludes that being down means certain death and decides to avoid it.",
-        "miss_explanation": "The passage’s description of the clubs ending the fight and the line ‘Once down, that was the end of you’ teaches Buck the survival rule that being down equals death."
+        "confirm": "Right - those brief, direct sentences after Curly's death read like Buck laying down a hard rule for himself and vowing never to go down.",
+        "miss_explanation": "Notice how the writing shifts from long descriptions of Curly's body to short, blunt sentences ('No fair play. Once down, that was the end of you.') that sound like Buck deciding he will never fall."
       },
       "two_choices": {
-        "prompt": "Which statement best captures the survival rule Buck extracts?",
+        "prompt": "Which choice best explains how those short sentences show Buck's determination?",
         "options": [
           {
             "key": "A",
-            "text": "He thinks the clubs are only for protecting the men, not a sign of finality."
+            "text": "They show that Buck hopes the men with clubs will step in quickly to keep the fight fair next time."
           },
           {
             "key": "B",
-            "text": "He realizes that once a dog is down it will be finished, so he vows never to be down."
+            "text": "They sound like Buck plainly stating a harsh rule to himself and making a firm promise never to fall."
           }
         ],
         "correct_key": "B",
-        "why_right": "Option B directly reflects the passage’s explicit claim that ‘once down, that was the end of you’ and Buck’s resolve.",
-        "why_wrong": "Option A misreads the purpose of the clubs and ignores the explicit statement about being down."
+        "why_right": "Option B captures how the clipped, direct thoughts express Buck's grim rule and his resolve to stay on his feet.",
+        "why_wrong": "Option A misreads Buck's thoughts; he concludes there is no fair play and relies on himself rather than counting on the men."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "In what ways do the author’s visual and auditory details across the fight shape Buck’s perception of the event?",
-      "watch_for": "Identify the vivid descriptions of movement, sound, and blood.",
-      "target_clue": "There was no warning, only a leap in like a flash, a metallic clip of teeth, a leap out equally swift, and Curly's face was ripped open from eye to jaw. ... They closed in upon her, snarling and yelping, and she was buried, screaming with agony, beneath the bristling mass of bodies. ... Two minutes from the time Curly went down, the last of her assailants were clubbed off.",
-      "coaching_guidance": "Guide the student to see how the fast leaps, teeth, snarling, yelping, and clubbing create a sensory storm that informs Buck’s understanding.",
+      "prompt": "How do London's sight and sound details across the fight make the scene feel overwhelmingly savage and merciless to Buck?",
+      "watch_for": "Pay attention to the words describing speed, noises from the dogs, and what is left in the snow.",
+      "target_clue": "There was no warning, only a leap in like a flash, a metallic clip of teeth, a leap out equally swift, and Curly's face was ripped open from eye to jaw. ... They closed in upon her, snarling and yelping, and she was buried, screaming with agony, beneath the bristling mass of bodies. ... But she lay there limp and lifeless in the bloody, trampled snow, almost literally torn to pieces",
+      "coaching_guidance": "Guide the student to combine specific sight and sound details from the excerpt - such as the 'metallic clip of teeth,' the pack 'snarling and yelping' while Curly screams, the 'bristling mass of bodies,' and the 'bloody, trampled snow' - and explain how those vivid details overwhelm the senses with cruelty and brutality.",
       "grading": {
-        "core_idea": "The rapid visual strikes, the snarling and yelping sounds, and the sudden clubbing create a brutal sensory tableau that impresses upon Buck the ferocity of the fight.",
+        "core_idea": "By pairing sharp sounds like the 'metallic clip of teeth,' 'snarling and yelping,' and 'screaming with agony' with grim sights like the 'bristling mass of bodies' and 'bloody, trampled snow,' London shows a chaotic, pitiless attack where the pack destroys a helpless victim.",
         "accept_ideas": [
-          "The flash attacks, the dogs’ snarls and yelps, and the men’s clubs paint a vivid picture of brutality that Buck absorbs.",
-          "By describing the swift leaps, the metallic bite, the screaming yelps, and the clubbing, the author shows Buck a savage scene.",
-          "The combination of graphic visuals and harsh sounds conveys the fight’s violence to Buck."
+          "Loud, painful noises like snarls, yelps, and Curly screaming mix with violent images of her torn face, a pile of bristling dogs, and bloody snow to show pure cruelty.",
+          "The author uses harsh sounds of biting and screaming alongside the sight of the whole pack burying Curly in bloody snow, making the fight feel brutal and without mercy.",
+          "Details of flash-fast teeth, snarling dogs piling on Curly's screaming body, and her lifeless form in bloody snow leave no doubt about how vicious the pack is."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "sensory brutality",
+            "label": "harsh fight sounds",
             "terms": [
-              "leap",
-              "teeth",
-              "ripped",
+              "sound",
+              "sounds",
+              "noise",
+              "noises",
+              "clip",
+              "snarl",
+              "snarls",
               "snarling",
               "yelp",
-              "clubbed",
-              "blood"
+              "yelps",
+              "yelping",
+              "scream",
+              "screaming",
+              "biting"
+            ]
+          },
+          {
+            "label": "violent visual details",
+            "terms": [
+              "bloody",
+              "snow",
+              "bristling",
+              "mass",
+              "pile",
+              "piling",
+              "burying",
+              "ripped",
+              "torn",
+              "lifeless",
+              "teeth"
             ]
           }
         ],
@@ -250,31 +305,31 @@
               "Spitz ran out his scarlet tongue",
               "laughed again"
             ],
-            "note": "These describe Spitz’s reaction, not the sensory details shaping Buck’s view."
+            "note": "This detail shows Spitz's cruel reaction afterward rather than the sensory details of the fight itself."
           }
         ],
         "not_required": [
-          "the exact temperature of the snow",
-          "the precise shade of the blood"
+          "the exact two-minute length of the struggle",
+          "the half-breed standing over Curly"
         ],
-        "confirm": "The vivid sights and sounds of the fight convey its brutality to Buck.",
-        "miss_explanation": "By detailing the flash attacks, the snarling yelps, and the clubbing, the author paints a sensory picture that shapes Buck’s perception of the savage encounter."
+        "confirm": "Well done - combining harsh sounds like snarls and screams with violent sights like the piling pack and bloody snow captures the pack's merciless brutality.",
+        "miss_explanation": "Look closely at both what Buck hears - the 'metallic clip of teeth,' snarling, yelping, and screaming - and what he sees - the 'bristling mass of bodies' and 'bloody, trampled snow' - to see how London builds a brutal scene."
       },
       "two_choices": {
-        "prompt": "Which description best reflects how the sensory details affect Buck’s view?",
+        "prompt": "Which choice best explains how London's sight and sound details create that savage effect?",
         "options": [
           {
             "key": "A",
-            "text": "The rapid, graphic visuals and harsh sounds portray a brutal fight that leaves Buck aware of the savage reality."
+            "text": "They blend harsh sounds like snarling and screaming with violent sights like the piling pack and bloody snow."
           },
           {
             "key": "B",
-            "text": "The sensory details mainly highlight Buck’s growing affection for Curly rather than the fight’s brutality."
+            "text": "They focus on how quickly the men clubbed the dogs apart so the fight would seem brief and controlled."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A accurately links the vivid visual and auditory details to Buck’s perception of a violent encounter.",
-        "why_wrong": "Option B mischaracterizes the purpose of the sensory details, suggesting an emotional focus that the passage does not support."
+        "why_right": "Option A accurately links London's harsh auditory details and violent visual imagery to the pitiless brutality of the attack.",
+        "why_wrong": "Option B focuses on the men ending the fight afterward rather than the sensory details that make the pack's attack feel savage."
       }
     },
     {

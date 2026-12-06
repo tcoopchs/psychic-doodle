@@ -24,36 +24,39 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "How does the narrator establish the day's mood, and what detail reveals the man's reaction to the sunless sky?",
-      "watch_for": "Notice the repeated description of cold and the sentence about the man's concern.",
+      "prompt": "How does the narrator's language create a bleak, oppressive mood in Part 1, and what detail reveals the man's attitude toward the sunless sky?",
+      "watch_for": "Pay attention to the opening weather description and the sentence directly following the mention of the missing sun.",
       "target_clue": "Day had broken cold and gray, exceedingly cold and gray, when the man turned aside from the main Yukon trail and climbed the high earth-bank, where a dim and little-travelled trail led eastward through the fat spruce timberland. It was a steep bank, and he paused for breath at the top, excusing the act to himself by looking at his watch. It was nine o'clock. There was no sun nor hint of sun, though there was not a cloud in the sky. It was a clear day, and yet there seemed an intangible pall over the face of things, a subtle gloom that made the day dark, and that was due to the absence of sun. This fact did not worry the man.",
-      "coaching_guidance": "Guide the student to see how the repeated adjectives (cold and gray) and the phrase “intangible pall” create a bleak atmosphere, then point out the line “This fact did not worry the man” for his attitude.",
+      "coaching_guidance": "Guide the student to point out how the repetition of 'cold and gray' and phrases like 'intangible pall' and 'subtle gloom' build the bleak mood, then connect that to the plain statement 'This fact did not worry the man.'",
       "grading": {
-        "core_idea": "The narrator creates a bleak, cold atmosphere through repeated descriptors and an intangible pall, while noting that the man is unconcerned about the lack of sun.",
+        "core_idea": "The narrator builds the bleak mood by repeating 'cold and gray' and describing the clear sky as covered by an 'intangible pall' and 'subtle gloom,' while directly stating that the missing sun did not worry the man.",
         "accept_ideas": [
-          "He builds a stark, cold mood and shows the man's indifference to the sunless day.",
-          "The passage uses repeated cold imagery and a pall to set the tone, then states the man isn’t worried about the missing sun.",
-          "A bleak atmosphere is described, and the man’s lack of concern is highlighted."
+          "Repetition of 'cold and gray' along with phrases like 'pall' and 'subtle gloom' creates the bleak atmosphere, and the narrator notes the man is unworried by the missing sun.",
+          "By emphasizing the darkness, gloom, and lack of sun even on a cloudless day, the narrator sets a grim tone, yet shows the man feels no concern about it.",
+          "The passage pairs stark weather details like 'exceedingly cold and gray' and 'subtle gloom' with the blunt statement that the man was not worried."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "atmospheric description",
+            "label": "weather and gloom imagery",
             "terms": [
               "cold",
               "gray",
               "pall",
               "gloom",
-              "dark"
+              "dark",
+              "darkness"
             ]
           },
           {
-            "label": "man's reaction",
+            "label": "man's lack of worry",
             "terms": [
-              "indifferent",
+              "worry",
+              "worried",
               "unworried",
-              "lack",
-              "sun"
+              "unconcerned",
+              "concern",
+              "indifferent"
             ]
           }
         ],
@@ -66,31 +69,31 @@
               "nine",
               "o'clock"
             ],
-            "note": "Those details appear in Part 1 but do not answer the question about mood and attitude."
+            "note": "Those details appear in Part 1 as the man climbs the bank, but they do not explain how the narrator creates the oppressive mood or how the man reacts to the missing sun."
           }
         ],
         "not_required": [
-          "the exact time",
-          "the watch"
+          "the exact time on his watch",
+          "the spruce timberland"
         ],
-        "confirm": "The narrator shows a bleak, cold mood and the man's indifference to the sunless day.",
-        "miss_explanation": "The passage does not suggest the man is frightened; it shows his routine acceptance of the sunless conditions."
+        "confirm": "The narrator builds the bleak mood through repeated 'cold and gray' details and an 'intangible pall,' while showing the man is unworried by the missing sun.",
+        "miss_explanation": "The passage mentions the man's climb and watch check in passing, but the bleak mood comes from the 'cold and gray' sky and 'intangible pall,' and the man shows no worry about the missing sun."
       },
       "two_choices": {
-        "prompt": "Consider the narrator's technique—what does the description achieve?",
+        "prompt": "Which explanation best describes how the narrator creates this effect in Part 1?",
         "options": [
           {
             "key": "A",
-            "text": "It builds a stark, cold atmosphere and shows the man's indifference to the sunless sky."
+            "text": "By repeating 'cold and gray' and describing an 'intangible pall' of 'subtle gloom,' while noting the man feels no worry."
           },
           {
             "key": "B",
-            "text": "It emphasizes the man's excitement about the cold and his eagerness for sunshine."
+            "text": "By focusing on the man's breathless climb up the steep bank and his decision to check his watch at nine o'clock."
           }
         ],
         "correct_key": "A",
-        "why_right": "The passage repeatedly stresses cold and gray and then states the man is not worried about the missing sun.",
-        "why_wrong": "Choice B reverses the tone; the text never describes excitement or eagerness."
+        "why_right": "The narrator pairs repeated cold imagery and 'subtle gloom' with the direct statement that the missing sun 'did not worry the man.'",
+        "why_wrong": "Climbing the bank and checking the time are real events in Part 1, but they do not explain the oppressive weather mood or his reaction to the sunless sky."
       }
     },
     {
@@ -241,37 +244,42 @@
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_4",
-      "prompt": "What sensory detail does the narrator introduce in Part 4, and how does it contrast with the man's thoughts about his upcoming camp meal?",
-      "watch_for": "Notice the description of spittle crackling and the later mention of biscuits.",
+      "prompt": "In Part 4, how does the narrator use the crackling spittle and the man's thoughts about his food to highlight a contrast between dangerous cold and casual optimism?",
+      "watch_for": "Look at what the spittle freezing in midair reveals about the temperature, and notice how quickly the man shifts his focus to supper and his lunch biscuits.",
       "target_clue": "As he turned to go on, he spat speculatively. There was a sharp, explosive crackle that startled him. He spat again. And again, in the air, before it could fall to the snow, the spittle crackled. He knew that at fifty below spittle crackled on the snow, but this spittle had crackled in the air. Undoubtedly it was colder than fifty below—how much colder he did not know. But the temperature did not matter. He was bound for the old claim on the left fork of Henderson Creek, where the boys were already. They had come over across the divide from the Indian Creek country, while he had come the roundabout way to take a look at the possibilities of getting out logs in the spring from the islands in the Yukon. He would be in to camp by six o'clock; a bit after dark, it was true, but the boys would be there, a fire would be going, and a hot supper would be ready. As for lunch, he pressed his hand against the protruding bundle under his jacket. It was also under his shirt, wrapped up in a handkerchief and lying against the naked skin. It was the only way to keep the biscuits from freezing. He smiled agreeably to himself as he thought of those biscuits, each cut open and sopped in bacon grease, and each enclosing a generous slice of fried bacon.",
-      "coaching_guidance": "Ask the student to explain how the crackling spittle signals extreme cold, then compare it with the man's pleasant anticipation of warm biscuits.",
+      "coaching_guidance": "Guide the student to note that spittle crackling in the air - not just on the snow - signals an extreme drop past fifty below zero, then ask them to compare that warning with the man's 'temperature did not matter' dismissal and his cheerful thoughts of a hot supper and bacon biscuits.",
       "grading": {
-        "core_idea": "The crackling spittle signals an extreme cold that exceeds fifty degrees below, while the man remains focused on the comforting thought of hot biscuits, creating a contrast between harsh environment and personal optimism.",
+        "core_idea": "The midair crackle proves the cold is dangerously worse than fifty below, yet the man brushes it off and smiles over his hot supper and bacon biscuits, emphasizing how lightly he treats a serious threat.",
         "accept_ideas": [
-          "The spittle crackling in the air shows how bitterly cold it is, yet the man is thinking about warm biscuits.",
-          "A sensory image of crackling spittle highlights severe cold, contrasted with his pleasant anticipation of a hot meal.",
-          "The passage uses the crackling spittle to convey extreme cold, while the man’s mind is on the comforting biscuits."
+          "Spittle freezing before hitting the snow shows the temperature has plunged past fifty below, while the man dismisses the warning to daydream about camp supper and his lunch biscuits.",
+          "The sharp, explosive sound warns of extreme cold, yet the man decides the temperature does not matter and cheerfully anticipates a warm fire, supper, and bacon-grease biscuits.",
+          "Contrasting the startling crackle of freezing spittle with the man's pleasant thoughts of supper and biscuits reveals his tendency to ignore physical danger in favor of routine comfort."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "sensory detail of cold",
+            "label": "severity of the freeze",
             "terms": [
-              "spittle",
-              "crackle",
               "air",
-              "cold",
-              "explosive"
+              "midair",
+              "snow",
+              "freeze",
+              "freezing",
+              "explosive",
+              "warning"
             ]
           },
           {
-            "label": "man's optimistic thought",
+            "label": "man's dismissal and comfort",
             "terms": [
-              "biscuits",
-              "smiled",
-              "agreeably",
-              "bacon",
-              "warm"
+              "brushes",
+              "dismisses",
+              "ignore",
+              "smiles",
+              "supper",
+              "cheerfully",
+              "cheerful",
+              "pleasant"
             ]
           }
         ],
@@ -284,31 +292,31 @@
               "Henderson",
               "Creek"
             ],
-            "note": "These details describe his destination but do not address the sensory contrast."
+            "note": "Those details name his destination in Part 4, but they do not explain how the freezing spittle contrasts with his cheerful thoughts about food."
           }
         ],
         "not_required": [
-          "the exact time he expects to camp",
-          "the location of the boys' fire"
+          "the roundabout route to look at logs",
+          "the exact hour he expects to reach camp"
         ],
-        "confirm": "The crackling spittle shows extreme cold, while the man is thinking about warm biscuits.",
-        "miss_explanation": "The passage does not say the spittle melts or that the man worries about food scarcity; it contrasts cold with his pleasant anticipation."
+        "confirm": "The midair crackle warns of extreme cold beyond fifty below, while the man dismisses it to focus cheerfully on supper and his lunch biscuits.",
+        "miss_explanation": "Part 4 does not show the man measuring the cold or preparing for an emergency; he brushes off the freezing spittle and smiles over his supper and biscuits."
       },
       "two_choices": {
-        "prompt": "Which pair best captures the contrast presented in Part 4?",
+        "prompt": "Which explanation best captures the contrast developed in Part 4?",
         "options": [
           {
             "key": "A",
-            "text": "The passage notes the spittle crackling in the air, showing extreme cold, while the man is preoccupied with the comforting thought of hot biscuits."
+            "text": "It shows the spittle freezing midair signals extreme drops past fifty below, yet the man brushes it off for cheerful meal plans."
           },
           {
             "key": "B",
-            "text": "The passage describes the spittle melting quickly, indicating mild weather, and the man worries about the lack of food."
+            "text": "It shows the man carefully measuring the drop past fifty below and tucking his biscuits away to prepare for an emergency."
           }
         ],
         "correct_key": "A",
-        "why_right": "The excerpt explicitly mentions spittle crackling in the air and the man's smiling thoughts about biscuits.",
-        "why_wrong": "Choice B misrepresents the sensory detail and the man's attitude."
+        "why_right": "Spittle crackling in the air shows the temperature is dangerously below fifty below, yet the man decides it does not matter and smiles about his biscuits and camp supper.",
+        "why_wrong": "The man admits he does not know how much colder it is and wraps the biscuits for lunch rather than as an emergency precaution."
       }
     },
     {

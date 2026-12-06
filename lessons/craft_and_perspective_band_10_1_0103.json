@@ -23,29 +23,35 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "How does the author’s description of the peasants’ clothing contribute to the overall tone of the scene?",
-      "watch_for": "Notice the comparison of the blouses to balloons and the specific visual details.",
+      "prompt": "How does the author's description of the peasants' starched blue blouses create a lightly mocking, comic tone?",
+      "watch_for": "Pay attention to the comparison used for the blouses and how it contrasts with the peasants' bodies.",
       "target_clue": "Their starched blue blouses, shining as though varnished, ornamented at collar and cuffs with a little patterns of white stitch-work, and blown up big around their bony bodies, seemed exactly like balloons about to soar, but putting forth a head, two arms, and two feet.",
-      "coaching_guidance": "Guide the student to see how the exaggerated, almost comic visual metaphor frames the peasants as both fragile and slightly ridiculous, which colors the narrator’s tone.",
+      "coaching_guidance": "Guide the student to examine the simile comparing the inflated, shiny blue blouses to 'balloons about to soar' over 'bony bodies' with limbs sticking out, and explain how that exaggerated, incongruous image produces gentle humor.",
       "grading": {
-        "core_idea": "The inflated, balloon-like description makes the peasants appear fragile and comic, setting a tone of gentle mockery.",
+        "core_idea": "By comparing the stiff, puffed-out blouses over bony frames to balloons about to float away with heads and limbs sticking out, the author exaggerates the peasants' figures into an absurd, playful image.",
         "accept_ideas": [
-          "It humorously exaggerates their appearance, creating a light, slightly mocking tone.",
-          "The vivid metaphor makes the peasants look fragile and absurd, giving the passage a satirical edge.",
-          "By likening the blouses to balloons, the author injects humor and a subtly critical tone."
+          "The simile of the shiny, inflated blouses looking like balloons ready to lift off contrasts comically with their thin bodies and protruding limbs.",
+          "Likening the starched garments to soaring balloons over bony bodies turns the peasants' appearance into a visual caricature.",
+          "The contrast between the stiff, balloon-like fabric and the heads, arms, and feet poking out makes the figures look awkward and ridiculous."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "visual metaphor that shapes tone",
+            "label": "balloon simile and exaggerated contrast",
             "terms": [
               "balloon",
+              "balloons",
               "inflated",
-              "blue",
-              "blouses",
-              "mockery",
-              "humor",
-              "satire"
+              "puffed",
+              "soar",
+              "float",
+              "exaggerates",
+              "exaggeration",
+              "caricature",
+              "absurd",
+              "awkward",
+              "ridiculous",
+              "bony"
             ]
           }
         ],
@@ -55,34 +61,33 @@
               "long legs",
               "twisted",
               "deformed",
-              "slow",
-              "painful"
+              "lurching"
             ],
-            "note": "These physical details are in Part 1 but they do not explain the tonal effect of the clothing description."
+            "note": "These details describe the men's walk and bodies earlier in Part 1 rather than how the blouse comparison creates humor."
           }
         ],
         "not_required": [
-          "The exact shape of the peasants’ heads",
-          "The mention of cows or calves"
+          "The specific color of the blouses",
+          "The mention of white stitch-work on the collars and cuffs"
         ],
-        "confirm": "The balloon-like description creates a mocking, light tone.",
-        "miss_explanation": "The author’s exaggerated visual metaphor makes the peasants seem fragile and comic, which colors the overall tone with gentle satire."
+        "confirm": "Comparing the stiff, puffed-up blouses over bony bodies to soaring balloons with heads and limbs sticking out creates a comic caricature.",
+        "miss_explanation": "The passage creates a lightly mocking effect by likening the inflated blouses over bony bodies to balloons about to soar, with a head, arms, and feet poking out."
       },
       "two_choices": {
-        "prompt": "Which reading best captures the effect of the clothing description?",
+        "prompt": "Which explanation best shows how the clothing description creates that comic tone?",
         "options": [
           {
             "key": "A",
-            "text": "It humorously exaggerates their appearance, creating a light, slightly mocking tone."
+            "text": "It compares the puffed, starched blouses over bony bodies to balloons ready to float off with limbs poking out."
           },
           {
             "key": "B",
-            "text": "It emphasizes their wealth and status, highlighting social hierarchy."
+            "text": "It details the white stitch-work at collars and cuffs to show the peasants taking quiet pride in neat handiwork."
           }
         ],
         "correct_key": "A",
-        "why_right": "The passage likens the blouses to balloons, a comic image that produces a mocking tone.",
-        "why_wrong": "Option B misreads the description; the focus is on visual exaggeration, not on wealth."
+        "why_right": "Option A identifies the absurd visual comparison between balloon-like blouses and bony bodies with protruding limbs.",
+        "why_wrong": "Option B focuses on the decorative stitching rather than the exaggerated balloon image that creates the humor."
       }
     },
     {
@@ -156,168 +161,190 @@
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "How does the passage reveal Hauchecorne’s inner conflict when he spots the piece of string?",
-      "watch_for": "Look for the emotions described and the reminder of the earlier quarrel.",
-      "target_clue": "they had remained angry, bearing malice on both sides. Maître Hauchecorne was overcome with a sort of shame at being seen by his enemy a bit of string in the road.",
-      "coaching_guidance": "Prompt the student to connect the lingering malice from the past quarrel with the sudden feeling of shame, showing why the string matters to Hauchecorne.",
+      "prompt": "How does the author reveal Hauchecorne's sudden embarrassment and inner conflict after he sees Malandain watching him?",
+      "watch_for": "Notice the history between the two men and the difference between what Hauchecorne actually does and what he pretends to do.",
+      "target_clue": "they had remained angry, bearing malice on both sides. Maître Hauchecorne was overcome with a sort of shame at being seen by his enemy a bit of string in the road. He quickly hid it beneath his blouse and then slipped it into his breeches pocket, then pretended to be still looking for something on the ground",
+      "coaching_guidance": "Guide the student to connect the lingering malice from the old quarrel with Hauchecorne's 'sort of shame' at being caught scavenging a scrap of string, and point out how his hurried hiding of the cord and fake searching reveal his wounded pride.",
       "grading": {
-        "core_idea": "Hauchecorne feels ashamed because his rival might think he is stealing, exposing the lingering malice between them.",
+        "core_idea": "Because of lingering malice from an earlier quarrel, Hauchecorne feels ashamed to be caught by his enemy picking up a worthless bit of string, so he hides it and pretends to keep searching.",
         "accept_ideas": [
-          "He experiences shame, fearing his enemy will view him as dishonest.",
-          "His shame stems from the risk of being judged by a rival with whom he still harbors malice.",
-          "The lingering anger makes the sight of the string a source of embarrassment."
+          "Old resentment between the two men makes Hauchecorne embarrassed to be seen gathering a scrap of string, leading him to conceal it and fake looking for something else.",
+          "His shame stems from his pride in front of a rival with whom he holds a grudge, which drives him to tuck the string away and act as if he found nothing.",
+          "Seeing his enemy triggers embarrassment over looking petty, shown when he quickly pockets the string and pretends to still be searching the road."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "shame and lingering malice",
+            "label": "pride, shame, and concealment before a rival",
             "terms": [
               "shame",
+              "ashamed",
+              "embarrassed",
+              "embarrassment",
               "malice",
-              "enemy",
-              "rival",
-              "angry",
-              "embarrassment"
+              "resentment",
+              "grudge",
+              "quarrel",
+              "pride",
+              "pretends",
+              "fake"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "rheumatism",
-              "painful",
-              "bent forward"
+              "economical",
+              "Normans",
+              "useful"
             ],
-            "note": "Physical pain is mentioned later in Part 3 but does not explain the emotional conflict about the string."
+            "note": "His thrifty mindset explains why he picked up the string initially, not his embarrassment and concealment upon seeing Malandain."
           }
         ],
         "not_required": [
-          "The exact length of the piece of string",
-          "Details about the harness-maker’s trade"
+          "The exact item (a halter) that caused their earlier quarrel",
+          "The type of pocket he slips the string into"
         ],
-        "confirm": "He feels ashamed because his rival might think he is stealing.",
-        "miss_explanation": "The passage shows Hauchecorne’s shame as a direct result of the lingering malice from a past quarrel, making the string a source of embarrassment."
+        "confirm": "Lingering malice from their quarrel makes Hauchecorne ashamed to be seen picking up a scrap of string, so he hides it and pretends to keep searching.",
+        "miss_explanation": "Because he and Malandain still bear malice from an old quarrel, Hauchecorne feels ashamed to be caught scavenging a bit of string and tries to save face by hiding it and faking a search."
       },
       "two_choices": {
-        "prompt": "Which interpretation best captures Hauchecorne’s reaction to the string?",
+        "prompt": "Which reading best captures why Hauchecorne reacts as he does when Malandain sees him?",
         "options": [
           {
             "key": "A",
-            "text": "He feels ashamed, fearing his rival will see him as dishonest."
+            "text": "Still resenting his rival, he feels ashamed to be caught picking up scrap string, so he hides it and pretends to search."
           },
           {
             "key": "B",
-            "text": "He feels triumphant, pleased to find something useful."
+            "text": "Wanting to keep the valuable cord for himself, he hides it so his old enemy cannot claim half of it."
           }
         ],
         "correct_key": "A",
-        "why_right": "The text says he is \"overcome with a sort of shame\" when his enemy might see him with the string.",
-        "why_wrong": "Option B contradicts the explicit statement of shame."
+        "why_right": "The passage states he feels 'a sort of shame' because of their mutual malice, then hides the string and pretends to keep looking.",
+        "why_wrong": "Option B misreads his motive; the text calls the string a worthless bit of cord and attributes his hiding it to shame, not greed."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "In what way does Hauchecorne’s physical pain influence his actions after picking up the string?",
-      "watch_for": "Notice the description of his rheumatism and how he moves afterward.",
+      "prompt": "How does Maupassant use details of Hauchecorne's rheumatism to emphasize his physical strain and frailty as he picks up the string and leaves?",
+      "watch_for": "Compare how Hauchecorne moves when he bends down for the cord and when he finally walks toward the market-place.",
       "target_clue": "he stooped down—but painfully, because he suffered from rheumatism. ... his head bent forward and his body almost doubled in two by rheumatic pains.",
-      "coaching_guidance": "Ask the student to link the painful stoop and the cautious, concealed movement to the effect of his rheumatism.",
+      "coaching_guidance": "Guide the student to focus specifically on the physical details - stooping painfully and walking away bent forward and 'almost doubled in two' - rather than confusing his rheumatism with the shame that made him hide the string.",
       "grading": {
-        "core_idea": "His rheumatism forces him to move slowly and hide the string, making his actions furtive and awkward.",
+        "core_idea": "The author notes that stooping hurts him and ends the scene with his head bent forward and body nearly doubled in two, making every simple movement look exhausting and painful.",
         "accept_ideas": [
-          "Because of his painful rheumatism, he conceals the string and proceeds cautiously.",
-          "The physical pain makes him bend and double over, prompting a secretive handling of the string.",
-          "His ailment limits his movement, leading him to hide the cord while appearing to search."
+          "By showing that even bending for a bit of string causes pain and leaving him bent nearly in half as he walks off, Maupassant highlights how worn down and stiff he is.",
+          "Details of his painful stoop and hunched, doubled-over posture emphasize the physical toll of his rheumatism on ordinary actions.",
+          "Describing how he bends painfully and departs almost doubled in two makes his aging body's struggle vivid."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "physical pain shaping behavior",
+            "label": "painful posture and restricted movement",
             "terms": [
-              "rheumatism",
-              "painful",
+              "stoop",
+              "stooping",
+              "bending",
               "bent",
               "doubled",
-              "hurts",
-              "cautious",
-              "concealed"
+              "hunched",
+              "posture",
+              "exhausting",
+              "stiff",
+              "struggle",
+              "toll",
+              "aging"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "economic",
-              "Norman",
-              "useful"
+              "hid",
+              "beneath his blouse",
+              "breeches pocket",
+              "pretended"
             ],
-            "note": "His economical mindset is mentioned earlier but does not explain how pain affects his actions."
+            "note": "Hiding the string and pretending to search are driven by his shame before Malandain, not by his rheumatism."
           }
         ],
         "not_required": [
-          "The exact location of the harness-maker’s doorstep",
-          "The color of the string"
+          "His economical Norman mindset",
+          "The reason for his quarrel with Malandain"
         ],
-        "confirm": "His rheumatism makes him bend, double over, and hide the string while moving cautiously.",
-        "miss_explanation": "The passage shows that because Hauchecorne suffers from rheumatism, he must stoop painfully and keep his body bent, which leads him to conceal the string and act furtively."
+        "confirm": "Showing that he must stoop painfully and walk away nearly doubled in two emphasizes the physical strain of his rheumatism.",
+        "miss_explanation": "Maupassant emphasizes Hauchecorne's physical frailty by showing that even stooping for a cord hurts him and that he leaves with his head bent forward and body nearly doubled in two."
       },
       "two_choices": {
-        "prompt": "Which statement correctly describes the impact of Hauchecorne’s rheumatism on his behavior?",
+        "prompt": "Which statement accurately describes how Maupassant portrays the effect of Hauchecorne's rheumatism?",
         "options": [
           {
             "key": "A",
-            "text": "His pain makes him drop the string immediately."
+            "text": "His pain forces him to quickly hide the string under his blouse and pretend to keep searching the road."
           },
           {
             "key": "B",
-            "text": "His pain causes him to conceal the string and move cautiously, hiding his embarrassment."
+            "text": "His pain makes stooping difficult and leaves him walking away with his head bent and body nearly doubled over."
           }
         ],
         "correct_key": "B",
-        "why_right": "The text links his painful stoop and doubled posture to a secretive handling of the string.",
-        "why_wrong": "Option A contradicts the passage, which shows he hides, not drops, the string."
+        "why_right": "The excerpt specifies that he stooped painfully and left with his head bent forward and body almost doubled in two.",
+        "why_wrong": "Option A confuses his physical pain with his shame; he hid the string and pretended to search because Malandain saw him."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Considering the whole excerpt, how do the author’s sensory descriptions and Hauchecorne’s personal shame work together to shape the story’s tone?",
-      "watch_for": "Connect the market atmosphere with the character’s inner feelings.",
+      "prompt": "Across the whole excerpt, how do Maupassant's earthy market descriptions and Hauchecorne's private shame combine to create a tone of detached social observation mixed with underlying tension?",
+      "watch_for": "Think about the shift from the crowded, noisy market scene in Parts 1-2 to the quiet, tense encounter between two enemies in Part 3.",
       "target_clue": "voices clamorous, sharp, shrill, made a continuous and savage din ... It all smelled of the stable, of milk, of hay, and of perspiration, giving off that half-human, half-animal odor which is peculiar to the men of the fields ... Maître Hauchecorne was overcome with a sort of shame at being seen by his enemy a bit of string in the road.",
-      "coaching_guidance": "Guide the student to explain how the vivid, noisy, odorous market creates a lively backdrop while Hauchecorne’s concealed shame adds an undercurrent of tension, producing a tone that is both observational and uneasy.",
+      "coaching_guidance": "Guide the student to explain how Parts 1-2 establish a crowded, chaotic, almost animalistic public setting from an observer's distance, and how zooming in on Hauchecorne's hidden shame before Malandain introduces personal stakes and suspense inside that public world.",
       "grading": {
-        "core_idea": "The bustling, noisy, and odorous market creates a vivid backdrop, while Hauchecorne’s hidden shame adds a subtle tension, giving the passage a tone that is lively yet uneasy.",
+        "core_idea": "Parts 1 and 2 establish a chaotic, sensory-heavy public crowd from a cool distance, and zooming in on Hauchecorne's hidden embarrassment before his rival injects personal anxiety and suspense into that bustling world.",
         "accept_ideas": [
-          "The vivid market sounds and smells set an energetic scene, and Hauchecorne’s shame introduces a quiet strain, resulting in a tone that mixes observation with discomfort.",
-          "Sensory details of clamor and animal-human odor build a lively atmosphere, and the protagonist’s embarrassed concealment injects an undercurrent of tension, shaping a tone that is both vivid and uneasy."
+          "The loud voices and earthy stable odors build a vivid, realistic social backdrop, while Hauchecorne's secret shame over a trivial piece of string introduces quiet dread and conflict.",
+          "Maupassant pairs blunt, sensory details of the peasant crowd with Hauchecorne's concealed pride and fear of judgment, turning a lively market portrait into an uneasy personal drama."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "sensory atmosphere (sound and smell)",
+            "label": "distant, sensory portrait of the market crowd",
             "terms": [
+              "chaotic",
+              "crowd",
+              "public",
+              "backdrop",
+              "bustling",
+              "sensory",
+              "odors",
               "voices",
-              "din",
-              "shrill",
-              "smell",
-              "stable",
-              "milk",
-              "hay",
-              "perspiration",
-              "odor"
+              "realistic",
+              "portrait",
+              "distance",
+              "peasant"
             ]
           },
           {
-            "label": "character’s shame and lingering malice",
+            "label": "personal shame introducing tension and stakes",
             "terms": [
               "shame",
-              "malice",
-              "enemy",
+              "embarrassment",
               "rival",
-              "angry",
-              "embarrassment"
+              "anxiety",
+              "suspense",
+              "dread",
+              "conflict",
+              "pride",
+              "judgment",
+              "uneasy",
+              "drama",
+              "hidden",
+              "secret",
+              "concealed"
             ]
           }
         ],
@@ -326,33 +353,34 @@
             "terms": [
               "blue blouses",
               "balloon",
-              "inflated"
+              "baskets",
+              "ducks"
             ],
-            "note": "These visual details are vivid but do not directly address the combined effect of sound/odor and personal shame on tone."
+            "note": "Those details describe the peasants arriving on the road in Part 1 without connecting the market atmosphere to Hauchecorne's conflict."
           }
         ],
         "not_required": [
-          "The exact number of peasants present",
-          "The type of cart that passes by"
+          "The specific smells of hay and milk",
+          "The exact reason for Hauchecorne's old quarrel"
         ],
-        "confirm": "The lively market sounds and smells create a vivid backdrop, while Hauchecorne’s concealed shame adds tension, producing a tone that is both energetic and uneasy.",
-        "miss_explanation": "By pairing the chaotic, sensory market scene with the protagonist’s hidden shame, the author crafts a tone that is simultaneously vivid, observational, and subtly tense."
+        "confirm": "The sensory-rich crowd scene sets a realistic public backdrop, while zooming in on Hauchecorne's hidden shame adds personal tension.",
+        "miss_explanation": "Maupassant establishes an objective, sensory-filled picture of the bustling market crowd and then sharpens the tension by focusing on Hauchecorne's secret shame in front of his enemy."
       },
       "two_choices": {
-        "prompt": "Which reading best captures how sensory detail and personal shame combine to set the passage’s tone?",
+        "prompt": "Which reading best explains how the market scene and Hauchecorne's reaction work together?",
         "options": [
           {
             "key": "A",
-            "text": "The bustling, noisy, and odorous market creates a vivid backdrop, while Hauchecorne’s hidden shame adds an undercurrent of tension, giving the passage a tone that is both lively and uneasy."
+            "text": "The noisy, earthy market builds a realistic public backdrop, while Hauchecorne's secret shame before a rival injects quiet anxiety into the scene."
           },
           {
             "key": "B",
-            "text": "The passage focuses solely on the physical description of the market, with no attention to any character’s feelings."
+            "text": "The wild, noisy energy of the market completely drowns out Hauchecorne's brief discomfort, making his encounter feel minor and quickly forgotten."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A directly links the sensory atmosphere and Hauchecorne’s shame to the overall tone, as the excerpt demonstrates.",
-        "why_wrong": "Option B ignores the explicit mention of shame and the tonal effect of the sensory details."
+        "why_right": "Option A shows how the public market atmosphere sets a realistic stage that heightens the anxiety of Hauchecorne's private shame.",
+        "why_wrong": "Option B misses how the narrator zooms in from the crowd onto Hauchecorne, making his private shame more intense rather than minor."
       }
     }
   ]

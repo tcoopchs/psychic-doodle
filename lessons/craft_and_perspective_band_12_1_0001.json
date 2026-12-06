@@ -63,16 +63,35 @@
         "key_concepts": [
           {
             "label": "what stays the same (the sound or wording)",
-            "terms": ["sound", "monotone", "same word", "unvaried", "wording"]
+            "terms": [
+              "sound",
+              "monotone",
+              "same word",
+              "unvaried",
+              "wording"
+            ]
           },
           {
             "label": "what keeps changing (the thought, meaning, or application)",
-            "terms": ["thought", "meaning", "application", "context", "use", "idea"]
+            "terms": [
+              "thought",
+              "meaning",
+              "application",
+              "context",
+              "use",
+              "idea"
+            ]
           }
         ],
         "true_off_target_examples": [
           {
-            "terms": ["melancholy", "lyric verse", "theatrical", "primitive condition", "universally employed"],
+            "terms": [
+              "melancholy",
+              "lyric verse",
+              "theatrical",
+              "primitive condition",
+              "universally employed"
+            ],
             "note": "that is genuinely in Part 1, but look at the sentence starting 'I resolved to diversify' to see the exact contrast between what stays constant and what changes"
           }
         ],
@@ -120,12 +139,28 @@
         "key_concepts": [
           {
             "label": "the artistic payoff of varying the refrain's application",
-            "terms": ["novel", "new effect", "new effects", "heighten", "diversify", "stronger", "fresh", "improve", "improvement", "more powerful"]
+            "terms": [
+              "novel",
+              "new effect",
+              "new effects",
+              "heighten",
+              "diversify",
+              "stronger",
+              "fresh",
+              "improve",
+              "improvement",
+              "more powerful"
+            ]
           }
         ],
         "true_off_target_examples": [
           {
-            "terms": ["lyric verse", "identity", "theatrical", "melancholy"],
+            "terms": [
+              "lyric verse",
+              "identity",
+              "theatrical",
+              "melancholy"
+            ],
             "note": "that is in Part 1, though look at the exact goal Poe states right after 'I resolved to' and 'I determined to'"
           }
         ],
@@ -172,12 +207,30 @@
         "key_concepts": [
           {
             "label": "why brevity made a single word necessary",
-            "terms": ["vary", "varied", "variation", "easier", "easy", "brief", "short", "hard", "difficult", "difficulty", "change"]
+            "terms": [
+              "vary",
+              "varied",
+              "variation",
+              "easier",
+              "easy",
+              "brief",
+              "short",
+              "hard",
+              "difficult",
+              "difficulty",
+              "change"
+            ]
           }
         ],
         "true_off_target_examples": [
           {
-            "terms": ["sonorous", "vowel", "consonant", "stanzas", "long o"],
+            "terms": [
+              "sonorous",
+              "vowel",
+              "consonant",
+              "stanzas",
+              "long o"
+            ],
             "note": "those details are really in Part 2, but they explain how he picked the *sound* of the word rather than why he needed a single brief word in the first place"
           }
         ],
@@ -210,54 +263,85 @@
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "The writer chooses the word “Nevermore”—what does that choice do for the reader?",
-      "watch_for": "Notice the two criteria Poe sets right before landing on 'Nevermore': how it sounds aloud, and what mood it carries.",
-      "target_clue": "The sound of the refrain being thus determined, it became necessary to select a word embodying this sound, and at the same time in the fullest possible keeping with that melancholy which I had predetermined as the tone of the poem.",
-      "coaching_guidance": "Accept answers highlighting its resonant/sonorous sound (long 'o' + 'r' for lingering emphasis) and/or its melancholy/sad tone. If they only say 'it was the first word he thought of,' point them one sentence earlier to the two requirements the word had to satisfy.",
+      "prompt": "How does the word \"Nevermore\" satisfy both the sound quality and the mood Poe required for the refrain?",
+      "watch_for": "Check the two sentences right before Poe names \"Nevermore\" in Part 2: look for the specific vowel-and-consonant qualities he needed and the emotional atmosphere the word had to match.",
+      "target_clue": "That such a close, to have force, must be sonorous and susceptible of protracted emphasis, admitted no doubt; and these considerations inevitably led me to the long “o” as the most sonorous vowel, in connection with “r” as the most producible consonant. The sound of the refrain being thus determined, it became necessary to select a word embodying this sound, and at the same time in the fullest possible keeping with that melancholy which I had predetermined as the tone of the poem.",
+      "coaching_guidance": "Students should explain both halves of Poe's design: 'Nevermore' supplies the sonorous, drawn-out long 'o' and 'r' sounds for protracted emphasis, and its bleak finality matches the predetermined melancholy tone. If a student explains only the sound or only the sadness, mark `partial` and prompt them for the second requirement. If they only note that it was 'the first word' that presented itself, point them back to the two criteria right before that sentence.",
       "grading": {
-        "core_idea": "The writer chose “Nevermore” because its sound is sonorous and it keeps the melancholy tone.",
+        "core_idea": "It combines a drawn-out long 'o' and 'r' sound for emphasis with a bleak meaning that fits the melancholy tone.",
         "accept_ideas": [
-          "It has the long o and r sound.",
-          "It fits the melancholy tone.",
-          "It is sonorous and sad.",
-          "It keeps the poem’s tone."
+          "Its long o and r sounds are sonorous and easy to draw out, while its meaning reinforces the poem's melancholy sadness.",
+          "The vowel and consonant carry lingering vocal force, and the word itself matches the predetermined gloomy mood.",
+          "It pairs a resonant 'o' and 'r' sound for protracted emphasis with a sorrowful, final meaning."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the sound and emotional tone 'Nevermore' delivers",
-            "terms": ["sonorous", "sound", "long o", "emphasis", "melancholy", "sad", "tone", "echo", "protracted"]
+            "label": "how 'Nevermore' delivers the required sound quality",
+            "terms": [
+              "long o",
+              "long 'o'",
+              "long-'o'",
+              "vowel",
+              "consonant",
+              "sonorous",
+              "resonant",
+              "protracted",
+              "drawn-out",
+              "drawn out",
+              "lingering",
+              "emphasis",
+              "vocal force"
+            ]
+          },
+          {
+            "label": "how 'Nevermore' matches the poem's melancholy mood",
+            "terms": [
+              "melancholy",
+              "sad",
+              "sadness",
+              "gloomy",
+              "bleak",
+              "sorrowful",
+              "final",
+              "finality"
+            ]
           }
         ],
         "true_off_target_examples": [
           {
-            "terms": ["first which presented", "first word", "stanzas", "corollary"],
-            "note": "it really was the first word that came to mind, though the sentence right before explains *what* 'Nevermore' actually does for sound and tone"
+            "terms": [
+              "first which presented",
+              "first word",
+              "stanzas",
+              "corollary",
+              "single word"
+            ],
+            "note": "that detail is really in Part 2, though look at the two sentences right before 'Nevermore' to explain the specific sound and mood requirements the word fulfilled"
           }
         ],
         "not_required": [
           "Naming the Raven",
-          "Explaining the whole poem",
-          "Saying it was the first word"
+          "Explaining how the poem's length was chosen"
         ],
-        "confirm": "It has a sonorous sound and fits the poem’s melancholy tone.",
-        "miss_explanation": "Poe chose 'Nevermore' because its resonant long-'o' and 'r' sounds allow drawn-out emphasis while perfectly reinforcing the poem's melancholy tone."
+        "confirm": "Its long-'o' and 'r' sounds give lingering emphasis while its bleak meaning fits the melancholy tone.",
+        "miss_explanation": "Poe chose 'Nevermore' because its sonorous long-'o' and 'r' sounds allow protracted emphasis while its sorrowful finality reinforces the poem's predetermined melancholy tone."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — what does choosing 'Nevermore' accomplish for the poem?",
+        "prompt": "Weigh these two explanations — how does choosing 'Nevermore' fulfill Poe's criteria for the refrain?",
         "options": [
           {
             "key": "A",
-            "text": "It breaks the gloomy mood with an unexpected, humorous surprise."
+            "text": "It relies on crisp, sudden beats to cut off each stanza abruptly while offering a note of quiet relief."
           },
           {
             "key": "B",
-            "text": "It delivers a resonant, drawn-out sound ('o' and 'r') while reinforcing the poem's melancholy tone."
+            "text": "It pairs a resonant long-'o' and 'r' sound for lingering emphasis with a bleak meaning that fits a melancholy tone."
           }
         ],
         "correct_key": "B",
-        "why_right": "Poe required a word that combined the sonorous 'o' + 'r' sound with full alignment to a melancholy tone.",
-        "why_wrong": "'Nevermore' wasn't chosen to lighten the mood—it locks in both the lingering sound and the predetermined melancholy tone."
+        "why_right": "Poe specifically selected 'Nevermore' to combine the sonorous long-'o' and producible 'r' with complete alignment to his predetermined melancholy tone.",
+        "why_wrong": "Poe wanted a drawn-out, sonorous close rather than an abrupt stop, and 'Nevermore' deepens the melancholy mood instead of offering relief."
       }
     },
     {
@@ -279,12 +363,32 @@
         "key_concepts": [
           {
             "label": "the plausibility problem Poe solves in Part 3",
-            "terms": ["reason", "pretext", "excuse", "justify", "justifying", "believable", "plausible", "repeat", "repeating", "repetition", "continuous", "speaker", "non-reasoning", "who would say"]
+            "terms": [
+              "reason",
+              "pretext",
+              "excuse",
+              "justify",
+              "justifying",
+              "believable",
+              "plausible",
+              "repeat",
+              "repeating",
+              "repetition",
+              "continuous",
+              "speaker",
+              "non-reasoning",
+              "who would say"
+            ]
           }
         ],
         "true_off_target_examples": [
           {
-            "terms": ["death", "hundred lines", "parrot", "ill omen"],
+            "terms": [
+              "death",
+              "hundred lines",
+              "parrot",
+              "ill omen"
+            ],
             "note": "those details appear later in Part 3, though look at the first sentence of Part 3 for the specific problem Poe had to solve right after picking 'Nevermore'"
           }
         ],

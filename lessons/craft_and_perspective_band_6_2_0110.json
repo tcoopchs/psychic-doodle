@@ -23,128 +23,144 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "What effect does the narrator’s detailed physical description have on our impression of the old sea-dog?",
-      "watch_for": "Notice the specific adjectives used for his body, clothing, and scars.",
+      "prompt": "How does the narrator's physical description of the old sea-dog create the impression of a rugged, weather-beaten sailor?",
+      "watch_for": "Look closely at the details about his skin, hair, clothing, hands, and face.",
       "target_clue": "a tall, strong, heavy, nut-brown man; his tarry pigtail falling over the shoulders of his soiled blue coat; his hands ragged and scarred, with black, broken nails; and the sabre cut across one cheek, a dirty, livid white.",
-      "coaching_guidance": "Guide the student to connect the gritty visual details with the sense of a weathered, seasoned sailor.",
+      "coaching_guidance": "Guide the student to point to specific gritty details - like his nut-brown skin, tarry pigtail, soiled coat, scarred hands with broken nails, and sabre cut - and explain how these signs of sun, work, and fighting make him seem tough and weathered.",
       "grading": {
-        "core_idea": "The detailed, gritty description paints the sea-dog as a rugged, weather-worn figure, establishing his tough character.",
+        "core_idea": "The narrator piles up gritty sensory details - sun-darkened skin, a tarry pigtail, a dirty coat, scarred hands with broken nails, and a sword scar - to show years of hard labor and violence at sea.",
         "accept_ideas": [
-          "The narrator’s vivid physical details highlight the sailor’s roughness and experience.",
-          "By listing scars, ragged hands, and a dirty cheek, the passage emphasizes his hardened, seasoned nature.",
-          "The sensory specifics create an image of a weather-beaten man, underscoring his toughness."
+          "Listing signs of wear and injury like his scarred hands, broken nails, soiled coat, and sabre cut shows he has lived a hard, dangerous life.",
+          "The specific images of his tarry hair, nut-brown skin, and pale cheek scar emphasize the physical toll of working and fighting on ships.",
+          "By focusing on stained clothes, rough hands, and an old sword wound, the narrator proves the sailor has endured harsh conditions."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "physical description shaping character",
+            "label": "gritty signs of hardship and injury",
             "terms": [
-              "tarry",
-              "pigtail",
+              "scar",
               "scarred",
-              "sabres",
+              "soiled",
+              "stained",
+              "dirty",
+              "broken",
+              "worn",
+              "wear",
+              "wound",
+              "sabre",
+              "fighting",
+              "tarry",
               "nut-brown",
-              "rugged",
-              "weathered"
+              "labor",
+              "gritty"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
+              "whistling",
               "sea-song",
-              "rum",
-              "whistling"
+              "capstan bars"
             ],
-            "note": "These details appear later in Part 1 but relate to sound, not to the visual impression of his appearance."
+            "note": "These details appear later in Part 1 and describe his voice and behavior rather than his physical appearance."
           }
         ],
         "not_required": [
-          "the exact number of gold pieces he later throws down",
-          "the precise shade of his blue coat"
+          "the exact words of his sea-song",
+          "the stick like a handspike he carries"
         ],
-        "confirm": "The gritty physical description establishes the sea-dog as a rugged, weather-worn figure.",
-        "miss_explanation": "The passage’s detailed visual imagery emphasizes the sailor’s rough, seasoned character."
+        "confirm": "The narrator's concrete details of stains, scars, broken nails, and sun-darkened skin show the physical toll of a hard life at sea.",
+        "miss_explanation": "Look closely at the stained clothes, scarred hands, broken nails, and sabre cut - those specific images show years of hard work and danger."
       },
       "two_choices": {
-        "prompt": "Which reading best captures the impact of the physical description?",
+        "prompt": "Which explanation best shows how the description creates that rugged impression?",
         "options": [
           {
             "key": "A",
-            "text": "It suggests the sailor is wealthy and refined, emphasizing his high social status."
+            "text": "It highlights the sailor's high rank and neat appearance by pointing to his blue coat and tied pigtail."
           },
           {
             "key": "B",
-            "text": "It creates a vivid picture of a rugged, weather-worn sailor, highlighting his toughness."
+            "text": "It piles up worn, stained, and scarred features that reveal years of hard work and fighting."
           }
         ],
         "correct_key": "B",
-        "why_right": "Option B directly references the gritty details that portray the sea-dog as rugged and seasoned.",
-        "why_wrong": "Option A misinterprets the description; the passage focuses on roughness, not refinement or wealth."
+        "why_right": "Option B points to the specific worn, stained, and scarred details that show the physical toll of life at sea.",
+        "why_wrong": "Option A misses the adjectives 'soiled' and 'tarry,' which show dirt and wear rather than neatness or high rank."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "How does the captain’s opening line reveal his attitude toward the inn and himself?",
-      "watch_for": "Pay attention to the words he chooses to describe the cove and the grog-shop.",
+      "prompt": "How does the captain's word choice in his opening remark show a casual, self-assured attitude toward the inn?",
+      "watch_for": "Notice his slang, how he sizes up the inn, and how he addresses the innkeeper.",
       "target_clue": "This is a handy cove,\" says he, at length; \"and a pleasant sittyated grog-shop. Much company, mate?",
-      "coaching_guidance": "Prompt the student to consider the informal tone and the confidence embedded in his phrasing.",
+      "coaching_guidance": "Help the student examine words like 'handy,' 'sittyated,' 'grog-shop,' and 'mate.' Point out that he speaks after pausing ('at length') as if inspecting and approving the place on his own terms, rather than asking politely for a room.",
       "grading": {
-        "core_idea": "His casual, boastful opening shows confidence and a self-assured, pirate-like attitude toward the place and his own presence.",
+        "core_idea": "By using relaxed sailor slang like 'handy,' 'grog-shop,' and 'mate,' he speaks as an equal or inspector approving the inn on his own terms rather than asking politely.",
         "accept_ideas": [
-          "The captain’s relaxed description and question display his confidence and familiarity with the setting.",
-          "By calling the cove ‘handy’ and the shop ‘pleasant’, he asserts a comfortable, commanding stance.",
-          "His informal speech signals a bold, self-assured personality."
+          "Calling the inn a 'grog-shop' and addressing the owner as 'mate' sounds informal and familiar, as if he already feels in charge.",
+          "His slangy praise - 'handy cove' and 'pleasant sittyated' - makes him sound like he is judging whether the place suits him, not begging for a stay.",
+          "Speaking casually with sailor slang and calling the man 'mate' shows he feels completely comfortable and confident there."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "dialogue revealing personality",
+            "label": "slang and familiar address",
             "terms": [
-              "handy",
-              "cove",
-              "pleasant",
+              "slang",
+              "slangy",
               "grog-shop",
               "mate",
+              "handy",
+              "sittyated",
+              "informal",
+              "familiar",
+              "inspect",
+              "judging",
+              "charge",
+              "terms",
+              "comfortable",
               "confident",
-              "boastful"
+              "relaxed"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "rum",
-              "bacon",
-              "eggs"
+              "hand-barrow",
+              "sea-chest",
+              "rum and bacon"
             ],
-            "note": "These foods are mentioned later in Part 2 but do not pertain to his opening line."
+            "note": "These details appear in Parts 1 and 2, but they do not explain how the wording of his opening line conveys his attitude."
           }
         ],
         "not_required": [
-          "the exact phrasing of the sea-song he later sings",
-          "the number of gold pieces he later tosses"
+          "the father's reply that there is very little company",
+          "the gold pieces he later throws on the threshold"
         ],
-        "confirm": "His opening line, with informal and confident language, reveals a bold, self-assured attitude.",
-        "miss_explanation": "The captain’s casual description of the cove and grog-shop, plus his friendly address, signals confidence and a pirate-like demeanor."
+        "confirm": "His sailor slang and familiar address ('mate') show him judging the inn on his own terms with easy confidence.",
+        "miss_explanation": "Look at his slang - calling the inn a 'grog-shop' and the owner 'mate' - which makes him sound like he is sizing the place up on his own terms."
       },
       "two_choices": {
-        "prompt": "Which interpretation best reflects the captain’s opening remark?",
+        "prompt": "Which explanation best describes how his wording conveys that self-assured attitude?",
         "options": [
           {
             "key": "A",
-            "text": "It shows his relaxed confidence and a self-assured, pirate-like attitude toward the inn."
+            "text": "His sailor slang and familiar greeting 'mate' make him sound like he is sizing up the inn on his own terms."
           },
           {
             "key": "B",
-            "text": "It indicates his uncertainty and fear about staying at the inn."
+            "text": "His polite compliment and question about company show he is eager to socialize with a lively crowd."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A correctly notes the captain’s relaxed confidence and self-assured tone.",
-        "why_wrong": "Option B misreads the passage; the captain sounds confident, not uncertain."
+        "why_right": "Option A explains how his informal slang ('grog-shop,' 'mate') and evaluative phrasing show easy confidence.",
+        "why_wrong": "Option B misreads his tone as polite socializing; in fact, he is casually sizing up the place and soon says he chose it because it has little company."
       }
     },
     {

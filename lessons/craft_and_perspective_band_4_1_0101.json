@@ -299,70 +299,73 @@
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "What larger irony emerges from the peasant’s generosity and the imp’s disappointment?",
-      "watch_for": "Combine the peasant’s benevolent wish with the Devil’s angry rebuke of the imp.",
-      "target_clue": "'May it do him good!' ... 'If the man got the better of you, it was your own fault—you",
-      "coaching_guidance": "The answer should explain how the expected roles (peasant angry, imp successful) are reversed, showing that kindness thwarts the imp’s evil plan and even angers the Devil. If a student mentions only one side, ask how the two sides interact to create the irony.",
+      "prompt": "How do the peasant's kind words and the Devil's angry reaction create an ironic reversal of what the imp expected?",
+      "watch_for": "Compare what the imp waited to hear in Part 1 with what the peasant actually says and how the Devil reacts in Part 2.",
+      "target_clue": "'May it do him good!' ... If the man got the better of you, it was your own fault—you don't understand your business!",
+      "coaching_guidance": "Guide the student to explain both sides of the reversal: the imp expected the peasant to curse, but the peasant's generous wish stopped any sin and made the Devil furious at the imp instead. If the student mentions only the peasant's kindness, ask how that ruins the imp's plan with the Devil.",
       "grading": {
-        "core_idea": "The story irony is that the peasant’s kindness defeats the imp’s scheme, leaving the Devil angry at the imp for failing.",
+        "core_idea": "Instead of swearing as the imp hoped, the peasant blesses the thief, which ruins the imp's trap and makes the Devil blame the imp.",
         "accept_ideas": [
-          "Kindness undercuts the imp’s attempt to cause a sin, so the Devil is frustrated.",
-          "The peasant’s generous wish flips the expected outcome, making the imp’s failure the source of the Devil’s anger.",
-          "The reversal shows that good behavior can foil evil plans, leading to the Devil’s displeasure."
+          "The peasant responds with goodwill instead of anger, so the imp fails to cause a sin and gets scolded by the Devil.",
+          "By wishing the thief well rather than cursing, the peasant foils the imp's plan and leaves the Devil angry at his own servant.",
+          "The imp planned for a curse, yet the peasant's generosity turns the tables and puts the imp in trouble with the Devil."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "peasant’s generous response",
+            "label": "peasant's unexpected kindness",
             "terms": [
-              "generous",
-              "wish",
-              "good",
-              "kindness"
+              "blesses",
+              "blessing",
+              "goodwill",
+              "well",
+              "generosity",
+              "generous"
             ]
           },
           {
-            "label": "imp’s failure and Devil’s anger",
+            "label": "imp's failure and Devil's blame",
             "terms": [
-              "failure",
-              "angry",
-              "Devil",
-              "fault",
-              "punish"
+              "ruins",
+              "fails",
+              "foils",
+              "trouble",
+              "scolded",
+              "blame"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "the horse was let loose to graze",
-              "the peasant went to the well"
+              "wrapped the bread in his coat",
+              "drink of water"
             ],
-            "note": "These details are factual actions in the story but do not explain the ironic reversal."
+            "note": "These details happen in the story, but they do not explain how the characters' reactions flip the imp's plan."
           }
         ],
         "not_required": [
-          "The exact wording of the Devil’s full speech",
-          "The imp’s description of waiting behind the bush"
+          "The Devil's threat to duck the imp in holy water within three years",
+          "The exact place where the imp hid behind the bush"
         ],
-        "confirm": "The peasant’s kindness thwarts the imp’s plan, causing the Devil to be angry at the imp’s failure.",
-        "miss_explanation": "The irony lies in the peasant’s calm generosity preventing the imp from making him sin, which frustrates the Devil and flips the expected good-evil dynamic."
+        "confirm": "The peasant's blessing prevents the sin the imp hoped for, flipping the situation so the Devil blames the imp.",
+        "miss_explanation": "The reversal happens because the peasant answers theft with a blessing instead of a curse, which ruins the imp's plan and turns the Devil's anger onto the imp."
       },
       "two_choices": {
-        "prompt": "Which reading captures the story’s ironic reversal?",
+        "prompt": "Which explanation best shows how the story creates an ironic reversal?",
         "options": [
           {
             "key": "A",
-            "text": "The peasant’s kindness defeats the imp’s scheme, leaving the Devil angry at the imp’s failure."
+            "text": "The peasant responds with a blessing rather than a curse, foiling the imp's trap and making the Devil blame the imp."
           },
           {
             "key": "B",
-            "text": "Evil inevitably triumphs over kindness, as shown by the Devil’s satisfaction."
+            "text": "The peasant calmly moves on after losing his bread, so the Devil decides the imp no longer needs to bother him."
           }
         ],
         "correct_key": "A",
-        "why_right": "The passage shows the peasant wishing good to the thief and the Devil blaming the imp for not causing a sin.",
-        "why_wrong": "The story does not depict evil winning; it highlights the opposite."
+        "why_right": "The peasant's generous wish prevents a sin, causing the Devil to scold the imp and order him back to fix his failure.",
+        "why_wrong": "The Devil does not excuse the imp or leave the peasant alone; instead, he threatens punishment if the imp fails again."
       }
     }
   ]

@@ -23,42 +23,49 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "How does the narrator introduce Circe’s address to the crew?",
-      "watch_for": "Notice the moment the narrator shifts from describing Circe’s arrival to the exact words she speaks.",
-      "target_clue": "'You have done a bold thing in going down alive to the house of Hades, and you will have died twice, to other people's once; now, then, stay here for the rest of the day, feast your fill, and go on with your voyage at daybreak to-morrow morning. In the meantime I will tell Ulysses about your course, and will explain everything to him so as to prevent your suffering from misadventure either by land or sea.'",
-      "coaching_guidance": "Point out that the narrator moves from third-person description to a verbatim quotation, framing Circe’s words as a warning and a plan for the voyage. If a student mentions only the warning or only the plan, prompt them to note that both are presented together.",
+      "prompt": "How does the narrator's shift into Circe's direct speech in Part 1 establish both her authority and her protective role toward the crew?",
+      "watch_for": "Notice what Circe praises, commands, and promises in her own words right after standing among the men.",
+      "target_clue": "Then she stood in the midst of us and said, 'You have done a bold thing in going down alive to the house of Hades, and you will have died twice, to other people's once; now, then, stay here for the rest of the day, feast your fill, and go on with your voyage at daybreak to-morrow morning. In the meantime I will tell Ulysses about your course, and will explain everything to him so as to prevent your suffering from misadventure either by land or sea.'",
+      "coaching_guidance": "Help the student examine Circe's quoted words rather than only the earlier arrival details. Note how quoting her directly lets her speak in her own commanding voice: she acknowledges their bold return from Hades, instructs them when to feast and depart, and promises to explain the course to Ulysses to prevent disaster.",
       "grading": {
-        "core_idea": "The narrator frames Circe’s speech by quoting her directly, presenting it as a warning and a plan for the crew.",
+        "core_idea": "By quoting Circe directly as she stands among the crew, the narrator lets her praise their boldness, direct their rest and departure, and promise to brief Ulysses so they avoid disaster.",
         "accept_ideas": [
-          "He reports her exact words, giving a warning and a course of action.",
-          "The epic narrator inserts a direct quotation that both cautions and guides the travelers.",
-          "Circe’s address is presented verbatim to show her authority and to set up the next instructions."
+          "Her exact words show her taking charge by acknowledging their trip to Hades, telling them to feast and leave at dawn, and offering to guide Ulysses.",
+          "Letting Circe speak verbatim highlights her command as she sets the schedule for feasting and sailing while pledging to protect them from trouble at sea or on land.",
+          "The direct quotation conveys her confidence and care through her recognition of their feat, her orders for the day, and her plan to instruct Ulysses."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "direct quotation",
+            "label": "acknowledgment and orders",
             "terms": [
-              "quotation",
-              "quoted",
-              "quotes",
-              "quoting",
-              "direct",
-              "verbatim",
-              "exact words"
+              "praise",
+              "praising",
+              "bold",
+              "boldness",
+              "hades",
+              "feast",
+              "daybreak",
+              "dawn",
+              "schedule",
+              "orders",
+              "order"
             ]
           },
           {
-            "label": "warning and plan",
+            "label": "promise to protect and instruct",
             "terms": [
-              "warning",
-              "plan",
-              "instruction",
-              "instructions",
-              "caution",
-              "course",
-              "guides",
-              "authority"
+              "prevent",
+              "avoid",
+              "disaster",
+              "misadventure",
+              "protect",
+              "guide",
+              "instruct",
+              "brief",
+              "trouble",
+              "danger",
+              "plan"
             ]
           }
         ],
@@ -70,31 +77,31 @@
               "wine",
               "maid servants"
             ],
-            "note": "These details describe the feast but do not explain how Circe’s speech is introduced."
+            "note": "These details describe the hospitality Circe's servants bring upon arrival rather than how her quoted speech shows her authority and care."
           }
         ],
         "not_required": [
-          "the exact time of day the feast ends",
-          "the fact that the men lay down to sleep"
+          "the exact hour the men lay down to sleep by the stern cables",
+          "the detail that Circe reclined beside Ulysses after sunset"
         ],
-        "confirm": "The narrator quotes Circe directly, giving a warning and a plan.",
-        "miss_explanation": "The narrator does not merely summarize; he inserts Circe’s exact words, framing them as both caution and instruction."
+        "confirm": "Yes - Circe's quoted words show her praising the crew, setting their schedule, and promising to guide Ulysses safely.",
+        "miss_explanation": "Look closely at what Circe's exact words do: she acknowledges their bold journey, tells them when to feast and sail, and promises to explain the course to Ulysses."
       },
       "two_choices": {
-        "prompt": "Which reading best captures how the narrator presents Circe’s words?",
+        "prompt": "Which reading best explains how Circe's quoted speech establishes her authority and care in Part 1?",
         "options": [
           {
             "key": "A",
-            "text": "She is presented speaking directly, offering a warning and a plan for the voyage."
+            "text": "Her exact words show her praising the crew's courage, ordering when they will feast and sail, and promising to instruct Ulysses against danger."
           },
           {
             "key": "B",
-            "text": "The narrator briefly summarizes Circe's hospitality from afar while waiting until nightfall to mention her advice about the voyage."
+            "text": "The narrator summarizes Circe's quiet private conversation with Ulysses at nightfall before letting the crew overhear her advice."
           }
         ],
         "correct_key": "A",
-        "why_right": "The passage contains a verbatim quotation of Circe’s address, showing her speaking directly.",
-        "why_wrong": "Option B overlooks that Circe speaks directly in the midst of the crew during the day, immediately outlining both their rest and her plan to brief Ulysses."
+        "why_right": "Circe speaks directly in the midst of the crew, recognizing their return from Hades, directing their rest and departure, and promising to brief Ulysses.",
+        "why_wrong": "Option B confuses the daytime address with Circe's later private conversation with Ulysses after dark and misses that her speech is quoted verbatim."
       }
     },
     {
@@ -318,37 +325,54 @@
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Across the whole excerpt, how does the narrator’s presentation of Circe’s speech influence Ulysses’ ability to choose his path?",
-      "watch_for": "Consider how the direct quotation, the vivid danger imagery, and the conditional instructions together shape Ulysses’ options.",
-      "target_clue": "'You have done a bold thing in going down alive to the house of Hades, and you will have died twice, to other people's once; now, then, stay here for the rest of the day, feast your fill, and go on with your voyage at daybreak to-morrow morning. In the meantime I will tell Ulysses about your course, and will explain everything to him so as to prevent your suffering from misadventure either by land or sea.' ... the sweetness of their song. There is a great heap of dead men's bones lying all around, with the flesh still rotting off them. ... Therefore pass these Sirens by, and stop your men's ears with wax that none of them may hear; but if you like you can listen yourself, for you may get the men to bind you as you stand upright on a cross piece half way up the mast, and they must lash the rope's ends to the mast itself, that you may have the pleasure of listening. If you beg and pray the men to unloose you, then they must bind you faster. ... On the one hand there are some overhanging rocks against which the deep blue waves of Amphitrite beat with terrific fury; the blessed gods call these rocks the Wanderers.",
-      "coaching_guidance": "Prompt the student to link the narrator’s use of direct speech, graphic imagery, and conditional options, explaining how each element both guides and limits Ulysses’ freedom to act.",
+      "prompt": "Across the excerpt, how does the narrator's framing of Circe's speech - pairing vivid images of peril with conditional instructions - both guide and limit Ulysses' agency?",
+      "watch_for": "Compare the moments where Circe invites Ulysses to decide for himself with the strict survival conditions she attaches to each danger.",
+      "target_clue": "'You have done a bold thing in going down alive to the house of Hades, and you will have died twice, to other people's once; now, then, stay here for the rest of the day, feast your fill, and go on with your voyage at daybreak to-morrow morning. In the meantime I will tell Ulysses about your course, and will explain everything to him so as to prevent your suffering from misadventure either by land or sea.' ... the sweetness of their song. There is a great heap of dead men's bones lying all around, with the flesh still rotting off them. ... Therefore pass these Sirens by, and stop your men's ears with wax that none of them may hear; but if you like you can listen yourself, for you may get the men to bind you as you stand upright on a cross piece half way up the mast, and they must lash the rope's ends to the mast itself, that you may have the pleasure of listening. If you beg and pray the men to unloose you, then they must bind you faster. ... I cannot give you coherent directions as to which of two courses you are to take; I will lay the two alternatives before you, and you must consider them for yourself. On the one hand there are some overhanging rocks against which the deep blue waves of Amphitrite beat with terrific fury; the blessed gods call these rocks the Wanderers.",
+      "coaching_guidance": "Guide the student to explain both halves of the mechanism using specific textual moments: foreknowledge of deadly threats (such as rotting bones and the Wanderers' fury) plus explicit invitations to decide ('if you like' and 'two alternatives') equip Ulysses to choose, while strict safeguards (wax, tighter ropes on the mast, and only two dangerous routes) narrow what he can safely do.",
       "grading": {
-        "core_idea": "By quoting Circe directly, describing deadly surroundings, and offering conditional choices, the narrator frames Ulysses as guided by warning yet constrained by the options presented.",
+        "core_idea": "Circe's direct warnings equip Ulysses with foreknowledge of deadly traps like the rotting bones and the Wanderers while letting him weigh options such as listening or choosing a course, yet survival forces him into strict rules like ear-wax and tighter mast ropes.",
         "accept_ideas": [
-          "The narrator’s framing of Circe’s speech gives Ulysses clear warnings while limiting his freedom to a few prescribed actions.",
-          "Through vivid imagery and conditional instructions, the narrator shows that Ulysses can choose, but only within the bounds set by Circe.",
-          "Circe’s direct address, the graphic danger, and the wax-or-mast options together shape Ulysses’ agency as guided and restricted."
+          "Graphic details of the Sirens' victims and the fierce rocks inform Ulysses so he can decide whether to listen and which route to take, but he can only survive by following rigid safeguards like plugging crew ears and staying tied.",
+          "By laying out specific dangers and offering conditional choices like 'if you like' and two alternatives, the speech empowers Ulysses to plan ahead while trapping him within narrow procedures such as wax and binding.",
+          "The vivid threats steer Ulysses away from fatal mistakes and leave final choices to him, yet the rules to bind him faster and pick between perilous paths tightly restrict his freedom."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "narrative framing",
+            "label": "foreknowledge and room to decide",
             "terms": [
-              "narrator",
-              "framing",
-              "direct",
-              "quotation"
+              "foreknowledge",
+              "prepare",
+              "inform",
+              "steer",
+              "weigh",
+              "decide",
+              "alternatives",
+              "whether",
+              "fatal",
+              "deadly",
+              "bones",
+              "wanderers",
+              "rocks"
             ]
           },
           {
-            "label": "agency limitation",
+            "label": "strict survival procedures",
             "terms": [
-              "choice",
-              "constrained",
-              "guided",
-              "options",
+              "wax",
+              "ear-wax",
+              "mast",
+              "ropes",
+              "tied",
               "bind",
-              "wax"
+              "binding",
+              "safeguards",
+              "rules",
+              "procedures",
+              "narrow",
+              "tightly",
+              "confine",
+              "restrict"
             ]
           }
         ],
@@ -358,31 +382,31 @@
               "house of Hades",
               "bread, meat, and wine"
             ],
-            "note": "These details appear earlier but do not address how the presentation affects Ulysses’ agency."
+            "note": "These details come from the opening arrival and feast rather than explaining how Circe's warnings and conditional rules shape Ulysses' choices."
           }
         ],
         "not_required": [
-          "the exact time of day the feast ends",
-          "the mention that the men lay down to sleep by the stern cables"
+          "the exact name of Jason's ship, the Argo",
+          "the detail that the crew slept by the ship's stern cables"
         ],
-        "confirm": "The narrator’s direct quotation, vivid danger, and conditional options guide Ulysses while limiting his freedom.",
-        "miss_explanation": "The passage’s framing of Circe’s speech provides warnings and choices that shape Ulysses’ path, giving him direction but restricting his options."
+        "confirm": "Right - Circe's vivid warnings and open alternatives inform Ulysses' decisions, while strict survival rules like wax and tighter ropes narrow his options.",
+        "miss_explanation": "Show both sides from the text: deadly details and open alternatives prepare Ulysses to choose, while strict safeguards like ear-wax and tighter ropes restrict how he can act."
       },
       "two_choices": {
-        "prompt": "Which interpretation best captures the overall effect of the narrator’s presentation on Ulysses’ agency?",
+        "prompt": "Which explanation best shows how the excerpt's craft both guides and limits Ulysses' choices?",
         "options": [
           {
             "key": "A",
-            "text": "The narrator’s use of direct speech, graphic danger, and conditional instructions guides Ulysses but confines his freedom to a limited set of choices."
+            "text": "Vivid warnings about fatal traps and explicit alternatives prepare Ulysses to decide, while strict safeguards like ear-wax and mast ropes confine his actions."
           },
           {
             "key": "B",
-            "text": "The narrator presents Circe's speech as strict divine commands that leave Ulysses with no decisions of his own to weigh."
+            "text": "Circe's direct speech removes all personal judgment from Ulysses by issuing unbreakable divine commands that forbid him from choosing a route or hearing the Sirens."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A reflects the combined impact of quotation, vivid imagery, and conditional options that shape but limit Ulysses’ decisions.",
-        "why_wrong": "Option B ignores that Circe explicitly gives Ulysses conditional choices—whether to listen bound to the mast, and later tells him he must consider two courses for himself."
+        "why_right": "Option A captures how specific warnings and explicit choices inform Ulysses while survival rules strictly govern how he and his crew must act.",
+        "why_wrong": "Option B ignores that Circe explicitly lets Ulysses decide whether to listen to the Sirens and tells him he must consider the two courses for himself."
       }
     }
   ]

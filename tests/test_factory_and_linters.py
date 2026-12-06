@@ -419,7 +419,9 @@ class TestHumanTextLessonFactory(unittest.TestCase):
 
     def test_prompts_enforce_excerpt_boundary_and_runpod_guide_present(self):
         self.assertIn("EXCERPT-BOUNDARY RULE", PASS_B_SYSTEM_PROMPT)
+        self.assertIn("ANCHORED CRAFT STEMS", PASS_B_SYSTEM_PROMPT)
         self.assertIn("outside plot spoilers", JUDGE_SYSTEM_PROMPT)
+        self.assertIn("anchor the target effect", JUDGE_SYSTEM_PROMPT)
         self.assertIn("openai/gpt-oss-120b", RUNPOD_SETUP_GUIDE)
         self.assertIn("--enable-prefix-caching", RUNPOD_SETUP_GUIDE)
         self.assertIn("--reasoning-parser openai_gptoss", RUNPOD_SETUP_GUIDE)

@@ -311,71 +311,72 @@
       "type": "short_answer",
       "show_part": "all",
       "prompt": "Across the entire address, how does Lincoln blend an acknowledgment of shared culpability with a forward-looking plan for national healing?",
-      "watch_for": "Examine the final paragraph for language about malice, charity, and binding the nation’s wounds.",
-      "target_clue": "With malice toward none; with charity for all; with firmness in the right, as God gives us to see the right, let us strive on to finish the work we are in; to bind up the nation's wounds; to care for him who shall have borne the battle, and for his widow, and his orphan—to do all which may achieve and cherish a just and lasting peace among ourselves, and with all nations.",
-      "coaching_guidance": "Students must note both the statement of no malice (shared guilt) and the call to bind wounds and pursue lasting peace (reconciliation). If they mention only one element, ask them to add the other.",
+      "watch_for": "Compare how Lincoln assigns responsibility for the war in Part 3 with the appeal he makes to the country in the closing paragraph.",
+      "target_clue": "he gives to both North and South this terrible war, as the woe due to those by whom the offense came ... With malice toward none; with charity for all; with firmness in the right, as God gives us to see the right, let us strive on to finish the work we are in; to bind up the nation's wounds; to care for him who shall have borne the battle, and for his widow, and his orphan—to do all which may achieve and cherish a just and lasting peace among ourselves, and with all nations.",
+      "coaching_guidance": "Guide students to connect both halves of Lincoln's closing argument: first, his framing of the war as a judgment borne by both North and South rather than one side alone, and second, his call for charity without malice, care for the wounded and bereaved, and a just, lasting peace.",
       "grading": {
-        "core_idea": "Lincoln declares no malice toward anyone while urging charity, firmness, and the binding of the nation’s wounds to secure a just, lasting peace.",
+        "core_idea": "Lincoln frames the war as a shared judgment on both North and South for slavery, then pivots to an appeal for charity without bitterness, care for veterans and families, and a just, lasting peace.",
         "accept_ideas": [
-          "He says we should have no malice, extend charity, and work to heal the nation’s wounds and achieve lasting peace.",
-          "Lincoln balances an admission that no side should be blamed with a hopeful plan to bind wounds and build a just peace.",
-          "He urges that with no malice and with charity we must bind the nation’s wounds and strive for a lasting peace."
+          "He shows both North and South sharing the war's suffering for the offense of slavery before urging the country to act without malice, heal its wounds, and build a lasting peace.",
+          "Rather than blaming only the Confederacy, Lincoln places both regions under God's judgment and then calls on citizens to show charity, support soldiers' widows and orphans, and repair the nation.",
+          "Lincoln pairs the idea that both sides must answer for slavery with a closing call to lay aside bitterness, care for those harmed by war, and unite around a fair peace."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "acknowledgment of shared guilt",
+            "label": "shared responsibility across both sides",
             "terms": [
-              "malice",
-              "none",
-              "no malice",
-              "blame",
-              "culpability"
+              "both",
+              "shared",
+              "North and South",
+              "either side"
             ]
           },
           {
-            "label": "vision for reconciliation and peace",
+            "label": "reconciliatory action to heal the nation",
             "terms": [
               "charity",
-              "bind up the nation's wounds",
-              "lasting peace",
-              "reconciliation",
-              "heal"
+              "malice",
+              "bitterness",
+              "heal",
+              "bind",
+              "repair",
+              "care"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "The work is in the public domain",
+              "less occasion for an extended address",
               "progress of our arms",
-              "high hope for the future"
+              "one-eighth of the whole population"
             ],
-            "note": "These statements appear elsewhere in the address but do not address the combined theme of shared guilt and healing."
+            "note": "These details appear in the address, but they describe the occasion, military progress, or demographics rather than how Lincoln connects shared responsibility with healing."
           }
         ],
         "not_required": [
-          "The exact number of years since the first inauguration",
-          "Details about the war’s magnitude"
+          "The exact number of years mentioned in Part 1 or Part 3",
+          "The specific biblical verses quoted earlier in Part 3"
         ],
-        "confirm": "Lincoln pairs a statement of no malice with a call to bind wounds and pursue lasting peace.",
-        "miss_explanation": "He balances humility—no malice toward any side—with a proactive plan to heal the nation’s wounds and secure a just, enduring peace."
+        "confirm": "Lincoln treats North and South as sharing in the judgment for slavery before calling for charity without malice, care for the wounded, and a just, lasting peace.",
+        "miss_explanation": "Notice how Lincoln avoids blaming only one side, saying God gives the war to both North and South, before closing with a call for charity without bitterness to bind the nation's wounds."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings—how does Lincoln combine moral responsibility with a plan for the future?",
+        "prompt": "Weigh these two readings - how does Lincoln combine moral responsibility with a vision for the future?",
         "options": [
           {
             "key": "A",
-            "text": "He blames the South exclusively and calls for punitive measures against former Confederates."
+            "text": "He places responsibility for the conflict solely on the South's defense of slavery while urging the Union to enforce a strict peace after victory."
           },
           {
             "key": "B",
-            "text": "He declares no malice toward anyone, urges charity, and calls for binding the nation’s wounds to achieve lasting peace."
+            "text": "He treats both North and South as subject to divine judgment for slavery, then urges charity without bitterness to bind the nation's wounds and secure lasting peace."
           }
         ],
         "correct_key": "B",
-        "why_right": "Option B captures Lincoln’s balanced language of no malice, charity, and a forward-looking peace.",
-        "why_wrong": "Option A misrepresents Lincoln’s inclusive, reconciliatory tone."
+        "why_right": "Option B captures how Lincoln places both North and South under shared moral judgment before calling for charity and reconciliation.",
+        "why_wrong": "Option A narrows blame solely to the South and turns Lincoln's charitable closing into a call for a strict, punitive peace."
       }
     }
   ]

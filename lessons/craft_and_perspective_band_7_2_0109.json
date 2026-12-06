@@ -22,65 +22,68 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "What does the narrator’s remark about planning a three-month trip but staying six or seven years reveal about his tone?",
-      "watch_for": "Notice the contrast between the brief plan and the unexpectedly long stay.",
+      "prompt": "How does the narrator's contrast between a \"three-month pleasure excursion\" and \"six or seven uncommonly long years\" create a wry, ironic tone?",
+      "watch_for": "Look closely at the words the narrator pairs with each time span, as well as the punctuation at the end.",
       "target_clue": "I little thought that I would not see the end of that three-month pleasure excursion for six or seven uncommonly long years!",
-      "coaching_guidance": "Help the student see how the exaggerated time span is presented in a flat, matter-of-fact way that undercuts the narrator’s original optimism, creating irony.",
+      "coaching_guidance": "Point out how the narrator pairs the upbeat label 'pleasure excursion' with the drawn-out reality of 'six or seven uncommonly long years!' Help the student see how the exclamation mark and the huge gap between expectation and reality highlight his hindsight irony.",
       "grading": {
-        "core_idea": "The narrator’s ironic comment that a short-term plan turned into many years creates a deadpan, humorous tone that undercuts his initial optimism.",
+        "core_idea": "By calling his trip a brief 'pleasure excursion' right before admitting it dragged on for 'six or seven uncommonly long years,' the narrator uses hindsight exaggeration and contrast to mock how naive his original plan was.",
         "accept_ideas": [
-          "He uses dry irony by contrasting his three-month expectation with a seven-year reality, which makes the tone humorous.",
-          "The exaggerated length of stay, stated matter-of-factly, produces a subtle, sarcastic humor.",
-          "By noting the unexpected long stay, the narrator injects a wry, deadpan humor into the passage."
+          "He pairs lighthearted wording about a short vacation with an unexpectedly huge stretch of time, showing in hindsight how badly he misjudged the trip.",
+          "The sharp gap between expecting a quick sightseeing visit and spending years away makes his early optimism sound naive and foolish.",
+          "Contrasting the cheerful phrase 'pleasure excursion' with 'uncommonly long years' turns his miscalculation into a joke at his own expense."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "ironic exaggeration of time",
+            "label": "contrast between expectation and reality",
             "terms": [
-              "three-month",
-              "six",
-              "seven",
-              "years",
-              "irony",
-              "humor"
+              "hindsight",
+              "exaggerat",
+              "naive",
+              "misjudg",
+              "optimism",
+              "lighthearted",
+              "expect",
+              "mock",
+              "joke"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "dreamed",
               "Indians",
               "deserts",
               "silver",
-              "bars"
+              "bars",
+              "steamboat"
             ],
-            "note": "These details appear in Part 1 but do not explain the tonal effect of the time-span comment."
+            "note": "These are real details from Part 1 about his dreams and departure, but they do not explain how the time-span contrast creates irony."
           }
         ],
         "not_required": [
-          "The exact number of months he intended to stay",
-          "The mention of business back home"
+          "The fact that passengers were only allowed a small quantity of baggage",
+          "His plan to hurry home to business"
         ],
-        "confirm": "The contrast between the brief plan and the long stay creates a dry, ironic humor.",
-        "miss_explanation": "The narrator’s flat statement about the unexpected length of his stay uses irony to produce a subtle, humorous tone."
+        "confirm": "Exactly - contrasting a cheerful 'pleasure excursion' with 'uncommonly long years' highlights how wildly off his prediction was.",
+        "miss_explanation": "Notice how the narrator sets his lighthearted 'pleasure excursion' against 'uncommonly long years' to poke fun at how badly he miscalculated his stay."
       },
       "two_choices": {
-        "prompt": "Which reading best captures the effect of the three-month versus seven-year comment?",
+        "prompt": "Which explanation best shows how this contrast creates irony?",
         "options": [
           {
             "key": "A",
-            "text": "It shows a dry, ironic humor by contrasting his short-term plan with the unexpectedly long stay."
+            "text": "It pairs lighthearted phrasing about a brief trip with a massive stretch of years, mocking how badly he misjudged the journey."
           },
           {
             "key": "B",
-            "text": "It emphasizes his fear of the unknown frontier and his determination to explore."
+            "text": "It reveals his deep bitterness and regret over being forced to abandon his business back home for so many years."
           }
         ],
         "correct_key": "A",
-        "why_right": "The passage juxtaposes a brief plan with a much longer reality in a deadpan way, producing irony and humor.",
-        "why_wrong": "Option B misreads the passage; the focus is on the ironic time contrast, not on fear or determination."
+        "why_right": "The narrator looks back with hindsight humor, contrasting his breezy 'pleasure excursion' wording with 'uncommonly long years' to poke fun at his own miscalculation.",
+        "why_wrong": "Option B misreads the playful exclamation and ironic phrasing as genuine bitterness over lost business."
       }
     },
     {
@@ -151,124 +154,134 @@
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "What effect does the captain’s quote that the boat is a “bully” boat wanting more “shear” and a bigger wheel have?",
-      "watch_for": "Notice the odd nautical terms presented without comment.",
+      "prompt": "How does quoting the captain's claim that the boat is a \"bully\" boat needing only more \"shear\" and a bigger wheel add to the passage's humor?",
+      "watch_for": "Compare the captain's confident praise and technical fixes with what the boat has actually been doing in the river.",
       "target_clue": "The captain said she was a \"bully\" boat, and all she wanted was more \"shear\" and a bigger wheel.",
-      "coaching_guidance": "Guide the student to see how the absurd jargon, delivered deadpan, adds irony and humor to the scene.",
+      "coaching_guidance": "Help the student notice the mismatch between the captain's proud slang ('bully' meaning first-rate) and technical excuses ('shear' and a bigger wheel) and the narrator's preceding description of the boat clumsily walking and climbing over snags and reefs.",
       "grading": {
-        "core_idea": "The absurd nautical jargon, stated flatly, creates irony and humor, reinforcing the narrator’s deadpan tone.",
+        "core_idea": "Quoting the captain's proud slang and minor technical excuses creates a comic mismatch with the boat's actual clumsy struggle over snags and reefs.",
         "accept_ideas": [
-          "The strange terms are presented without explanation, making the situation sound comically ridiculous.",
-          "By quoting the captain’s odd phrasing in a matter-of-fact way, the narrator adds a layer of dry humor.",
-          "The deadpan delivery of the bizarre language highlights the humorous absurdity of the boat’s condition."
+          "The captain praises the boat and blames small design details, which sounds ridiculous right after we see the boat practically walking over obstacles.",
+          "Putting the captain's confident boast in quotation marks highlights how out of touch his pride is with the boat's slow, battered trip.",
+          "The contrast between the captain's upbeat boast and the boat's miserable performance makes his excuses sound absurd."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "absurd nautical jargon",
+            "label": "comic mismatch with captain's boast",
             "terms": [
-              "bully",
-              "shear",
-              "wheel",
-              "irony",
-              "humor"
+              "mismatch",
+              "clash",
+              "contrast",
+              "boast",
+              "proud",
+              "pride",
+              "ridiculous",
+              "absurd",
+              "excuse"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "boat",
-              "walking",
-              "land"
+              "six",
+              "days",
+              "St. Louis",
+              "St. Jo"
             ],
-            "note": "These details describe the boat’s movement but do not address the effect of the captain’s quote."
+            "note": "These details about the route and trip length are true in Part 2, but they do not explain why the captain's quote is funny."
           }
         ],
         "not_required": [
-          "The captain’s name (if any)",
-          "The exact size of the wheel"
+          "The exact definition of 'shear' in boatbuilding",
+          "The narrator's later thought about needing a pair of stilts"
         ],
-        "confirm": "The odd jargon is delivered deadpan, producing irony and humor.",
-        "miss_explanation": "The captain’s bizarre terms are presented without comment, which creates a dry, humorous effect."
+        "confirm": "Yes - the captain's proud praise and minor fixes clash comically with the boat's clumsy crawl over snags and reefs.",
+        "miss_explanation": "Think about what the boat has actually been doing in Part 2: the captain's upbeat praise and small mechanical excuses sound ridiculous next to a boat that keeps getting stuck."
       },
       "two_choices": {
-        "prompt": "Which interpretation best captures the impact of the captain’s odd phrasing?",
+        "prompt": "Which explanation best shows why the captain's quote sounds humorous?",
         "options": [
           {
             "key": "A",
-            "text": "The odd terminology is presented deadpan, creating a comic contrast with the mundane situation."
+            "text": "His proud praise and minor technical fixes clash comically with the narrator's account of the boat crawling over obstacles."
           },
           {
             "key": "B",
-            "text": "It signals a serious mechanical problem that threatens the voyage."
+            "text": "His specialized riverboat terms show that he is an experienced pilot who knows how to solve dangerous mechanical failures."
           }
         ],
         "correct_key": "A",
-        "why_right": "The passage delivers the strange words in a flat tone, making them funny rather than alarming.",
-        "why_wrong": "Option B reads the language as a warning, which ignores the deadpan, humorous presentation."
+        "why_right": "The humor comes from the gap between the captain calling the craft a 'bully' boat and the earlier image of it constantly getting stuck on snags and sand-bars.",
+        "why_wrong": "Option B takes the captain's technical excuses at face value and misses the comedic contrast with the boat's performance."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "Why does the narrator claim he had the “deep sagacity not to say so” about the boat needing stilts?",
-      "watch_for": "Focus on the self-deprecating comment regarding his own wisdom.",
+      "prompt": "How does the narrator's phrase \"the deep sagacity not to say so\" create dry humor at the end of Part 2?",
+      "watch_for": "Think about what 'sagacity' means and compare that grand word to the simple act of keeping a joke to yourself.",
       "target_clue": "I thought she wanted a pair of stilts, but I had the deep sagacity not to say so.",
-      "coaching_guidance": "Prompt the student to notice how the narrator mocks his own supposed insight, which adds to the dry humor.",
+      "coaching_guidance": "Guide the student to see the exaggeration in using a lofty word like 'deep sagacity' (profound wisdom) just to describe biting his tongue about the boat needing stilts - the pompous phrasing turns ordinary tact into a punchline.",
       "grading": {
-        "core_idea": "The self-deprecating remark about “deep sagacity” satirically highlights his lack of insight, reinforcing the narrator’s ironic, humorous voice.",
+        "core_idea": "Calling ordinary tact 'deep sagacity' uses mock-grand word choice to exaggerate his cleverness for simply keeping a cheeky insult about the boat to himself.",
         "accept_ideas": [
-          "By calling his restraint “deep sagacity,” the narrator jokes about his own foolishness, adding humor.",
-          "The comment mocks his pretended wisdom, showing a dry, ironic tone.",
-          "The sarcastic claim of wisdom underscores the narrator’s deadpan humor."
+          "He uses an overly formal, pompous word for wisdom to joke about something as simple as holding his tongue.",
+          "Describing his silence as great wisdom exaggerates basic common sense into a playful punchline against the captain's boat.",
+          "The fancy, inflated phrasing contrasts with his silly thought about stilts, making his self-restraint sound comically self-important."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "self-deprecating irony",
+            "label": "inflated phrasing for ordinary silence",
             "terms": [
-              "sagacity",
-              "stilts",
-              "not",
-              "irony",
-              "humor"
+              "exaggerat",
+              "pompous",
+              "grand",
+              "inflat",
+              "fancy",
+              "formal",
+              "tact",
+              "punchline",
+              "self-important"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "bully",
-              "shear",
-              "wheel"
+              "sand-bars",
+              "roosted",
+              "crutches",
+              "sparred"
             ],
-            "note": "These are part of the earlier joke about the boat but do not explain the self-deprecating comment."
+            "note": "Those details describe earlier river obstacles in Part 2, not how the 'deep sagacity' phrasing creates humor."
           }
         ],
         "not_required": [
-          "The exact type of boat",
-          "The captain’s opinion of the boat"
+          "How the captain might have reacted if the narrator had spoken up",
+          "The exact size of the steamboat's wheel"
         ],
-        "confirm": "The narrator’s sarcastic claim of “deep sagacity” mocks his own insight, adding dry humor.",
-        "miss_explanation": "By labeling his restraint as “deep sagacity,” the narrator satirically points out his own lack of insight, reinforcing the ironic tone."
+        "confirm": "Nice job - using a grand phrase like 'deep sagacity' for simply keeping quiet turns ordinary tact into a dry punchline.",
+        "miss_explanation": "Notice the exaggerated word choice: calling basic common sense 'deep sagacity' (profound wisdom) pokes fun at both his own restraint and the pathetic boat."
       },
       "two_choices": {
-        "prompt": "Which reading best explains the purpose of the narrator’s “deep sagacity” comment?",
+        "prompt": "Which reading best explains how 'deep sagacity' creates dry humor?",
         "options": [
           {
             "key": "A",
-            "text": "It shows his confidence in offering practical advice to the captain."
+            "text": "It highlights his serious respect for the captain's authority and his genuine pride in giving helpful maritime advice."
           },
           {
             "key": "B",
-            "text": "It mocks his own pretended wisdom, adding to the dry humor of the passage."
+            "text": "It uses grand, inflated language for profound wisdom to exaggerate the simple act of keeping a cheeky thought quiet."
           }
         ],
         "correct_key": "B",
-        "why_right": "The narrator’s sarcastic phrasing undercuts his own insight, creating humor.",
-        "why_wrong": "Option A misinterprets the tone; the comment is not confident but self-mocking."
+        "why_right": "Pairing a lofty phrase like 'deep sagacity' with the ordinary decision not to insult the captain's boat creates playful understatement and dry humor.",
+        "why_wrong": "Option A misreads the sarcastic overstatement as earnest respect and ignores that the narrator kept his remark unspoken."
       }
     },
     {

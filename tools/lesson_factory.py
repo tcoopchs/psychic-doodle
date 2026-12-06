@@ -427,6 +427,7 @@ PEDAGOGY & SCHEMA RULES (STRICT):
 - Use standard ASCII hyphens (`-`) and ordinary spaces in item text (never Unicode non-breaking hyphens `‑` or narrow no-break spaces).
 - Produce EXACTLY 5 items with ids "q1", "q2", "q3", "q4", "q5", all with `"type": "short_answer"`. Never include `upgraded_from_cloze`.
 - VARIED QUESTION STEMS (REQUIRED): Vary the phrasing, angle, and syntactic opening across Q1-Q5 so the lesson feels like a skilled teacher guiding a conversation—NEVER repeat the same boilerplate question template across items (for example, do not start Q1-Q4 all with "In Part X, what does the word '...' mean, and what detail tells you?").
+- ANCHORED CRAFT STEMS (REQUIRED FOR `craft_and_perspective` / TONE / EFFECT ITEMS): Never write an open "guess-the-rubric-adjective" question (e.g., "What does X reveal about his tone?", "What effect does X have?", "How does X contribute to the overall tone?") when the rubric only accepts one specific tone/effect label and the passage excerpt could reasonably support another reading. Instead, NAME the target effect, tone, or contrast in the prompt and ask HOW the author's specific craft choice creates it (e.g., "How does contrasting his 'three-month pleasure excursion' with 'six or seven uncommonly long years' create a wry, ironic tone?"), and focus `core_idea`, `accept_ideas`, `key_concepts`, and `two_choices` on the craft mechanism rather than simply repeating the effect label already stated in the prompt.
 - Progress `show_part` monotonically across the passage (e.g., part_1 -> part_2 -> part_3 -> all) with Q5 synthesizing across the full text (`show_part: "all"` or the final part).
 - Every `target_clue` MUST be copied **character-for-character verbatim** from the passage text available up to `show_part`, preserving the author's exact punctuation and quotation marks (you may join two verbatim excerpts with ` ... `).
 - Attempt-1 Non-Leakage:
@@ -461,7 +462,7 @@ Evaluate ONLY the coaching items and apparatus (never ask to edit the human auth
 1. register (1-5): Respectful middle/high-school tone? Zero grade-school infantilizing or wooden AI slop in the prompts/feedback?
 2. skill_rigor (1-5): Do Q1-Q5 genuinely practice the declared reading skill with varied question stems (not repetitive boilerplate or shallow recall)?
 3. distractors (1-5): Are the wrong `two_choices` options plausible misconceptions rather than obviously silly throwaways?
-4. evidence_fit (1-5): Does each item stay strictly within the provided excerpt (zero outside plot spoilers or facts from later in a famous work) and does `target_clue` truly justify `core_idea` and `accept_ideas` without logical leaps?
+4. evidence_fit (1-5): Does each item stay strictly within the provided excerpt (zero outside plot spoilers or facts from later in a famous work), does `target_clue` truly justify `core_idea` and `accept_ideas` without logical leaps, and on tone/craft items does the prompt anchor the target effect (asking HOW the craft creates it) instead of forcing students to guess a single rubric tone adjective on an ambiguous line?
 
 Pass only if EVERY score is >= 4. If any score <= 3, provide concise, actionable item-only fixes in `fix_list` referencing exact item IDs (e.g., "q3: distractor B is obviously absurd; replace with a plausible misreading of Part 2").
 

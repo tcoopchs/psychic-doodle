@@ -23,127 +23,144 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "How does Roosevelt’s description of December 7th as “a date which will live in infamy” shape the tone of his address?",
-      "watch_for": "Notice the phrase “date which will live in infamy” and its placement at the start of the speech.",
+      "prompt": "How does Roosevelt's interruption of his opening announcement with the phrase \"a date which will live in infamy\" create an immediate tone of moral outrage?",
+      "watch_for": "Pay attention to the em-dashes in the opening sentence and how the word \"infamy\" contrasts with the factual date and military details around it.",
       "target_clue": "Yesterday, December 7th, 1941—a date which will live in infamy—the United States of America was suddenly and deliberately attacked by naval and air forces of the Empire of Japan.",
-      "coaching_guidance": "Guide the student to see how labeling the day as infamy signals moral condemnation and historic weight.",
+      "coaching_guidance": "Point out that the em-dashes set off \"a date which will live in infamy\" right between the calendar date and the factual report of the attack. Guide the student to explain how \"infamy\" means lasting disgrace or evil, turning a factual announcement into a moral condemnation before the sentence even finishes.",
       "grading": {
-        "core_idea": "Calling the date ‘infamy’ frames the attack as a disgraceful, shocking act, creating a tone of moral outrage.",
+        "core_idea": "By using em-dashes to insert \"infamy\" - a word meaning lasting disgrace and evil - into the factual opening sentence, Roosevelt judges the attack as an unforgivably shameful act from the very start.",
         "accept_ideas": [
-          "It condemns the attack as a disgraceful event, heightening moral outrage.",
-          "The label casts the day as a shameful moment in history, setting a condemnatory tone.",
-          "By calling it ‘infamy,’ Roosevelt signals that the attack is a moral outrage."
+          "Inserting the loaded word \"infamy\" right after the date shifts the opening from a neutral timeline into a judgment of lasting disgrace.",
+          "The parenthetical phrase frames the assault as a shameful, dishonorable crime in history rather than an ordinary military event.",
+          "Setting off \"infamy\" with dashes forces listeners to view the sudden, deliberate attack as morally disgraceful before hearing the rest of the report."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "value-laden label",
+            "label": "judgment of lasting disgrace",
             "terms": [
-              "infamy",
               "disgrace",
-              "outrage",
-              "shocking"
+              "shame",
+              "shameful",
+              "condemn",
+              "evil",
+              "dishonor",
+              "judge",
+              "evaluative"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "suddenly",
-              "deliberately",
-              "attacked",
+              "December",
+              "1941",
               "naval",
               "air",
-              "forces"
+              "forces",
+              "Empire"
             ],
-            "note": "These details describe the attack but do not explain the tonal effect of the ‘infamy’ label."
+            "note": "These factual details identify when and how Japan attacked, but they do not explain how the phrase \"a date which will live in infamy\" builds moral outrage."
           }
         ],
         "not_required": [
-          "the specific mention of naval and air forces",
-          "the exact calendar date"
+          "the exact greeting to the Vice President, Speaker, and Congress",
+          "naming both naval and air forces of the Empire of Japan"
         ],
-        "confirm": "The infamy label casts the attack as a disgrace, setting a tone of outrage.",
-        "miss_explanation": "By calling the day ‘infamy,’ Roosevelt condemns the attack and establishes a tone of moral outrage."
+        "confirm": "The em-dashes drop a harsh moral judgment of lasting disgrace right into the factual opening, framing the attack as shameful immediately.",
+        "miss_explanation": "Calling December 7th a date of \"infamy\" inserts a judgment of lasting disgrace into a factual report, turning the opening into a moral condemnation."
       },
       "two_choices": {
-        "prompt": "Which interpretation best reflects the effect of calling the date ‘infamy’?",
+        "prompt": "Which explanation best shows how the phrase \"a date which will live in infamy\" creates a tone of moral outrage?",
         "options": [
           {
             "key": "A",
-            "text": "It condemns the attack as a disgraceful act, heightening moral outrage."
+            "text": "It uses an evaluative word meaning lasting disgrace right inside a factual report, framing the attack as a shameful act from the start."
           },
           {
             "key": "B",
-            "text": "It simply notes the calendar date without any judgment."
+            "text": "It emphasizes that the calendar date itself will be carefully recorded in future history books alongside the military branches involved."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A directly links the label ‘infamy’ to condemnation and outrage, which matches the passage.",
-        "why_wrong": "Option B ignores the evaluative language that Roosevelt uses."
+        "why_right": "Option A accurately explains that inserting an evaluative term for lasting disgrace turns a factual statement into immediate moral condemnation.",
+        "why_wrong": "Option B treats the phrase as a neutral prediction about historical record-keeping rather than a moral judgment."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "What purpose does the repeated use of the word “deliberately” serve in the passage?",
-      "watch_for": "Find the two sentences that contain ‘deliberately’ and consider why they are paired.",
+      "prompt": "How does Roosevelt's repetition of the word \"deliberately\" across these two sentences strengthen his claim that Japan acted in calculated bad faith?",
+      "watch_for": "Notice what each sentence connects to \"deliberately\": first the travel distance to Hawaii, and then Japan's actions \"during the intervening time.\"",
       "target_clue": "It will be recorded that the distance of Hawaii from Japan makes it obvious that the attack was deliberately planned many days or even weeks ago. During the intervening time the Japanese Government has deliberately sought to deceive the United States by false statements and expressions of hope for continued peace.",
-      "coaching_guidance": "Guide the student to link the repetition to emphasis on planning and deception.",
+      "coaching_guidance": "Guide the student to connect both uses of \"deliberately\" across the two adjacent sentences: the first points to geographic distance as proof of weeks of advance planning, and the second highlights false peace statements made during that exact waiting period.",
       "grading": {
-        "core_idea": "Repeating ‘deliberately’ stresses that the attack was premeditated and that Japan intentionally misled the United States.",
+        "core_idea": "Repeating \"deliberately\" links Japan's weeks of advance military planning across the Pacific to its false promises of peace during that same time, showing intentional deception rather than a sudden impulse.",
         "accept_ideas": [
-          "The repetition underscores that Japan acted with forethought and deceit.",
-          "By using ‘deliberately’ twice, Roosevelt highlights intentional planning and deception.",
-          "The word’s repetition signals that the assault was a calculated, purposeful act."
+          "The first sentence uses distance to prove the attack was planned weeks ahead, while the second shows Japan was simultaneously lying with false peace talks.",
+          "By pairing intentional planning with intentional deception during the intervening weeks, Roosevelt shows Japan's peaceful statements were a planned cover-up.",
+          "The repeated adverb ties the long preparation time to Japan's dishonest expressions of hope for peace, proving the assault and diplomacy were a coordinated scheme."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "emphasis on premeditation",
+            "label": "advance planning",
             "terms": [
-              "deliberately",
-              "planned",
-              "deceive",
+              "plan",
+              "ahead",
+              "weeks",
+              "prepar",
+              "premeditat"
+            ]
+          },
+          {
+            "label": "simultaneous deception",
+            "terms": [
+              "deceiv",
+              "decept",
               "false",
-              "hope"
+              "lie",
+              "lying",
+              "dishonest",
+              "cover",
+              "pretend"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "distance",
               "Hawaii",
-              "Japan",
-              "obvious"
+              "distance",
+              "Pacific",
+              "recorded"
             ],
-            "note": "The geographic observation is factual but does not explain the rhetorical purpose of the repeated word."
+            "note": "These factual details appear in the passage, but citing them alone does not explain how linking planning and false peace talks proves bad faith."
           }
         ],
         "not_required": [
-          "the phrase “many days or even weeks ago”",
-          "the mention of “expressions of hope for continued peace”"
+          "whether the planning took days or weeks",
+          "the specific phrase \"expressions of hope for continued peace\""
         ],
-        "confirm": "The repetition underscores intentional planning and deception.",
-        "miss_explanation": "By repeating ‘deliberately,’ Roosevelt highlights that the attack was pre-planned and that Japan acted with intentional deceit."
+        "confirm": "Linking weeks of advance planning to false peace statements during the same period proves Japan's actions were coordinated deception.",
+        "miss_explanation": "Repeating \"deliberately\" connects the weeks of advance planning required by Hawaii's distance to the false peace statements Japan made during that exact waiting period."
       },
       "two_choices": {
-        "prompt": "Which reading best captures the purpose of the repeated word “deliberately”?",
+        "prompt": "Which explanation best captures how repeating \"deliberately\" strengthens Roosevelt's claim of calculated bad faith?",
         "options": [
           {
             "key": "A",
-            "text": "The repetition is merely stylistic, adding rhythm but no substantive meaning."
+            "text": "It reminds Congress that the long geographic distance between Hawaii and Japan made diplomatic communication slow and difficult to manage."
           },
           {
             "key": "B",
-            "text": "The repetition underscores that Japan’s attack was intentionally planned and that its government sought to deceive the United States."
+            "text": "It links weeks of advance military planning directly to Japan's false peace statements during that same period, proving intentional deception."
           }
         ],
         "correct_key": "B",
-        "why_right": "Option B correctly identifies the rhetorical effect of emphasizing premeditation and deception.",
-        "why_wrong": "Option A treats the repetition as decorative rather than purposeful."
+        "why_right": "Option B shows how the repetition connects advance planning with false diplomacy during the intervening time to prove intentional deceit.",
+        "why_wrong": "Option A misreads why Roosevelt mentions Hawaii's distance; he cites it to prove advance planning, not communication delays."
       }
     },
     {
@@ -218,28 +235,40 @@
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "In the concluding section, how does Roosevelt’s language about “righteous might” and “absolute victory” function?",
-      "watch_for": "Identify the moral adjectives and the promise of victory.",
+      "prompt": "In the opening of Part 3, how does pairing the phrase \"righteous might\" with \"absolute victory\" rally the nation for a potentially long war?",
+      "watch_for": "Look closely at the contrast in the second sentence between \"No matter how long it may take\" and the certainty of the closing words.",
       "target_clue": "But always will our whole nation remember the character of the onslaught against us. No matter how long it may take us to overcome this premeditated invasion, the American people in their righteous might will win through to absolute victory.",
-      "coaching_guidance": "Guide the student to interpret the moral framing as a rallying call.",
+      "coaching_guidance": "Guide the student to notice how \"No matter how long it may take\" acknowledges a hard, prolonged struggle, while \"righteous might\" frames American strength as morally just and \"absolute victory\" promises complete, certain success.",
       "grading": {
-        "core_idea": "He uses moral language to portray the war as a just cause that will inevitably lead to victory, motivating the nation.",
+        "core_idea": "By framing American power as morally just and promising complete, certain triumph even if overcoming the invasion takes a long time, Roosevelt turns a hard struggle into a noble cause with an assured ending.",
         "accept_ideas": [
-          "The phrasing casts the conflict as morally right and destined to succeed, urging collective resolve.",
-          "By invoking ‘righteous might’ and ‘absolute victory,’ Roosevelt frames the fight as a just battle that will be won.",
-          "The moral diction presents the war as a righteous undertaking with an assured triumph."
+          "Portraying the nation's strength as morally good casts the fight as a noble cause, while promising total success reassures listeners no matter how difficult the war becomes.",
+          "Pairing moral justice with the certainty of total triumph motivates Americans to endure a difficult fight because their cause is noble and success is guaranteed.",
+          "Even while admitting the struggle may take a long time, Roosevelt presents the American side as morally just and bound to win completely."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "moral rallying language",
+            "label": "moral justification",
             "terms": [
-              "righteous",
-              "victory",
-              "onslaught",
-              "character",
-              "will win",
-              "absolute"
+              "moral",
+              "just",
+              "noble",
+              "virtu",
+              "ethic",
+              "good"
+            ]
+          },
+          {
+            "label": "certainty of complete triumph",
+            "terms": [
+              "certain",
+              "assured",
+              "guarant",
+              "bound",
+              "total",
+              "complete",
+              "triumph"
             ]
           }
         ],
@@ -248,35 +277,35 @@
             "terms": [
               "premeditated",
               "invasion",
-              "overcome",
-              "long",
-              "take"
+              "remember",
+              "character",
+              "onslaught"
             ],
-            "note": "These describe the difficulty of the conflict but do not explain the moral framing."
+            "note": "These details describe Japan's attack and the nation's memory of it, but they do not explain how \"righteous might\" and \"absolute victory\" inspire endurance."
           }
         ],
         "not_required": [
-          "the exact length of time it may take to overcome the invasion",
-          "the specific description of the onslaught’s character"
+          "repeating the exact phrase \"our whole nation\"",
+          "the later statement about \"unbounding determination\""
         ],
-        "confirm": "The moral language frames the conflict as just and destined to succeed.",
-        "miss_explanation": "By invoking ‘righteous might’ and ‘absolute victory,’ Roosevelt casts the war as a moral battle that the nation will inevitably win."
+        "confirm": "Presenting American force as morally just and guaranteeing total triumph inspires endurance even through a long struggle.",
+        "miss_explanation": "Even while acknowledging the fight may take a long time, Roosevelt rallies listeners by casting American strength as morally just and promising complete, certain triumph."
       },
       "two_choices": {
-        "prompt": "Which description best captures the function of the moral language in this passage?",
+        "prompt": "Which reading best explains how \"righteous might\" and \"absolute victory\" rally the nation for a long struggle?",
         "options": [
           {
             "key": "A",
-            "text": "He describes the conflict in neutral, strategic terms."
+            "text": "They reassure Congress that the military invasion will be defeated quickly with little sacrifice from ordinary citizens."
           },
           {
             "key": "B",
-            "text": "He emphasizes moral righteousness and inevitable triumph to inspire the nation."
+            "text": "They portray American power as morally just and guarantee total success, inspiring endurance even if the war takes years."
           }
         ],
         "correct_key": "B",
-        "why_right": "Option B reflects the passage’s use of ‘righteous might’ and ‘absolute victory’ as a rallying appeal.",
-        "why_wrong": "Option A ignores the explicit moral framing."
+        "why_right": "Option B captures both the moral framing and the promise of total triumph that encourage endurance through a long war.",
+        "why_wrong": "Option A misses Roosevelt's explicit warning, \"No matter how long it may take,\" which prepares citizens for a prolonged fight rather than an easy one."
       }
     },
     {

@@ -23,33 +23,45 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "What effect does the opening sentence about the sky have on the reader’s sense of the men’s situation?",
-      "watch_for": "Notice the contrast between what the men can see and what remains unknown right at the start of Part 1.",
-      "target_clue": "NONE of them knew the color of the sky.",
-      "coaching_guidance": "Guide the student to notice that the line isolates the crew’s knowledge to the sea itself, leaving the larger world vague. If they only mention the sky or only mention the sea, prompt them to connect the two ideas.",
+      "prompt": "In the opening lines, how does Crane use the contrast between the sky and the waves to create a sense of isolation and immediate danger?",
+      "watch_for": "Look at what the men's eyes are fastened on right after the narrator says they do not know the color of the sky.",
+      "target_clue": "NONE of them knew the color of the sky. Their eyes glanced level, and were fastened upon the waves that swept toward them. ... all of the men knew the colors of the sea.",
+      "coaching_guidance": "Guide the student to explain how pairing 'NONE of them knew the color of the sky' with their eyes being 'fastened upon the waves' shows the crew's world has shrunk to the threat right in front of them. If they mention only the sky or only the waves, prompt them to explain what the contrast reveals about where the men's attention is trapped.",
       "grading": {
-        "core_idea": "The line highlights the crew’s uncertainty and isolation by showing they know the sea but not the sky.",
+        "core_idea": "By showing that the men cannot look up from the incoming waves long enough to notice what is overhead, Crane shrinks their world to the immediate threat of the sea.",
         "accept_ideas": [
-          "It stresses that the men are focused on the immediate sea and remain unaware of the broader environment.",
-          "It creates a feeling of limited knowledge, underscoring their vulnerability.",
-          "It shows they are surrounded by danger they cannot fully comprehend."
+          "Their eyes are locked level on the water while the sky stays unseen, showing they are completely hemmed in by the ocean.",
+          "Because they know every color of the sea yet remain unaware of the sky, the contrast shows that survival forces all their attention onto the water.",
+          "Keeping their gaze fastened on the water instead of looking up emphasizes how trapped and focused on the sea they are."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "what the men do not know",
+            "label": "not looking up or unaware of what is overhead",
             "terms": [
-              "unknown",
-              "color"
+              "look up",
+              "looking up",
+              "unseen",
+              "unaware",
+              "overhead",
+              "above",
+              "cannot see",
+              "do not know"
             ]
           },
           {
-            "label": "what the men do know",
+            "label": "gaze locked on the water and narrowed world",
             "terms": [
-              "sea",
-              "waves",
-              "hue",
-              "color"
+              "locked",
+              "fastened",
+              "level",
+              "attention",
+              "focus",
+              "focused",
+              "shrinks",
+              "hemmed",
+              "trapped",
+              "survival"
             ]
           }
         ],
@@ -60,31 +72,39 @@
               "squatted",
               "gunwale"
             ],
-            "note": "The cook’s action appears later in Part 1 but does not answer the question about the opening sentence."
+            "note": "The cook squatting by the six inches of gunwale is a real detail later in Part 1, but it does not explain how the opening contrast works."
+          },
+          {
+            "terms": [
+              "bath-tub",
+              "abrupt",
+              "froth-top"
+            ],
+            "note": "The comparison to a bath-tub and the froth-tops appears in the second paragraph of Part 1 rather than the opening contrast."
           }
         ],
         "not_required": [
-          "the exact number of men in the boat",
-          "the specific shade of the waves"
+          "the specific slate and white colors of the waves",
+          "the cook's remark about a narrow clip"
         ],
-        "confirm": "The line shows the crew’s limited view, knowing only the sea while the sky stays unknown.",
-        "miss_explanation": "By stating they don’t know the sky’s color, Crane isolates their perception to the immediate ocean, heightening the sense of uncertainty."
+        "confirm": "Crane pairs their unseen sky with their eyes locked level on the waves to show their world has narrowed to the sea.",
+        "miss_explanation": "Notice that the men clearly see the colors of the waves; their ignorance of the sky comes from keeping their eyes fastened level on the water, shrinking their world to the immediate threat."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — what does the opening sentence accomplish?",
+        "prompt": "Weigh these two readings - how does the opening contrast create that sense of isolation and danger?",
         "options": [
           {
             "key": "A",
-            "text": "It emphasizes the crew’s focus on immediate danger and their ignorance of the larger surroundings."
+            "text": "It shows the men's eyes are locked so tightly on the incoming waves that the sky above disappears from their awareness."
           },
           {
             "key": "B",
-            "text": "It indicates the men are indifferent to the sky because they are happy with their situation."
+            "text": "It suggests the men are lost in a dark night storm where heavy clouds hide both the sky and the horizon."
           }
         ],
         "correct_key": "A",
-        "why_right": "The sentence explicitly says they know the sea but not the sky, underscoring limited perception.",
-        "why_wrong": "Option B misreads the tone; the passage conveys uncertainty, not happiness."
+        "why_right": "The narrator says their eyes 'glanced level, and were fastened upon the waves,' showing their focus is trapped on the water rather than blocked by darkness.",
+        "why_wrong": "The men clearly see the slate and white colors of the waves and the jagged horizon, so their ignorance of the sky comes from staring at the sea, not darkness."
       }
     },
     {

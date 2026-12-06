@@ -163,33 +163,41 @@
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "What word does the narrator repeat several times in the same sentence, and what effect does that repetition create?",
-      "watch_for": "Locate the clause where the narrator mentions the word multiple times in a row.",
+      "prompt": "How does the narrator's repetition of \"cautiously\" in this sentence show his obsessive focus on his own carefulness?",
+      "watch_for": "Notice how many times the narrator uses the same word in one sentence and what he adds in the middle of repeating it.",
       "target_clue": "cautiously—oh, so cautiously—cautiously (for the hinges creaked)—",
-      "coaching_guidance": "Students should identify the repeated word and explain that the repetition stresses the narrator’s obsessive attention to carefulness.",
+      "coaching_guidance": "Guide students to explain how saying \"cautiously\" three times in a row - and interrupting himself with \"oh, so cautiously\" - exaggerates his care and shows he is fixated on proving how carefully he acted.",
       "grading": {
-        "core_idea": "The narrator repeats “cautiously” to emphasize his obsessive concern for being careful.",
+        "core_idea": "Saying \"cautiously\" three times in a row, along with adding \"oh, so cautiously,\" exaggerates how careful he is and shows he cannot stop dwelling on his own control.",
         "accept_ideas": [
-          "He repeats ‘cautiously’ to underline how careful he is.",
-          "The repeated word shows his fixation on being careful.",
-          "Repeating ‘cautiously’ stresses his obsessive attention to caution."
+          "Repeating the word three times and adding \"oh, so\" makes his carefulness sound extreme, showing he is fixated on every tiny movement.",
+          "Instead of saying it once, he says it three times in one sentence to stress and brag about how carefully he handled the creaking lantern.",
+          "Piling up the same word with \"oh, so\" slows the moment down and shows his mind is stuck on proving how careful he was."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the repeated word",
+            "label": "how the repetition is built in the sentence",
             "terms": [
-              "cautiously"
+              "three",
+              "oh, so",
+              "row",
+              "once",
+              "pile"
             ]
           },
           {
-            "label": "the purpose of the repetition",
+            "label": "how that pattern shows obsessive carefulness",
             "terms": [
-              "emphasize",
+              "exaggerat",
+              "dwell",
+              "fixat",
+              "extreme",
+              "brag",
+              "stuck",
+              "control",
               "stress",
-              "highlight",
-              "obsess",
-              "careful"
+              "prov"
             ]
           }
         ],
@@ -199,31 +207,31 @@
               "I moved it slowly—very, very slowly",
               "I undid the lantern"
             ],
-            "note": "These details appear nearby but do not involve the repeated word “cautiously”."
+            "note": "These details appear in Part 2, but they do not explain how repeating \"cautiously\" reveals his obsession."
           }
         ],
         "not_required": [
-          "The reason the hinges creaked",
-          "The exact time of midnight"
+          "How long it took to put his head inside",
+          "Which night of the seven nights this happened"
         ],
-        "confirm": "He repeats ‘cautiously’ to stress his obsessive carefulness.",
-        "miss_explanation": "The passage’s triple use of ‘cautiously’ highlights the narrator’s fixation on being careful, reinforcing his unreliable self-presentation."
+        "confirm": "Yes - repeating \"cautiously\" three times with \"oh, so\" exaggerates his carefulness and shows his fixation on control.",
+        "miss_explanation": "Saying \"cautiously\" once would describe opening the lantern, so repeating it three times with \"oh, so\" exaggerates his carefulness and exposes his fixation."
       },
       "two_choices": {
-        "prompt": "What does the triple use of the word reveal about the narrator?",
+        "prompt": "How does the triple repetition of \"cautiously\" create that sense of obsession?",
         "options": [
           {
             "key": "A",
-            "text": "It underscores his obsessive focus on being careful."
+            "text": "Saying it three times with \"oh, so\" exaggerates his care and shows he is fixated on proving his control."
           },
           {
             "key": "B",
-            "text": "It shows he is indifferent to the details of his actions."
+            "text": "Adding the creaking hinges beside the word shows he hurried through the doorway so he would not get caught."
           }
         ],
         "correct_key": "A",
-        "why_right": "The repetition directly signals an obsessive emphasis on caution.",
-        "why_wrong": "Option B contradicts the clear emphasis created by the repetition."
+        "why_right": "Repeating the word three times with \"oh, so\" magnifies his carefulness and reveals his fixation on control.",
+        "why_wrong": "Option B misreads the scene; the narrator boasts about moving slowly and carefully rather than hurrying."
       }
     },
     {

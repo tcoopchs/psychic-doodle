@@ -23,40 +23,47 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "What mood does the opening poem create, and which words in the poem signal that mood?",
-      "watch_for": "Look at the adjectives and images in the poem at the start of Part 1 for clues about the feeling it evokes.",
+      "prompt": "How do the imagery and word choices in the opening poem create a restless, wild mood?",
+      "watch_for": "Notice what the speaker says is waking up and straining against limits in the four lines of the poem.",
       "target_clue": "Old longings nomadic leap, Chafing at custom's chain; Again from its brumal sleep Wakens the ferine strain.",
-      "coaching_guidance": "Both the overall mood and the specific signal words matter. If a student mentions only one, mark partial and prompt them to note the other half.",
+      "coaching_guidance": "Guide students to explain how specific words in the poem - such as \"nomadic\" (wandering), \"chafing at custom's chain\" (resisting tame limits), and \"ferine\" (wild) waking from \"brumal\" (winter) sleep - create the sense of pent-up wildness. Do not accept just repeating \"restless\" or \"wild\" without pointing to how the poem's language builds that feeling.",
       "grading": {
-        "core_idea": "The poem sets a restless, wild mood, signaled by words such as “nomadic,” “ferine,” “brumal,” and “chafing.”",
+        "core_idea": "The poem builds that mood by pairing wandering, animal-like terms such as \"nomadic\" and \"ferine\" with the image of old instincts \"chafing at custom's chain\" and waking from \"brumal\" sleep.",
         "accept_ideas": [
-          "It conveys a restless, untamed feeling; words like “nomadic” and “ferine” show that.",
-          "The mood is wild and uneasy, indicated by “brumal” and “chafing.”",
-          "A primitive, restless tone is created, highlighted by “nomadic” and “ferine.”"
+          "Words like \"nomadic\" and \"ferine\" suggest untamed wandering, while \"chafing at custom's chain\" shows frustration with being held back by civilized rules.",
+          "The poet shows instincts waking from winter (\"brumal\") sleep and leaping against \"custom's chain,\" which makes the scene feel tense and ready to break free.",
+          "By describing \"old longings\" that leap and chafe against a chain, along with the \"ferine\" strain waking up, the poem conveys a strong urge to escape domestic control."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the mood created (restless, wild, primitive)",
-            "terms": [
-              "restless",
-              "wild",
-              "untamed",
-              "primitive",
-              "uneasy"
-            ]
-          },
-          {
-            "label": "the words that signal the mood",
+            "label": "specific wild or wandering language (e.g., nomadic, ferine, brumal, longings)",
             "terms": [
               "nomadic",
               "ferine",
               "brumal",
+              "longings",
+              "wandering",
+              "untamed",
+              "wildness",
+              "primitive"
+            ]
+          },
+          {
+            "label": "resisting limits or awakening (e.g., chafing, chain, leap, wakens)",
+            "terms": [
               "chafing",
+              "chain",
               "leap",
-              "Old longings",
-              "sleep",
-              "strain"
+              "wakens",
+              "waking",
+              "wake",
+              "break free",
+              "escape",
+              "restraint",
+              "limits",
+              "held back",
+              "resisting"
             ]
           }
         ],
@@ -66,33 +73,33 @@
               "yellow metal",
               "steamship",
               "Northland",
-              "dogs"
+              "San Diego"
             ],
-            "note": "These appear later in Part 1 but do not answer the mood question."
+            "note": "These details appear later in Part 1 and explain the gold rush rather than how the opening poem's language works."
           }
         ],
         "not_required": [
-          "Identifying the speaker of the poem",
-          "Explaining the poem’s meter"
+          "Defining \"brumal\" as wintery if the student already explains the awakening image",
+          "Identifying the poem's rhyme scheme or meter"
         ],
-        "confirm": "The poem creates a restless, wild mood, signaled by words like “nomadic” and “ferine.”",
-        "miss_explanation": "The opening poem’s language evokes a primitive, uneasy feeling, shown by terms such as “nomadic,” “brumal,” and “ferine.”"
+        "confirm": "Exact: the poem pairs words like \"nomadic\" and \"ferine\" with the image of instincts waking and \"chafing at custom's chain.\"",
+        "miss_explanation": "Look at how the poem's language works: words like \"nomadic\" and \"ferine\" point to wild instincts, while \"leap,\" \"chafing at custom's chain,\" and waking from \"brumal sleep\" show an urge to break free from tame limits."
       },
       "two_choices": {
-        "prompt": "Which reading best captures the poem’s effect?",
+        "prompt": "Which explanation best shows how the poem's language creates that mood?",
         "options": [
           {
             "key": "A",
-            "text": "It sets a restless, wild mood, shown by words like “nomadic” and “ferine.”"
+            "text": "It pairs wild, wandering words like \"nomadic\" and \"ferine\" with the image of instincts waking and \"chafing at custom's chain.\""
           },
           {
             "key": "B",
-            "text": "It creates a nostalgic, domestic mood, recalling a dog's comfortable loyalty to home and custom."
+            "text": "It uses cold winter imagery and quiet sleep to suggest that ancient habits have faded away under daily routine."
           }
         ],
         "correct_key": "A",
-        "why_right": "The poem uses words such as “nomadic,” “brumal,” and “ferine” to convey a restless, wild feeling.",
-        "why_wrong": "The poem actually describes 'chafing at custom's chain' and awakening a 'ferine' (wild) strain, signaling restlessness rather than domestic comfort."
+        "why_right": "Words like \"nomadic\" and \"ferine\" evoke untamed instincts, while \"chafing at custom's chain\" and waking from sleep show those instincts straining to break free.",
+        "why_wrong": "The poem does not say ancient habits have faded; instead, it says old longings \"leap,\" \"chafe\" against custom's chain, and waken from winter sleep."
       }
     },
     {
