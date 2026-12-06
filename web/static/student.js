@@ -17,8 +17,8 @@
 
   let appConfig = { app_env: "dev", show_inspector: true, bands: [], skills: [] };
   let catalogLessons = [];
-  let selectedBand = null;
-  let selectedSkill = "";
+  let selectedBand = 4;
+  let selectedSkill = "vocab";
   let includeLegacy = false;
 
   let stateToken = null;
@@ -111,18 +111,10 @@
   function renderBandAndSkillFilters() {
     const bandBar = document.getElementById("bandFilterBar");
     bandBar.innerHTML = "";
-    const allB = document.createElement("button");
-    allB.type = "button";
-    allB.className = "chip-btn" + (selectedBand === null ? " active" : "");
-    allB.textContent = "All Bands";
-    allB.addEventListener("click", () => {
-      selectedBand = null;
-      renderBandAndSkillFilters();
-      renderLessonGrid();
-    });
-    bandBar.appendChild(allB);
-
     const bands = [...new Set(catalogLessons.map((l) => l.target_grade))].sort((a, b) => a - b);
+    if (bands.length && !bands.includes(selectedBand)) {
+      selectedBand = bands.includes(4) ? 4 : bands[0];
+    }
     for (const b of bands) {
       const btn = document.createElement("button");
       btn.type = "button";
@@ -138,18 +130,12 @@
 
     const skillBar = document.getElementById("skillFilterBar");
     skillBar.innerHTML = "";
-    const allS = document.createElement("button");
-    allS.type = "button";
-    allS.className = "chip-btn" + (selectedSkill === "" ? " active" : "");
-    allS.textContent = "All Skills";
-    allS.addEventListener("click", () => {
-      selectedSkill = "";
-      renderBandAndSkillFilters();
-      renderLessonGrid();
-    });
-    skillBar.appendChild(allS);
-
-    for (const sk of appConfig.skills || []) {
+    const skills = appConfig.skills || [];
+    const skillIds = skills.map((s) => s.id);
+    if (skillIds.length && !skillIds.includes(selectedSkill)) {
+      selectedSkill = skillIds.includes("vocab") ? "vocab" : skillIds[0];
+    }
+    for (const sk of skills) {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "chip-btn" + (selectedSkill === sk.id ? " active" : "");
@@ -171,9 +157,10 @@
       if (selectedSkill && l.skill !== selectedSkill) return false;
       return true;
     });
+    const skillObj = (appConfig.skills || []).find((s) => s.id === selectedSkill);
+    const skillLabel = skillObj ? skillObj.name : selectedSkill;
     document.getElementById("catalogStats").textContent =
-      `Showing ${filtered.length} of ${catalogLessons.length} starting lessons` +
-      (selectedBand !== null ? ` in Band ${selectedBand}` : " (Lesson 1 across Bands 4–12)");
+      `Band ${selectedBand} · ${skillLabel} (${filtered.length} ${filtered.length === 1 ? "starting lesson" : "starting lessons"})`;
 
     for (const item of filtered) {
       const card = document.createElement("div");
@@ -407,7 +394,7 @@
       const note = document.createElement("div");
       note.style.marginTop = "6px";
       note.style.fontSize = "0.88rem";
-      note.textContent = "Ask your teacher for a launch link, or start Lesson 1 of a band below.";
+      note.textContent = "Ask your teacher for a launch link, or start a band and skill lesson below.";
       box.appendChild(note);
     } else if (status === "held") {
       const note = document.createElement("div");

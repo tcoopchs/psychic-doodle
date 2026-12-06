@@ -62,25 +62,35 @@ class TestWebServer(unittest.TestCase):
         student_js = self.client.get("/static/student.js")
         self.assertEqual(student_js.status_code, 200)
         self.assertEqual(student_js.headers.get("cache-control"), "no-cache")
+        self.assertIn("let selectedBand = 4;", student_js.text)
+        self.assertIn('let selectedSkill = "vocab";', student_js.text)
+        self.assertNotIn("All Bands", student_js.text)
+        self.assertNotIn("All Skills", student_js.text)
         self.assertEqual(self.client.get("/teacher").status_code, 200)
 
         cat = self.client.get("/api/catalog").json()
-        self.assertEqual(len(cat["lessons"]), 9)
+        self.assertEqual(len(cat["lessons"]), 54)
         self.assertTrue(cat["starting_only"])
-        self.assertTrue(all(item["rung_seq"] == 1 for item in cat["lessons"]))
+        pairs = {(item["target_grade"], item["skill"]) for item in cat["lessons"]}
+        self.assertEqual(len(pairs), 54)
+        self.assertTrue(all(1 <= item["rung_seq"] <= 6 for item in cat["lessons"]))
         cat_full = self.client.get("/api/catalog?starting_only=0").json()
         self.assertEqual(len(cat_full["lessons"]), 108)
         cat_all = self.client.get("/api/catalog?starting_only=0&include_legacy=1").json()
         self.assertEqual(len(cat_all["lessons"]), 114)
 
     def test_full_student_lesson_gating_and_next_day_progression(self):
-        # Direct start of Lessons 2-12 without a launch token is rejected (403)
-        blocked = self.client.post("/api/start", json={"lesson_id": "vocab_band_4_1_0103"})
+        # Direct start of Wave 2 follow-up lessons without a launch token is rejected (403)
+        blocked = self.client.post("/api/start", json={"lesson_id": "vocab_band_4_2_0108"})
         self.assertEqual(blocked.status_code, 403)
-        blocked_b6 = self.client.post("/api/start", json={"lesson_id": "vocab_band_6_1_0102"})
+        blocked_b6 = self.client.post("/api/start", json={"lesson_id": "vocab_band_6_2_0108"})
         self.assertEqual(blocked_b6.status_code, 403)
 
-        # Direct start of Lesson 1 of any band succeeds
+        # Direct start of the 1st lesson for any (band, skill) succeeds (e.g. Band 4 vocab & Band 4 craft)
+        start_vocab = self.client.post("/api/start", json={"lesson_id": "vocab_band_4_1_0103"})
+        self.assertEqual(start_vocab.status_code, 200)
+        self.assertEqual(start_vocab.json()["phase"], "READY")
+
         start = self.client.post("/api/start", json={"lesson_id": "craft_and_perspective_band_4_1_0101"}).json()
         self.assertEqual(start["phase"], "READY")
         self.assertEqual(start["revealed_passages"], [])

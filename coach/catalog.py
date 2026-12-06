@@ -93,12 +93,17 @@ class LessonCatalog:
         self._by_id: dict[str, CatalogEntry] = {}
         self._rungs: dict[int, dict[int, CatalogEntry]] = {}
         self._by_band: dict[int, list[CatalogEntry]] = {}
+        self._starting_by_band_skill: dict[tuple[int, str], CatalogEntry] = {}
 
         for entry in sorted(entries, key=lambda e: (e.target_grade, e.is_legacy, e.rung_seq or 999, e.lesson_id)):
             self._by_id[entry.lesson_id] = entry
             self._by_band.setdefault(entry.target_grade, []).append(entry)
             if not entry.is_legacy and entry.rung_seq is not None:
                 self._rungs.setdefault(entry.target_grade, {})[entry.rung_seq] = entry
+                self._starting_by_band_skill.setdefault((entry.target_grade, entry.skill), entry)
+        self._starting_ids: frozenset[str] = frozenset(
+            e.lesson_id for e in self._starting_by_band_skill.values()
+        )
 
     @classmethod
     def from_dir(
@@ -188,6 +193,14 @@ class LessonCatalog:
 
     def get(self, lesson_id: str) -> dict[str, Any]:
         return self.get_entry(lesson_id).lesson
+
+    def starting_lesson_ids(self) -> frozenset[str]:
+        """IDs of the 1st (lowest rung_seq) lesson for each (band, skill) pair."""
+        return self._starting_ids
+
+    def is_starting_lesson(self, lesson_id: str) -> bool:
+        """Return True if lesson_id is the first lesson for its (band, skill) pair."""
+        return lesson_id in self._starting_ids
 
     def rung_length_for_band(self, band: int) -> int:
         slots = self._rungs.get(band)

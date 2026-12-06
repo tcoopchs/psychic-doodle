@@ -52,6 +52,18 @@ class TestLessonCatalog(unittest.TestCase):
         self.assertEqual(len(full_list), 114)
         self.assertTrue(all(not item["is_legacy"] for item in default_list))
 
+    def test_starting_lessons_are_first_per_band_and_skill(self):
+        cat = LessonCatalog.from_dir(REPO_ROOT / "lessons")
+        starting = cat.starting_lesson_ids()
+        self.assertEqual(len(starting), 54)
+        for band in range(4, 13):
+            for seq in range(1, 13):
+                entry = cat.lesson_for_slot(band, seq)
+                if seq <= 6:
+                    self.assertTrue(cat.is_starting_lesson(entry.lesson_id))
+                else:
+                    self.assertFalse(cat.is_starting_lesson(entry.lesson_id))
+
     def test_parse_rung_seq(self):
         self.assertEqual(parse_rung_seq("vocab_band_4_1_0103"), 3)
         self.assertEqual(parse_rung_seq("text_structure_band_12_1_0112"), 12)

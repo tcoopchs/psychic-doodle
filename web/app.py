@@ -578,7 +578,10 @@ def create_app(
         allow_legacy = bool(include_legacy and rt.app_env != "production")
         entries = rt.catalog.list_entries(include_legacy=allow_legacy, band=band, skill=skill)
         if starting_only:
-            entries = [e for e in entries if e.get("is_legacy") or e.get("rung_seq") == 1]
+            entries = [
+                e for e in entries
+                if e.get("is_legacy") or rt.catalog.is_starting_lesson(e["lesson_id"])
+            ]
         return {
             "lessons": entries,
             "bands": rt.catalog.bands(include_legacy=allow_legacy),
@@ -629,12 +632,12 @@ def create_app(
                 entry = rt.catalog.get_entry(lesson_id)
                 if entry.is_legacy and rt.app_env == "production":
                     raise HTTPException(status_code=403, detail="Legacy demo lessons are disabled in production.")
-                if not entry.is_legacy and entry.rung_seq != 1:
+                if not entry.is_legacy and not rt.catalog.is_starting_lesson(entry.lesson_id):
                     raise HTTPException(
                         status_code=403,
                         detail=(
-                            "Lessons 2–12 require a completed exit ticket from a previous calendar day "
-                            "(or a teacher launch link). Choose Lesson 1 of any band to begin, or paste your exit ticket."
+                            "Follow-up lessons require a completed exit ticket from a previous calendar day "
+                            "(or a teacher launch link). Choose a starting lesson for your band and skill, or paste your exit ticket."
                         ),
                     )
                 raw_carry = str(body.get("carry") or "").strip()
