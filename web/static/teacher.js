@@ -195,10 +195,30 @@
     updateLessonOptions();
   }
 
+  function syncBaseUrlInputState() {
+    const sel = document.getElementById("backendSelect");
+    const urlInput = document.getElementById("backendBaseUrlInput");
+    const isLocalLlm = sel.value === "local-llm";
+    urlInput.disabled = !isLocalLlm;
+    if (!isLocalLlm) {
+      urlInput.value = "";
+    }
+  }
+
+  document.getElementById("backendSelect").addEventListener("change", syncBaseUrlInputState);
+
   function renderBackends(data) {
     document.getElementById("teacherBackendPill").textContent = `Coach: ${data.active.backend} (${data.active.model})`;
     document.getElementById("backendNote").textContent = data.note || "";
     document.getElementById("backendSelect").value = data.active.backend;
+    syncBaseUrlInputState();
+
+    const switchForm = document.getElementById("backendSwitchForm");
+    if (data.switching_enabled === false) {
+      switchForm.classList.add("hidden");
+    } else {
+      switchForm.classList.remove("hidden");
+    }
 
     const grid = document.getElementById("backendGrid");
     grid.innerHTML = "";

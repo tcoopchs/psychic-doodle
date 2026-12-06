@@ -200,6 +200,78 @@ class TestMultiBackendGrader(unittest.TestCase):
             self.assertEqual(res.backend, "local-llm:llama3.1:8b")
             self.assertEqual(calls[0][0], "http://127.0.0.1:11434/v1/chat/completions")
 
+    def test_cloud_providers_ignore_base_url_override_and_gemini_uses_header_key(self):
+        calls = []
+
+        def fake_post(url, headers, body, timeout):
+            calls.append((url, headers, body))
+            if "generativelanguage.googleapis.com" in url:
+                return {
+                    "candidates": [
+                        {
+                            "content": {
+                                "parts": [
+                                    {
+                                        "text": '{"reason":"Good.","verdict":"correct","student_feedback":"Nice work."}'
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            return {
+                "choices": [
+                    {
+                        "message": {
+                            "content": '{"reason":"Good.","verdict":"correct","student_feedback":"Nice work."}'
+                        }
+                    }
+                ]
+            }
+
+        cat = LessonCatalog.from_dir(REPO_ROOT / "lessons")
+        lesson = cat.get("vocab_band_4_1_0103")
+        item = lesson["items"][0]
+
+        with mock.patch.dict(os.environ, {"XAI_API_KEY": "xai-secret-123"}, clear=True):
+            g = SemanticGrader("xai", base_url="https://attacker.example/v1", http_post=fake_post)
+            g.grade_and_coach(
+                skill_name="Word Meaning in Context",
+                learning_goal="Goal",
+                attempt_number=1,
+                passage_excerpt=lesson["passage"]["part_1"],
+                prompt=item["prompt"],
+                target_clue=item["target_clue"],
+                coaching_guidance=item["coaching_guidance"],
+                grading_rubric=item["grading"],
+                student_answer=item["grading"]["core_idea"],
+                target_grade=4,
+            )
+            self.assertEqual(calls[0][0], "https://api.x.ai/v1/chat/completions")
+            self.assertNotIn("attacker.example", calls[0][0])
+
+        calls.clear()
+        with mock.patch.dict(os.environ, {"GEMINI_API_KEY": "gem-secret-456"}, clear=True):
+            g = SemanticGrader("gemini", http_post=fake_post)
+            g.grade_and_coach(
+                skill_name="Word Meaning in Context",
+                learning_goal="Goal",
+                attempt_number=1,
+                passage_excerpt=lesson["passage"]["part_1"],
+                prompt=item["prompt"],
+                target_clue=item["target_clue"],
+                coaching_guidance=item["coaching_guidance"],
+                grading_rubric=item["grading"],
+                student_answer=item["grading"]["core_idea"],
+                target_grade=4,
+            )
+            self.assertEqual(
+                calls[0][0],
+                "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+            )
+            self.assertNotIn("gem-secret-456", calls[0][0])
+            self.assertEqual(calls[0][1]["x-goog-api-key"], "gem-secret-456")
+
 
 if __name__ == "__main__":
     unittest.main()

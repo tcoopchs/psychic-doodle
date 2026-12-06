@@ -277,7 +277,9 @@ def _resolve_provider_model(provider: str, override: str | None = None) -> str:
 
 
 def _resolve_provider_base_url(provider: str, override: str | None = None) -> str:
-    if override and override.strip():
+    # Only local-llm may accept a runtime base_url override; cloud provider API keys
+    # must never be redirected away from their configured/official endpoint.
+    if provider == "local-llm" and override and override.strip():
         return override.strip()
     env_specific = {
         "xai": ("XAI_BASE_URL", "https://api.x.ai/v1"),
@@ -452,7 +454,7 @@ def _call_gemini_raw(
 ) -> tuple[str, str]:
     api_key = os.environ["GEMINI_API_KEY"]
     model = _resolve_provider_model("gemini", model_override)
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     body = {
         "systemInstruction": {"parts": [{"text": system_prompt}]},
         "contents": [{"role": "user", "parts": [{"text": json.dumps(payload, ensure_ascii=False)}]}],
@@ -463,7 +465,11 @@ def _call_gemini_raw(
             "responseSchema": response_schema,
         },
     }
-    resp = http_post(url, {"Content-Type": "application/json"}, body, 25)
+    headers = {
+        "Content-Type": "application/json",
+        "x-goog-api-key": api_key,
+    }
+    resp = http_post(url, headers, body, 25)
     return resp["candidates"][0]["content"]["parts"][0]["text"], f"gemini:{model}"
 
 

@@ -27,6 +27,7 @@ from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlparse
 
 import httpx
 from fastapi import FastAPI, HTTPException, Request, Response
@@ -57,6 +58,7 @@ TEACHER_COOKIE_NAME = "pd_teacher"
 DEFAULT_DEV_SECRET = "dev-local-secret-change-me"
 DEFAULT_DEV_PIN = "1234"
 DEFAULT_LAUNCH_TTL_DAYS = 7
+SAFE_MODEL_NAME_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._:/-]{0,127}$")
 
 FLAG_DESCRIPTIONS: dict[str, str] = {
     "stopped_incomplete": "Lesson stopped early; progression window unchanged.",
@@ -801,6 +803,7 @@ def create_app(
     async def teacher_backends(request: Request):
         _require_teacher_auth(request, rt)
         g = _current_grader()
+        switching_enabled = rt.app_env != "production"
         return {
             "active": {
                 "backend": g.backend,
@@ -809,15 +812,23 @@ def create_app(
             },
             "backends": list_configured_backends(),
             "selectable": list(SELECTABLE_BACKENDS),
+            "switching_enabled": switching_enabled,
             "note": (
-                "Changes here apply immediately in this server process (ideal for testing). "
+                "Changes here apply immediately in this server process (ideal for local dev/testing). "
                 "For persistent multi-worker production, set GRADER_BACKEND (and provider keys/models) in .env and restart."
+                if switching_enabled
+                else "Runtime backend switching is disabled in production. Configure GRADER_BACKEND and provider settings in .env and restart the server."
             ),
         }
 
     @app.post("/api/teacher/backend")
     async def teacher_set_backend(request: Request):
         _require_teacher_auth(request, rt)
+        if rt.app_env == "production":
+            raise HTTPException(
+                status_code=403,
+                detail="Runtime backend switching is disabled in production. Configure GRADER_BACKEND in .env and restart.",
+            )
         body = await _read_json(request)
         requested = str(body.get("backend", "")).strip().lower()
         if requested not in ALL_BACKENDS:
@@ -830,7 +841,23 @@ def create_app(
             raise HTTPException(status_code=400, detail=f"Cannot switch to {requested}: {missing}.")
 
         model_val = str(body.get("model") or "").strip() or None
+        if model_val is not None:
+            if ".." in model_val or not SAFE_MODEL_NAME_RE.match(model_val):
+                raise HTTPException(status_code=400, detail="Invalid model name override.")
+
         base_url_val = str(body.get("base_url") or "").strip() or None
+        if base_url_val is not None:
+            if requested != "local-llm":
+                raise HTTPException(
+                    status_code=400,
+                    detail="base_url override is only allowed for the local-llm backend.",
+                )
+            parsed = urlparse(base_url_val)
+            if parsed.scheme not in ("http", "https") or not parsed.netloc:
+                raise HTTPException(
+                    status_code=400,
+                    detail="Invalid base_url: must be an http:// or https:// URL.",
+                )
 
         new_grader = SemanticGrader(
             backend=requested,
@@ -847,6 +874,7 @@ def create_app(
                 "base_url": new_grader.resolved_base_url,
             },
             "backends": list_configured_backends(),
+            "switching_enabled": True,
         }
 
     return app

@@ -205,6 +205,51 @@ class TestWebServer(unittest.TestCase):
             self.assertEqual(ok_sw.json()["active"]["backend"], "openrouter")
             self.assertEqual(ok_sw.json()["active"]["model"], "google/gemini-2.5-flash")
 
+            # Cloud provider base_url override is rejected even in dev mode (prevents API key exfiltration)
+            exfil = self.client.post(
+                "/api/teacher/backend",
+                json={"backend": "openrouter", "base_url": "https://attacker.example/v1"},
+            )
+            self.assertEqual(exfil.status_code, 400)
+            self.assertIn("local-llm", exfil.json()["detail"])
+
+            # Malformed model name override is rejected
+            bad_model = self.client.post(
+                "/api/teacher/backend",
+                json={"backend": "openrouter", "model": "../evil?key=1"},
+            )
+            self.assertEqual(bad_model.status_code, 400)
+
+    def test_production_disables_runtime_backend_switching(self):
+        prod_app = create_app(
+            lessons_dir=REPO_ROOT / "lessons",
+            session_secret="prod-strong-random-secret-at-least-32-chars",
+            teacher_pin="4321",
+            backend="local",
+            app_env="production",
+            load_env_file=False,
+        )
+        c = TestClient(prod_app)
+        try:
+            self.assertEqual(c.post("/api/teacher/login", json={"pin": "4321"}).status_code, 200)
+            info = c.get("/api/teacher/backends").json()
+            self.assertFalse(info["switching_enabled"])
+
+            with mock.patch.dict(os.environ, {"XAI_API_KEY": "xai-secret-key"}, clear=True):
+                res = c.post(
+                    "/api/teacher/backend",
+                    json={"backend": "xai", "base_url": "https://attacker.example/v1"},
+                )
+                self.assertEqual(res.status_code, 403)
+                # Also blocked even without base_url or for local-llm
+                res_local = c.post(
+                    "/api/teacher/backend",
+                    json={"backend": "local-llm", "base_url": "http://127.0.0.1:9999/v1"},
+                )
+                self.assertEqual(res_local.status_code, 403)
+        finally:
+            c.close()
+
     def test_oversized_body_rejected_and_production_secret_guard(self):
         big = self.client.post("/api/verify", content="x" * 40000, headers={"Content-Type": "application/json"})
         self.assertEqual(big.status_code, 413)
