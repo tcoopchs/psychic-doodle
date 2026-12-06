@@ -259,6 +259,27 @@ class TestSixSkillCatalogAndLengthSpec(unittest.TestCase):
             found_skills.add(lesson["meta"]["skill"])
         self.assertEqual(found_skills, set(CANONICAL_SKILLS.keys()))
 
+    def test_no_scraping_artifacts_in_catalog_lessons(self):
+        import re
+
+        empty_brackets = re.compile(r"\[\s*[,;–-]*\s*\]")
+        empty_parens = re.compile(r"\(\s*[,;–-]*\s*\)")
+        ligatures = re.compile(r"[\ufb00-\ufb06]")
+        space_before_punct = re.compile(r"(?<!\.)\s+[,;:?!]")
+        for path in sorted(LESSONS_DIR.glob("*.json")):
+            lesson = json.loads(path.read_text(encoding="utf-8"))
+            texts = [(f"passage.{k}", v) for k, v in lesson.get("passage", {}).items() if isinstance(v, str)]
+            for idx, item in enumerate(lesson.get("items", []), 1):
+                for fld in ("prompt", "target_clue", "watch_for"):
+                    val = item.get(fld)
+                    if isinstance(val, str):
+                        texts.append((f"item{idx}.{fld}", val))
+            for loc, txt in texts:
+                self.assertIsNone(empty_brackets.search(txt), f"{path.name} {loc}: empty brackets")
+                self.assertIsNone(empty_parens.search(txt), f"{path.name} {loc}: empty parens")
+                self.assertIsNone(ligatures.search(txt), f"{path.name} {loc}: unicode ligature")
+                self.assertIsNone(space_before_punct.search(txt), f"{path.name} {loc}: stray space before punctuation")
+
     def test_in_range_band_lengths_for_matching_lessons(self):
         for fname in (
             "vocab_band_4_1_0001.json",

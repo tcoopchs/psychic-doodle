@@ -553,21 +553,34 @@ def harvest_nasa_science(limit: int = 45) -> list[dict[str, Any]]:
 # Connector 4: Frontiers for Young Minds via NCBI PMC Open Access (CC BY 4.0)
 # ---------------------------------------------------------------------------
 def _xml_text(elem: ET.Element) -> str:
-    # Skip xref/sup citation markers inside paragraphs so prose reads naturally?
-    # Keep strictly verbatim words; only drop numeric bracket refs like [1] via element tag check.
+    # Drop citation/figure/table cross-refs and strip any empty bracket/paren shells left behind,
+    # while keeping prose glossary <xref> terms intact.
     parts: list[str] = []
     if elem.text:
         parts.append(elem.text)
     for child in elem:
         tag = child.tag.split("}")[-1].lower()
-        if tag in ("xref", "fig", "table-wrap", "graphic", "media"):
+        if tag in ("fig", "table-wrap", "graphic", "media"):
             if child.tail:
                 parts.append(child.tail)
             continue
+        if tag == "xref":
+            ref_type = (child.attrib.get("ref-type") or "").strip().lower()
+            if ref_type in ("bibr", "fig", "table", "supplementary-material"):
+                if child.tail:
+                    parts.append(child.tail)
+                continue
         parts.append(_xml_text(child))
         if child.tail:
             parts.append(child.tail)
-    return re.sub(r"\s+", " ", "".join(parts)).strip()
+    text = re.sub(r"\s+", " ", "".join(parts)).strip()
+    while True:
+        cleaned = re.sub(r"\s*\[\s*[,;–-]*\s*\]", "", text)
+        cleaned = re.sub(r"\s*\(\s*[,;–-]*\s*\)", "", cleaned)
+        if cleaned == text:
+            break
+        text = cleaned
+    return re.sub(r"\s+", " ", text).strip()
 
 
 def harvest_pmc_frontiers_young_minds(limit: int = 20) -> list[dict[str, Any]]:
