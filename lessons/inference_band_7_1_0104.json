@@ -23,27 +23,109 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "Why does Holmes think the early-morning visit is important?",
-      "watch_for": "Notice how Holmes describes the reason a young lady would wake someone at this hour.",
-      "target_clue": "Now, when young ladies wander about the metropolis at this hour of the morning, and knock sleepy people up out of their beds, I presume that it is something very pressing which they have to communicate.",
-      "coaching_guidance": "Guide the student to the phrase \"something very pressing\". If they mention a generic reason (e.g., \"she needs help\"), ask them to point to the exact wording that signals urgency. Validate any answer that cites the word \"pressing\" or a synonym that captures the urgency.",
+      "prompt": "By looking at the clock and listening to Holmes explain who woke whom, what can you infer about when the client arrived at Baker Street?",
+      "watch_for": "Notice the time on the clock, Holmes's usual sleeping habits, and the order in which people were woken up.",
+      "target_clue": "I woke one morning to find Sherlock Holmes standing, fully dressed, by the side of my bed. He was a late riser as a rule, and as the clock on the mantel-piece showed me that it was only a quarter past seven ... Mrs. Hudson has been knocked up, she retorted upon me, and I on you.",
+      "coaching_guidance": "Help the student trace the sequence backward from 7:15 a.m. If they simply say 'at 7:15,' ask what had to happen before Holmes stood by Watson's bed fully dressed (the client woke Mrs. Hudson, Mrs. Hudson woke a late-rising Holmes, and Holmes got dressed).",
       "grading": {
-        "core_idea": "Holmes believes the client has something very pressing to tell him.",
+        "core_idea": "The client must have arrived before 7:15 a.m., because by then she had already woken Mrs. Hudson, who woke Holmes, giving him time to get fully dressed.",
         "accept_ideas": [
-          "She has a pressing matter.",
-          "It is an urgent case that needs immediate attention.",
-          "The lady has something important to communicate."
+          "She got there earlier than a quarter past seven, since Holmes had already been woken up and dressed by that time.",
+          "The visitor arrived before 7:15, after waking Mrs. Hudson and Holmes first.",
+          "She came earlier in the morning, because a whole chain of people had already been woken up before Watson saw the clock."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "the nature of the matter the client brings",
+            "label": "arrival earlier than 7:15 a.m.",
             "terms": [
-              "pressing",
-              "urgent",
-              "important",
-              "crucial",
-              "critical"
+              "before",
+              "earlier",
+              "already",
+              "prior"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "late riser",
+              "regular",
+              "habits"
+            ],
+            "note": "These details describe Holmes's and Watson's usual routines, not when the client arrived."
+          },
+          {
+            "terms": [
+              "April",
+              "year '83",
+              "resentment"
+            ],
+            "note": "These details come from Part 1, but they do not establish the timing of the client's arrival."
+          }
+        ],
+        "not_required": [
+          "the exact month or year",
+          "Watson's slight resentment"
+        ],
+        "confirm": "Exactly. Since Mrs. Hudson and Holmes were already woken up and Holmes was fully dressed by 7:15, the client had to arrive earlier.",
+        "miss_explanation": "At 7:15 a.m., Holmes is already dressed after Mrs. Hudson woke him, which means the client arrived before 7:15."
+      },
+      "two_choices": {
+        "prompt": "Which reading best fits the clues about when the client arrived?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She must have arrived right at 7:15, since that is when Watson sees the clock and hears about Mrs. Hudson."
+          },
+          {
+            "key": "B",
+            "text": "She must have arrived well before 7:15, since Mrs. Hudson and Holmes were woken up and Holmes already got dressed by then."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Waking Mrs. Hudson, waking a late-rising Holmes, and getting fully dressed all had to happen before 7:15.",
+        "why_wrong": "7:15 is when Holmes wakes Watson, not when the client first knocked on the door."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "In Part 2, Holmes assumes the woman is shivering from the cold and offers her a seat by the fire and hot coffee. Based on her appearance and her reply, what can you infer is actually behind her shivering?",
+      "watch_for": "Pay attention to how the woman is dressed and what she rules out when she answers Holmes in a low voice.",
+      "target_clue": "A lady dressed in black and heavily veiled, who had been sitting in the window, rose as we entered. ... \"It is not cold which makes me shiver,\" said the woman, in a low voice, changing her seat as requested.",
+      "coaching_guidance": "Point the student to her explicit denial ('not cold') alongside her black clothing, heavy veil, and quiet voice. If they only repeat 'she isn't cold,' ask what else makes a person shake when they wear mourning black and speak in a low voice.",
+      "grading": {
+        "core_idea": "Her shivering comes from strong emotional distress, such as fear, shock, or grief, rather than the weather.",
+        "accept_ideas": [
+          "She is trembling because she is deeply upset, frightened, or mourning something.",
+          "Strong emotion like anxiety or sorrow is making her shake, not the temperature.",
+          "She is terrified or overwhelmed by a painful situation, which fits her black clothes and quiet voice."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "emotional distress as cause",
+            "terms": [
+              "fear",
+              "fright",
+              "scared",
+              "terror",
+              "terrified",
+              "upset",
+              "distress",
+              "distressed",
+              "grief",
+              "mourning",
+              "shock",
+              "emotion",
+              "emotional",
+              "nervous",
+              "anxious",
+              "anxiety",
+              "sorrow",
+              "afraid"
             ]
           }
         ],
@@ -51,328 +133,285 @@
           {
             "terms": [
               "Mrs. Hudson",
-              "knocked up",
-              "quarter past seven",
-              "clock"
+              "fire",
+              "coffee"
             ],
-            "note": "These details appear in Part 1 but do not explain why the visit matters."
+            "note": "These are real details from Part 2, but they show Holmes's assumption rather than the real cause."
           },
           {
             "terms": [
-              "coffee",
-              "fire",
-              "light"
+              "window",
+              "changing",
+              "seat"
             ],
-            "note": "Mentioned later, unrelated to the inference about urgency."
+            "note": "These describe where she sat, not why she is shivering."
           }
         ],
         "not_required": [
-          "the exact time on the clock",
-          "Mrs. Hudson's condition"
+          "Holmes introducing Watson",
+          "the lighted fire in the room"
         ],
-        "confirm": "Exactly. Holmes infers that the lady has a very pressing matter to discuss.",
-        "miss_explanation": "The passage does not say she is simply polite or that she wants tea; it says she has something very pressing to communicate."
+        "confirm": "Good inference. Ruling out the cold, combined with her black dress, heavy veil, and low voice, points to deep fear, shock, or grief.",
+        "miss_explanation": "Since she denies being cold and appears veiled in black while speaking quietly, her shivering is caused by strong emotional distress rather than chill."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — which one matches Holmes's inference about why the lady woke them?",
+        "prompt": "Which explanation best accounts for the woman's shivering in Part 2?",
         "options": [
           {
             "key": "A",
-            "text": "She has something very pressing to communicate."
+            "text": "Her trembling comes from intense distress, fear, or grief rather than the morning chill."
           },
           {
             "key": "B",
-            "text": "She simply wanted a cup of tea."
+            "text": "She is embarrassed to speak in front of Dr. Watson, who is a stranger to her."
           }
         ],
         "correct_key": "A",
-        "why_right": "The text explicitly says \"something very pressing which they have to communicate.\"",
-        "why_wrong": "There is no mention of tea; the reason given is urgency, not a beverage."
-      }
-    },
-    {
-      "id": "q2",
-      "type": "short_answer",
-      "show_part": "part_3",
-      "prompt": "What does the woman say is the real cause of her shivering?",
-      "watch_for": "Compare her statement about cold with her later explanation of fear.",
-      "target_clue": "\"It is not cold which makes me shiver,\" said the woman, in a low voice, changing her seat as requested. ... \"It is fear, Mr. Holmes. It is terror.\"",
-      "coaching_guidance": "Direct the student to the contrast between \"not cold\" and the later admission of \"fear\" and \"terror.\" If they answer with \"she is cold,\" ask them to locate the sentence that denies cold as the cause.",
-      "grading": {
-        "core_idea": "She shivers because she is frightened, not because she is cold.",
-        "accept_ideas": [
-          "She is trembling from fear.",
-          "The shivering is caused by terror.",
-          "She feels terror, not cold."
-        ],
-        "require_both_parts": false,
-        "key_concepts": [
-          {
-            "label": "emotional cause of shivering",
-            "terms": [
-              "fear",
-              "terror",
-              "fright",
-              "agitation",
-              "panic"
-            ]
-          }
-        ],
-        "true_off_target_examples": [
-          {
-            "terms": [
-              "cold",
-              "temperature",
-              "winter"
-            ],
-            "note": "The passage explicitly denies cold as the cause."
-          },
-          {
-            "terms": [
-              "low voice",
-              "changing seat"
-            ],
-            "note": "These are true details but irrelevant to the cause of shivering."
-          }
-        ],
-        "not_required": [
-          "the woman's low voice",
-          "the fact that she changed seats"
-        ],
-        "confirm": "Right. She tells Holmes the shiver comes from fear and terror, not from cold.",
-        "miss_explanation": "The passage says \"It is not cold which makes me shiver\" and then names \"fear\" and \"terror\" as the cause."
-      },
-      "two_choices": {
-        "prompt": "Which reading correctly captures the woman's explanation for her shivering?",
-        "options": [
-          {
-            "key": "A",
-            "text": "She is shivering because she is cold."
-          },
-          {
-            "key": "B",
-            "text": "She is shivering because she is terrified."
-          }
-        ],
-        "correct_key": "B",
-        "why_right": "She explicitly says \"It is fear, Mr. Holmes. It is terror.\"",
-        "why_wrong": "The text directly denies cold as the reason."
+        "why_right": "She explicitly rules out the cold, and her black attire, veil, and low voice signal deep fear or sorrow.",
+        "why_wrong": "Holmes reassures her about Watson, but nothing suggests simple embarrassment is making her physically shiver."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "How does Holmes read the mud spots on the woman's jacket?",
-      "watch_for": "Look at Holmes's explanation of the vehicle and the seat position that creates those marks.",
-      "target_clue": "The left arm of your jacket is spattered with mud in no less than seven places. The marks are perfectly fresh. There is no vehicle save a dog-cart which throws up mud in that way, and then only when you sit on the left-hand side of the driver.",
-      "coaching_guidance": "Encourage the student to connect \"left-hand side\" with the dog-cart. If they mention only \"mud\" without the seat detail, ask them what Holmes says about where the rider must have been seated.",
+      "prompt": "When the woman lifts her veil, Watson notices she looks about thirty, yet 'her hair was shot with premature gray, and her expression was weary and haggard.' What does this contrast suggest about her situation?",
+      "watch_for": "Compare her young age with the signs of aging and exhaustion Watson sees on her face and hair.",
+      "target_clue": "we could see that she was indeed in a pitiable state of agitation, her face all drawn and gray, with restless, frightened eyes, like those of some hunted animal. Her features and figure were those of a woman of thirty, but her hair was shot with premature gray, and her expression was weary and haggard.",
+      "coaching_guidance": "Ask the student why someone who is only thirty would already have gray hair and look weary and haggard, especially with eyes like a 'hunted animal.' Guide them past just saying 'she is scared right now' toward the idea of ongoing or heavy strain over time.",
       "grading": {
-        "core_idea": "The mud shows she rode on the left side of a dog-cart.",
+        "core_idea": "It suggests she has been enduring intense, ongoing stress or danger that has worn her down and aged her beyond her years.",
         "accept_ideas": [
-          "She was seated on the left-hand side of the driver in a dog-cart.",
-          "The pattern of mud indicates a left-side position in a dog-cart.",
-          "The fresh mud marks point to a dog-cart ride with her on the left."
+          "She has been living under severe strain or fear for a while, not just for one morning.",
+          "Ongoing terror and exhaustion have made a young woman look much older and worn out.",
+          "Her trouble has been heavy and prolonged enough to turn her hair gray early and leave her exhausted."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "evidence from mud pattern",
+            "label": "prolonged severe strain or danger",
             "terms": [
-              "dog-cart",
-              "left-hand side",
-              "driver",
-              "spattered",
-              "fresh"
+              "stress",
+              "strain",
+              "ongoing",
+              "prolonged",
+              "worn",
+              "exhaust",
+              "hardship",
+              "suffering",
+              "ordeal",
+              "pressure",
+              "danger",
+              "terror",
+              "fear"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "fell",
-              "puddle",
-              "walking"
+              "drawn",
+              "gray",
+              "thirty"
             ],
-            "note": "The passage never mentions a fall; the mud is linked to a vehicle."
+            "note": "These repeat Watson's literal description without explaining what it implies about her situation."
           },
           {
             "terms": [
-              "seven places",
-              "exact number"
+              "glances",
+              "raised",
+              "veil"
             ],
-            "note": "The count is true but does not itself explain the cause."
+            "note": "These are true actions in the scene, not an inference from her appearance."
           }
         ],
         "not_required": [
-          "the exact number of spots",
-          "the freshness of the mud"
+          "her exact age of thirty",
+          "Holmes's quick glances"
         ],
-        "confirm": "Correct. Holmes concludes the mud marks mean she sat on the left side of a dog-cart.",
-        "miss_explanation": "He links the fresh mud on the left arm of the jacket to a dog-cart ride with the rider on the left-hand side of the driver."
+        "confirm": "Right. Premature gray hair and a weary, hunted look on a thirty-year-old point to severe, ongoing stress or danger.",
+        "miss_explanation": "Looking weary with premature gray hair at thirty, along with frightened eyes, implies she has suffered heavy, ongoing strain rather than a brief scare."
       },
       "two_choices": {
-        "prompt": "Which interpretation aligns with Holmes's deduction about the mud?",
+        "prompt": "What does the contrast between the woman's age and her gray, haggard look imply?",
         "options": [
           {
             "key": "A",
-            "text": "She was seated on the left side of a dog-cart."
+            "text": "She is actually much older than thirty and is trying to disguise her real age with a veil."
           },
           {
             "key": "B",
-            "text": "She slipped into a mud puddle while walking."
+            "text": "She has been worn down by ongoing stress and fear that aged her beyond her actual years."
           }
         ],
-        "correct_key": "A",
-        "why_right": "Holmes explicitly ties the mud pattern to a dog-cart and the left-hand side of the driver.",
-        "why_wrong": "There is no mention of a puddle or a slip; the mud is described as vehicle-related."
+        "correct_key": "B",
+        "why_right": "'Premature gray' and a haggard face on someone of thirty signal intense, lasting strain and fear.",
+        "why_wrong": "Watson notes her features really are those of a thirty-year-old; the gray is premature, not a sign she is elderly."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "What does the half-ticket the woman shows reveal about her travel that morning?",
-      "watch_for": "Notice the detail about the return ticket and Holmes's comment on an early start.",
+      "prompt": "Holmes points out 'the second half of a return ticket' in the woman's glove and deduces she took 'a good drive in a dog-cart, along heavy roads, before you reached the station.' What can you infer from these details about where she traveled from?",
+      "watch_for": "Think about what kind of place requires a long ride in a horse-drawn cart over muddy roads just to reach a train station.",
       "target_clue": "No, but I observe the second half of a return ticket in the palm of your left glove. You must have started early, and yet you had a good drive in a dog-cart, along heavy roads, before you reached the station.",
-      "coaching_guidance": "Prompt the student to link \"second half of a return ticket\" with the idea that she had already begun her journey. If they only note the ticket exists, ask what Holmes infers from the word \"second half\" and \"started early\".",
+      "coaching_guidance": "Remind the student that Baker Street is in London ('the metropolis'). Ask what needing a dog-cart drive on heavy (muddy) roads plus a train trip suggests about where her morning started.",
       "grading": {
-        "core_idea": "She had already begun her journey earlier that day, as shown by the half-return ticket and the early dog-cart ride.",
+        "core_idea": "She traveled from outside the city, likely a rural area far from a train station, rather than somewhere nearby in London.",
         "accept_ideas": [
-          "She started early and already traveled before reaching the station.",
-          "The ticket half indicates she was part-way through a round trip.",
-          "She possessed a return ticket, meaning she had already made the first leg of the trip."
+          "She came from out of town or the countryside, where the roads are muddy and you need a carriage to reach the station.",
+          "She lives far enough outside London that she had to take a long carriage ride just to catch the train in.",
+          "Her journey began in a country area away from the city, not within walking distance of Baker Street."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "evidence of prior travel",
+            "label": "origin outside the city / rural area",
             "terms": [
-              "return ticket",
-              "second half",
-              "started early",
-              "dog-cart",
-              "drive",
-              "station"
+              "outside",
+              "country",
+              "countryside",
+              "rural",
+              "out of town",
+              "far",
+              "distant"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "missed train",
-              "late arrival"
+              "left glove",
+              "palm",
+              "mud"
             ],
-            "note": "These ideas are not stated; the passage says she started early."
+            "note": "These are real details from Part 3, but they do not state where her journey began."
           },
           {
             "terms": [
-              "glove color",
-              "heavy roads"
+              "dog-cart",
+              "station",
+              "started early"
             ],
-            "note": "True details but not central to the inference about travel timing."
+            "note": "These repeat clues from the text without inferring her starting location."
           }
         ],
         "not_required": [
-          "the glove she holds the ticket in",
-          "the description of the roads"
+          "the left-hand side of the driver",
+          "the seven mud spots"
         ],
-        "confirm": "Exactly. The ticket half and Holmes's comment show she had already begun traveling earlier that morning.",
-        "miss_explanation": "She shows a second half of a return ticket, and Holmes notes she \"must have started early\" before reaching the station."
+        "confirm": "Exactly. Needing a long dog-cart drive over muddy roads before catching a train shows she came from outside the city, likely the countryside.",
+        "miss_explanation": "A good drive in a dog-cart along heavy roads to reach a train station indicates she started far outside London, in a rural area."
       },
       "two_choices": {
-        "prompt": "Which reading correctly reflects what the ticket tells us about her journey?",
+        "prompt": "What do the dog-cart ride, heavy roads, and return train ticket tell us about where the woman came from?",
         "options": [
           {
             "key": "A",
-            "text": "She is about to begin a new trip."
+            "text": "She came from outside the city, likely a rural area far enough away to require both a carriage and a train."
           },
           {
             "key": "B",
-            "text": "She has already begun her travel earlier that day."
+            "text": "She lives nearby in London and only rode a dog-cart a short distance down a city street."
           }
         ],
-        "correct_key": "B",
-        "why_right": "The passage mentions a \"second half of a return ticket\" and that she \"must have started early\" before reaching the station.",
-        "why_wrong": "The text does not say she is just starting; it indicates she is already partway through a round trip."
+        "correct_key": "A",
+        "why_right": "'A good drive' over 'heavy roads' just to reach a train station points to a country location outside London.",
+        "why_wrong": "Someone living nearby in London would not need a long ride over muddy roads plus a train trip to reach Baker Street."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Putting together the mud, the ticket, and her agitation, what overall picture does Holmes form of the woman's recent experience?",
-      "watch_for": "Connect the physical clues (mud, ticket) with the emotional clue (fear/terror).",
-      "target_clue": "\"It is fear, Mr. Holmes. It is terror.\" ... \"The left arm of your jacket is spattered with mud in no less than seven places. The marks are perfectly fresh. There is no vehicle save a dog-cart which throws up mud in that way, and then only when you sit on the left-hand side of the driver.\" ... \"No, but I observe the second half of a return ticket in the palm of your left glove. You must have started early, and yet you had a good drive in a dog-cart, along heavy roads, before you reached the station.\"",
-      "coaching_guidance": "Ask the student to synthesize: the mud shows a recent dog-cart ride on the left side, the ticket shows she had already begun a round trip, and her fear explains her agitation. If they mention only one piece, prompt them to bring in the other evidence.",
+      "prompt": "Put together the timing of the woman's trip across Parts 1 and 3 with her appearance and fear in Parts 2 and 3. Why did she travel this way instead of waiting for a normal daytime visit, and what does that suggest about the danger she faces?",
+      "watch_for": "Connect the effort of her pre-dawn trip with her terror and 'hunted' look to judge how urgent her problem feels.",
+      "target_clue": "when young ladies wander about the metropolis at this hour of the morning, and knock sleepy people up out of their beds, I presume that it is something very pressing which they have to communicate. ... A lady dressed in black and heavily veiled, who had been sitting in the window, rose as we entered. ... \"It is fear, Mr. Holmes. It is terror.\" She raised her veil as she spoke, and we could see that she was indeed in a pitiable state of agitation, her face all drawn and gray, with restless, frightened eyes, like those of some hunted animal. ... You must have started early, and yet you had a good drive in a dog-cart, along heavy roads, before you reached the station.",
+      "coaching_guidance": "Make sure the student addresses both parts: (1) why she set out before dawn and woke Holmes instead of waiting, and (2) what her 'terror' and 'hunted animal' eyes imply about the danger. If they only repeat that she is scared, prompt them to connect that fear to why she couldn't wait even a few hours.",
       "grading": {
-        "core_idea": "Holmes concludes the woman is a terrified traveler who has just come from a dog-cart ride, already partway through a round trip, and her fear explains her agitation.",
+        "core_idea": "She started before dawn and insisted on waking Holmes right away because she feels trapped in an immediate, threatening emergency and cannot safely wait even a few hours.",
         "accept_ideas": [
-          "She is frightened after a recent dog-cart ride and is already on a return journey.",
-          "The mud and ticket prove she rode a dog-cart on the left side, started early, and now she is terrified.",
-          "Holmes sees a scared woman who has just traveled by dog-cart and is midway through a trip."
+          "Her terror and hunted look show she is in urgent danger right now, so she traveled at dawn instead of waiting for normal hours.",
+          "She could not afford to wait until later in the day because whatever threatens her feels active and life-threatening.",
+          "Setting out at dawn while terrified and veiled shows she believes she is facing an immediate crisis and real danger."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "physical clues of travel",
+            "label": "urgency / inability to wait",
             "terms": [
-              "mud",
-              "dog-cart",
-              "left side",
-              "ticket",
-              "return",
-              "started early"
+              "wait",
+              "urgent",
+              "urgency",
+              "immediate",
+              "emergency",
+              "crisis",
+              "right away",
+              "right now",
+              "early",
+              "dawn",
+              "afford"
             ]
           },
           {
-            "label": "emotional clue",
+            "label": "active threat or danger",
             "terms": [
-              "fear",
+              "danger",
+              "dangerous",
+              "threat",
+              "threaten",
+              "threatening",
+              "hunted",
+              "safety",
+              "life",
+              "harm",
               "terror",
-              "agitation",
-              "shiver"
+              "terrified",
+              "afraid"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "needs coffee",
-              "fire lit"
+              "coffee",
+              "fire",
+              "sitting-room"
             ],
-            "note": "These are true details from earlier parts but do not contribute to the overall inference."
+            "note": "These are true setting details from Part 2, not a synthesis of her urgency and danger."
           },
           {
             "terms": [
               "Mrs. Hudson",
-              "knocked up"
+              "April",
+              "year '83"
             ],
-            "note": "Relevant to the scene but unrelated to the woman's recent experience."
+            "note": "These are true details from Part 1, but they do not explain why she could not wait."
           }
         ],
         "not_required": [
-          "Holmes offering coffee",
-          "the time shown on the clock"
+          "the exact number of mud spots",
+          "Watson admiring Holmes's deductions"
         ],
-        "confirm": "Correct. Holmes pieces together the mud, ticket, and terror to picture a frightened traveler who has just completed a dog-cart ride and is already partway through a journey.",
-        "miss_explanation": "The passage gives three strands: her fear, the fresh mud on the left side indicating a dog-cart ride, and the half-return ticket showing she started early. Holmes combines them to see a terrified woman who has just traveled."
+        "confirm": "Well synthesized. Her pre-dawn journey, insistence on waking the house, and hunted terror show she believes she is in immediate danger and cannot wait.",
+        "miss_explanation": "Combining her pre-dawn trip with her terror and 'hunted animal' look shows she feels an immediate threat to her safety and could not wait for regular hours."
       },
       "two_choices": {
-        "prompt": "Which synthesis best matches Holmes's overall inference about the woman?",
+        "prompt": "Which synthesis best explains why the woman traveled so early and looks so terrified?",
         "options": [
           {
             "key": "A",
-            "text": "She is a terrified woman who has just come from a dog-cart ride and is already partway through a round trip."
+            "text": "She came into town mainly to avoid busy daytime traffic and ask Holmes about an old family mystery."
           },
           {
             "key": "B",
-            "text": "She is simply cold, shivering from the chill, and asks for a blanket to keep warm."
+            "text": "She left before dawn because she feels trapped in an immediate danger and believes she cannot safely wait."
           }
         ],
-        "correct_key": "A",
-        "why_right": "Holmes links her fear, the mud from a dog-cart, and the half-return ticket to form that picture.",
-        "why_wrong": "The passage never mentions cold or a blanket; the inference is built on fear, mud, and the ticket."
+        "correct_key": "B",
+        "why_right": "Waking people before 7:15 after a long early trip while trembling like a 'hunted animal' signals an urgent, active threat.",
+        "why_wrong": "Nothing in the passage suggests she was trying to beat traffic or calmly bring up an old mystery."
       }
     }
   ]

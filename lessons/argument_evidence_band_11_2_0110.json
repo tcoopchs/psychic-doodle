@@ -90,273 +90,339 @@
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "How does the speaker describe the way Roman rule affects Caledonian families and labor, and which lines illustrate those effects?",
-      "watch_for": "Find the sentences that talk about conscription, tribute, and forced toil.",
-      "target_clue": "Yet these are torn from us by conscriptions to be slaves elsewhere. ... Our goods and fortunes they collect for their tribute, our harvests for their granaries. ... Our very hands and bodies, under the lash and in the midst of insult, are worn down by the toil of clearing forests and morasses.",
-      "coaching_guidance": "Validate any mention of family loss or forced labor, then prompt the student to add the missing detail from the same paragraph.",
+      "prompt": "In part 2, how does Calgacus support his claim that the Caledonians 'cannot hope for quarter' (mercy) if they submit to Rome?",
+      "watch_for": "Notice the practical reasons he gives for why Rome has no motive to spare Britain, and how even positive traits work against them.",
+      "target_clue": "We have neither fruitful plains, nor mines, nor harbours, for the working of which we may be spared. Valour, too, and high spirit in subjects, are offensive to rulers; besides, remoteness and seclusion, while they give safety, provoke suspicion. Since then you cannot hope for quarter, take courage, I beseech you, whether it be safety or renown that you hold most precious.",
+      "coaching_guidance": "Guide students to connect the claim ('cannot hope for quarter') to the two types of reasons right before it: Britain's lack of economic resources to exploit and the way Caledonian courage and isolation threaten Roman rulers. Accept clear paraphrases without requiring every example.",
       "grading": {
-        "core_idea": "The speaker says Roman domination tears families apart, seizes goods as tribute, and forces Caledonians into hard labor, and he supports this with examples of conscription, tribute collection, and forest-clearing toil.",
+        "core_idea": "Calgacus argues that Rome will show no mercy because Britain lacks fertile plains, mines, or harbors that would make sparing its people profitable, and because Caledonian courage and remoteness provoke Roman suspicion rather than trust.",
         "accept_ideas": [
-          "He claims Romans enslave people, take their possessions for tribute, and make them clear forests; the passage cites conscriptions, tribute on goods and harvests, and labor under the lash.",
-          "The speech states that Roman rule separates families, confiscates wealth, and imposes exhausting work, as shown by the lines about conscriptions, tribute, and forced forest clearing."
+          "He supports it by pointing out that Britain has no rich farmland, mines, or harbors for Rome to exploit, and that Roman rulers feel threatened by brave, isolated subjects.",
+          "Rome has no economic reason to spare them since they lack mines or harbors, and their high spirit and remote location only make the Romans suspicious.",
+          "Calgacus says they will not be spared because they lack valuable resources to work for Rome, and their valor and seclusion offend and alarm Roman rulers."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "the claim about family loss and forced labor",
+            "label": "lack of profitable resources to spare Britain",
             "terms": [
-              "conscriptions",
-              "slaves",
-              "labor"
+              "lack",
+              "lacks",
+              "mines",
+              "plains",
+              "farmland",
+              "resources",
+              "exploit",
+              "profitable"
             ]
           },
           {
-            "label": "the evidence of tribute and toil",
+            "label": "courage and remoteness provoking Roman suspicion",
             "terms": [
-              "tribute",
-              "granaries",
-              "forest",
-              "lash"
+              "suspicion",
+              "suspicious",
+              "offensive",
+              "threatened",
+              "alarm",
+              "courage",
+              "valour",
+              "valor",
+              "spirit",
+              "remoteness",
+              "remote",
+              "seclusion",
+              "isolated"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Brigantes",
-              "woman's leadership",
-              "burn a colony"
+              "conscriptions",
+              "tribute",
+              "granaries"
             ],
-            "note": "These refer to a later example of resistance, not the specific Roman exploitation described in part 2."
+            "note": "These details illustrate the daily hardships of Roman rule earlier in part 2, not why Rome has no reason to spare Britain upon submission."
           }
         ],
         "not_required": [
-          "The statement that Britain is “daily purchasing, is daily feeding, her own enslaved people.”",
-          "The observation that “the last comer among the slaves is always the butt of his companions.”"
+          "The earlier comparison noting that ordinary slaves are fed by their masters while Britain pays for its own enslavement.",
+          "The exact phrase 'safety or renown that you hold most precious.'"
         ],
-        "confirm": "You noted the claim that Romans tear families apart, seize tribute, and force hard labor, and you pointed to the lines about conscriptions, tribute on goods and harvests, and the toil of clearing forests under the lash.",
-        "miss_explanation": "The passage says Roman rule tears families from conscription, takes goods for tribute, and forces Caledonians to labor clearing forests, as shown by the quoted sentences."
+        "confirm": "You explained how Calgacus backs his claim with both Britain's lack of exploitable resources and the suspicion provoked by Caledonian courage and remoteness.",
+        "miss_explanation": "Calgacus supports his claim by arguing that Britain lacks fertile plains, mines, or harbors worth sparing them to work, and that their courage and remoteness only make Roman rulers suspicious."
       },
       "two_choices": {
-        "prompt": "Which answer correctly combines the speaker’s claim about Roman exploitation with the textual support?",
+        "prompt": "Which explanation best captures why Calgacus insists the Caledonians 'cannot hope for quarter'?",
         "options": [
           {
             "key": "A",
-            "text": "The speaker points to the Brigantes burning a colony under a woman's leadership as the main proof of Roman exploitation."
+            "text": "Because Caledonians have already burned Roman colonies like the Brigantes did, Roman generals will punish them regardless of how valuable their land and harbors are."
           },
           {
             "key": "B",
-            "text": "The Romans tear families from conscription, seize tribute, and force hard labor; the passage cites conscriptions, tribute on goods and harvests, and toil clearing forests under the lash."
+            "text": "Because Britain lacks fertile plains, mines, or harbors worth sparing them to work, and their courage and remoteness make Roman rulers suspicious."
           }
         ],
         "correct_key": "B",
-        "why_right": "Choice B accurately repeats the claim and the supporting lines about conscriptions, tribute, and forced forest work.",
-        "why_wrong": "Choice A treats the Brigantes example as the primary evidence, which misreads the passage."
+        "why_right": "Choice B identifies the exact economic and political reasoning Calgacus uses immediately before concluding that they cannot hope for mercy.",
+        "why_wrong": "Choice A pulls in the Brigantes example from later in part 2, which Calgacus actually cites to prove rebellion can succeed rather than to explain why submission brings no mercy."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "What criticism does the speaker levy against the Romans’ courage in war versus peace, and which excerpts back that criticism?",
-      "watch_for": "Locate the rhetorical question about Roman bravery and the description of their personal ties (or lack thereof).",
-      "target_clue": "Do you suppose that the Romans will be as brave in war as they are licentious in peace? ... The Romans have no wives to kindle their courage; no parents to taunt them with flight; many have either no country or one far away.",
-      "coaching_guidance": "If a student mentions only the rhetorical question or only the lack-of-ties detail, acknowledge it and ask for the other piece from the same paragraph.",
+      "prompt": "In part 3, how does Calgacus counter the assumption that Rome's past military fame proves its army is strong and unified?",
+      "watch_for": "Look at how he explains the real cause of Rome's past victories and what actually holds its multi-nation army together.",
+      "target_clue": "To our strifes and discords they owe their fame, and they turn the errors of an enemy to the renown of their own army, an army which, composed as it is of every variety of nations, is held together by success and will be broken up by disaster. ... Fear and terror there certainly are, feeble bonds of attachment; remove them, and those who have ceased to fear will begin to hate.",
+      "coaching_guidance": "Ask the student to explain both parts of Calgacus's rebuttal: why Rome's past fame is misleading (enemy divisions and mistakes) and what makes its army fragile (many nations bound only by success and fear rather than loyalty).",
       "grading": {
-        "core_idea": "The speaker questions whether Romans can be brave in war when they are licentious in peace, and supports this by noting that they lack wives, parents, and a homeland to motivate them.",
+        "core_idea": "Calgacus argues that Rome owes its reputation to its enemies' own divisions and mistakes rather than true strength, and that its mixed-nation army is held together only by success and fear, so defeat will break it apart into hatred.",
         "accept_ideas": [
-          "He asks if Romans will be as brave in battle as they are indulgent in peace, then points out they have no wives, parents, or country to spur courage.",
-          "The speech challenges Roman bravery by contrasting their licentious peace with war, citing their lack of family ties and homeland as evidence."
+          "He claims Rome won fame because its enemies were divided and made errors, while its diverse army relies on winning and fear instead of loyalty and will collapse in disaster.",
+          "Rome's past glory comes from taking advantage of native disunity and blunders, and its troops from many nations are only bound by fear and success, so losing will turn them against Rome.",
+          "Calgacus says Rome's fame grew from enemy infighting and mistakes, and because its multinational forces serve out of terror rather than affection, any setback will shatter their unity."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the claim about Roman bravery versus licentious peace",
+            "label": "Rome's fame coming from enemy divisions and mistakes",
             "terms": [
-              "brave",
-              "licentious",
-              "peace"
+              "strifes",
+              "discords",
+              "divisions",
+              "divided",
+              "disunity",
+              "infighting",
+              "errors",
+              "mistakes",
+              "blunders"
             ]
           },
           {
-            "label": "the evidence of missing family and homeland",
+            "label": "multinational army bound by success and fear, breaking under defeat",
             "terms": [
-              "wives",
-              "parents",
-              "country"
+              "nations",
+              "mixed-nation",
+              "multinational",
+              "diverse",
+              "success",
+              "winning",
+              "fear",
+              "terror",
+              "disaster",
+              "defeat",
+              "lose",
+              "setback"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Gauls",
-              "Germans",
-              "Usipii"
+              "wives",
+              "parents",
+              "country"
             ],
-            "note": "These groups are mentioned later in the passage but do not directly support the claim about Roman courage."
+            "note": "Those details describe individual Roman soldiers' lack of personal motivation later in part 3, not why Rome's past military fame and army unity are illusory."
           }
         ],
         "not_required": [
-          "The line about “the forts are ungarrisoned.”",
-          "The description of “the gods have delivered them into our hands.”"
+          "The specific mention of Gauls, Germans, and Britons serving in Roman ranks.",
+          "The claim that Roman forts are ungarrisoned."
         ],
-        "confirm": "You identified the speaker’s challenge to Roman bravery and the supporting detail that Romans lack wives, parents, and a country to inspire courage.",
-        "miss_explanation": "The passage questions Roman bravery in war versus licentious peace and backs it with the claim that Romans have no wives, parents, or homeland to motivate them."
+        "confirm": "You captured both sides of Calgacus's rebuttal: Rome's fame comes from enemy divisions and errors, and its multinational army relies on temporary success and fear that will fracture under defeat.",
+        "miss_explanation": "Calgacus counters Rome's reputation by claiming Rome owes its fame to enemy divisions and mistakes, and that its mixed-nation army is held together only by success and fear rather than loyalty."
       },
       "two_choices": {
-        "prompt": "Which statement accurately reflects the speaker’s criticism of Roman courage and its supporting evidence?",
+        "prompt": "Which statement best captures how Calgacus undercuts Rome's reputation for military strength?",
         "options": [
           {
             "key": "A",
-            "text": "The speaker doubts Roman bravery in war because they are licentious in peace, noting they have no wives, parents, or country to spur them."
+            "text": "He attributes Rome's fame to enemy divisions and mistakes, arguing that its multinational army is bound only by success and fear and will fracture under defeat."
           },
           {
             "key": "B",
-            "text": "The speaker cites the line “the gods have delivered them into our hands” as proof that Romans are cowardly."
+            "text": "He concedes that Roman commanders earned their fame through discipline, but argues that unfamiliar forests and skies in Caledonia will prevent them from coordinating their troops."
           }
         ],
         "correct_key": "A",
-        "why_right": "Choice A repeats the rhetorical question about bravery versus licentious peace and cites the lack of wives, parents, and country as evidence.",
-        "why_wrong": "Choice B misreads the passage by using the “gods have delivered them” line as evidence of cowardice."
+        "why_right": "Choice A reflects Calgacus's direct rebuttal explaining how enemy disunity created Rome's reputation and why fear-bound, mixed-nation troops will collapse when defeated.",
+        "why_wrong": "Choice B misreads the opening of part 3; Calgacus never concedes Roman discipline here, and unfamiliar terrain is used later to show Roman soldiers' disorientation rather than to explain away past fame."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "How does the speaker portray the Romans’ military organization, and which lines from the passage illustrate that portrayal?",
-      "watch_for": "Find the description of the army’s composition and its vulnerability.",
-      "target_clue": "an army which, composed as it is of every variety of nations, is held together by success and will be broken up by disaster. ... The forts are ungarrisoned; the colonies in the hands of aged men; what with disloyal subjects and oppressive rulers, the towns are ill-affected and rife with discord.",
-      "coaching_guidance": "If a student mentions only the mixed-nation composition or only the fort weakness, prompt them to add the other detail from the same paragraph.",
+      "prompt": "Calgacus warns his listeners not to be intimidated by Rome's 'idle display, by the glitter of gold and of silver.' What concrete evidence does he offer, both within the Roman ranks and behind Roman lines, to argue that Rome's power is hollow?",
+      "watch_for": "Track two separate pieces of evidence right after that warning: what non-Roman troops will do in battle and what condition Roman forts and towns are in.",
+      "target_clue": "Be not frightened by idle display, by the glitter of gold and of silver, which can neither protect nor wound. ... Britons will acknowledge their own cause; Gauls will remember past freedom; the other Germans will abandon them, as but lately did the Usipii. ... The forts are ungarrisoned; the colonies in the hands of aged men; what with disloyal subjects and oppressive rulers, the towns are ill-affected and rife with discord.",
+      "coaching_guidance": "If the student mentions only defections in the army or only weak rear defenses, credit that evidence and prompt them to find the second layer of evidence right after it in part 3.",
       "grading": {
-        "core_idea": "The speaker depicts the Roman army as a patchwork of many peoples that stays together only while successful and will collapse under disaster, and he backs this with the observation that forts are unmanned and colonies are poorly governed.",
+        "core_idea": "Calgacus argues that Rome's impressive display hides weakness because subject troops like Britons, Gauls, and Germans will switch sides or desert (as the Usipii recently did), while behind the army, forts sit empty, colonies are left to old men, and towns are full of disloyal unrest.",
         "accept_ideas": [
-          "He says the Roman army is made of many nations, held together by success and liable to break, and notes the forts are ungarrisoned and colonies are run by aged men.",
-          "The speech describes the army as a mixed-nation force that depends on victory and will fall apart, supported by the fact that forts are empty and colonies are mismanaged."
+          "Within Roman ranks, he cites likely defections by Britons, Gauls, and Germans, pointing to the Usipii's recent desertion, and behind the lines he notes unmanned forts, elderly-run colonies, and rebellious towns.",
+          "He points to disloyal conscripts inside the army who will abandon Rome like the Usipii, plus weak rear defenses where forts have no garrisons, old men hold the colonies, and towns are full of discord.",
+          "Inside the army, native Britons, Gauls, and Germans are ready to desert as the Usipii did; behind them, empty forts, aged colonists, and hostile towns leave Rome with no real backup."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the claim about the army’s mixed composition and fragility",
+            "label": "defection or desertion of subject troops within Roman ranks",
             "terms": [
-              "variety",
-              "nations",
-              "disaster",
-              "army",
-              "mixed"
+              "defect",
+              "defections",
+              "desert",
+              "desertion",
+              "abandon",
+              "switch",
+              "Usipii",
+              "Britons",
+              "Gauls",
+              "Germans"
             ]
           },
           {
-            "label": "the evidence of unmanned forts and weak colonies",
+            "label": "undefended forts, elderly colonists, and discordant towns behind Roman lines",
             "terms": [
               "ungarrisoned",
+              "empty",
+              "unmanned",
+              "garrisons",
               "aged",
+              "old",
+              "elderly",
               "discord",
-              "forts",
-              "colonies"
+              "unrest",
+              "rebellious",
+              "hostile",
+              "disloyal"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Britons",
-              "Gauls",
-              "Germans"
+              "licentious",
+              "wives",
+              "parents"
             ],
-            "note": "These groups are listed as potential allies, not as evidence of Roman military weakness."
+            "note": "Those details question Roman soldiers' personal courage and family ties earlier in part 3 rather than showing defections in the ranks and undefended rear territory."
           }
         ],
         "not_required": [
-          "The statement that “the gods have delivered them into our hands.”",
-          "The remark about “the forts are ungarrisoned” alone without the army composition."
+          "The exact phrase 'neither protect nor wound.'",
+          "The closing appeal to think of ancestors and posterity."
         ],
-        "confirm": "You captured the speaker’s view that the Roman army is a fragile mix of peoples and the supporting detail that forts are unmanned and colonies are run by aged men, creating discord.",
-        "miss_explanation": "The passage says the Roman army is a mixed-nation force held together by success and prone to collapse, and it points to unmanned forts and poorly governed colonies as evidence."
+        "confirm": "You paired both layers of evidence: likely defections inside the Roman ranks (like the Usipii) and unmanned forts, elderly-held colonies, and discordant towns behind Roman lines.",
+        "miss_explanation": "Right after dismissing Rome's 'idle display,' Calgacus points to Britons, Gauls, and Germans who will desert like the Usipii inside the ranks, and to ungarrisoned forts, aged colonists, and discordant towns behind Roman lines."
       },
       "two_choices": {
-        "prompt": "Which option correctly combines the claim about the Roman army’s composition with the supporting detail about its forts and colonies?",
+        "prompt": "Which choice accurately pairs Calgacus's evidence inside the Roman army with his evidence behind Roman lines?",
         "options": [
           {
             "key": "A",
-            "text": "The mixed-nation composition of the Roman army proves its strength and loyalty, showing that diverse troops unite under a common cause."
+            "text": "Inside the army, gold and silver armor slows Roman soldiers down in the forest; behind them, Roman colonies are too far away across the sea to send reinforcements."
           },
           {
             "key": "B",
-            "text": "The Roman army is a mixed-nation force that stays together only while successful; the forts are ungarrisoned and colonies are run by aged men, creating discord."
+            "text": "Inside the army, Britons, Gauls, and Germans will defect just as the Usipii recently did; behind them, forts are ungarrisoned, colonies are held by old men, and towns are full of discord."
           }
         ],
         "correct_key": "B",
-        "why_right": "Choice B repeats the claim about a mixed-nation army and the evidence of empty forts and weak colonies.",
-        "why_wrong": "Choice A misreads the passage by claiming the mixed composition demonstrates strength and loyalty."
+        "why_right": "Choice B accurately cites both the expected defections within Rome's ranks and the weak, discordant condition of Rome's forts, colonies, and towns.",
+        "why_wrong": "Choice A blends details from earlier in part 3 (distant homelands, forests, gold and silver) into an explanation Calgacus never makes about heavy armor or overseas reinforcements."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Summarize the overall argument the Caledonian speaker makes about Roman rule and Caledonian resistance, and cite at least one piece of evidence from each part of the passage that supports this argument.",
-      "watch_for": "Identify the central claim about Roman oppression and the call for Caledonian unity, then locate a supporting detail from part 1, part 2, and part 3.",
-      "target_clue": "Robbers of the world, having by their universal plunder exhausted the land, they rifle the deep. ... Yet these are torn from us by conscriptions to be slaves elsewhere. ... Do you suppose that the Romans will be as brave in war as they are licentious in peace? ... The Romans have no wives to kindle their courage; no parents to taunt them with flight; many have either no country or one far away.",
-      "coaching_guidance": "If a student mentions only the claim or only a subset of the evidence, praise the part they have and ask them to add the missing pieces from the other sections.",
+      "prompt": "Across parts 1-3, Calgacus argues both that submitting to Rome is futile and that Rome can actually be defeated. How does he support each of those two claims with specific evidence from the speech?",
+      "watch_for": "Connect his proof that Roman greed spares no one (parts 1-2) with his evidence of past uprisings and Roman military vulnerability (parts 2-3).",
+      "target_clue": "If the enemy be rich, they are rapacious; if he be poor, they lust for dominion; neither the east nor the west has been able to satisfy them. ... We have neither fruitful plains, nor mines, nor harbours, for the working of which we may be spared. ... Under a woman's leadership the Brigantes were able to burn a colony, to storm a camp, and had not success ended in supineness, might have thrown off the yoke. ... The forts are ungarrisoned; the colonies in the hands of aged men; what with disloyal subjects and oppressive rulers, the towns are ill-affected and rife with discord.",
+      "coaching_guidance": "Look for two distinct pillars of the speech's logic: (1) why submission brings no safety (e.g., insatiable Roman greed, lack of mines/harbors to spare Britain, or tribute funding their own slavery) and (2) why victory is realistic (e.g., the Brigantes' earlier success, disloyal allies like the Usipii, or unmanned forts and colonies). Credit any well-grounded evidence from the relevant parts.",
       "grading": {
-        "core_idea": "The speaker argues that Roman rule is a violent, enslaving empire that robs and oppresses the Britons, and therefore the Caledonians must unite and fight to secure freedom, a point illustrated by examples of Roman plunder (part 1), forced conscription and tribute (part 2), and Roman cowardice and lack of ties (part 3).",
+        "core_idea": "Calgacus shows submission is futile by citing Rome's insatiable greed toward rich and poor alike and Britain's lack of mines or harbors worth sparing; he shows Rome can be defeated by citing the Brigantes' near-victory, likely defections among forced allies, and empty forts with discordant towns behind Roman lines.",
         "accept_ideas": [
-          "He says Romans are rapacious plunderers who enslave Britons, and calls for Caledonian unity; evidence includes the “robbers of the world” line, the conscription and tribute description, and the note that Romans have no wives or country.",
-          "The speech claims Roman oppression—plunder, slavery, and fear—demands Caledonian resistance; supporting details are the robbery-as-empire passage, the conscription-and-tribute excerpt, and the criticism of Roman courage and missing family ties."
+          "He proves obedience will not save them because Romans plunder both wealth and poverty, tear families away by conscription, and have no economic reason to spare Britain; he proves Rome is beatable by pointing to the Brigantes burning a Roman colony and to Rome's fragile, mixed-nation army and undefended forts.",
+          "Submission fails because Rome masks robbery as peace and gives no mercy to a land without mines or harbors, while victory is possible because the Brigantes nearly threw off Roman rule and Rome now relies on resentful troops, empty forts, and elderly-held colonies.",
+          "Calgacus argues surrender is pointless since Rome exploits every conquered people, taking tribute and conscripts regardless of wealth, and argues resistance can succeed because native forces have burned Roman camps before and Rome's current army and rear garrisons are weak and divided."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the claim that Roman rule is an oppressive, enslaving empire",
+            "label": "evidence that submission is futile",
             "terms": [
+              "greed",
               "plunder",
-              "slaves",
-              "oppression"
+              "rapacious",
+              "robbery",
+              "mines",
+              "harbors",
+              "harbours",
+              "conscription",
+              "conscripts",
+              "tribute",
+              "mercy",
+              "sparing",
+              "spare",
+              "exploits"
             ]
           },
           {
-            "label": "the claim that Caledonians must unite to achieve freedom",
+            "label": "evidence that Rome can be defeated",
             "terms": [
-              "union",
-              "freedom",
-              "courage"
+              "Brigantes",
+              "colony",
+              "colonies",
+              "camp",
+              "camps",
+              "forts",
+              "garrisons",
+              "defections",
+              "allies",
+              "resentful",
+              "discordant",
+              "divided",
+              "mixed-nation"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Brigantes",
-              "woman's leadership",
-              "burn a colony"
+              "ancestors",
+              "posterity",
+              "glory"
             ],
-            "note": "These detail a specific resistance episode but do not serve as the overarching argument about Roman oppression."
+            "note": "Those appeals rally Caledonian pride and duty at the end of the speech rather than serving as concrete evidence that submission is futile or that Rome is militarily vulnerable."
           }
         ],
         "not_required": [
-          "The line about “the unknown always passes for the marvellous.”",
-          "The observation that “the forts are ungarrisoned.”"
+          "Calgacus's caveat that the Brigantes failed only because 'success ended in supineness.'",
+          "The exact wording 'make a solitude and call it peace.'"
         ],
-        "confirm": "You identified the central argument that Roman rule is an oppressive empire and that Caledonians must unite for freedom, and you supplied evidence from each part of the passage.",
-        "miss_explanation": "The passage argues that Roman rule is a violent, enslaving empire and calls for Caledonian unity to secure freedom, supported by the robbery-as-empire line (part 1), the conscription-and-tribute description (part 2), and the criticism of Roman cowardice and lack of ties (part 3)."
+        "confirm": "You connected both strategic claims to grounded evidence across the speech: Rome's insatiable exploitation makes submission hopeless, while historical precedent and Roman military vulnerabilities make victory possible.",
+        "miss_explanation": "Calgacus supports the futility of submission with Rome's insatiable greed and Britain's lack of mines or harbors worth sparing, and he supports the possibility of victory with the Brigantes' earlier success alongside Roman troop defections and undefended forts."
       },
       "two_choices": {
-        "prompt": "Which answer best reflects the speaker’s overall argument and the three pieces of textual support?",
+        "prompt": "Which synthesis accurately pairs Calgacus's evidence for the futility of submission with his evidence that Rome can be defeated?",
         "options": [
           {
             "key": "A",
-            "text": "The speech claims Roman rule is a rapacious, enslaving empire and urges Caledonian unity for freedom; evidence includes the “robbers of the world” line, the conscription-and-tribute passage, and the note that Romans lack wives, parents, and a country."
+            "text": "Submission fails because Rome plunders rich and poor alike and has no mines or harbors to spare Britain for; Rome can fall because the Brigantes previously stormed a camp and Roman forts and allies are weak."
           },
           {
             "key": "B",
-            "text": "The central claim is that Roman rule is a remote sanctuary, as the passage says the furthest limits of Britain are thrown open, providing safety."
+            "text": "Submission fails because Caledonians lack weapons and ships to trade with Rome; Rome can fall because Calgacus expects help from unconquered tribes living beyond Caledonia across the northern sea."
           }
         ],
         "correct_key": "A",
-        "why_right": "Choice A restates the claim about Roman oppression and the call for unity, and it cites the robbery, conscription/tribute, and lack-of-ties evidence from the three parts.",
-        "why_wrong": "Choice B misreads the passage by using only the “remotest sanctuary” sentence as the central claim."
+        "why_right": "Choice A accurately links the economic and moral proof that Rome will not spare Britain with the historical and military proof that Roman forces are vulnerable.",
+        "why_wrong": "Choice B invents a trade argument and directly contradicts part 1, where Calgacus emphasizes that there are 'no tribes beyond us' and no rescue from across the sea."
       }
     }
   ]

@@ -24,103 +24,96 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "What health threats does the passage say extreme heat poses to city residents, and how does greenery help mitigate those threats?",
-      "watch_for": "Look for two pieces in this paragraph: the list of health problems linked to heat, and the specific ways green space counters them.",
-      "target_clue": "Extreme heat poses serious health threats for urban residents, including dehydration, heat stroke, and even death. ... Though not a cure-all, greenery provides shade and releases moisture into the air, cooling the surroundings.",
-      "coaching_guidance": "If a student mentions only the threats or only the greenery benefit, acknowledge the part they captured and prompt them to locate the missing half in the same paragraph.",
+      "prompt": "What central claim does the passage introduce about climate resilience in global cities, and what primary evidence is cited to support that claim?",
+      "watch_for": "Notice the main contrast drawn between two groups of cities and the scientific tool used to identify that gap.",
+      "target_clue": "A recent study in Nature Communications used NASA satellite data to identify a major gap in global resilience to climate change: cities in the Global South have far less green space — and therefore less cooling capacity — than cities in the Global North.",
+      "coaching_guidance": "If a student only states the gap between Global South and Global North cities or only mentions the NASA satellite study, confirm the part they identified and prompt them to connect the claim to the evidence source in the second paragraph.",
       "grading": {
-        "core_idea": "Extreme heat threatens residents with dehydration, heat stroke, and death; greenery reduces those risks by offering shade and adding moisture that cools the air.",
+        "core_idea": "The study claims that Global South cities have much less green space and cooling capacity than Global North cities, using NASA satellite data as evidence.",
         "accept_ideas": [
-          "Heat can cause dehydration, heat stroke, or even death, and trees or other green cover lower temperature by shading and adding moisture.",
-          "The passage says heat leads to dehydration, heat stroke and death, while green spaces help by providing shade and releasing moisture to cool surroundings."
+          "Cities in the Global South have less greenery and cooling power than those in the Global North, a claim backed by NASA satellite data.",
+          "The study uses NASA satellites to show that developing cities in the Global South lack the green space and cooling capacity found in the Global North."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the health threats caused by extreme heat",
+            "label": "the green-space and cooling gap between city groups",
             "terms": [
-              "dehydration",
-              "stroke",
-              "death"
+              "Global South",
+              "cooling",
+              "greenery",
+              "green space"
             ]
           },
           {
-            "label": "the mitigating role of greenery",
+            "label": "the NASA satellite evidence",
             "terms": [
-              "shade",
-              "moisture",
-              "cooling"
+              "NASA",
+              "satellite"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "urban heat island",
+              "dehydration",
+              "heat stroke",
               "dark surfaces",
-              "sidewalks",
-              "buildings",
-              "roads"
+              "sidewalks"
             ],
-            "note": "These details appear in part_1 but they describe why cities are hotter, not the health threats or greenery benefits asked for."
+            "note": "These details appear in part_1, but they describe the urban heat island effect and health risks rather than the study's main claim and satellite evidence."
           }
         ],
         "not_required": [
-          "The opening line about a shady tree making all the difference",
-          "The quote from Christian Braneon"
+          "The distinction between Northern and Southern Hemispheres",
+          "Christian Braneon's comment about strategically prioritizing new green spaces"
         ],
-        "confirm": "You identified both the health dangers—dehydration, heat stroke, death—and the way green space counters them with shade and moisture that cool the air.",
-        "miss_explanation": "Extreme heat threatens residents with dehydration, heat stroke, and death; greenery mitigates those threats by providing shade and releasing moisture that cools the surroundings."
+        "confirm": "You identified both the study's central claim-that Global South cities lag behind Global North cities in green space and cooling capacity-and the NASA satellite data used to support it.",
+        "miss_explanation": "The passage's main claim is that Global South cities have far less green space and cooling capacity than Global North cities, supported by a Nature Communications study using NASA satellite data."
       },
       "two_choices": {
-        "prompt": "Which of these statements captures both the health risks and the green-space benefit?",
+        "prompt": "Which statement accurately pairs the passage's central claim with the evidence used to support it?",
         "options": [
           {
             "key": "A",
-            "text": "Heat makes cities hotter because of dark surfaces, and planting trees is the only way to lower temperatures."
+            "text": "Using NASA satellite data, the study claims that dark roads and sidewalks make cities hotter than nearby rural areas."
           },
           {
             "key": "B",
-            "text": "Extreme heat can cause dehydration, heat stroke, or death, and greenery helps by giving shade and adding moisture that cools the air."
+            "text": "Using NASA satellite data, the study claims that Global South cities have far less green space and cooling capacity than Global North cities."
           }
         ],
         "correct_key": "B",
-        "why_right": "Choice B names the specific health threats and the two ways green space mitigates them—shade and moisture.",
-        "why_wrong": "Choice A mentions the urban heat island and trees but does not list the health threats or the moisture-cooling effect."
+        "why_right": "Choice B pairs the study's main claim about the Global South-Global North cooling gap with the NASA satellite data cited as evidence.",
+        "why_wrong": "Choice A cites the NASA satellite data but substitutes a general background fact about dark urban surfaces instead of the study's central claim."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "Describe how the researchers measured each city’s cooling capacity and name the satellite metric they used to map green space.",
-      "watch_for": "Find the sentence that explains the temperature calculation and the one that introduces the NDVI metric.",
-      "target_clue": "First, they calculated the average land surface temperature for the hottest month of 2018 for each city, as well as the average of the hottest months from 2017 to 2019. ... Next, the researchers used a metric called the Normalized Difference Vegetation Index (NDVI) to map how much green space each city had.",
-      "coaching_guidance": "If a response includes only the temperature part or only the NDVI part, confirm the correct half and ask the student to locate the other half in the same paragraph.",
+      "prompt": "Why does the passage argue that Global South cities' lower greenery-related cooling capacity 'compounds an existing problem'?",
+      "watch_for": "Look closely at what the cooling-capacity percentages show and what geographic and infrastructure disadvantages appear right after that comparison.",
+      "target_clue": "Researchers found that cities in the Global South have just 70% of the greenery-related cooling capacity of cities in the Global North. ... This compounds an existing problem: cities in the South tend to be at lower latitudes (that is, nearer to the Equator), which are predicted to see more heat extremes in the coming years. ... The Global South has less capacity to adapt to heat because air conditioning is less common and power outages are more frequent.",
+      "coaching_guidance": "Guide the student to connect the lower greenery cooling capacity (70% of the Global North's) with the preexisting disadvantages mentioned afterward: lower latitudes bringing more extreme heat and less access to reliable air conditioning.",
       "grading": {
-        "core_idea": "They computed each city’s average land-surface temperature for the hottest month(s) and then used the Normalized Difference Vegetation Index (NDVI) to map green-space extent.",
+        "core_idea": "Having less natural cooling from greenery worsens the threat because Global South cities are also closer to the Equator, face more extreme heat, and have less air conditioning and reliable power to adapt.",
         "accept_ideas": [
-          "The team averaged land-surface temperature for the hottest month (and the 2017-2019 average) and applied the NDVI metric to quantify vegetation.",
-          "Researchers measured average hottest-month temperature and used the Normalized Difference Vegetation Index to map how much green space each city had."
+          "The 70% cooling-capacity gap makes an already serious situation worse since these cities sit at lower latitudes with more heat waves and have fewer air conditioners and more power outages.",
+          "Less green cooling adds onto existing disadvantages: Global South cities are nearer the Equator where heat extremes are rising, and they have less access to air conditioning and steady electricity."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "temperature calculation method",
+            "label": "compounding latitude or adaptation disadvantages",
             "terms": [
-              "average",
-              "temperature",
-              "hottest",
-              "2018",
-              "2017-2019"
-            ]
-          },
-          {
-            "label": "NDVI metric for green space",
-            "terms": [
-              "NDVI",
-              "vegetation",
-              "map"
+              "Equator",
+              "latitude",
+              "heat extremes",
+              "air conditioning",
+              "power outages",
+              "electricity",
+              "heat waves"
             ]
           }
         ],
@@ -128,243 +121,248 @@
           {
             "terms": [
               "Landsat 8",
-              "NASA",
-              "U.S. Geological Survey",
+              "NDVI",
+              "infrared light",
               "500 largest cities"
             ],
-            "note": "These details appear in part_2 but they describe data sources and sample size, not the specific measurement steps asked for."
+            "note": "These details appear in part_2, but they explain how researchers collected satellite data rather than why the cooling gap compounds existing heat risks."
           }
         ],
         "not_required": [
-          "The fact that the study was published in Nature Communications",
-          "Quotes from Christian Braneon"
+          "The exact Fahrenheit and Celsius averages of 4.5 F and 6.5 F",
+          "The name of Nanjing University co-author Chi Xu"
         ],
-        "confirm": "You captured both steps: averaging the hottest-month land-surface temperature and using NDVI to map vegetation.",
-        "miss_explanation": "The researchers first calculated the average land surface temperature for the hottest month (and the 2017-2019 average) and then used the Normalized Difference Vegetation Index (NDVI) to map each city’s green-space extent."
+        "confirm": "You connected the greenery cooling gap to the existing geographic and infrastructure challenges-lower latitudes with more extreme heat, plus less air conditioning and reliable power.",
+        "miss_explanation": "The lower greenery cooling capacity (70% of the Global North's) compounds existing disadvantages: Global South cities are often at lower latitudes facing more heat extremes and have less capacity to adapt due to scarce air conditioning and frequent power outages."
       },
       "two_choices": {
-        "prompt": "Which option correctly states both the temperature method and the vegetation metric?",
+        "prompt": "Which explanation best shows how the evidence in this section supports the claim that the problem is compounded?",
         "options": [
           {
             "key": "A",
-            "text": "They counted the number of trees in each city and compared those counts to satellite images of cloud cover."
+            "text": "Lower greenery cooling adds to existing risks because these cities sit at lower latitudes facing more heat extremes and have less reliable air conditioning."
           },
           {
             "key": "B",
-            "text": "They measured average land-surface temperature for the hottest month and used the NDVI to map green-space density."
+            "text": "Lower greenery cooling creates the heat gap on its own because Global South cities average 4.5 F of cooling while Global North cities average 6.5 F."
           }
         ],
-        "correct_key": "B",
-        "why_right": "Choice B mentions the exact temperature averaging and the NDVI metric, matching the passage.",
-        "why_wrong": "Choice A invents a tree-count method and brings in cloud cover, which the passage never describes."
+        "correct_key": "A",
+        "why_right": "Choice A shows how the greenery gap stacks onto preexisting latitude and infrastructure disadvantages to worsen heat risk.",
+        "why_wrong": "Choice B repeats the temperature averages accurately but misses the latitude and air-conditioning evidence that explains why the problem is compounded."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "What explanation does the passage give for why Global South cities struggle to stay cool, and what socioeconomic pattern does it compare to?",
-      "watch_for": "Locate the sentence that links lower green space to cooling difficulty and the one that introduces the “luxury effect.”",
-      "target_clue": "Why do cities in the Global South struggle to stay cool? Cities in the Global South tend to have less green space than cities in the Global North. This mirrors studies of the disparities within cities, sometimes referred to as the “luxury effect”: wealthier neighborhoods tend to have more green space than poorer neighborhoods. \"Wealthier cities also have more urban green spaces than the poorest cities,” Chi said.",
-      "coaching_guidance": "If a student mentions only the green-space gap or only the luxury-effect comparison, acknowledge that part and prompt them to find the other sentence in the same passage.",
+      "prompt": "Why did the researchers measure each city's potential cooling gains against the top-performing city in its own region rather than against Charlotte, North Carolina?",
+      "watch_for": "Pay attention to the specific physical limits noted for Mogadishu and why planners set regional goals instead.",
+      "target_clue": "It’s unlikely that urban planners can close the gap between the study’s worst-performing city (Mogadishu, Somalia) and the best-performing one (Charlotte, North Carolina). ... Mogadishu is a dense city with a dry climate that limits vegetation growth. Still, there’s a lot that each city can learn from its neighbors. Within a given region, the researchers identified the city with the greatest cooling capacity and used that as a goal.",
+      "coaching_guidance": "If a student only says Charlotte is too far ahead, prompt them to cite the specific constraints shown in Mogadishu's example-high density and a dry climate that limits vegetation-which make regional comparisons more realistic.",
       "grading": {
-        "core_idea": "Global South cities have less green space than Global North cities, and this mirrors the “luxury effect” where wealthier neighborhoods—or cities—have more green space than poorer ones.",
+        "core_idea": "Physical constraints like high density and a dry climate limit how much vegetation cities like Mogadishu can grow, so comparing cities to nearby regional leaders sets a realistic goal instead of expecting every city to match Charlotte.",
         "accept_ideas": [
-          "The passage says the cooling problem stems from lower green-space coverage in the South, a pattern similar to the luxury effect where richer areas have more vegetation.",
-          "Less green space in Global South cities explains their cooling difficulty, and the same disparity appears in wealthier versus poorer neighborhoods (the luxury effect)."
+          "Closing the gap with Charlotte is unrealistic because dry climates and high urban density restrict plant growth in places like Mogadishu, making regional peers a fairer benchmark.",
+          "Cities face different climate and density limits on vegetation growth, so researchers used top regional cities as practical goals rather than Charlotte."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "green-space disparity between Global South and North",
+            "label": "climate or density constraints making regional goals realistic",
             "terms": [
-              "less",
-              "green",
-              "South",
-              "North"
-            ]
-          },
-          {
-            "label": "the luxury-effect socioeconomic pattern",
-            "terms": [
-              "luxury",
-              "wealthier",
-              "poorer",
-              "green"
+              "dry",
+              "climate",
+              "density",
+              "dense",
+              "realistic",
+              "fairer",
+              "practical"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Mogadishu",
-              "Somalia",
-              "Charlotte",
-              "North Carolina",
-              "dry climate"
+              "luxury effect",
+              "wealthier neighborhoods",
+              "poorer neighborhoods",
+              "18 F"
             ],
-            "note": "These city examples appear later in part_3 but they do not explain the overall cooling disparity or the luxury-effect comparison."
+            "note": "These details appear in part_3, but they describe socioeconomic disparities and potential regional gains rather than why Charlotte is an unrealistic benchmark for cities like Mogadishu."
           }
         ],
         "not_required": [
-          "The statement that Mogadishu is a dense city with a dry climate",
-          "The quote from Chi Xu about heat-wave impacts"
+          "The exact 18 F (10 C) potential cooling figure",
+          "Chi Xu's quote comparing wealthier and poorest cities"
         ],
-        "confirm": "You identified both the lower green-space level in Global South cities and the luxury-effect analogy that links wealth to more vegetation.",
-        "miss_explanation": "The passage explains that Global South cities have less green space than Global North cities, and this mirrors the “luxury effect,” where wealthier neighborhoods (or cities) enjoy more green space than poorer ones."
+        "confirm": "You explained the methodological reason clearly: density and dry climates limit vegetation growth in cities like Mogadishu, making regional leaders a realistic benchmark rather than Charlotte.",
+        "miss_explanation": "Planners cannot realistically expect cities like Mogadishu-where high density and a dry climate limit vegetation growth-to match Charlotte, so comparing each city to the best performer in its own region sets an achievable target."
       },
       "two_choices": {
-        "prompt": "Which reading captures both the green-space gap and the socioeconomic comparison?",
+        "prompt": "Which evaluation best explains the researchers' choice to use regional benchmarks?",
         "options": [
           {
             "key": "A",
-            "text": "Global South cities have less green space than Global North cities, a pattern that reflects the “luxury effect” where wealthier areas have more vegetation than poorer ones."
+            "text": "Because high density and dry climates restrict vegetation growth in cities like Mogadishu, regional leaders provide realistic targets that Charlotte cannot."
           },
           {
             "key": "B",
-            "text": "The cooling problem in the Global South is due only to higher latitudes, and wealth does not affect green-space distribution."
+            "text": "Because poorer neighborhoods lack the luxury effect seen in wealthier cities, researchers avoided comparing cities with different income levels."
           }
         ],
         "correct_key": "A",
-        "why_right": "Choice A includes both the green-space disparity and the luxury-effect comparison exactly as the passage states.",
-        "why_wrong": "Choice B misstates the cause (latitude) and denies the socioeconomic link, contradicting the passage."
+        "why_right": "Choice A identifies the physical constraints of density and dry climate that make regional peers a much fairer benchmark than Charlotte.",
+        "why_wrong": "Choice B pulls in the socioeconomic luxury effect from earlier in the section rather than explaining why regional cooling targets were chosen over Charlotte."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_4",
-      "prompt": "Beyond planting trees, what other strategies does Braneon suggest for boosting urban cooling, and how does population density influence the environmental trade-offs of greener cities?",
-      "watch_for": "Find the list of alternative solutions and the sentence that discusses lower population density and its downsides.",
-      "target_clue": "Greener cities in the U.S. and Canada have lower population densities. However, fewer people per square mile isn’t necessarily good for the environment: residents in low-density cities rely more on cars, and their houses tend to be bigger and less efficient. Braneon noted that there’s a suite of solutions beyond just planting trees or designating parks: Cities can increase cooling capacity by creating water bodies, seeding green roofs, and painting roofs or pavement lighter colors to reflect more light.",
-      "coaching_guidance": "If a response mentions only the alternative solutions or only the density discussion, confirm that part and ask the student to locate the missing piece in the same paragraph.",
+      "prompt": "How does evidence about greener U.S. and Canadian cities complicate the idea that lowering density for more greenery is an environmental win, and why does Braneon recommend solutions beyond planting trees?",
+      "watch_for": "Notice the environmental downsides linked to low-density cities and the reason Braneon says cooling strategies must vary.",
+      "target_clue": "“How you utilize green space is really going to vary depending on the climate and the urban environment you’re focused on,” said Braneon, whose research at NASA focuses on climate change and urban planning. ... Greener cities in the U.S. and Canada have lower population densities. However, fewer people per square mile isn’t necessarily good for the environment: residents in low-density cities rely more on cars, and their houses tend to be bigger and less efficient. Braneon noted that there’s a suite of solutions beyond just planting trees or designating parks: Cities can increase cooling capacity by creating water bodies, seeding green roofs, and painting roofs or pavement lighter colors to reflect more light.",
+      "coaching_guidance": "If a student only explains the car and housing downsides of low-density cities or only mentions Braneon's tailored alternatives, validate that part and prompt them to locate the other half in the first two paragraphs.",
       "grading": {
-        "core_idea": "Braneon proposes water bodies, green roofs, and lighter-colored roofs or pavement as cooling measures, and notes that greener U.S./Canada cities have lower density, which can increase car use and larger, less efficient homes.",
+        "core_idea": "Low-density greener cities in the U.S. and Canada create an environmental tradeoff by increasing car reliance and larger, less efficient homes, so Braneon recommends tailored options-like water bodies, green roofs, and reflective surfaces-to fit different climates and urban layouts.",
         "accept_ideas": [
-          "He suggests adding water features, green roofs, and reflective surfaces, while pointing out that lower density can lead to more driving and bigger, less efficient houses.",
-          "Beyond trees, Braneon mentions water bodies, green roofs, and light-colored roofs or pavement, and warns that low-density greener cities may rely more on cars and have larger, inefficient homes."
+          "Having fewer people per square mile can hurt the environment through more driving and bigger, less efficient houses, which is why cities need climate-specific alternatives such as water features, green roofs, and light-colored pavement or roofs.",
+          "Low-density green cities carry costs like car dependence and inefficient housing, so Braneon says planners should adapt to each city's climate and design using water bodies, green roofs, or reflective surfaces instead of relying only on trees."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "alternative cooling strategies",
+            "label": "environmental tradeoff of low density",
             "terms": [
-              "water",
-              "green roofs",
-              "light roofs",
-              "pavement"
+              "cars",
+              "car",
+              "driving",
+              "houses",
+              "homes",
+              "housing",
+              "efficient"
             ]
           },
           {
-            "label": "density-related trade-offs",
+            "label": "tailored cooling alternatives",
             "terms": [
-              "density",
-              "cars",
-              "homes"
+              "water",
+              "green roofs",
+              "lighter",
+              "reflective",
+              "climate",
+              "urban environment"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "painting roofs",
-              "painting pavement",
-              "seeding green roofs"
+              "newly urbanized areas",
+              "completely built out",
+              "change the design"
             ],
-            "note": "These are part of the alternative strategies but alone do not address the density trade-offs asked for."
+            "note": "These details appear at the end of part_4, but they refer to future design flexibility in growing cities rather than the low-density tradeoff or Braneon's alternative cooling tools."
           }
         ],
         "not_required": [
-          "The quote about how utilization varies by climate",
-          "The mention of newly urbanized areas having design flexibility"
+          "The quote about newly urbanized areas not being completely built out",
+          "Comparing strategies within the same region"
         ],
-        "confirm": "You covered both the extra measures—water bodies, green roofs, lighter surfaces—and the nuance that lower density can increase car use and larger, less efficient homes.",
-        "miss_explanation": "Braneon suggests creating water bodies, seeding green roofs, and painting roofs or pavement lighter to reflect more light, and notes that greener U.S./Canada cities have lower population densities, which can lead to more car reliance and larger, less efficient houses."
+        "confirm": "You captured both the environmental tradeoff of low-density cities-more car reliance and larger, inefficient homes-and why Braneon recommends tailored tools like water bodies, green roofs, and reflective surfaces.",
+        "miss_explanation": "Greener low-density cities in the U.S. and Canada often increase car use and rely on bigger, less efficient homes, so Braneon stresses adapting to each city's climate and layout with tools like water bodies, green roofs, and light-colored reflective surfaces."
       },
       "two_choices": {
-        "prompt": "Which option correctly includes both the extra cooling measures and the density trade-off?",
+        "prompt": "Which statement accurately captures both the environmental tradeoff and Braneon's reasoning for alternative strategies?",
         "options": [
           {
             "key": "A",
-            "text": "He says planting more trees is the only needed solution, and that higher density always improves environmental outcomes."
+            "text": "Low-density cities cut emissions by spreading people out, so Braneon suggests water bodies, green roofs, and light pavement only for newly urbanized areas."
           },
           {
             "key": "B",
-            "text": "He recommends water bodies, green roofs, and lighter-colored roofs or pavement, and points out that lower density can increase car use and larger, inefficient homes."
+            "text": "Low-density greener cities increase car reliance and inefficient housing, so Braneon recommends climate-tailored options like water bodies, green roofs, and reflective surfaces."
           }
         ],
         "correct_key": "B",
-        "why_right": "Choice B lists the three alternative strategies and the density-related consequences exactly as described.",
-        "why_wrong": "Choice A ignores the alternative measures and misstates the relationship between density and environmental impact."
+        "why_right": "Choice B identifies the car and housing tradeoffs of low-density green cities and connects them to Braneon's climate-adapted cooling tools.",
+        "why_wrong": "Choice A reverses the passage's point about low-density environmental impact and restricts Braneon's alternatives only to newly built areas."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "According to the passage, how much could a city’s cooling capacity increase by systematically adding green space, and what data-driven method did researchers use to estimate that potential?",
-      "watch_for": "Locate the sentence about the possible 18 °F increase and the earlier description of the satellite-based NDVI analysis.",
-      "target_clue": "They found that cities’ average cooling capacity could be increased substantially — to as much as 18 F (10 C) — by systematically increasing green space quantity and quality. ... They used data from the Landsat 8 satellite, jointly managed by NASA and the U.S. Geological Survey, to determine how effective green space was at cooling each city.",
-      "coaching_guidance": "If a student mentions only the temperature increase or only the satellite method, validate that part and ask them to retrieve the missing detail from the same passage.",
+      "prompt": "Synthesizing evidence across the passage, what strong finding supports systematically expanding urban green space, and what major limitation or tradeoff must urban planners keep in mind?",
+      "watch_for": "Connect the passage's strongest cooling-potential estimate with a real-world constraint-either on where vegetation can grow or on the downsides of low-density sprawl.",
+      "target_clue": "They found that cities’ average cooling capacity could be increased substantially — to as much as 18 F (10 C) — by systematically increasing green space quantity and quality. ... Mogadishu is a dense city with a dry climate that limits vegetation growth. ... However, fewer people per square mile isn’t necessarily good for the environment: residents in low-density cities rely more on cars, and their houses tend to be bigger and less efficient.",
+      "coaching_guidance": "If a student only cites the potential cooling gain (up to 18 F / 10 C) or only mentions a limitation or tradeoff (such as dry climates and high density limiting plant growth, or low-density cities increasing car use and inefficient housing), credit that half and ask them to pair it with the missing half from parts 3 or 4.",
       "grading": {
-        "core_idea": "The study estimates that systematic green-space expansion could raise cooling capacity by up to 18 °F (10 °C), and this estimate comes from analysis of Landsat 8 satellite data using the NDVI metric.",
+        "core_idea": "The study shows cities could boost cooling capacity by up to 18 F (10 C) by expanding and improving green space, yet planners face real constraints such as dry, dense cities limiting plant growth or low-density designs increasing car use and inefficient homes.",
         "accept_ideas": [
-          "Researchers say adding green space could boost cooling by as much as 18 °F, based on Landsat 8 satellite and NDVI analysis.",
-          "The potential increase is up to 18 °F (10 °C), derived from satellite-derived NDVI measurements of green-space effectiveness."
+          "Systematic increases in green space quantity and quality can add up to 18 F of cooling, though dense, dry climates like Mogadishu restrict how much vegetation can grow.",
+          "Green space can raise cooling by as much as 18 F (10 C), but spreading cities out to stay green brings environmental tradeoffs like heavier car reliance and larger, less efficient houses."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "potential temperature increase",
+            "label": "evidence of substantial cooling gain",
             "terms": [
               "18",
-              "increase",
-              "cooling"
+              "10 C",
+              "cooling capacity",
+              "substantially"
             ]
           },
           {
-            "label": "satellite-based estimation method",
+            "label": "real-world limitation or tradeoff",
             "terms": [
-              "Landsat",
-              "NDVI",
-              "NASA",
-              "USGS"
+              "dry",
+              "density",
+              "low-density",
+              "cars",
+              "car",
+              "houses",
+              "homes",
+              "vegetation",
+              "limits"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Mogadishu",
-              "Charlotte",
-              "regional best-performing city",
-              "potential additional cooling capacity"
+              "Landsat 8",
+              "NDVI",
+              "red light",
+              "infrared light"
             ],
-            "note": "These details discuss regional comparisons, not the overall 18 °F potential or the satellite method."
+            "note": "These details describe how satellites measure vegetation in part_2, rather than the 18 F cooling potential or the climate and density tradeoffs."
           }
         ],
         "not_required": [
-          "The fact that the study examined the 500 largest cities",
-          "Quotes from Chi Xu about heat-wave impacts"
+          "The NDVI ratio of red and infrared light",
+          "The 70% cooling comparison between Global South and Global North cities"
         ],
-        "confirm": "You identified both the 18 °F (10 °C) possible boost and the Landsat 8/NDVI satellite analysis that produced that estimate.",
-        "miss_explanation": "The passage states that systematic green-space addition could raise cooling capacity by up to 18 °F (10 °C), and this figure comes from analysis of Landsat 8 satellite data using the NDVI metric."
+        "confirm": "You synthesized both sides of the evidence: systematic green-space expansion could add up to 18 F (10 C) of cooling, yet planners must navigate limits like dry, dense climates or the car and housing tradeoffs of low-density sprawl.",
+        "miss_explanation": "While the study finds cities could gain up to 18 F (10 C) in cooling capacity by expanding green space, planners must also account for limits like dense, dry climates that restrict vegetation and tradeoffs like low-density sprawl increasing car use and inefficient homes."
       },
       "two_choices": {
-        "prompt": "Which reading accurately reflects both the magnitude of the possible cooling gain and the way researchers arrived at that figure?",
+        "prompt": "Which synthesis accurately balances the passage's evidence for green space with its acknowledged limitations?",
         "options": [
           {
             "key": "A",
-            "text": "Systematic green-space addition could increase cooling capacity by as much as 18 °F (10 °C), a figure derived from Landsat 8 satellite data and NDVI analysis."
+            "text": "Expanding green space can boost cooling by up to 18 F (10 C), though dense, dry climates limit growth and low-density layouts increase car use and larger homes."
           },
           {
             "key": "B",
-            "text": "Adding more trees might lower city temperatures by a few degrees, based on ground-level temperature sensors in a handful of neighborhoods."
+            "text": "Expanding green space can let cities like Mogadishu match Charlotte's cooling levels, provided planners plant more shade trees and replace dark city roads."
           }
         ],
         "correct_key": "A",
-        "why_right": "Choice A mentions the 18 °F potential and the Landsat 8/NDVI satellite approach, matching the passage.",
-        "why_wrong": "Choice B invents a different method (ground sensors) and downplays the temperature gain, which the passage does not state."
+        "why_right": "Choice A pairs the study's 18 F (10 C) potential cooling gain with the real-world constraints of dry, dense climates and low-density sprawl tradeoffs.",
+        "why_wrong": "Choice B overlooks the passage's statement that closing the gap between Mogadishu and Charlotte is unlikely due to physical climate and density limits."
       }
     }
   ]

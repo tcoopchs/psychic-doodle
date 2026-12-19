@@ -94,35 +94,35 @@
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "How does Du Bois describe Washington’s first task in the South and the result ten years later at the Atlanta address?",
-      "watch_for": "Look for the sentence that states the initial objective and the later sentence that records what Washington actually said in Atlanta.",
-      "target_clue": "To gain the sympathy and coöperation of the various elements comprising the white South was Mr. Washington's first task; and this, at the time Tuskegee was founded, seemed, for a black man, well-nigh impossible. And yet ten years later it was done in the word spoken at Atlanta; \"In all things purely social we can be as separate as the five fingers, and yet one as the hand in all things essential to mutual progress.\"",
-      "coaching_guidance": "If a response mentions only the task or only the Atlanta speech, praise that part and ask the student to locate the other sentence. If they bring up Jefferson Davis or the size of Washington’s following, note those are true details but not the two pieces required.",
+      "prompt": "How does Du Bois explain why the Atlanta Compromise succeeded in winning over \"the various elements comprising the white South,\" even though that goal first seemed \"well-nigh impossible\"?",
+      "watch_for": "Notice how Du Bois breaks the white South into two distinct groups after the speech and compares what each group thought the speech meant.",
+      "target_clue": "To gain the sympathy and coöperation of the various elements comprising the white South was Mr. Washington's first task; and this, at the time Tuskegee was founded, seemed, for a black man, well-nigh impossible. ... The South interpreted it in different ways: the radicals received it as a complete surrender of the demand for civil and political equality; the conservatives, as a generously conceived working basis for mutual understanding. So both approved it, and to-day its author is certainly the most distinguished Southerner since Jefferson Davis, and the one with the largest personal following.",
+      "coaching_guidance": "Guide the student to look past simply quoting the Atlanta speech and instead focus on Du Bois's explanation of how different Southern factions read it. If they mention only one group (radicals or conservatives), prompt them to explain how the other group viewed it so that both approved. If they mention Jefferson Davis or Washington's large following, acknowledge those details as results of the speech rather than the reason both sides accepted it.",
       "grading": {
-        "core_idea": "Washington’s first task was to win the sympathy and cooperation of the white South, and ten years later he achieved it with the Atlanta Compromise speech that urged social separation but unity in essential progress.",
+        "core_idea": "Du Bois shows that the speech succeeded because Southern radicals and conservatives read it differently: radicals saw it as a complete surrender of civil and political equality, while conservatives saw it as a working basis for mutual understanding, so both sides approved it.",
         "accept_ideas": [
-          "Du Bois says Washington first sought Southern sympathy and cooperation, and ten years later delivered the Atlanta Compromise, likening separate fingers to a unified hand for mutual progress.",
-          "The passage notes Washington’s initial goal of gaining white Southern support, later realized in his Atlanta address that called for social separation yet collective advancement."
+          "It won broad white Southern support because different factions interpreted it in opposite ways - radicals viewed it as giving up civil and political equality, whereas conservatives viewed it as a fair basis for cooperation.",
+          "Du Bois explains that both radicals and conservatives approved the Atlanta Compromise for different reasons: radicals took it as a surrender of equal rights, while conservatives took it as a practical plan for mutual understanding."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "the initial Southern task",
+            "label": "differing interpretations by Southern factions",
             "terms": [
-              "sympathy",
-              "coöperation",
-              "white South",
-              "first task"
+              "differently",
+              "opposite ways",
+              "different reasons",
+              "different ways"
             ]
           },
           {
-            "label": "the Atlanta Compromise outcome",
+            "label": "what radicals vs. conservatives saw in the speech",
             "terms": [
-              "Atlanta",
-              "Compromise",
-              "separate as the five fingers",
-              "one as the hand",
-              "mutual progress"
+              "surrender",
+              "giving up",
+              "mutual understanding",
+              "working basis",
+              "fair basis"
             ]
           }
         ],
@@ -131,268 +131,266 @@
             "terms": [
               "Jefferson Davis",
               "largest personal following",
-              "radicals",
-              "conservatives"
+              "five fingers",
+              "one as the hand"
             ],
-            "note": "These details appear later in part 2 but do not answer the two-part question."
+            "note": "These are real details from part 2, but quoting the metaphor or noting his following does not explain why opposing Southern groups approved the speech."
           }
         ],
         "not_required": [
-          "the phrase \"well-nigh impossible\"",
-          "the exact year Tuskegee was founded"
+          "the exact year Tuskegee was founded",
+          "the phrase \"most distinguished Southerner\""
         ],
-        "confirm": "You captured both Washington’s early goal of winning Southern sympathy and his later Atlanta Compromise speech that framed social separation as a path to mutual progress.",
-        "miss_explanation": "The answer must name the Southern sympathy-cooperation task and the content of the Atlanta address that claimed separate fingers could act as one hand."
+        "confirm": "You explained Du Bois's key evidence: the Atlanta Compromise won wide white Southern support because radicals saw it as a surrender of equal rights while conservatives saw it as a working basis for mutual understanding.",
+        "miss_explanation": "To explain how the speech succeeded, note that Southern radicals and conservatives interpreted it in different ways - one seeing a surrender of equality and the other seeing a basis for mutual understanding."
       },
       "two_choices": {
-        "prompt": "Which option correctly reflects both Washington’s first Southern objective and his later Atlanta statement?",
+        "prompt": "Which explanation best captures Du Bois's evidence for how the Atlanta Compromise won broad white Southern approval?",
         "options": [
           {
             "key": "A",
-            "text": "Washington’s first goal was to establish industrial schools in the South, and his Atlanta speech focused on expanding agricultural production."
+            "text": "Du Bois suggests that Washington's Atlanta Compromise succeeded because its famous fingers-and-hand metaphor convinced both Southern radicals and conservatives to agree on a single shared interpretation of mutual progress."
           },
           {
             "key": "B",
-            "text": "Washington aimed to win white Southern sympathy and cooperation, and ten years later delivered the Atlanta Compromise, urging social separation but unity in essential progress."
+            "text": "Du Bois shows that the speech gained wide approval because Southern factions read it in opposite ways: radicals saw a surrender of equal rights, while conservatives saw a basis for mutual understanding."
           }
         ],
         "correct_key": "B",
-        "why_right": "Choice B includes both the task of gaining Southern sympathy/cooperation and the specific language of the Atlanta Compromise.",
-        "why_wrong": "Choice A misstates Washington’s initial aim and mischaracterizes the content of the Atlanta address."
+        "why_right": "Choice B reflects Du Bois's actual evidence: radicals and conservatives approved the speech for conflicting reasons, not because they agreed on one meaning.",
+        "why_wrong": "Choice A mistakenly claims both groups agreed on a single interpretation, missing Du Bois's point about their opposing readings."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "What contrast does Du Bois draw between Washington’s knowledge of the South and his view of the North’s prevailing spirit?",
-      "watch_for": "Find the clause that mentions Washington’s Southern insight and the clause that describes his reaction to Northern commercialism and material ideals.",
-      "target_clue": "but as Mr. Washington knew the heart of the South from birth and training, so by singular insight he intuitively grasped the spirit of the age which was dominating the North. ... And so thoroughly did he learn the speech and thought of triumphant commercialism, and the ideals of material prosperity, that the picture of a lone black boy ... seemed to him the acme of absurdities.",
-      "coaching_guidance": "If a student only notes Washington’s Southern knowledge or only his Northern observation, confirm that half and prompt them to locate the other clause. References to Socrates or St. Francis are true but not part of the contrast asked for.",
+      "prompt": "How does Du Bois use the image of the boy studying French grammar to support a point about Washington's values, and what does the closing reference to Socrates and St. Francis of Assisi suggest about Du Bois's own view?",
+      "watch_for": "Pay attention to what Du Bois says caused Washington to find that scene absurd, and notice what the two historical figures in the final sentence represent.",
+      "target_clue": "And so thoroughly did he learn the speech and thought of triumphant commercialism, and the ideals of material prosperity, that the picture of a lone black boy poring over a French grammar amid the weeds and dirt of a neglected home soon seemed to him the acme of absurdities. One wonders what Socrates and St. Francis of Assisi would say to this.",
+      "coaching_guidance": "If a student misreads the sentence as saying Washington thought commercialism was absurd, gently ask them to trace the grammar ('so thoroughly did he learn... that the picture... seemed to him'): Washington adopted commercialism so completely that studying French in poverty seemed absurd to him. Then prompt them to consider why Du Bois brings up a philosopher (Socrates) and a spiritual figure (St. Francis) at the very end.",
       "grading": {
-        "core_idea": "Washington’s deep, lifelong understanding of the Southern heart contrasts with his sharp perception of the North’s triumphant commercialism and material prosperity, which he finds absurd.",
+        "core_idea": "The image shows how completely Washington adopted Northern commercialism and material prosperity, to the point of dismissing non-practical study as absurd; the closing question about Socrates and St. Francis signals Du Bois's skepticism toward reducing education and human worth to material gain.",
         "accept_ideas": [
-          "Du Bois says Washington knew the South’s heart from birth, yet he saw the North’s commercial spirit and material ideals as absurd.",
-          "The passage contrasts Washington’s Southern insight with his view that Northern commercialism and material prosperity were the height of absurdity."
+          "Du Bois uses the French-grammar example to prove Washington fully embraced Northern materialism over academic study, and invokes Socrates and St. Francis to subtly criticize that materialist outlook.",
+          "The example shows Washington had internalized commercial values so deeply that classical study looked foolish to him, while mentioning Socrates and St. Francis suggests Du Bois thinks higher wisdom and ideals matter too."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "Southern insight",
+            "label": "what the French-grammar example shows about Washington",
             "terms": [
-              "heart of the South",
-              "southern",
-              "south",
-              "birth",
-              "training",
-              "insight",
-              "knowledge",
-              "intuitively"
+              "adopted",
+              "embraced",
+              "internalized",
+              "absorbed",
+              "dismissing",
+              "dismissed"
             ]
           },
           {
-            "label": "Northern commercialism view",
+            "label": "Du Bois's critique via Socrates and St. Francis",
             "terms": [
-              "triumphant commercialism",
-              "commercialism",
-              "material prosperity",
-              "material",
-              "prosperity",
-              "spirit of the age",
-              "age",
-              "absurd",
-              "absurdities",
-              "acme"
+              "skepticism",
+              "critique",
+              "critiques",
+              "criticize",
+              "criticizes",
+              "higher wisdom",
+              "challenges",
+              "questions"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Socrates",
-              "St. Francis of Assisi",
-              "French grammar",
-              "weeds and dirt"
+              "two stools",
+              "heart of the South",
+              "birth and training",
+              "singular insight"
             ],
-            "note": "These appear in the same paragraph but are not the contrast between Southern insight and Northern spirit."
+            "note": "These appear earlier in part 3 to describe Washington's political tact, not the French-grammar example or Du Bois's closing reference."
           }
         ],
         "not_required": [
-          "the phrase \"singular insight\"",
-          "the exact metaphor of the five fingers"
+          "the phrase \"acme of absurdities\"",
+          "the details \"weeds and dirt\""
         ],
-        "confirm": "You identified Washington’s lifelong grasp of the Southern heart and his critical view of Northern commercialism and material prosperity as absurd.",
-        "miss_explanation": "The answer must contain both Washington’s Southern knowledge and his assessment of the North’s commercial, materialist spirit."
+        "confirm": "You accurately traced both halves of the argument: the example proves Washington absorbed commercial values enough to dismiss academic study, and the closing reference signals Du Bois's critique of that purely material outlook.",
+        "miss_explanation": "Make sure to explain both what the French-grammar scene shows about Washington's embrace of commercialism and how mentioning Socrates and St. Francis signals Du Bois's critical distance from that view."
       },
       "two_choices": {
-        "prompt": "Which reading accurately captures the two contrasting observations Du Bois attributes to Washington?",
+        "prompt": "Which analysis accurately explains both the French-grammar example and the reference to Socrates and St. Francis?",
         "options": [
           {
             "key": "A",
-            "text": "Washington understood the South’s heart from birth, while he regarded the North’s triumphant commercialism and material prosperity as the height of absurdity."
+            "text": "The example proves Washington absorbed Northern commercialism so fully that he dismissed academic study as absurd, while the closing question hints that Du Bois critiques that purely material outlook."
           },
           {
             "key": "B",
-            "text": "Washington believed both the South and the North shared the same commercial ambitions, leading him to promote identical educational programs in both regions."
+            "text": "The example shows Washington believed Northern commercialism itself was absurd, and Du Bois mentions Socrates and St. Francis to praise Washington for defending classical education against industrialism."
           }
         ],
         "correct_key": "A",
-        "why_right": "Choice A states both the Southern insight and the Northern commercialism-as-absurd observation.",
-        "why_wrong": "Choice B conflates the two regions and ignores the contrast Du Bois highlights."
+        "why_right": "Choice A correctly identifies that Washington dismissed the boy's French study after adopting commercial ideals, and recognizes Du Bois's closing allusion as an implicit critique.",
+        "why_wrong": "Choice B reverses the sentence's meaning by claiming Washington found commercialism absurd and misreads Du Bois's critical closing question as praise."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "According to Du Bois, how does Washington’s program differ from earlier efforts by free Negroes and missionary groups?",
-      "watch_for": "Locate the passage that says Washington’s program was not wholly original, then find the sentence that explains what he added to make it distinct.",
-      "target_clue": "His programme of industrial education, conciliation of the South, and submission and silence as to civil and political rights, was not wholly original; the Free Negroes from 1830 up to war-time had striven to build industrial schools, and the American Missionary Association had from the first taught various trades; and Price and others had sought a way of honorable alliance with the best of the Southerners. ... But Mr. Washington first indissolubly linked these things; he put enthusiasm, unlimited energy, and perfect faith into this programme, and changed it from a by-path into a veritable Way of Life.",
-      "coaching_guidance": "If a response mentions only the earlier efforts or only Washington’s added enthusiasm, acknowledge that part and ask the student to include the missing element. Details about “the five fingers” are true but irrelevant here.",
+      "prompt": "In part 1, why does Du Bois acknowledge that earlier Black and missionary groups had already pursued parts of Washington's program before describing Washington's own contribution?",
+      "watch_for": "Notice the pivot word \"But\" after the list of earlier groups - it marks the exact distinction Du Bois wants to establish.",
+      "target_clue": "His programme of industrial education, conciliation of the South, and submission and silence as to civil and political rights, was not wholly original; the Free Negroes from 1830 up to war-time had striven to build industrial schools, and the American Missionary Association had from the first taught various trades; and Price and others had sought a way of honorable alliance with the best of the Southerners. But Mr. Washington first indissolubly linked these things; he put enthusiasm, unlimited energy, and perfect faith into this programme, and changed it from a by-path into a veritable Way of Life.",
+      "coaching_guidance": "Guide the student to look past simply listing the earlier groups and explain the argumentative purpose: Du Bois concedes that the individual ideas were not new so he can define more accurately what truly set Washington apart - uniting them with energy and faith into a way of life. If they only name the Free Negroes or the American Missionary Association, acknowledge those details and ask what point Du Bois builds from them.",
       "grading": {
-        "core_idea": "Earlier free-Negro and missionary initiatives built schools and taught trades, but Washington uniquely linked industrial education, Southern conciliation, and political silence, infusing the plan with enthusiasm, unlimited energy, and perfect faith to turn it into a way of life.",
+        "core_idea": "Du Bois concedes that the individual pieces were not original in order to define Washington's real achievement more precisely: he did not invent those ideas, but he uniquely linked them together with energy and faith to turn them into a way of life.",
         "accept_ideas": [
-          "Du Bois notes that while free Negroes and the American Missionary Association had already created industrial schools, Washington combined those ideas with Southern conciliation and political silence, adding zeal and faith to make it a lasting way of life.",
-          "The passage says earlier groups taught trades and built schools, but Washington uniquely fused those efforts, added fervent enthusiasm and faith, and transformed the program into a veritable way of life."
+          "By citing earlier efforts, Du Bois clarifies that Washington's impact was not inventing industrial schools or Southern alliances, but uniting those elements into one forceful, faith-driven movement.",
+          "Du Bois acknowledges predecessors to avoid overstating Washington's originality, showing that what truly set Washington apart was combining existing ideas with enthusiasm and turning them into a way of life."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "earlier efforts (schools, trades, alliances)",
+            "label": "conceding precursors to clarify Washington's achievement",
             "terms": [
-              "Free Negroes",
-              "industrial schools",
-              "American Missionary Association",
-              "trades",
-              "honorable alliance"
+              "concedes",
+              "clarifies",
+              "avoid overstating",
+              "not new",
+              "not original",
+              "not invent",
+              "real contribution",
+              "real achievement",
+              "truly set"
             ]
           },
           {
-            "label": "Washington’s distinct linking and zeal",
+            "label": "what Washington uniquely added (linking and zeal)",
             "terms": [
-              "indissolubly linked",
-              "enthusiasm",
-              "unlimited energy",
-              "perfect faith",
-              "Way of Life"
+              "uniting",
+              "combining",
+              "linked",
+              "energy and faith",
+              "way of life"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "five fingers",
-              "hand",
-              "mutual progress",
-              "Atlanta Compromise"
+              "1830",
+              "American Missionary Association",
+              "Price",
+              "industrial schools",
+              "trades"
             ],
-            "note": "These appear in part 2 but do not address the difference between earlier efforts and Washington’s program."
+            "note": "These are the specific earlier efforts Du Bois names, but listing them alone does not explain why he includes them in his argument."
           }
         ],
         "not_required": [
           "the phrase \"by-path\"",
-          "the exact year 1830"
+          "the exact phrase \"honorable alliance\""
         ],
-        "confirm": "You explained that earlier groups built schools and taught trades, while Washington uniquely combined those elements with Southern conciliation and political silence, adding zeal to create a lasting way of life.",
-        "miss_explanation": "The answer must mention both the prior school-and-trade initiatives and Washington’s distinctive linking, enthusiasm, and transformation of the program."
+        "confirm": "You pinpointed Du Bois's argumentative move: he concedes that earlier groups pursued similar ideas so he can isolate what made Washington distinct - linking them together with energy and faith into a way of life.",
+        "miss_explanation": "Rather than only listing the earlier groups, explain why Du Bois mentions them: to show that Washington did not invent those ideas, but uniquely combined them with energy and faith."
       },
       "two_choices": {
-        "prompt": "Which option correctly distinguishes Washington’s program from the earlier initiatives?",
+        "prompt": "Which explanation best captures why Du Bois brings up those earlier efforts?",
         "options": [
           {
             "key": "A",
-            "text": "Earlier free-Negro and missionary groups built schools and taught trades; Washington uniquely linked those ideas with Southern conciliation and political silence, infusing the plan with enthusiasm, unlimited energy, and perfect faith to make it a way of life."
+            "text": "He cites earlier groups to argue that Washington simply copied their work without adding anything distinctive to the movement."
           },
           {
             "key": "B",
-            "text": "Both the earlier groups and Washington focused solely on industrial education, with no added emphasis on Southern conciliation or political strategy."
+            "text": "He concedes the ideas were not new so he can pinpoint Washington's real contribution: uniting them with energy and faith."
           }
         ],
-        "correct_key": "A",
-        "why_right": "Choice A captures the earlier efforts and Washington’s added linking, zeal, and transformation.",
-        "why_wrong": "Choice B ignores the distinct elements Washington introduced and misrepresents the earlier initiatives."
+        "correct_key": "B",
+        "why_right": "Choice B captures how Du Bois uses the concession ('not wholly original') to sharpen his claim about what Washington uniquely contributed.",
+        "why_wrong": "Choice A ignores the 'But' pivot where Du Bois explains how Washington transformed those earlier efforts."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Summarize Du Bois’s overall argument about Washington’s strategy and list the main pieces of evidence he uses to support it.",
-      "watch_for": "Identify the central claim about Washington’s ascendancy and the three kinds of evidence: the historical moment of its rise, the national reactions, and Washington’s personal insight linking South and North.",
-      "target_clue": "EASILY the most striking thing in the history of the American Negro since 1876 is the ascendancy of Mr. Booker T. Washington. ... It startled the nation to hear a Negro advocating such a programme after many decades of bitter complaint; it startled and won the applause of the South, it interested and won the admiration of the North; ... but as Mr. Washington knew the heart of the South from birth and training, so by singular insight he intuitively grasped the spirit of the age which was dominating the North.",
-      "coaching_guidance": "If a student gives only the claim or only one piece of evidence, praise that part and ask them to look back for the other evidence types. References to “the picture of a lone black boy” are true details but not part of the three core evidential strands.",
+      "prompt": "Across the whole excerpt, how does Du Bois support his claim that Washington achieved extraordinary influence, and what evidence does he include to show the costs or limits of that success?",
+      "watch_for": "Look across the parts for two contrasting kinds of evidence: details explaining why major groups embraced Washington, and details revealing what his approach suppressed, surrendered, or dismissed.",
+      "target_clue": "It startled the nation to hear a Negro advocating such a programme after many decades of bitter complaint; it startled and won the applause of the South, it interested and won the admiration of the North; and after a confused murmur of protest, it silenced if it did not convert the Negroes themselves. ... And so thoroughly did he learn the speech and thought of triumphant commercialism, and the ideals of material prosperity, that the picture of a lone black boy poring over a French grammar amid the weeds and dirt of a neglected home soon seemed to him the acme of absurdities. One wonders what Socrates and St. Francis of Assisi would say to this.",
+      "coaching_guidance": "If a student focuses only on Washington's popularity or only on the drawbacks, praise that half and prompt them to look for the balancing evidence. Also accept other accurate textual evidence from parts 1 or 2 - such as Washington demanding 'submission and silence as to civil and political rights,' or Southern radicals viewing the Atlanta Compromise as a 'complete surrender' of equality - as valid examples of the costs or limits.",
       "grading": {
-        "core_idea": "Du Bois argues that Washington’s ascendancy is the most striking development since 1876, supporting this claim with the timing of its emergence, the enthusiastic reactions of both the South and the North, and Washington’s unique insight that linked Southern experience with Northern commercial spirit.",
+        "core_idea": "Du Bois supports Washington's wide influence by showing that his program won Southern applause, Northern admiration, and alignment with commercialism and material prosperity, while revealing its costs: it silenced rather than converted Black critics and dismissed academic learning like French grammar as absurd.",
         "accept_ideas": [
-          "The passage claims Washington’s rise is the most notable post-1876 event, backed by the historical moment of its start, the applause it earned from both regions, and Washington’s insight that merged Southern knowledge with the North’s commercial age.",
-          "Du Bois states Washington’s ascendancy is the key development, citing its emergence in a changing era, the bipartisan applause from South and North, and Washington’s personal ability to connect Southern experience with Northern commercialism."
+          "Washington gained broad influence by winning Southern applause and Northern admiration through his grasp of commercialism, yet Du Bois notes limits such as silencing Black protest and treating intellectual study as foolish.",
+          "Du Bois points to regional praise from the South and North and Washington's appeal to material prosperity as proof of his success, alongside drawbacks like silencing Black dissent and sidelining classical education."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "central claim about Washington’s ascendancy",
+            "label": "evidence of Washington's wide influence",
             "terms": [
-              "most striking",
-              "ascendancy",
-              "Washington",
-              "since 1876",
-              "development",
-              "rise"
+              "applause",
+              "admiration",
+              "Southern",
+              "Northern",
+              "South and North",
+              "commercialism",
+              "material prosperity",
+              "commercial ideals"
             ]
           },
           {
-            "label": "evidence: timing, national reactions, personal insight",
+            "label": "evidence of costs, tensions, or limits",
             "terms": [
-              "war memories",
-              "commercial development",
-              "dawning",
-              "applause of the South",
-              "admiration of the North",
-              "national reactions",
-              "insight",
-              "heart of the South",
-              "spirit of the age",
-              "Northern commercialism",
-              "commercial spirit",
-              "timing",
-              "emergence"
+              "silenced",
+              "silencing",
+              "did not convert",
+              "surrender",
+              "civil and political",
+              "dismissed",
+              "sidelining",
+              "foolish",
+              "absurd"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
+              "Jefferson Davis",
+              "since 1876",
               "five fingers",
-              "hand",
-              "mutual progress",
-              "Socrates",
-              "St. Francis of Assisi"
+              "two stools"
             ],
-            "note": "These are true details from the passage but do not constitute the three main evidential strands."
+            "note": "These are accurate details from the passage, but citing them alone does not synthesize both the evidence of Washington's influence and the costs or limits Du Bois highlights."
           }
         ],
         "not_required": [
           "the exact quotation about separate fingers",
           "the phrase \"acme of absurdities\""
         ],
-        "confirm": "You captured Du Bois’s claim that Washington’s rise is the most striking post-1876 development, and you listed the three supporting strands: the historical moment of its emergence, the bipartisan applause, and Washington’s insight linking Southern experience with Northern commercialism.",
-        "miss_explanation": "The answer must state the central claim about Washington’s ascendancy and name the three evidential categories (timing, national reactions, Washington’s personal insight)."
+        "confirm": "You synthesized both sides of Du Bois's case: the evidence of Washington's regional applause and commercial appeal alongside the costs - silencing rather than converting Black critics and dismissing academic study.",
+        "miss_explanation": "Be sure to pair evidence of Washington's broad influence (Southern applause, Northern admiration, commercial appeal) with evidence of its costs or limits (silencing Black dissent, dismissing academic study)."
       },
       "two_choices": {
-        "prompt": "Which summary correctly reflects Du Bois’s overall argument and the evidence he provides?",
+        "prompt": "Which synthesis best captures both Du Bois's evidence for Washington's wide influence and the costs or limits he highlights?",
         "options": [
           {
             "key": "A",
-            "text": "Du Bois says Washington’s ascendancy is the most striking post-1876 development, supported by the timing of its rise, the applause it earned from both South and North, and Washington’s unique insight that linked Southern experience with the North’s commercial spirit."
+            "text": "Du Bois shows that Washington won Southern applause and Northern admiration by aligning with commercial ideals, while noting that his program silenced rather than converted Black critics and dismissed academic study."
           },
           {
             "key": "B",
-            "text": "Du Bois argues that Washington’s program was merely a continuation of earlier missionary schools, noting only that it taught trades and that some Southern leaders praised it."
+            "text": "Du Bois argues that Washington's program won genuine, unified support from both Black and white Americans across every region, with its only limit being a lack of commercial funding in the North."
           }
         ],
         "correct_key": "A",
-        "why_right": "Choice A includes the central claim and all three evidential strands Du Bois uses.",
-        "why_wrong": "Choice B reduces Washington’s impact to earlier school work and omits the timing, national reactions, and personal insight that form Du Bois’s argument."
+        "why_right": "Choice A balances Du Bois's evidence for Washington's wide appeal with the specific limits and costs he identifies across parts 2 and 3.",
+        "why_wrong": "Choice B overlooks that Black critics were silenced rather than converted and misstates the role of Northern commercialism."
       }
     }
   ]

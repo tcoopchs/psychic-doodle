@@ -24,6 +24,7 @@ from coach.schema import (
     BAND_WORD_TARGETS,
     CANONICAL_SKILLS,
     compute_readability,
+    find_ungrounded_visual_refs,
     load_skill_guides,
     resolve_skill_guide,
     suggest_matching_bands,
@@ -133,6 +134,41 @@ class TestStage2QualityLintersAndSharedGuides(unittest.TestCase):
         joined = "\n".join(rep.errors)
         self.assertIn("watch_for overlaps", joined)
         self.assertIn("did not grade core_idea as 'correct'", joined)
+
+    def test_ungrounded_visual_linter_catches_missing_figure_but_allows_grounded_refs(self):
+        # Missing diagram/figure references are caught
+        hits = find_ungrounded_visual_refs(
+            "Active neurons produce small upticks (shown as triangles) in Figure 2.",
+            "When neurons near the electrode are active, we see small upticks in the signals.",
+        )
+        self.assertIn("shown as triangles", hits)
+        self.assertIn("Figure 2", hits)
+
+        # Grounded visual mentions & rhetorical "illustration" are allowed
+        self.assertEqual(
+            find_ungrounded_visual_refs(
+                "The report's illustration and the bar chart show twelve crashes before the pilot.",
+                "Local news outlets shared the report's bar chart showing twelve crashes.",
+            ),
+            [],
+        )
+
+        # Strict quality validation fails on an item containing ungrounded visual refs
+        lesson = copy.deepcopy(self.base_lesson)
+        lesson["items"][0]["grading"]["core_idea"] += " (shown as triangles in Figure 1)."
+        rep = validate_v5_lesson(lesson, strict_length=True, strict_quality=True)
+        self.assertFalse(rep.ok)
+        self.assertIn("references visual/figure detail absent from passage", "\n".join(rep.errors))
+
+    def test_strict_quality_catches_skipped_part_1_and_unshown_target_clue(self):
+        lesson = copy.deepcopy(self.base_lesson)
+        # Skip part_1 on q1 while referencing a clue from part_1
+        lesson["items"][0]["show_part"] = "part_2"
+        rep = validate_v5_lesson(lesson, strict_length=True, strict_quality=True)
+        self.assertFalse(rep.ok)
+        joined = "\n".join(rep.errors)
+        self.assertIn("skips 'part_1'", joined)
+        self.assertIn("unshown earlier part", joined)
 
 
 class _FlakyPassBMockClient(LLMClient):
@@ -427,6 +463,65 @@ class TestHumanTextLessonFactory(unittest.TestCase):
         self.assertIn("--reasoning-parser openai_gptoss", RUNPOD_SETUP_GUIDE)
         self.assertIn("human_pilot_sources.json", RUNPOD_SETUP_GUIDE)
         self.assertIn("TERMINATE", RUNPOD_SETUP_GUIDE)
+
+
+from tools.polish_lessons import (
+    SKILL_RUBRICS,
+    apply_changes_to_lesson,
+    build_system_prompt,
+    discover_target_lessons,
+    polish_one_lesson,
+    write_report,
+)
+
+
+class TestSkillPolishTool(unittest.TestCase):
+    def test_system_prompts_cover_all_six_canonical_skills(self):
+        self.assertEqual(set(SKILL_RUBRICS.keys()), set(CANONICAL_SKILLS.keys()))
+        for skill in CANONICAL_SKILLS:
+            prompt = build_system_prompt(skill)
+            self.assertIn("CRITICAL COUPLED-FIELD RULES", prompt)
+            self.assertIn("NEVER reference figures, diagrams", prompt)
+
+    def test_discover_target_lessons_filters_by_skill_band_and_excludes_legacy(self):
+        arg_lessons = discover_target_lessons(skills=["argument_evidence"])
+        self.assertEqual(len(arg_lessons), 18)  # 9 bands x 2 rungs (excludes _demo)
+        self.assertTrue(all("_demo" not in p.stem for p in arg_lessons))
+
+        arg_with_legacy = discover_target_lessons(skills=["argument_evidence"], include_legacy=True)
+        self.assertEqual(len(arg_with_legacy), 19)
+
+        band10_inf = discover_target_lessons(skills=["inference"], bands={10})
+        self.assertEqual(len(band10_inf), 2)
+
+        explicit = discover_target_lessons(lesson_ids=["inference_band_8_1_0105"])
+        self.assertEqual([p.stem for p in explicit], ["inference_band_8_1_0105"])
+
+    def test_apply_changes_preserves_untouched_items_passage_and_meta(self):
+        original = json.loads(VOCAB_LESSON_PATH.read_text(encoding="utf-8"))
+        q2_mod = copy.deepcopy(original["items"][1])
+        q2_mod["prompt"] = q2_mod["prompt"] + " Explain using context clues."
+        updated, applied = apply_changes_to_lesson(
+            original,
+            [{"id": "q2", "reason": "Test selective update", "item": q2_mod}],
+        )
+        self.assertEqual(len(applied), 1)
+        self.assertEqual(updated["passage"], original["passage"])
+        self.assertEqual(updated["meta"], original["meta"])
+        self.assertEqual(updated["items"][0], original["items"][0])
+        self.assertEqual(updated["items"][2:], original["items"][2:])
+        self.assertIn("Explain using context clues.", updated["items"][1]["prompt"])
+
+    def test_polish_one_lesson_mock_and_report(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out_dir = Path(tmp)
+            rec = polish_one_lesson(VOCAB_LESSON_PATH, LLMClient("mock"), out_dir)
+            self.assertTrue(rec["ok"], rec.get("errors"))
+            self.assertEqual(rec["changed_count"], 0)
+            self.assertTrue((out_dir / f"{rec['lesson_id']}.json").is_file())
+            report_path = write_report([rec], out_dir, "mock:mock", "Word Meaning in Context")
+            self.assertTrue(report_path.is_file())
+            self.assertIn("Selective Skill Polish Report", report_path.read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":

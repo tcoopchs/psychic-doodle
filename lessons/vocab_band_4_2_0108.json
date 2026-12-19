@@ -22,330 +22,384 @@
     {
       "id": "q1",
       "type": "short_answer",
-      "show_part": "part_3",
-      "prompt": "What does the word “apollygise” mean in the speaker’s sentence, and which part of the passage tells you that?",
-      "watch_for": "Notice the action the speaker is describing and how it relates to the people she mentions.",
-      "target_clue": "“Ye can apollygise to riff-raff of the streets for settin’ yer unhandy feet on the tails of their frocks, but ye’d walk on the neck of yer wife the length of a clothes-line without so much as a ‘Kiss me fut,’ and I’m sure it’s that long from rubberin’ out the windy for ye and the victuals cold such as there’s money to buy after drinkin’ up yer wages at Gallegher’s every Saturday evenin’, and the gas man here twice to-day for his.”",
-      "coaching_guidance": "Accept any answer that identifies “apollygise” as an act of apologizing or saying sorry. If a response mentions only the word itself without the idea of an apology, point them to the clause “Ye can apollygise …”.",
+      "show_part": "part_1",
+      "prompt": "In Part 1, what does the phrase “in its heydey” mean when describing spring, and which detail nearby helps show that meaning?",
+      "watch_for": "Look at what the paragraph says is happening in the parks and what is coming soon after.",
+      "target_clue": "Spring was in its heydey, with hay fever soon to follow. The parks were green with new leaves and buyers for the Western and Southern trade.",
+      "coaching_guidance": "Accept any answer that explains \"heydey\" means the best, brightest, or peak time of spring, supported by one nearby clue (such as \"hay fever soon to follow,\" \"green with new leaves,\" or milder air). If a student gives only the meaning without text evidence, ask which detail in the paragraph shows spring is at its best right now.",
       "grading": {
-        "core_idea": "Apollygise means to apologize or express regret.",
+        "core_idea": "It means spring was at its peak or best time, shown by the contrast with \"hay fever soon to follow\" (or by the green parks and new leaves).",
         "accept_ideas": [
-          "It is a way of saying sorry.",
-          "It means to make an apology.",
-          "The word refers to apologising."
+          "\"Heydey\" means the height or prime of spring, and we can tell because the parks are green with new leaves.",
+          "It means spring was at its best moment before hay fever came along.",
+          "Spring was at its fullest bloom, which is shown by the green leaves and milder air."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the action being described",
+            "label": "meaning of heydey",
             "terms": [
-              "apolog",
-              "sorry",
-              "apology"
+              "peak",
+              "best",
+              "prime",
+              "height",
+              "fullest"
+            ]
+          },
+          {
+            "label": "supporting context clue",
+            "terms": [
+              "hay fever",
+              "new leaves",
+              "green",
+              "milder",
+              "bloom",
+              "flowers"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "riff-raff",
-              "streets",
-              "clothes-line"
+              "Mrs. Murphy",
+              "boarding-house",
+              "May moon"
             ],
-            "note": "These details appear in the sentence but do not define the word apollygise."
+            "note": "These details introduce the setting in Part 1, but they do not explain what \"heydey\" means."
+          },
+          {
+            "terms": [
+              "pinochle",
+              "hand-organs",
+              "fountains"
+            ],
+            "note": "These are activities happening outside, not a direct explanation of the word \"heydey.\""
           }
         ],
         "not_required": [
-          "the phrase ‘Kiss me fut’",
-          "the reference to Gallegher’s"
+          "the exact spelling \"heydey\" versus \"heyday\"",
+          "naming all the items in the parks and streets"
         ],
-        "confirm": "Correct. “Apollygise” means to apologize or say sorry.",
-        "miss_explanation": "The passage uses the verb in the sense of making an apology."
+        "confirm": "Correct. \"In its heydey\" means spring was at its peak, shown by the fresh green leaves and the contrast with hay fever coming later.",
+        "miss_explanation": "The surrounding clues - green parks, new leaves, milder air, and hay fever still to come - show that \"heydey\" means the brightest peak of spring."
       },
       "two_choices": {
-        "prompt": "Which reading matches the meaning of “apollygise” in Part 3?",
+        "prompt": "Which choice best matches the meaning of “Spring was in its heydey” in Part 1?",
         "options": [
           {
             "key": "A",
-            "text": "To apologize or say sorry to someone."
+            "text": "Spring was causing trouble and allergies for everyone in the city."
           },
           {
             "key": "B",
-            "text": "To ignore or dismiss someone."
+            "text": "Spring was at its brightest peak, full of fresh growth before allergies began."
           }
         ],
-        "correct_key": "A",
-        "why_right": "The sentence pairs “apollygise” with a request to address the riff-raff, indicating an apology.",
-        "why_wrong": "The passage never suggests that “apollygise” means to ignore."
+        "correct_key": "B",
+        "why_right": "Fresh leaves, mild air, and \"hay fever soon to follow\" show spring is currently at its best.",
+        "why_wrong": "The passage says hay fever is \"soon to follow,\" not that allergies have already taken over."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
-      "show_part": "part_3",
-      "prompt": "Based on the context, what group of people does the phrase “riff-raff” refer to here?",
-      "watch_for": "Look at who the speaker is addressing and how they are described.",
-      "target_clue": "“Ye can apollygise to riff-raff of the streets for settin’ yer unhandy feet on the tails of their frocks, but ye’d walk on the neck of yer wife the length of a clothes-line without so much as a ‘Kiss me fut,’",
-      "coaching_guidance": "Accept any answer that identifies riff-raff as low-class, disreputable, or otherwise undesirable people. If a student mentions “streets” without the social judgment, prompt them to note the negative tone.",
+      "show_part": "part_2",
+      "prompt": "What does the word “benign” mean in “Mr. McCaskey reckoned that the benign May moon had softened the breast of his spouse”?",
+      "watch_for": "Compare how Mr. McCaskey expected his wife to greet him with what actually happened when he opened the door.",
+      "target_clue": "Instead of the usual stove-lid or potato-masher for him to dodge, came only words. ... Mr. McCaskey reckoned that the benign May moon had softened the breast of his spouse.",
+      "coaching_guidance": "Accept answers explaining that \"benign\" means gentle, kindly, or peaceful. If a student guesses \"bright\" or \"angry,\" remind them that the moon supposedly \"softened\" Mrs. McCaskey so she did not throw kitchen tools at him.",
       "grading": {
-        "core_idea": "Riff-raff denotes low-class or disreputable people.",
+        "core_idea": "\"Benign\" means gentle, kindly, or harmless, because Mr. McCaskey thinks the moon calmed his wife down.",
         "accept_ideas": [
-          "It refers to the undesirable crowd on the streets.",
-          "It means people of low status or bad reputation.",
-          "It describes the common, rough-around-the-edges folk."
+          "It means kind and peaceful, like a calming force.",
+          "It means mild or friendly instead of harsh.",
+          "It means harmless and soothing, since it softened her anger."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "social standing implied",
+            "label": "meaning of benign",
             "terms": [
-              "low",
-              "disreputable",
-              "common",
-              "rough"
+              "gentle",
+              "kind",
+              "harmless",
+              "peaceful",
+              "mild",
+              "calm",
+              "sooth",
+              "friendly"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "streets",
-              "frocks",
-              "clothes-line"
+              "size 9",
+              "width Ds",
+              "pipe"
             ],
-            "note": "These are setting details, not the definition of riff-raff."
+            "note": "These details describe Mr. McCaskey arriving home, not the meaning of \"benign.\""
+          },
+          {
+            "terms": [
+              "stove-lid",
+              "potato-masher"
+            ],
+            "note": "Naming what Mrs. McCaskey usually throws is a true detail, but you still need to state what \"benign\" means."
           }
         ],
         "not_required": [
-          "the exact length of the clothes-line",
-          "the reference to Gallegher’s"
+          "quoting \"softened the breast of his spouse\"",
+          "explaining why supper was cooling on the table"
         ],
-        "confirm": "Exactly. “Riff-raff” means low-class or disreputable people.",
-        "miss_explanation": "The passage uses the term to describe the undesirable crowd on the streets."
+        "confirm": "Exactly. \"Benign\" means gentle or kindly, matching the idea that the moon softened Mrs. McCaskey's usual anger.",
+        "miss_explanation": "Because no stove-lid or potato-masher was thrown, Mr. McCaskey thinks the moon had a gentle, calming effect - which is what \"benign\" means."
       },
       "two_choices": {
-        "prompt": "Which description best fits “riff-raff” as used in Part 3?",
+        "prompt": "Which meaning best fits “benign” as used at the end of Part 2?",
         "options": [
           {
             "key": "A",
-            "text": "People who are very polite and refined."
+            "text": "Gentle and kindly, having a calming effect on Mrs. McCaskey."
           },
           {
             "key": "B",
-            "text": "People who are considered low-class or disreputable."
+            "text": "Fierce and threatening, making Mrs. McCaskey want to throw things."
           }
         ],
-        "correct_key": "B",
-        "why_right": "The speaker pairs “riff-raff” with street-level imagery, indicating a low-status group.",
-        "why_wrong": "Option A describes the opposite of the passage’s tone."
+        "correct_key": "A",
+        "why_right": "The moon supposedly \"softened\" Mrs. McCaskey so she spoke instead of throwing kitchenware.",
+        "why_wrong": "Option B describes Mrs. McCaskey's usual reaction rather than the softening effect Mr. McCaskey credits to the moon."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "What does the expression “the acrimony of a gentleman” convey in the husband’s retort?",
-      "watch_for": "Focus on the adjective “acrimony” and how it is linked to “gentleman.”",
-      "target_clue": "’Tis no more than exercisin’ the acrimony of a gentleman when ye ask the dissent of ladies blockin’ the way for steppin’ between them.",
-      "coaching_guidance": "Accept any answer that captures the idea of a gentleman’s bitter or hostile feeling. If a student mentions only “gentleman” without the sense of bitterness, ask them to consider the word “acrimony.”",
+      "prompt": "What does the dialect word “victuals” mean in Mrs. McCaskey’s speech, and which clue in the story proves it?",
+      "watch_for": "Look at what Mrs. McCaskey says about spending wages and what both characters say is waiting on the table.",
+      "target_clue": "“Ye can apollygise to riff-raff of the streets for settin’ yer unhandy feet on the tails of their frocks, but ye’d walk on the neck of yer wife the length of a clothes-line without so much as a ‘Kiss me fut,’ and I’m sure it’s that long from rubberin’ out the windy for ye and the victuals cold such as there’s money to buy after drinkin’ up yer wages at Gallegher’s every Saturday evenin’, and the gas man here twice to-day for his.” ... Will ye bring the pig’s face of ye out of the windy and see to the food?”",
+      "coaching_guidance": "Accept any answer that defines \"victuals\" as food, supper, or a meal, backed by one clear text clue (such as Mr. McCaskey telling her to \"see to the food,\" Part 2's \"Supper was cooling on the table,\" or his \"appetite\"). If a student only guesses \"food\" without a clue, ask which line from Part 2 or Part 3 confirms it.",
       "grading": {
-        "core_idea": "The phrase means a gentleman’s bitter or hostile attitude.",
+        "core_idea": "\"Victuals\" means food or supper, proven by Mr. McCaskey telling her to \"see to the food\" (or Part 2 saying \"Supper was cooling on the table\").",
         "accept_ideas": [
-          "It refers to a gentleman’s resentment or harsh feeling.",
-          "It describes a bitter, hostile stance taken by a gentleman.",
-          "It signals a gentleman’s angry or spiteful mood."
+          "It refers to the meal she cooked, which we know because the supper was getting cold on the table.",
+          "\"Victuals\" are groceries or food to eat, shown when Mr. McCaskey complains about his appetite and asks her to get the food.",
+          "It means their dinner, because earlier the story says supper was cooling and both say it is cold."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "emotional quality described",
+            "label": "meaning of victuals",
             "terms": [
-              "acrimony",
-              "bitter",
-              "hostile",
-              "resent"
+              "food",
+              "supper",
+              "meal",
+              "dinner",
+              "groceries",
+              "eat"
+            ]
+          },
+          {
+            "label": "supporting text clue",
+            "terms": [
+              "see to",
+              "cooling",
+              "table",
+              "appetite",
+              "cold",
+              "money to buy"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "ladies",
-              "blockin’",
-              "steppin’"
+              "gas man",
+              "Gallegher’s",
+              "Saturday evenin’"
             ],
-            "note": "These refer to the situation, not the meaning of acrimony."
+            "note": "These details show why money is tight, but they do not directly prove what \"victuals\" means."
           }
         ],
         "not_required": [
-          "the specific act of asking for dissent",
-          "the mention of “gentleman” itself"
+          "explaining the pronunciation of \"victuals\"",
+          "citing more than one supporting clue"
         ],
-        "confirm": "Correct. “The acrimony of a gentleman” means a gentleman’s bitter or hostile attitude.",
-        "miss_explanation": "The passage uses “acrimony” to describe a harsh feeling belonging to a gentleman."
+        "confirm": "Correct. \"Victuals\" means food or supper, confirmed by the cooling meal on the table and Mr. McCaskey's command to \"see to the food.\"",
+        "miss_explanation": "Both Mrs. McCaskey's mention of them getting \"cold\" and Mr. McCaskey's order to \"see to the food\" show that \"victuals\" means food or supper."
       },
       "two_choices": {
-        "prompt": "Which interpretation matches the meaning of “the acrimony of a gentleman” in Part 3?",
+        "prompt": "Which meaning best fits “victuals” in Part 3?",
         "options": [
           {
             "key": "A",
-            "text": "A gentleman’s bitter or hostile feeling."
+            "text": "Household bills, like the money owed to the gas man."
           },
           {
             "key": "B",
-            "text": "A gentleman’s generous kindness."
+            "text": "The supper or food she prepared, which has gone cold."
           }
         ],
-        "correct_key": "A",
-        "why_right": "“Acrimony” denotes bitterness, and the passage links it to a gentleman’s attitude.",
-        "why_wrong": "The passage never suggests generosity."
+        "correct_key": "B",
+        "why_right": "She calls the victuals \"cold\" right after Part 2 notes that supper was cooling, and Mr. McCaskey then tells her to \"see to the food.\"",
+        "why_wrong": "The gas bill is mentioned separately at the end of her sentence, and a bill would not be described as getting cold."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "When the speaker says “Ye can apollygise to riff-raff…,” what action is she urging the husband to take?",
-      "watch_for": "Identify the verb and the group it is directed toward.",
-      "target_clue": "“Ye can apollygise to riff-raff of the streets for settin’ yer unhandy feet on the tails of their frocks, but ye’d walk on the neck of yer wife the length of a clothes-line without so much as a ‘Kiss me fut,’",
-      "coaching_guidance": "Accept any answer that says the speaker is urging an apology to the low-class street people. If a student mentions only “apollygise” without the target group, remind them of the phrase “to riff-raff of the streets.”",
+      "prompt": "In Part 3, what does the narrator mean by calling Mrs. McCaskey’s reply “the oral substitutes for kitchenware”?",
+      "watch_for": "Think back to what Mrs. McCaskey usually aimed at her husband in Part 2 instead of speaking.",
+      "target_clue": "Instead of the usual stove-lid or potato-masher for him to dodge, came only words. ... “I heard ye,” came the oral substitutes for kitchenware.",
+      "coaching_guidance": "Accept answers explaining that she is attacking or scolding him with spoken words instead of throwing pots, pans, or kitchen tools. If a student focuses only on \"kitchenware,\" prompt them to look at the word \"oral\" and Part 2's detail that \"came only words.\"",
       "grading": {
-        "core_idea": "She is urging him to apologize to the low-class street people.",
+        "core_idea": "It means she is fighting him with spoken words and scolding instead of throwing kitchen tools like a stove-lid or potato-masher.",
         "accept_ideas": [
-          "She wants him to say sorry to the riff-raff.",
-          "She is telling him to make amends with the street crowd.",
-          "She suggests an apology toward the common folk."
+          "Her angry words are taking the place of the pots and pans she usually throws.",
+          "Instead of tossing cookware at him, she is using sharp talk.",
+          "She is yelling at him with her voice as a replacement for throwing kitchen items."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "action requested",
+            "label": "spoken words used",
             "terms": [
-              "apolog",
-              "sorry",
-              "make amends"
+              "word",
+              "spoken",
+              "speech",
+              "talk",
+              "voice",
+              "yell",
+              "scold"
             ]
           },
           {
-            "label": "target of the action",
+            "label": "replacing thrown kitchen tools",
             "terms": [
-              "riff",
-              "raff",
-              "street",
-              "common",
-              "folk"
+              "instead",
+              "place",
+              "replac",
+              "stove-lid",
+              "potato-masher",
+              "pots",
+              "pans",
+              "tools",
+              "cookware"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "unhandy feet",
-              "tails of their frocks"
+              "I heard ye",
+              "coat and hat",
+              "chair"
             ],
-            "note": "These describe the metaphorical image, not the requested action."
+            "note": "These are true details from Part 3, but they do not explain what \"oral substitutes for kitchenware\" means."
           }
         ],
         "not_required": [
-          "the length of a clothes-line",
-          "the reference to the gas man"
+          "naming both the stove-lid and the potato-masher",
+          "defining the word \"substitute\" separately"
         ],
-        "confirm": "Exactly. She is urging him to apologize to the riff-raff.",
-        "miss_explanation": "The sentence pairs “apollygise” with “riff-raff,” indicating an apology toward that group."
+        "confirm": "Exactly. Her spoken scolding is taking the place of the kitchen tools she usually throws at him.",
+        "miss_explanation": "Part 2 explains that \"came only words\" instead of a stove-lid or potato-masher, so \"oral substitutes for kitchenware\" means angry speech replacing thrown pots and pans."
       },
       "two_choices": {
-        "prompt": "What does the speaker mean by “Ye can apollygise to riff-raff …” in Part 3?",
+        "prompt": "Which explanation best captures “the oral substitutes for kitchenware”?",
         "options": [
           {
             "key": "A",
-            "text": "She is telling him to keep quiet."
+            "text": "Spoken scolding that takes the place of thrown pots and pans."
           },
           {
             "key": "B",
-            "text": "She is urging him to apologize to the low-class crowd."
+            "text": "Loud clanging noises coming from the kitchen stove while cooking."
           }
         ],
-        "correct_key": "B",
-        "why_right": "The verb “apollygise” combined with “riff-raff” signals an apology toward that group.",
-        "why_wrong": "The passage never suggests that she wants him to stay silent."
+        "correct_key": "A",
+        "why_right": "\"Oral\" refers to spoken words, which here replace the stove-lid and potato-masher mentioned in Part 2.",
+        "why_wrong": "The passage explains that Mrs. McCaskey used words rather than physical kitchen objects."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "How do O. Henry’s dialect words (“apollygise,” “riff-raff,” “acrimony of a gentleman”) shape the overall tone of the passage?",
-      "watch_for": "Combine the meanings you identified earlier with the narrator’s attitude toward the characters.",
-      "target_clue": "“Ye can apollygise to riff-raff of the streets for settin’ yer unhandy feet on the tails of their frocks, but ye’d walk on the neck of yer wife the length of a clothes-line without so much as a ‘Kiss me fut,’ and I’m sure it’s that long from rubberin’ out the windy for ye and the victuals cold such as there’s money to buy after drinkin’ up yer wages at Gallegher’s every Saturday evenin’, and the gas man here twice to-day for his.” ... ’Tis no more than exercisin’ the acrimony of a gentleman when ye ask the dissent of ladies blockin’ the way for steppin’ between them.",
-      "coaching_guidance": "Accept any answer that notes the words give the narration a mocking, ironic tone that undercuts the husband’s self-importance. If a response mentions only meaning without tone, prompt them to link the diction to the narrator’s attitude.",
+      "prompt": "Using clues from Parts 2 and 3, what does Mrs. McCaskey mean by the dialect phrase “rubberin’ out the windy”?",
+      "watch_for": "Remember where Mrs. McCaskey was waiting at the start of Part 2 and why she says her neck feels as long as a clothes-line.",
+      "target_clue": "In one of the second-floor front windows Mrs. McCaskey awaited her husband. ... “Ye can apollygise to riff-raff of the streets for settin’ yer unhandy feet on the tails of their frocks, but ye’d walk on the neck of yer wife the length of a clothes-line without so much as a ‘Kiss me fut,’ and I’m sure it’s that long from rubberin’ out the windy for ye and the victuals cold such as there’s money to buy after drinkin’ up yer wages at Gallegher’s every Saturday evenin’, and the gas man here twice to-day for his.”",
+      "coaching_guidance": "Accept any answer that identifies \"rubberin' out the windy\" as leaning, stretching, or craning her neck out the window to look or watch for her husband. If a student only translates \"windy\" as \"window\" without the action, remind them of her remark about her neck being \"the length of a clothes-line.\"",
       "grading": {
-        "core_idea": "The dialect terms create a mocking, ironic tone that highlights the husband’s pretensions and the speaker’s sarcasm.",
+        "core_idea": "It means stretching or craning her neck out the window to watch for her husband to come home.",
         "accept_ideas": [
-          "The colorful slang makes the scene feel satirical, undercutting the husband’s seriousness.",
-          "These words give the narration a sarcastic edge that pokes fun at the characters.",
-          "The use of “apollygise,” “riff-raff,” and “acrimony of a gentleman” adds irony and mockery to the exchange."
+          "She was leaning out the front window looking down the street for him.",
+          "It means sticking her head out the window and waiting to spot him.",
+          "Peeking and straining out the window to see when he would arrive."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "dialect vocabulary used",
+            "label": "stretching or watching action",
             "terms": [
-              "apollygise",
-              "riff-raff",
-              "acrimony",
-              "dialect"
+              "stretch",
+              "cran",
+              "lean",
+              "stick",
+              "peek",
+              "strain",
+              "look",
+              "watch"
             ]
           },
           {
-            "label": "effect on tone",
+            "label": "window setting",
             "terms": [
-              "ironic",
-              "mocking",
-              "sarcastic",
-              "satirical",
-              "tone"
+              "window"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "May moon",
-              "private boarding-house",
-              "Mrs. Murphy"
+              "clothes-line",
+              "neck"
             ],
-            "note": "These set the scene but do not explain the tonal effect of the dialect."
+            "note": "Mentioning her neck or the clothes-line is a detail from the sentence, but you need to explain the action of looking out the window."
           },
           {
             "terms": [
-              "size 9, width Ds",
-              "pipe in his teeth"
+              "Gallegher’s",
+              "Saturday evenin’",
+              "wages"
             ],
-            "note": "These are character details, not tone indicators."
+            "note": "These details explain where Mr. McCaskey spent money, not what \"rubberin' out the windy\" means."
           }
         ],
         "not_required": [
-          "the exact wording of the husband’s apology",
-          "the description of the high stoop"
+          "translating the dialect phrase \"Kiss me fut\"",
+          "mentioning the exact floor of the boarding-house"
         ],
-        "confirm": "Correct. The dialect words give the passage an ironic, mocking tone that undercuts the husband’s pretensions.",
-        "miss_explanation": "The passage’s slang and idioms create a satirical tone that highlights the characters’ absurdity."
+        "confirm": "Correct. \"Rubberin' out the windy\" means stretching her neck out the window to watch for her husband.",
+        "miss_explanation": "Part 2 shows her waiting in the front window, and Part 3 jokes that her neck stretched as long as a clothes-line from craning out that window for him."
       },
       "two_choices": {
-        "prompt": "Which statement best describes how the dialect words affect the passage’s tone?",
+        "prompt": "What does “rubberin’ out the windy” mean in Mrs. McCaskey’s complaint?",
         "options": [
           {
             "key": "A",
-            "text": "They give the narration a mocking, ironic tone that undercuts the husband’s self-importance."
+            "text": "Closing the shutters tightly to block out the chilly breeze."
           },
           {
             "key": "B",
-            "text": "They simply describe the setting without influencing the tone."
+            "text": "Stretching her neck out the window to watch for him."
           }
         ],
-        "correct_key": "A",
-        "why_right": "The unusual dialect and sarcastic phrasing create an ironic, satirical tone.",
-        "why_wrong": "The passage’s language does more than set a scene; it shapes a mocking attitude."
+        "correct_key": "B",
+        "why_right": "She awaited him in the front window in Part 2 and exaggerates that her neck got as long as a clothes-line from watching for him.",
+        "why_wrong": "In her dialect, \"windy\" means window, and the context describes her stretching to look outside rather than shutting out the wind."
       }
     }
   ]

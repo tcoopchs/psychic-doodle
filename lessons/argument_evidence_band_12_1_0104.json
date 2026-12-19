@@ -23,26 +23,35 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "Which passage from the Constitution does the speaker quote to back the assertion that voting is a guaranteed citizen right?",
-      "watch_for": "Look for the exact wording taken from the Constitution’s preamble that the speaker repeats.",
-      "target_clue": "We, the people of the United States, in order to form a more perfect union, establish justice, insure domestic tranquillity, provide for the common defense, promote the general welfare, and secure the blessings of liberty to ourselves and our posterity, do ordain and establish this Constitution for the United States of America.",
-      "coaching_guidance": "If a student only mentions “the preamble” or only repeats part of the sentence, acknowledge the piece they have and ask them to locate the full quoted segment in the text.",
+      "prompt": "What constitutional passage does Anthony quote in Part 1, and how does she interpret its wording to support her claim that women already hold the right to vote?",
+      "watch_for": "Notice which words from the quoted passage Anthony repeats right afterward to define who formed the Union and how liberty is protected.",
+      "target_clue": "\"We, the people of the United States, in order to form a more perfect union, establish justice, insure domestic tranquillity, provide for the common defense, promote the general welfare, and secure the blessings of liberty to ourselves and our posterity, do ordain and establish this Constitution for the United States of America.\" ... It was we, the people; not we, the white male citizens; nor yet we, the male citizens; but we, the whole people, who formed the Union. And we formed it, not to give the blessings of liberty, but to secure them; not to the half of ourselves and the half of our posterity, but to the whole people - women as well as men.",
+      "coaching_guidance": "If a student only names the preamble without explaining Anthony's reasoning, credit them for finding the evidence and ask what she says 'We, the people' and 'secure the blessings of liberty' mean for women.",
       "grading": {
-        "core_idea": "The speaker cites the full preamble of the Constitution, beginning with “We, the people of the United States…” and ending with “…establish this Constitution for the United States of America.”",
+        "core_idea": "Anthony quotes the Constitution's preamble and argues that 'We, the people' refers to the whole people - women as well as men - who need the ballot to secure the blessings of liberty.",
         "accept_ideas": [
-          "She repeats the entire preamble, from “We, the people of the United States…” through “…establish this Constitution for the United States of America.”",
-          "The quoted passage is the Constitution’s preamble that starts with “We, the people…” and concludes with the ordinance to establish the Constitution."
+          "She cites the preamble and interprets 'We, the people' to include all citizens, meaning women must have the vote to protect their liberty.",
+          "By quoting the preamble, Anthony shows the Union was formed by the whole populace, women included, rather than only men."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the quoted preamble passage",
+            "label": "the constitutional preamble evidence",
             "terms": [
               "preamble",
+              "We, the people",
               "ordain",
-              "tranquillity",
-              "Constitution",
-              "whole people"
+              "posterity"
+            ]
+          },
+          {
+            "label": "her interpretation including women and securing liberty",
+            "terms": [
+              "whole",
+              "all",
+              "women",
+              "ballot",
+              "secure"
             ]
           }
         ],
@@ -50,73 +59,64 @@
           {
             "terms": [
               "indictment",
+              "presidential election",
               "crime",
-              "ballot",
-              "night",
-              "citizen's rights"
+              "downright mockery"
             ],
-            "note": "These details appear in part 1 but do not answer the question about the constitutional quotation."
+            "note": "These details appear in Part 1, but they do not name the constitutional passage or explain how Anthony interprets its wording."
           }
         ],
         "not_required": [
-          "The speaker’s opening claim that she was indicted",
-          "The phrase “downright mockery”"
+          "Listing all six purposes named in the preamble",
+          "The opening details of Anthony's indictment"
         ],
-        "confirm": "You identified the exact preamble the speaker repeats, which runs from “We, the people of the United States…” to the final clause establishing the Constitution.",
-        "miss_explanation": "The answer should name the full preamble quotation, not just a general reference to the Constitution or a different sentence."
+        "confirm": "You identified the preamble as Anthony's evidence and explained how she reads 'We, the people' as the whole populace - including women - securing liberty through the ballot.",
+        "miss_explanation": "A strong answer needs both the quoted passage (the Constitution's preamble) and how Anthony interprets 'We, the people' to include women."
       },
       "two_choices": {
-        "prompt": "Which of the following captures the constitutional passage the speaker uses?",
+        "prompt": "Which choice accurately explains how Anthony uses the Constitution's wording in Part 1?",
         "options": [
           {
             "key": "A",
-            "text": "She quotes the National Constitution's preamble ('We, the people... do ordain and establish this Constitution') to show the Union was formed by the whole people."
+            "text": "She quotes the Constitution's preamble and argues that 'We, the people' refers to the whole people, women included, who need the ballot to secure liberty."
           },
           {
             "key": "B",
-            "text": "She cites a federal voting clause stating that each state holds the power to decide which residents receive the blessings of liberty."
+            "text": "She quotes the Constitution's preamble to show that states were granted the authority to decide which residents qualify to exercise the blessings of liberty."
           }
         ],
         "correct_key": "A",
-        "why_right": "Choice A correctly identifies the preamble quotation she uses to argue that the Union and liberty belong to the whole people.",
-        "why_wrong": "Choice B contradicts her opening claim: she quotes the National Constitution's preamble to show that voting is a right beyond any state's power to deny."
+        "why_right": "Choice A identifies the preamble quotation and explains Anthony's argument that 'We, the people' means the whole people, including women.",
+        "why_wrong": "Choice B reverses her claim: Anthony argues that citizen voting rights are guaranteed by the National Constitution beyond any state's power to deny."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "What analogy does the speaker employ to describe the government’s treatment of women, and which specific feature of that analogy highlights the injustice?",
-      "watch_for": "Identify the metaphor (the type of oligarchy) and the detail that shows women are placed under male rule.",
-      "target_clue": "It is an odious aristocracy; a hateful oligarchy of sex; the most hateful aristocracy ever established on the face of the globe; an oligarchy of wealth, where the rich govern the poor. An oligarchy of learning, where the educated govern the ignorant, or even an oligarchy of race, where the Saxon rules the African, might be endured; but this oligarchy of sex, which makes father, brothers, husband, sons, the oligarchs over the mother and sisters, the wife and daughters, of every household - which ordains all men sovereigns, all women subjects, carries dissension, discord, and rebellion into every home of the nation.",
-      "coaching_guidance": "If a student mentions only “oligarchy of sex” or only the list of male family roles, praise that part and prompt them to combine both the metaphor and the hierarchical detail.",
+      "prompt": "In Part 2, how does Anthony support her claim that an 'oligarchy of sex' is even more hateful than oligarchies of wealth, learning, or race?",
+      "watch_for": "Pay attention to where Anthony says this form of rule takes place and which specific relationships it turns into ruler and subject.",
+      "target_clue": "An oligarchy of learning, where the educated govern the ignorant, or even an oligarchy of race, where the Saxon rules the African, might be endured; but this oligarchy of sex, which makes father, brothers, husband, sons, the oligarchs over the mother and sisters, the wife and daughters, of every household - which ordains all men sovereigns, all women subjects, carries dissension, discord, and rebellion into every home of the nation.",
+      "coaching_guidance": "If a student only says an oligarchy of sex is unfair to women or repeats the label 'hateful,' acknowledge their focus and ask them to explain what happens inside families and households that makes it uniquely worse than other oligarchies.",
       "grading": {
-        "core_idea": "The speaker likens the government to an “oligarchy of sex,” emphasizing that it makes fathers, brothers, husbands and sons the rulers over mothers, sisters, wives and daughters.",
+        "core_idea": "Anthony argues that unlike other oligarchies, an oligarchy of sex makes male relatives sovereigns over female relatives inside every household, bringing discord and rebellion into every home.",
         "accept_ideas": [
-          "She calls the system a hateful oligarchy of sex, noting that male relatives become oligarchs while women are reduced to subjects.",
-          "The analogy is an “oligarchy of sex,” where fathers, brothers, husbands and sons rule over women, making all men sovereigns and all women subjects."
+          "She claims it is worse because it turns fathers, husbands, brothers, and sons into rulers over the women in their own families, causing conflict in every home.",
+          "Unlike rule by wealth or race, an oligarchy of sex forces male and female family members into ruler-and-subject roles inside every household."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "the oligarchy analogy",
+            "label": "domestic hierarchy and discord inside every home",
             "terms": [
-              "oligarchy",
-              "sex",
-              "hateful",
-              "aristocracy"
-            ]
-          },
-          {
-            "label": "the hierarchical detail (male relatives over women)",
-            "terms": [
-              "father",
-              "brothers",
-              "husband",
-              "sons",
-              "women",
-              "subjects",
-              "sovereigns"
+              "household",
+              "home",
+              "family",
+              "families",
+              "relatives",
+              "sovereigns",
+              "discord",
+              "rebellion"
             ]
           }
         ],
@@ -125,70 +125,211 @@
             "terms": [
               "bill of attainder",
               "ex post facto",
-              "violation",
+              "consent of the governed",
               "supreme law"
             ],
-            "note": "These legal terms appear earlier in part 2 but are not the analogy the question asks about."
+            "note": "These constitutional claims appear earlier in Part 2, but they do not explain why Anthony calls an oligarchy of sex worse than other oligarchies."
           }
         ],
         "not_required": [
-          "The phrase “most hateful aristocracy ever established on the face of the globe”",
-          "The comparison to oligarchies of wealth, learning, or race"
+          "Naming all four male and four female family roles verbatim",
+          "Quoting the phrase 'Saxon rules the African'"
         ],
-        "confirm": "You captured both halves: the speaker’s “oligarchy of sex” metaphor and the specific list of male family members who become the ruling class over women.",
-        "miss_explanation": "A correct answer must name the oligarchy of sex analogy **and** explain that it makes fathers, brothers, husbands and sons the rulers over women."
+        "confirm": "You pinpointed Anthony's reasoning: unlike other hierarchies, an oligarchy of sex turns male and female relatives into sovereigns and subjects inside every household, bringing discord into every home.",
+        "miss_explanation": "Focus on how an oligarchy of sex operates within families - making male relatives rulers over female relatives in every home."
       },
       "two_choices": {
-        "prompt": "Which reading correctly identifies the analogy and its key injustice?",
+        "prompt": "Which explanation captures how Anthony justifies calling an 'oligarchy of sex' uniquely hateful?",
         "options": [
           {
             "key": "A",
-            "text": "The government is called a “democracy of wealth,” where the rich control the poor, and women are excluded because they lack property."
+            "text": "She argues that an oligarchy of sex affects a larger portion of the population than oligarchies of wealth or learning, since women lack property and formal education."
           },
           {
             "key": "B",
-            "text": "The government is described as an “oligarchy of sex,” where male relatives such as fathers, brothers, husbands and sons rule over women, making all men sovereigns and all women subjects."
+            "text": "She argues that unlike other oligarchies, an oligarchy of sex makes men sovereigns over their own mothers, sisters, wives, and daughters, bringing discord into every home."
           }
         ],
         "correct_key": "B",
-        "why_right": "Choice B names the exact “oligarchy of sex” metaphor and lists the male family roles that illustrate women’s subordination.",
-        "why_wrong": "Choice A misstates the analogy and introduces wealth, which is not the focus of the speaker’s description of gender oppression."
+        "why_right": "Choice B accurately reflects Anthony's reasoning that turning male relatives into rulers over women inside every household spreads discord into every home.",
+        "why_wrong": "Choice A invents a claim about property and education; Anthony's actual evidence is that an oligarchy of sex disrupts every family and home."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "According to the dictionaries the speaker cites, how is a citizen defined, and how does she use that definition to argue for women’s voting rights?",
-      "watch_for": "Find the dictionary definition and the logical step that turns “person” into “woman = citizen.”",
+      "prompt": "In Part 3, how does Anthony connect dictionary definitions of 'citizen' to her claim that states cannot restrict women's voting rights, and what premise does her argument treat as undeniable?",
+      "watch_for": "Track the chain of reasoning from the cited dictionaries to state laws, and notice the rhetorical question Anthony poses to her opponents.",
       "target_clue": "Webster, Worcester, and Bouvier all define a citizen to be a person in the United States, entitled to vote and hold office. ... The only question left to be settled now is: Are women persons? And I hardly believe any of our opponents will have the hardihood to say they are not. Being persons, then, women are citizens; and no state has a right to make any law, or to enforce any old law, that shall abridge their privileges or immunities.",
-      "coaching_guidance": "If a response mentions only the definition or only the conclusion about women, acknowledge that part and ask the student to connect the two.",
+      "coaching_guidance": "If a student only restates the dictionary definition or only notes that women are persons, validate that piece and ask them to trace how that premise limits what states are allowed to do.",
       "grading": {
-        "core_idea": "The dictionaries define a citizen as a person entitled to vote and hold office; the speaker argues that because women are persons, they are citizens and therefore have the right to vote.",
+        "core_idea": "Anthony uses three dictionaries defining a citizen as a person entitled to vote and hold office, then treats the premise that women are persons as undeniable, which makes them citizens whose rights states cannot abridge.",
         "accept_ideas": [
-          "She cites Webster, Worcester, and Bouvier, which say a citizen is a person who can vote and hold office, then asserts that women are persons and thus citizens with voting rights.",
-          "The definition “person in the United States, entitled to vote and hold office” is used to claim that women, being persons, must be citizens and may not be denied the ballot."
+          "She links the dictionary definition of a citizen as a voting person to the protection of citizens' privileges, relying on the indisputable assumption that women are persons.",
+          "By citing dictionaries that define citizens as persons who can vote, she argues states cannot limit women's rights once everyone accepts the obvious fact that women are persons."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "dictionary definition of citizen",
+            "label": "definitional link from citizen to protected state-level rights",
             "terms": [
               "citizen",
-              "person",
-              "vote",
-              "hold office",
-              "definition"
+              "citizens",
+              "abridge",
+              "privileges",
+              "immunities"
             ]
           },
           {
-            "label": "logical link to women’s rights",
+            "label": "undeniable premise that women are persons",
             "terms": [
-              "women",
+              "undeniable",
+              "obvious",
+              "indisputable",
+              "assume",
+              "assumption",
+              "premise",
+              "person",
+              "persons"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "null and void",
+              "Negroes",
+              "constitutions",
+              "several states"
+            ],
+            "note": "These details come from the final sentence of Part 3, but they state her conclusion rather than explaining the dictionary-to-personhood reasoning."
+          }
+        ],
+        "not_required": [
+          "Naming all three dictionary authors (Webster, Worcester, Bouvier)",
+          "Using the exact word 'hardihood'"
+        ],
+        "confirm": "You traced the full logical chain: dictionaries define a citizen as a voting-eligible person, Anthony treats women's personhood as undeniable, and therefore states cannot abridge women's citizenship rights.",
+        "miss_explanation": "Make sure to include both how the dictionary definition leads to protecting women's rights from state interference and the key premise she treats as undeniable (that women are persons)."
+      },
+      "two_choices": {
+        "prompt": "Which choice best captures Anthony's definitional reasoning in Part 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "She uses three dictionaries defining a citizen as a person entitled to vote, then treats it as undeniable that women are persons, meaning they are citizens whose rights states cannot abridge."
+          },
+          {
+            "key": "B",
+            "text": "She cites three dictionaries that explicitly list women as voters, then argues that opponents who reject those authorities are refusing to recognize the supremacy of federal dictionaries over state constitutions."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A accurately traces how Anthony combines the dictionary definition of 'citizen' with the undeniable premise that women are persons to bar states from restricting their rights.",
+        "why_wrong": "Choice B misstates what the dictionaries say - they define 'citizen' as 'a person,' not 'women,' which is why Anthony must add the premise that women are persons."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "At the end of Part 3, how does Anthony's comparison to discrimination against 'Negroes' strengthen her legal conclusion about state laws that exclude women?",
+      "watch_for": "Look at the legal status Anthony assigns to both forms of discrimination and when she says that status applies.",
+      "target_clue": "Being persons, then, women are citizens; and no state has a right to make any law, or to enforce any old law, that shall abridge their privileges or immunities. Hence, every discrimination against women in the constitutions and laws of the several states is today null and void, precisely as is every one against Negroes.",
+      "coaching_guidance": "If a student only repeats the phrase 'null and void,' ask them what comparing women to Negroes adds to the urgency and legal force of her claim right now.",
+      "grading": {
+        "core_idea": "By equating state discrimination against women with already-invalidated discrimination against Negroes, Anthony reinforces her claim that anti-woman state laws are already null and void today.",
+        "accept_ideas": [
+          "She places sex discrimination on the same legal footing as discrimination against Negroes, showing that discriminatory state laws are already invalid today without new legislation.",
+          "The comparison parallels anti-woman laws with nullified laws against Negroes, strengthening her point that such state restrictions are currently null and void."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "parallel to invalidated racial discrimination making anti-woman laws already void",
+            "terms": [
+              "equat",
+              "parallel",
+              "same",
+              "already",
+              "today",
+              "null",
+              "void"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Webster",
+              "Worcester",
+              "Bouvier",
+              "hold office"
+            ],
+            "note": "These dictionary citations appear earlier in Part 3 and do not explain how the comparison at the end strengthens her legal conclusion."
+          }
+        ],
+        "not_required": [
+          "Explaining historical amendments not named in the passage",
+          "Quoting 'constitutions and laws of the several states'"
+        ],
+        "confirm": "You explained how the parallel works: equating sex discrimination with invalidated racial discrimination reinforces that state bans on women voting are already null and void today.",
+        "miss_explanation": "Explain how comparing laws against women to laws against Negroes strengthens her claim that state exclusions are already legally invalid right now."
+      },
+      "two_choices": {
+        "prompt": "Which reading best explains the role of Anthony's comparison at the end of Part 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It warns states that if they continue enforcing voting bans against women, Congress will have to pass new laws declaring those state constitutions invalid."
+          },
+          {
+            "key": "B",
+            "text": "It equates state laws excluding women with invalidated racial discrimination, reinforcing her claim that anti-woman state laws are already legally null and void today."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Choice B captures how the comparison places anti-woman state laws on the exact same legal footing as invalidated racial discrimination, meaning they are already null and void.",
+        "why_wrong": "Choice A overlooks Anthony's emphasis on 'today': she insists discriminatory state laws are already null and void rather than waiting for future laws from Congress."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Looking across the entire speech, what is Anthony's central legal claim about her own vote, and how do the constitutional evidence in Part 1 and the definitional evidence in Part 3 work together to prove it?",
+      "watch_for": "Connect Anthony's opening defense against her indictment to how both lines of proof establish women's existing status and limit state power.",
+      "target_clue": "I not only committed no crime, but, instead, simply exercised my citizen's rights, guaranteed to me and all United States citizens by the National Constitution, beyond the power of any state to deny. ... It was we, the people; not we, the white male citizens; nor yet we, the male citizens; but we, the whole people, who formed the Union. ... Webster, Worcester, and Bouvier all define a citizen to be a person in the United States, entitled to vote and hold office. ... Being persons, then, women are citizens; and no state has a right to make any law, or to enforce any old law, that shall abridge their privileges or immunities.",
+      "coaching_guidance": "If a student states her claim without linking both Parts 1 and 3, or summarizes one part without the other, acknowledge what they have and prompt them to show how the preamble and the citizen definitions reinforce each other.",
+      "grading": {
+        "core_idea": "Anthony claims she committed no crime because women already hold a constitutional right to vote; Part 1's preamble establishes that the 'whole people' formed the Union, and Part 3's dictionary definitions prove that women, as persons, are citizens whose rights states cannot abridge.",
+        "accept_ideas": [
+          "Her central claim is that her vote was lawful because the Constitution already guarantees women's voting rights, backed by the preamble's inclusion of all people and definitions showing women are persons and therefore protected citizens.",
+          "She argues she simply exercised an existing citizen's right: Part 1 shows 'We, the people' meant women as well as men, while Part 3 uses citizen definitions and personhood to prove states cannot limit women's privileges."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "central claim that her vote was an existing constitutional right, not a crime",
+            "terms": [
+              "crime",
+              "lawful",
+              "already",
+              "exercised",
+              "guaranteed",
+              "guarantees",
+              "existing"
+            ]
+          },
+          {
+            "label": "how preamble and personhood definitions work together",
+            "terms": [
+              "preamble",
+              "whole",
+              "person",
               "persons",
-              "citizens",
-              "right",
-              "vote",
+              "abridge",
               "privileges"
             ]
           }
@@ -196,181 +337,37 @@
         "true_off_target_examples": [
           {
             "terms": [
-              "Negroes",
-              "null and void",
-              "discrimination",
-              "posterity"
-            ],
-            "note": "These ideas appear later in part 3 but do not address the dictionary definition question."
-          }
-        ],
-        "not_required": [
-          "The rhetorical question “Are women persons?”",
-          "The phrase “hardihood to say they are not”"
-        ],
-        "confirm": "You identified the dictionary definition of a citizen and showed how the speaker turns that definition into the claim that women, as persons, are citizens entitled to vote.",
-        "miss_explanation": "A correct answer must include both the definition (person entitled to vote and hold office) **and** the inference that women, being persons, are therefore citizens with voting rights."
-      },
-      "two_choices": {
-        "prompt": "Select the option that fully captures the definition and its use in the argument.",
-        "options": [
-          {
-            "key": "A",
-            "text": "The dictionaries list voting as a privilege for men only; the speaker claims women should be granted this privilege as a special concession."
-          },
-          {
-            "key": "B",
-            "text": "The dictionaries define a citizen as a person in the United States entitled to vote and hold office; the speaker then argues that because women are persons, they are citizens and must be allowed to vote."
-          }
-        ],
-        "correct_key": "B",
-        "why_right": "Choice B accurately repeats the dictionary definition and the speaker’s logical step that women, as persons, are citizens with voting rights.",
-        "why_wrong": "Choice A misstates the dictionary definition and adds a “special concession” idea that never appears in the passage."
-      }
-    },
-    {
-      "id": "q4",
-      "type": "short_answer",
-      "show_part": "part_3",
-      "prompt": "What legal conclusion does the speaker draw about state laws that discriminate against women, and what comparison does she make to reinforce that conclusion?",
-      "watch_for": "Locate the statement that declares discrimination null and void and the parallel drawn to another group.",
-      "target_clue": "Hence, every discrimination against women ... is today null and void, precisely as is every one against Negroes.",
-      "coaching_guidance": "If a student mentions only the null-and-void finding or only the comparison to Negroes, validate that piece and prompt them to provide the missing half.",
-      "grading": {
-        "core_idea": "The speaker declares all state discrimination against women to be null and void, comparing it to the nullification of discrimination against Negroes.",
-        "accept_ideas": [
-          "She says every law that discriminates against women is null and void, just as laws discriminating against Negroes are.",
-          "The conclusion is that discrimination against women is invalid, and she reinforces it by likening it to the same legal status of discrimination against Negroes."
-        ],
-        "require_both_parts": true,
-        "key_concepts": [
-          {
-            "label": "legal conclusion (null and void)",
-            "terms": [
-              "null",
-              "void",
-              "discrimination",
-              "women",
-              "state laws"
-            ]
-          },
-          {
-            "label": "comparison to Negroes",
-            "terms": [
-              "Negroes",
-              "precisely as",
-              "comparison",
-              "equal"
-            ]
-          }
-        ],
-        "true_off_target_examples": [
-          {
-            "terms": [
               "oligarchy of sex",
-              "father",
-              "brothers",
-              "husband"
+              "discord",
+              "rebellion",
+              "husband",
+              "sons"
             ],
-            "note": "These appear in part 2 but are unrelated to the legal null-and-void claim."
+            "note": "These Part 2 details highlight the injustice of excluding women, but the question asks how Part 1's constitutional evidence and Part 3's definitional evidence prove her central legal claim."
           }
         ],
         "not_required": [
-          "The phrase “carries dissension, discord, and rebellion”",
-          "The earlier indictment narrative"
+          "Naming the three dictionary authors",
+          "Repeating her Part 2 comparison to oligarchies of wealth or learning"
         ],
-        "confirm": "You captured both the declaration that discrimination against women is null and void and the parallel drawn to discrimination against Negroes.",
-        "miss_explanation": "A correct response must state the null-and-void ruling **and** the comparison to the treatment of Negroes."
+        "confirm": "Strong synthesis - you connected Anthony's defense that she exercised an existing constitutional right with how the preamble ('whole people') and the dictionary proof (women as persons and protected citizens) interlock against state restrictions.",
+        "miss_explanation": "Your synthesis needs both Anthony's central claim about her vote being lawful and an explanation of how Part 1's preamble and Part 3's personhood-based definition work together."
       },
       "two_choices": {
-        "prompt": "Which answer correctly states the legal finding and the supporting comparison?",
+        "prompt": "Which synthesis accurately captures Anthony's central legal claim and how her evidence works across the speech?",
         "options": [
           {
             "key": "A",
-            "text": "She argues that states must wait for new federal statutes before discriminatory laws against women can be challenged in court."
+            "text": "She claims her vote was not a crime because women already possess a constitutional right to vote, proven by the preamble's inclusion of the 'whole people' and dictionary definitions showing that women, as persons, are citizens states cannot restrict."
           },
           {
             "key": "B",
-            "text": "She concludes that all discrimination against women is null and void, just as discrimination against Negroes is null and void."
+            "text": "She claims her vote was a justified act of civil disobedience against unjust state laws, proven by arguing that women should eventually be recognized as citizens once state constitutions are rewritten to match dictionary definitions."
           }
         ],
-        "correct_key": "B",
-        "why_right": "Choice B repeats the exact legal conclusion (null and void) and the explicit comparison to Negroes.",
-        "why_wrong": "Choice A misses her immediate legal claim: she insists existing discriminatory laws are already 'today null and void,' just as discrimination against Negroes is."
-      }
-    },
-    {
-      "id": "q5",
-      "type": "short_answer",
-      "show_part": "all",
-      "prompt": "Summarize the speaker’s central claim about women’s right to vote and name the two main kinds of evidence she marshals to support it.",
-      "watch_for": "Identify the overarching claim and the two distinct evidence categories (constitutional language and dictionary definition).",
-      "target_clue": "\"We, the people of the United States, in order to form a more perfect union, establish justice, insure domestic tranquillity, provide for the common defense, promote the general welfare, and secure the blessings of liberty to ourselves and our posterity, do ordain and establish this Constitution for the United States of America.\" ... Webster, Worcester, and Bouvier all define a citizen to be a person in the United States, entitled to vote and hold office.",
-      "coaching_guidance": "If a student gives only the claim or only one piece of evidence, acknowledge that part and ask them to locate the other evidence type in the passage.",
-      "grading": {
-        "core_idea": "The speaker claims that women have a constitutional right to vote, supporting this with (1) the Constitution’s preamble that defines “We, the people” as the whole populace, and (2) dictionary definitions that describe a citizen as a person entitled to vote and hold office.",
-        "accept_ideas": [
-          "She argues that women are entitled to vote because the Constitution’s preamble speaks of all the people, and because dictionaries define a citizen as a person who can vote, making women citizens.",
-          "The central claim is women’s constitutional voting right, backed by the preamble’s inclusive language and the legal definition of citizen as a voting-eligible person."
-        ],
-        "require_both_parts": true,
-        "key_concepts": [
-          {
-            "label": "central claim (women’s constitutional voting right)",
-            "terms": [
-              "women",
-              "right",
-              "vote",
-              "constitutional",
-              "claim"
-            ]
-          },
-          {
-            "label": "evidence types (Constitutional preamble & dictionary definition)",
-            "terms": [
-              "preamble",
-              "We, the people",
-              "citizen",
-              "definition",
-              "person",
-              "vote"
-            ]
-          }
-        ],
-        "true_off_target_examples": [
-          {
-            "terms": [
-              "oligarchy of sex",
-              "father",
-              "brothers",
-              "Negroes",
-              "null and void"
-            ],
-            "note": "These are persuasive arguments in the passage but are not the two primary evidence categories the question asks for."
-          }
-        ],
-        "not_required": [
-          "The rhetorical question “Are women persons?”",
-          "The phrase “downright mockery”"
-        ],
-        "confirm": "Excellent synthesis - you identified the claim that women have a constitutional right to vote and the two pillars of evidence: the inclusive preamble and the citizen definition as a voting-eligible person.",
-        "miss_explanation": "A full answer must state the claim about women’s voting right **and** name both the constitutional preamble and the citizen definition as the supporting evidence."
-      },
-      "two_choices": {
-        "prompt": "Which response accurately combines the claim with the two evidence categories?",
-        "options": [
-          {
-            "key": "A",
-            "text": "The speaker argues that women should be granted voting privileges because they are morally equal and because other nations have already extended suffrage to women."
-          },
-          {
-            "key": "B",
-            "text": "The speaker asserts that women have a constitutional right to vote, drawing on the Constitution’s preamble that speaks of “We, the people” and on dictionary definitions that describe a citizen as a person entitled to vote and hold office."
-          }
-        ],
-        "correct_key": "B",
-        "why_right": "Choice B correctly states the central claim and cites the two specific evidence types the speaker uses.",
-        "why_wrong": "Choice A introduces moral equality and foreign examples, which are not the evidence the passage relies on."
+        "correct_key": "A",
+        "why_right": "Choice A accurately states her core claim - that voting was her existing constitutional right - and shows how the preamble and dictionary definitions combine to prove it.",
+        "why_wrong": "Choice B mistakes her argument for civil disobedience seeking future rights; Anthony insists she committed no crime because women are already citizens with protected voting rights."
       }
     }
   ]

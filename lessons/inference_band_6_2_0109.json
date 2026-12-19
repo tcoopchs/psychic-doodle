@@ -22,85 +22,112 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "What sensory details does the passage give about the dogs’ breathing, and what do those details suggest about the cold environment?",
-      "watch_for": "Notice the description of breath turning into vapor and frost.",
-      "target_clue": "Their breath froze in the air as it left their mouths, spouting forth in spumes of vapour that settled upon the hair of their bodies and formed into crystals of frost.",
-      "coaching_guidance": "Direct the student to the sentence that describes the dogs’ breath becoming vapor and then frost; ask how that image conveys temperature.",
+      "prompt": "Why does the narrator call the dogs \"defiant\" at the start of Part 1?",
+      "watch_for": "Look at the verbs and setting details right after the word \"defiant\" to see what the dogs are pushing against.",
+      "target_clue": "But there was life, abroad in the land and defiant. Down the frozen waterway toiled a string of wolfish dogs. Their bristly fur was rimed with frost.",
+      "coaching_guidance": "Point the student to the contrast between \"toiled\" and the freezing setting (\"frozen waterway,\" \"rimed with frost\"). Ask why simply working and staying alive in those conditions could be seen as refusing to give in.",
       "grading": {
-        "core_idea": "The dogs’ breath instantly freezes into vapor and crystals of frost, showing an extremely cold atmosphere.",
+        "core_idea": "By working hard to pull a heavy load through brutal, freezing conditions, the dogs are actively surviving and pushing forward instead of surrendering to the deadly cold.",
         "accept_ideas": [
-          "The breath turns into vapor that settles as frost on their fur, indicating severe cold.",
-          "The description shows exhaled moisture crystallizing immediately, highlighting the frigid setting.",
-          "The passage conveys intense cold by describing breath becoming frost."
+          "The dogs are fighting back against the harsh winter by continuing to toil through a frozen landscape.",
+          "Even though everything around them is frozen and covered in frost, the dogs refuse to stop and keep working.",
+          "Their hard labor in extreme cold shows they are resisting a deadly environment rather than giving up."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "missing explanation of breath’s freezing effect",
+            "label": "missing connection to the harsh, freezing environment",
             "terms": [
-              "vapour",
-              "crystals"
+              "cold",
+              "freez",
+              "frost",
+              "harsh",
+              "winter"
+            ]
+          },
+          {
+            "label": "missing explanation of resistance or refusal to give up",
+            "terms": [
+              "surviv",
+              "resist",
+              "refus",
+              "push",
+              "fight",
+              "keep",
+              "continu",
+              "work",
+              "labor",
+              "toil"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "sled",
               "birch-bark",
+              "scroll",
               "blankets",
               "coffee-pot",
               "frying-pan"
             ],
-            "note": "These details appear in Part 1 but do not answer the question about sensory description of breath."
+            "note": "These details appear in Part 1, but they describe the sled and its supplies rather than why the dogs are called defiant."
           }
         ],
         "not_required": [
-          "the description of the sled’s material",
-          "the mention of the dogs’ fur being rimed with frost"
+          "the mention of spumes of vapour on their breath",
+          "the description of their leather harnesses and traces"
         ],
-        "confirm": "Exactly, the breath turning into vapor and frost shows the extreme cold.",
-        "miss_explanation": "The passage does not discuss the dogs’ warmth; it only describes the freezing of their breath."
+        "confirm": "Yes! Pushing forward with hard labor through a frozen landscape shows a refusal to give in to the deadly cold.",
+        "miss_explanation": "Here, \"defiant\" is not about disobeying people - it means the dogs keep working and surviving even though the freezing environment threatens to stop them."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — which one matches what the passage actually says about the dogs’ breathing?",
+        "prompt": "Which inference best explains why the narrator calls the life on the trail \"defiant\"?",
         "options": [
           {
             "key": "A",
-            "text": "The breath description shows the air is so cold that exhaled moisture instantly freezes."
+            "text": "The wolfish dogs are fiercely disobeying their drivers and trying to break free from their leather harnesses."
           },
           {
             "key": "B",
-            "text": "The dogs are exhaling warm air that melts surrounding frost."
+            "text": "By continuing to toil across a frozen landscape covered in frost, the dogs are refusing to surrender to the deadly cold."
           }
         ],
-        "correct_key": "A",
-        "why_right": "The quoted sentence says the breath freezes into vapor and crystals of frost, confirming the cold.",
-        "why_wrong": "The passage never mentions warm air or melting frost; it describes freezing breath."
+        "correct_key": "B",
+        "why_right": "Connecting \"defiant\" with \"toiled,\" \"frozen waterway,\" and \"rimed with frost\" shows that surviving and working in extreme cold acts as resistance.",
+        "why_wrong": "The passage gives no sign that the dogs are disobeying drivers or breaking out of their harnesses."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "How does the narrator explain the shape of the sled’s front end, and what inference can you draw about its purpose in the snow?",
-      "watch_for": "Look at the comparison to a scroll and the wave of snow.",
-      "target_clue": "The front end of the sled was turned up, like a scroll, in order to force down and under the bore of soft snow that surged like a wave before it.",
-      "coaching_guidance": "Point the student to the scroll analogy and ask why the sled would need that shape in deep snow.",
+      "prompt": "Why would a sled \"without runners\" whose full birch-bark bottom rests on the snow work better here than a regular sled with thin blades?",
+      "watch_for": "Think about what happens to narrow blades versus a wide flat bottom when moving over \"soft snow that surged like a wave.\"",
+      "target_clue": "The sled was without runners. It was made of stout birch-bark, and its full surface rested on the snow. The front end of the sled was turned up, like a scroll, in order to force down and under the bore of soft snow that surged like a wave before it.",
+      "coaching_guidance": "Ask the student to picture thin sled runners versus a flat birch-bark surface resting on deep, \"soft snow.\" Guide them to infer how spreading the weight and pressing the snow down keeps the sled from sinking.",
       "grading": {
-        "core_idea": "The sled’s upward-curved front, likened to a scroll, is designed to push under soft, wave-like snow rather than glide on runners.",
+        "core_idea": "Because the snow is deep and soft, thin runners would sink in and get stuck, whereas a flat surface spreads the sled's weight and packs the snow down underneath so it can slide forward.",
         "accept_ideas": [
-          "The scroll-shaped front helps the sled dive beneath the soft snow.",
-          "The upward curve lets the sled force down into the surging snow.",
-          "The design enables the sled to move under deep snow instead of sliding on top."
+          "In soft, wave-like snow, narrow runners would dig in and bog down, while a wide flat bottom floats on top and presses the snow down.",
+          "Resting its full surface on the snow keeps the heavy sled from sinking into the deep drifts the way thin blades would.",
+          "The flat birch-bark bottom distributes the weight over soft snow instead of cutting down and getting trapped."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "missing detail about sled’s function",
+            "label": "missing inference about avoiding sinking in soft snow",
             "terms": [
-              "scroll",
-              "snow"
+              "sink",
+              "stuck",
+              "bog",
+              "dig",
+              "trapped",
+              "spread",
+              "distribut",
+              "weight",
+              "float",
+              "pack",
+              "press"
             ]
           }
         ],
@@ -108,221 +135,249 @@
           {
             "terms": [
               "leather harness",
-              "wolfish dogs",
-              "bristly fur",
-              "rimed with frost"
+              "oblong box",
+              "blankets",
+              "axe"
             ],
-            "note": "These are true details from Part 1 but do not address the sled’s front shape."
+            "note": "These details are true in Part 1, but they describe the dogs' gear and cargo rather than why a runnerless sled works in soft snow."
           }
         ],
         "not_required": [
-          "the mention of blankets and coffee-pot",
-          "the description of the dogs’ harness"
+          "the exact comparison of the front end to a scroll",
+          "the list of supplies lashed to the sled"
         ],
-        "confirm": "Exactly, the scroll-shaped front is meant to push under the soft, wave-like snow.",
-        "miss_explanation": "The passage does not say the front is for gliding over ice; it specifies pushing under snow."
+        "confirm": "Exactly - spreading the sled's weight across its full bottom keeps it from sinking into deep, soft snow the way thin runners would.",
+        "miss_explanation": "Look closely at the trail condition described: the sled faces \"soft snow that surged like a wave,\" not bare ice, so the flat bottom prevents sinking."
       },
       "two_choices": {
-        "prompt": "Which interpretation best reflects the passage’s explanation of the sled’s front end?",
+        "prompt": "Which explanation best captures why this runnerless sled design fits the trail conditions?",
         "options": [
           {
             "key": "A",
-            "text": "The front is rounded to help the sled cut through thick ice."
+            "text": "A flat bottom spreads the sled's weight and packs down deep, soft snow where thin runners would sink and get stuck."
           },
           {
             "key": "B",
-            "text": "The scroll-shaped front is meant to push under soft, wave-like snow."
+            "text": "Thin metal runners would snap against the frozen waterway, whereas birch-bark bends easily when pulled over hard ice."
           }
         ],
-        "correct_key": "B",
-        "why_right": "The excerpt says the front is turned up “to force down and under the bore of soft snow that surged like a wave.”",
-        "why_wrong": "Option A invents a purpose (cutting through ice) not mentioned in the passage."
+        "correct_key": "A",
+        "why_right": "The text highlights \"soft snow that surged like a wave,\" so resting the sled's full surface prevents sinking and packs snow underneath.",
+        "why_wrong": "The excerpt never mentions runners snapping on hard ice; it explains that the sled is dealing with soft, surging snow."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "According to the passage, what attitude does the Wild have toward movement, and how is this attitude expressed?",
-      "watch_for": "Find the sentences that personify the Wild.",
-      "target_clue": "It is not the way of the Wild to like movement. Life is an offence to it, for life is movement; and the Wild aims always to destroy movement.",
-      "coaching_guidance": "Highlight the personification of the Wild and ask how the language shows its hostility toward movement.",
+      "prompt": "Why does the Wild attack humans \"most ferociously and terribly of all\" compared to rivers and trees?",
+      "watch_for": "Contrast how water and trees respond to freezing with what the narrator says makes humans \"ever in revolt.\"",
+      "target_clue": "Life is an offence to it, for life is movement; and the Wild aims always to destroy movement. It freezes the water to prevent it running to the sea; it drives the sap out of the trees till they are frozen to their mighty hearts; and most ferociously and terribly of all does the Wild harry and crush into submission man--man who is the most restless of life, ever in revolt against the dictum that all movement must in the end come to the cessation of movement.",
+      "coaching_guidance": "Help the student unpack the phrase \"most restless of life, ever in revolt\" against the Wild's goal to destroy movement. Ask how active human resistance differs from water or trees freezing still.",
       "grading": {
-        "core_idea": "The Wild is portrayed as disliking movement and actively seeking to destroy it, personified as an entity that attacks life.",
+        "core_idea": "Unlike water and trees that freeze passively, humans keep moving and actively fight against stillness and death, making them the Wild's fiercest rebels to crush.",
         "accept_ideas": [
-          "The Wild hates movement and works to eliminate it.",
-          "The passage says the Wild aims always to destroy movement.",
-          "Movement is an offence to the Wild, which tries to crush it."
+          "People resist the Wild more than anything else in nature, refusing to stop moving and accept death, so the Wild fights them hardest.",
+          "Because humans are the most restless and rebellious against stillness, the Wild must use its greatest force to break them down.",
+          "Water and trees cannot fight back when frozen, but humans keep struggling against the Wild's rule that all movement must end."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "missing explanation of Wild’s motives",
+            "label": "missing explanation of active human resistance or rebellion against stillness",
             "terms": [
-              "destroy",
-              "offence"
+              "resist",
+              "rebel",
+              "fight",
+              "struggl",
+              "refus",
+              "active",
+              "restless",
+              "revolt"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "sled",
-              "birch-bark",
-              "box",
-              "blankets"
+              "wide snowshoes",
+              "rear of the sled",
+              "sap out of the trees"
             ],
-            "note": "These details are true in Part 2 but irrelevant to the Wild’s attitude."
+            "note": "These are true details from Part 2, but they do not explain why the Wild attacks humans more fiercely than water or trees."
           }
         ],
         "not_required": [
-          "the description of the dogs’ breath freezing",
-          "the mention of the sled’s front shape"
+          "the detail about water running to the sea",
+          "the description of trees being frozen to their mighty hearts"
         ],
-        "confirm": "Exactly, the Wild is depicted as hating and trying to eliminate movement.",
-        "miss_explanation": "The passage does not suggest the Wild encourages movement; it explicitly says the Wild aims to destroy it."
+        "confirm": "Spot on - because humans actively resist stillness and keep struggling, the Wild treats them as its greatest rebels.",
+        "miss_explanation": "The passage is not talking about how much territory people cover; it calls humans \"ever in revolt,\" meaning they actively fight back against the Wild's rule of stillness."
       },
       "two_choices": {
-        "prompt": "Which reading correctly captures the Wild’s stance on movement?",
+        "prompt": "Which reasoning best explains why the Wild targets humans more fiercely than rivers or trees?",
         "options": [
           {
             "key": "A",
-            "text": "The Wild is depicted as hating and trying to eliminate movement."
+            "text": "Humans travel farther across the land on snowshoes and sleds than rivers or trees, giving the Wild more territory to freeze."
           },
           {
             "key": "B",
-            "text": "The Wild tolerates movement only when it serves its own purposes."
+            "text": "Unlike water or trees that freeze passively, humans actively rebel against stillness and keep struggling, so the Wild fights hardest to break them."
           }
         ],
-        "correct_key": "A",
-        "why_right": "The quoted sentences state the Wild “does not like movement” and “aims always to destroy movement.”",
-        "why_wrong": "The passage never says the Wild tolerates movement; it states the opposite."
+        "correct_key": "B",
+        "why_right": "Because the Wild aims to destroy movement and humans are \"ever in revolt\" against ending movement, humans pose the strongest resistance.",
+        "why_wrong": "The excerpt links the Wild's fierceness to human restlessness and rebellion against stillness, not the distance people travel."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "What contrast does the narrator draw between the two men pulling the sled and the man inside the box?",
-      "watch_for": "Note the description of the men’s toil versus the third man’s condition.",
+      "prompt": "What does the contrast between the two men who \"toiled\" and the third man in the box imply about both the third man's fate and the ongoing danger to the two living men?",
+      "watch_for": "Notice why the third man's toil ended and think about what that reveals for the two men still working in the same place.",
       "target_clue": "In advance of the dogs, on wide snowshoes, toiled a man. At the rear of the sled toiled a second man. On the sled, in the box, lay a third man whose toil was over,--a man whom the Wild had conquered and beaten down until he would never move nor struggle again.",
-      "coaching_guidance": "Ask the student to compare the active labor of the first two men with the motionless state of the third man.",
+      "coaching_guidance": "First ask what \"never move nor struggle again\" means happened to the third man. Then guide the student to infer what his death warns about the risk facing the two men who are still toiling through the same Wild.",
       "grading": {
-        "core_idea": "The first two men are actively toiling, while the third man lies motionless, having been conquered by the Wild, creating a stark contrast between effort and death.",
+        "core_idea": "The third man is dead - killed by the Wild - which implies that the two surviving men are still locked in a life-or-death struggle against the same deadly force and could meet the same fate.",
         "accept_ideas": [
-          "The two men are working, but the third man is dead and cannot move.",
-          "The passage contrasts the living, active men with the motionless corpse in the box.",
-          "The third man has been beaten down by the Wild and will never struggle again."
+          "The man in the box has died after being defeated by the Wild, showing that the two men still pulling the sled face the exact same lethal threat if they stop fighting.",
+          "His motionless body proves the Wild can kill travelers, so the two men's hard labor is a dangerous fight to stay alive.",
+          "Because the third man was killed by the wilderness, the living men's ongoing toil shows they are still resisting a force that could destroy them too."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "missing detail about third man’s state",
+            "label": "missing inference that the third man is dead",
             "terms": [
-              "conquered",
-              "motionless"
+              "dead",
+              "died",
+              "death",
+              "kill",
+              "corpse",
+              "lifeless",
+              "destr"
+            ]
+          },
+          {
+            "label": "missing inference about the ongoing danger or struggle facing the two living men",
+            "terms": [
+              "danger",
+              "threat",
+              "risk",
+              "same fate",
+              "surviving",
+              "fight",
+              "struggl",
+              "resist",
+              "stay alive",
+              "life-or-death",
+              "lethal"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "front end of the sled",
-              "scroll",
-              "soft snow",
-              "wave"
+              "wide snowshoes",
+              "freezes the water",
+              "sap out of the trees"
             ],
-            "note": "These are true details from Part 2 but do not address the contrast between the men."
+            "note": "These are true details from Part 2, but they do not address what the contrast between the three men implies."
           }
         ],
         "not_required": [
-          "the description of the sled’s material",
-          "the mention of blankets"
+          "the exact positions of the first man ahead of the dogs and the second at the rear",
+          "the mention of the dogs in front of the sled"
         ],
-        "confirm": "Exactly, the active men contrast with the lifeless man who has been defeated by the Wild.",
-        "miss_explanation": "The passage does not say all three men are equally active; it specifies the third man is motionless."
+        "confirm": "Yes! The third man's death proves how lethal the Wild is, showing that the two living men's toil is an ongoing fight against that same danger.",
+        "miss_explanation": "Notice that the third man \"would never move nor struggle again\" because the Wild conquered him - so he is dead, and the two men still toiling face that same deadly threat."
       },
       "two_choices": {
-        "prompt": "Which statement accurately reflects the passage’s contrast between the travelers?",
+        "prompt": "Which inference best captures what this contrast reveals about the third man and the two living men?",
         "options": [
           {
             "key": "A",
-            "text": "All three men are equally active, pulling the sled together."
+            "text": "The third man is dead from the Wild, which warns that the two living men are struggling against the same deadly threat."
           },
           {
             "key": "B",
-            "text": "The first two men are working, while the third man lies motionless, defeated by the Wild."
+            "text": "The third man died from exhaustion after failing to use snowshoes, whereas the two living men are safe as long as they keep moving."
           }
         ],
-        "correct_key": "B",
-        "why_right": "The excerpt describes two men toiling and a third man whose “toil was over” after being conquered by the Wild.",
-        "why_wrong": "The passage clearly separates the active toil of the first two men from the lifeless state of the third."
+        "correct_key": "A",
+        "why_right": "The Wild \"conquered and beaten down\" the third man until he could never move again, proving the active peril surrounding the two survivors.",
+        "why_wrong": "The passage blames the Wild's hostility rather than missing snowshoes, and never suggests the living men are safe."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Considering the whole passage, how does the narrator use personification and vivid imagery to present the Wild as an active antagonist against both the environment and the travelers?",
-      "watch_for": "Connect the frost imagery, the sled design, and the Wild’s hatred of movement.",
-      "target_clue": "Their breath froze in the air as it left their mouths, spouting forth in spumes of vapour that settled upon the hair of their bodies and formed into crystals of frost ... It is not the way of the Wild to like movement. Life is an offence to it, for life is movement; and the Wild aims always to destroy movement.",
-      "coaching_guidance": "Ask the student to explain how the freezing breath and the Wild’s declared hostility toward movement together portray the Wild as a threatening force.",
+      "prompt": "Across Parts 1 and 2, what does it suggest about the travelers' situation that the coffin takes up \"most of the space\" on the sled alongside basic survival gear like blankets and an axe?",
+      "watch_for": "Compare what is inside the prominent box with the everyday survival items sharing the sled.",
+      "target_clue": "There were other things on the sled--blankets, an axe, and a coffee-pot and frying-pan; but prominent, occupying most of the space, was the long and narrow oblong box. ... On the sled, in the box, lay a third man whose toil was over,--a man whom the Wild had conquered and beaten down until he would never move nor struggle again.",
+      "coaching_guidance": "Ask why the living men would devote most of their limited sled space - and hard labor - to carrying a dead man alongside tools they need to survive. Guide the student to connect both their loyalty to their fallen companion and how death dominates their journey.",
       "grading": {
-        "core_idea": "The narrator personifies the Wild as a hostile force that freezes breath and seeks to destroy movement, using vivid sensory images of vapor and frost to emphasize its antagonistic role toward nature and the men.",
+        "core_idea": "Giving most of the sled's space to a dead companion instead of extra supplies shows the men's deep loyalty in refusing to leave him behind, while reminding readers that death and the Wild's power overshadow their whole struggle to survive.",
         "accept_ideas": [
-          "The Wild is shown freezing everything and trying to stop movement, making it an enemy.",
-          "Through images of breath turning to frost and the Wild’s hatred of movement, the passage paints the Wild as an active adversary.",
-          "The vivid cold imagery and the Wild’s intent to destroy movement together depict it as a threatening antagonist."
+          "Hauling the coffin instead of more survival gear shows how committed the men are to honoring their dead partner, even though his body is a constant reminder of how deadly the Wild is.",
+          "The box crowding out their blankets and tools reveals both their refusal to abandon a fallen traveler and how heavily death looms over their journey.",
+          "Even in a harsh fight for survival, the men prioritize carrying their conquered companion, showing loyalty while emphasizing the Wild's threat."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "evidence of sensory cold imagery",
+            "label": "missing inference about the travelers' loyalty or how death overshadows survival",
             "terms": [
-              "breath",
-              "frost"
-            ]
-          },
-          {
-            "label": "personification of the Wild opposing movement",
-            "terms": [
-              "Wild",
-              "movement"
+              "loyal",
+              "commit",
+              "honor",
+              "abandon",
+              "leave",
+              "priorit",
+              "overshadow",
+              "loom",
+              "shadow",
+              "remind",
+              "dead",
+              "death"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "sled front turned up like a scroll",
-              "dogs harnessed with leather",
-              "blankets, axe, coffee-pot"
+              "turned up, like a scroll",
+              "spumes of vapour",
+              "freezes the water"
             ],
-            "note": "These details are true in the passage but do not directly illustrate the Wild as an antagonist."
+            "note": "These are true details from the passage, but they do not address what the box's prominence alongside survival gear suggests."
           }
         ],
         "not_required": [
-          "the description of the box occupying most of the sled’s space",
-          "the mention of the axe and frying-pan"
+          "the exact list of cookware such as the coffee-pot and frying-pan",
+          "the description of the dogs' frost-covered fur"
         ],
-        "confirm": "Exactly, the freezing breath and the Wild’s declared hatred of movement together portray the Wild as an active enemy of both nature and the travelers.",
-        "miss_explanation": "The passage links sensory cold details with the Wild’s intent to destroy movement, showing it as a hostile force."
+        "confirm": "Well reasoned - giving most of the sled to their fallen companion shows their commitment not to leave him behind while keeping the reality of death front and center.",
+        "miss_explanation": "Notice that the sled is not carrying extra room to spare - the box holds a conquered, dead traveler, highlighting both the men's loyalty and how death looms over their survival."
       },
       "two_choices": {
-        "prompt": "Which reading best captures the overall implication about the Wild’s role in the passage?",
+        "prompt": "Which interpretation best fits what the prominent box reveals across Parts 1 and 2?",
         "options": [
           {
             "key": "A",
-            "text": "The passage uses freezing breath and the Wild’s hatred of movement to portray the Wild as an active enemy of both nature and the men."
+            "text": "Because the men already have blankets, an axe, and cookware, they no longer need extra supplies and use the box just to balance the sled."
           },
           {
             "key": "B",
-            "text": "The Wild is a neutral backdrop that the men must simply endure throughout their journey."
+            "text": "Devoting most of the sled to their dead companion shows their refusal to abandon him while underscoring how death shadows their fight to survive."
           }
         ],
-        "correct_key": "A",
-        "why_right": "The combined excerpts describe breath turning to frost and the Wild’s aim to destroy movement, indicating antagonism.",
-        "why_wrong": "The passage never describes the Wild as neutral or merely a backdrop; it emphasizes hostility."
+        "correct_key": "B",
+        "why_right": "Combining Part 1's emphasis on the box crowding out survival gear with Part 2's reveal of the dead man inside highlights loyalty and the looming presence of death.",
+        "why_wrong": "The men are hauling a conquered companion's body through deadly conditions, not using an empty crate for balance."
       }
     }
   ]

@@ -23,28 +23,29 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "From the details in Part 1, what can you infer about how the American embargo influenced Japan’s strategic options?",
-      "watch_for": "Notice the connection between the embargo and Japan’s fuel shortage.",
-      "target_clue": "An American embargo cut off shipments of scrap steel, raw materials, oil and high-octane gasoline, while freezing Japanese financial assets in the United States ... The Japanese, having only a six-month supply of strategic fuel available for its armed forces, felt the only choice was to initiate the conquest of Southeast Asia, which meant in evitable war with America, Britain, and the Netherlands.",
-      "coaching_guidance": "Guide the student to the sentence about the six-month fuel supply and the statement that war seemed the only choice.",
+      "prompt": "Based on Part 1, what unintended consequence of the U.S. economic sanctions can you infer from the gap between Roosevelt's goal and Japan's response?",
+      "watch_for": "Compare what the Roosevelt administration wanted the sanctions to accomplish with the timeline Japan faced afterward.",
+      "target_clue": "Already outraged by Japanese aggression in China, the Roosevelt administration introduced economic sanctions to make its point clear: The United States would not facilitate Japan's expansion into the Pacific, just as it opposed German expansion in Europe. An American embargo cut off shipments of scrap steel, raw materials, oil and high-octane gasoline, while freezing Japanese financial assets in the United States. The Japanese, having only a six-month supply of strategic fuel available for its armed forces, felt the only choice was to initiate the conquest of Southeast Asia, which meant in evitable war with America, Britain, and the Netherlands.",
+      "coaching_guidance": "Direct the student to Roosevelt's stated aim of opposing Pacific expansion alongside the detail about Japan's six-month fuel supply. Ask them to reason through why cutting off oil had the opposite of a deterring effect by creating urgency to strike before reserves ran out.",
       "grading": {
-        "core_idea": "The embargo created a severe fuel shortage that left Japan with only six months of strategic fuel, pushing it toward a decision to go to war.",
+        "core_idea": "Although Roosevelt used sanctions to stop Japanese expansion, cutting off oil created a six-month fuel deadline that backfired by convincing Japan it had to launch conquest and war immediately.",
         "accept_ideas": [
-          "The cut-off of oil and other materials forced Japan to see war as the only realistic option.",
-          "Because the embargo left Japan with a limited fuel supply, it felt compelled to launch a war of conquest.",
-          "Japan’s shortage of strategic fuel after the embargo made war seem inevitable."
+          "The embargo was meant to discourage Japan from expanding, but the resulting six-month fuel limit pressured Japan to conquer Southeast Asia right away instead of backing down.",
+          "Rather than deterring aggression, the oil cutoff put Japan on a tight clock, making immediate war and conquest seem urgent before its fuel ran out.",
+          "U.S. sanctions backfired: meant to block Pacific expansion, they left Japan with only six months of fuel and pushed leaders toward war."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "embargo-fuel shortage",
+            "label": "sanctions backfiring into urgency",
             "terms": [
-              "embargo",
-              "fuel",
-              "six-month",
-              "strategic",
-              "choice",
-              "war"
+              "backfired",
+              "deadline",
+              "urgent",
+              "immediately",
+              "right away",
+              "pressured",
+              "escalated"
             ]
           }
         ],
@@ -53,62 +54,140 @@
             "terms": [
               "Tripartite Pact",
               "Axis Powers",
-              "Southeast Asia",
-              "Roosevelt administration",
-              "Vichy France"
+              "Vichy France",
+              "Pearl Harbor"
             ],
-            "note": "These details appear in Part 1 but do not answer the question about the embargo’s strategic impact."
+            "note": "These details appear in Part 1 but do not explain the unintended consequence of the economic sanctions."
           }
         ],
         "not_required": [
-          "the bolstering of defenses in the Philippines, Hawaii, Guam, Midway and Wake Island",
-          "the mention of Japan’s belief in a divine right to rule Southeast Asia"
+          "the signing of the Tripartite Pact with Germany and Italy in 1940",
+          "the bolstering of U.S. defenses in Guam, Midway, and Wake Island"
         ],
-        "confirm": "Exactly, the embargo forced Japan into a position where war seemed inevitable.",
-        "miss_explanation": "The passage does not say Japan wanted to expand for profit; it emphasizes the fuel shortage as the driver."
+        "confirm": "Exactly: instead of deterring expansion, the oil cutoff gave Japan a six-month fuel deadline that made immediate conquest and war seem urgent.",
+        "miss_explanation": "Look at both Roosevelt's goal in imposing sanctions and how the six-month fuel limit changed Japan's timeline rather than slowing Tokyo down."
       },
       "two_choices": {
-        "prompt": "Which interpretation matches the passage?",
+        "prompt": "Which inference best captures the unintended effect of the U.S. sanctions in Part 1?",
         "options": [
           {
             "key": "A",
-            "text": "The embargo’s cut-off of fuel made war the only realistic option for Japan."
+            "text": "Designed to block Pacific expansion, the sanctions forced Japan to delay major offensives and preserve its remaining six-month fuel reserve."
           },
           {
             "key": "B",
-            "text": "The restrictions only slowed Japan's trade without pushing leaders to alter their military plans."
+            "text": "Meant to halt Pacific expansion, the oil cutoff left Japan with a six-month fuel clock that pushed Tokyo to escalate into war."
           }
         ],
-        "correct_key": "A",
-        "why_right": "The quoted sentences link the embargo to the six-month fuel limit and the conclusion that war was the only choice.",
-        "why_wrong": "The passage explains that with only a six-month fuel supply remaining, Japanese leaders felt forced to pursue Southeast Asian conquest and risk war."
+        "correct_key": "B",
+        "why_right": "Roosevelt imposed sanctions to oppose Japanese expansion, yet leaving Japan with only six months of fuel convinced leaders that immediate conquest and war were their only option.",
+        "why_wrong": "The passage shows that the six-month fuel shortage did not make Japan pause or conserve reserves; instead, it pushed Japan to initiate conquest right away."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "Based on Part 2, what inference can you draw about why Admiral Yamamoto considered Pearl Harbor a critical target?",
-      "watch_for": "Look at the description of the fleet as an obstacle.",
-      "target_clue": "Fearing that the U.S. Pacific Fleet would pose a formidable obstacle to Japanese conquest of Southeast Asia, Admiral Isoruko Yamamoto, the commander in chief of the Japanese Combined Fleet, visualized a bold attack on the Pacific Fleet while it lay at anchor at Pearl Harbor.",
-      "coaching_guidance": "Point to the phrase about the fleet being a formidable obstacle and the idea of a bold attack.",
+      "prompt": "What can you infer from Part 2 about why Yamamoto's strategy depended on a surprise opening blow against the anchored fleet rather than a conventional drawn-out naval campaign?",
+      "watch_for": "Notice what Japanese military leaders feared about the length of a war with the United States and how the Pearl Harbor strike was timed.",
+      "target_clue": "Fearing that the U.S. Pacific Fleet would pose a formidable obstacle to Japanese conquest of Southeast Asia, Admiral Isoruko Yamamoto, the commander in chief of the Japanese Combined Fleet, visualized a bold attack on the Pacific Fleet while it lay at anchor at Pearl Harbor. Such a \"surprise strategical\" attack, bold and daring in its execution, would secure the Pacific and initiate the war, following in the tradition of the Japanese naval victory over the Russians at Port Arthur in 1904 and the opening maneuvers in Japan's invasion of China. Although nationalistic and militaristic pride was driving Japan inexorably toward war with the United States, some military leaders were concerned about the long-range implications of a protracted war with an industrial giant.",
+      "coaching_guidance": "Point the student to the contrast between Yamamoto's plan to 'secure the Pacific and initiate the war' with a sudden strike on anchored ships and the military leaders' concern over a 'protracted war with an industrial giant.' Help them deduce why Japan needed an early knockout blow.",
       "grading": {
-        "core_idea": "Yamamoto saw the U.S. Pacific Fleet at Pearl Harbor as the main barrier to Japanese expansion, so he planned a surprise attack there to neutralize it.",
+        "core_idea": "Because Japan risked losing a long war against an American industrial giant, Yamamoto needed a surprise opening strike to cripple the Pacific Fleet at anchor before it could fight back.",
         "accept_ideas": [
-          "He targeted Pearl Harbor to eliminate the Pacific Fleet, which he viewed as a major obstacle.",
-          "Yamamoto believed striking the fleet at Pearl Harbor was essential to secure the Pacific for Japan.",
-          "The attack was planned because the fleet would block Japan’s conquest of Southeast Asia."
+          "Japanese leaders worried they could not sustain a drawn-out war against U.S. industrial power, so knocking out the fleet at the very start was vital.",
+          "A surprise first strike on stationary ships offered Japan a chance to secure the Pacific quickly instead of being worn down in a long conflict with an industrial giant.",
+          "Yamamoto relied on an immediate knockout blow because a prolonged war would favor America's superior industrial strength."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "fleet as obstacle",
+            "label": "avoiding protracted war via early strike",
             "terms": [
-              "Pacific Fleet",
-              "obstacle",
-              "Pearl Harbor",
-              "bold attack",
-              "formidable"
+              "long war",
+              "drawn-out",
+              "long conflict",
+              "prolonged",
+              "protracted",
+              "industrial",
+              "knockout",
+              "knocking out",
+              "cripple"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "Kokusai Domei",
+              "Ryoichi Sasakawa",
+              "Guam",
+              "White House"
+            ],
+            "note": "These details appear in Part 2 but do not explain why Yamamoto relied on a surprise opening blow."
+          }
+        ],
+        "not_required": [
+          "the details of Yamamoto's January 1941 letter to Ryoichi Sasakawa",
+          "the reference to the opening maneuvers in Japan's invasion of China"
+        ],
+        "confirm": "Exactly: facing an industrial giant they could not easily outlast in a long war, Japanese strategists needed an opening surprise strike to knock out the anchored fleet right away.",
+        "miss_explanation": "Connect the fear of a 'protracted war with an industrial giant' to why Yamamoto wanted to strike the fleet at anchor at the very start of the war."
+      },
+      "two_choices": {
+        "prompt": "Which inference best explains why Yamamoto relied on a surprise opening strike at Pearl Harbor?",
+        "options": [
+          {
+            "key": "A",
+            "text": "To avoid being outmatched in a long war against U.S. industrial might, Japan needed an immediate strike to neutralize the fleet early."
+          },
+          {
+            "key": "B",
+            "text": "Because nationalistic pride guaranteed a quick triumph, Yamamoto chose a daring raid mainly to honor Japan's 1904 naval tradition at Port Arthur."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Linking the concern over a protracted war with an industrial giant to the plan to hit the anchored fleet at the outset shows why Japan needed an early knockout blow.",
+        "why_wrong": "Part 2 notes that military leaders were anxious about a long war with an industrial giant, so the strike was a strategic necessity rather than mere homage to 1904."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "show_part": "part_2",
+      "prompt": "In his January 1941 letter, why does Yamamoto contrast seizing territories like Guam or Hawaii with demanding 'a capitulation at the White House,' and what does his closing question imply about Japan's politicians?",
+      "watch_for": "Pay attention to the scale of victory Yamamoto says is required and the rhetorical question he asks right after.",
+      "target_clue": "Yamamoto expressed doubt, apprehension and disgust over Japan's headlong push toward conflict. ... if there should be a war between Japan and America, then our aim, of course, ought not to be Guam or the Philippines, nor Hawaii or Hong Kong, but a capitulation at the White House, in Washington itself. I wonder whether the politicians of the day really have the willingness to make sacrifices, and the confidence, that this would entail?",
+      "coaching_guidance": "Have the student compare taking Pacific islands with forcing surrender in Washington, then connect that scale to Yamamoto's question about 'willingness to make sacrifices' and 'confidence.' Guide them to infer both the immense cost of defeating America and his skepticism toward political leaders.",
+      "grading": {
+        "core_idea": "Yamamoto contrasts island seizures with surrender in Washington to show that beating the U.S. would require total, exhausting war, and his question implies he doubts Japan's politicians have the resolve to endure those sacrifices.",
+        "accept_ideas": [
+          "He wants to emphasize that winning a war with America means total victory rather than capturing a few islands, while hinting that Tokyo's politicians lack the commitment for such heavy sacrifices.",
+          "By pointing to Washington instead of Guam or Hawaii, Yamamoto shows how immense the war would be, and his closing question suggests he thinks political leaders are unprepared for the costs it demands.",
+          "The contrast stresses that Japan cannot win through limited regional gains alone, and his question implies skepticism that civilian leaders truly have the courage to endure a total war."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "scale of total war",
+            "terms": [
+              "total",
+              "exhausting",
+              "immense",
+              "limited",
+              "few islands",
+              "heavy sacrifices",
+              "costs"
+            ]
+          },
+          {
+            "label": "skepticism toward politicians",
+            "terms": [
+              "doubts",
+              "skepticism",
+              "unprepared",
+              "lack",
+              "hinting"
             ]
           }
         ],
@@ -116,99 +195,35 @@
           {
             "terms": [
               "Port Arthur",
-              "Japanese invasion of China",
+              "Combined Fleet",
               "Kokusai Domei",
-              "nationalistic pride"
-            ],
-            "note": "These appear in Part 2 but do not explain why Pearl Harbor was chosen."
-          }
-        ],
-        "not_required": [
-          "the reference to the 1904 victory over the Russians",
-          "the mention of Japan’s internal debate about a protracted war"
-        ],
-        "confirm": "Exactly, Yamamoto viewed the Pacific Fleet as the key obstacle and planned a bold strike to remove it.",
-        "miss_explanation": "The passage does not say proximity or logistics were the primary reasons for choosing Pearl Harbor."
-      },
-      "two_choices": {
-        "prompt": "Which reading aligns with the passage’s explanation for targeting Pearl Harbor?",
-        "options": [
-          {
-            "key": "A",
-            "text": "Yamamoto focused on Hawaii primarily to imitate the 1904 Russo-Japanese victory at Port Arthur."
-          },
-          {
-            "key": "B",
-            "text": "Yamamoto targeted Pearl Harbor to eliminate the Pacific Fleet, which he viewed as a major obstacle to Japanese conquest."
-          }
-        ],
-        "correct_key": "B",
-        "why_right": "The passage explicitly says he feared the Pacific Fleet would be a formidable obstacle and visualized a bold attack on it at Pearl Harbor.",
-        "why_wrong": "While Yamamoto studied Port Arthur, his primary motive was neutralizing the U.S. Pacific Fleet so it could not block Japan's advance into Southeast Asia."
-      }
-    },
-    {
-      "id": "q3",
-      "type": "short_answer",
-      "show_part": "part_2",
-      "prompt": "What can you infer about Yamamoto’s personal feelings toward the impending war from his January 1941 letter?",
-      "watch_for": "Notice the language of doubt and the extreme goal he mentions.",
-      "target_clue": "if there should be a war between Japan and America, then our aim, of course, ought not to be Guam or the Philippines, nor Hawaii or Hong Kong, but a capitulation at the White House, in Washington itself.",
-      "coaching_guidance": "Encourage the student to focus on words like “doubt,” “apprehension,” “disgust,” and the ambitious aim of forcing a capitulation.",
-      "grading": {
-        "core_idea": "Yamamoto was uneasy about going to war and hoped a decisive strike could force the United States to surrender, reflecting both doubt and a desire for a quick, decisive outcome.",
-        "accept_ideas": [
-          "He expressed doubt and wanted a bold blow that would make the U.S. capitulate.",
-          "Yamamoto was apprehensive about war but still aimed for a swift capitulation at the White House.",
-          "His letter shows uncertainty about conflict and a wish for a decisive victory that would force surrender."
-        ],
-        "require_both_parts": false,
-        "key_concepts": [
-          {
-            "label": "Yamamoto’s doubt and desired capitulation",
-            "terms": [
-              "doubt",
-              "apprehension",
-              "disgust",
-              "capitulation",
-              "White House",
-              "sacrifices",
-              "confidence"
-            ]
-          }
-        ],
-        "true_off_target_examples": [
-          {
-            "terms": [
-              "nationalistic and militaristic pride",
-              "long-range implications",
               "industrial giant"
             ],
-            "note": "These details appear in Part 2 but do not directly answer the question about Yamamoto’s personal feelings."
+            "note": "These details appear in Part 2 but do not explain the contrast and rhetorical question in Yamamoto's letter."
           }
         ],
         "not_required": [
-          "the reference to the tradition of the Japanese naval victory at Port Arthur",
-          "the mention of the rightist organization Kokusai Domei"
+          "the background on Ryoichi Sasakawa's leadership of Kokusai Domei",
+          "the comparison to Japan's 1904 naval victory at Port Arthur"
         ],
-        "confirm": "Exactly, Yamamoto was uneasy about war and hoped a bold strike could force the United States to capitulate.",
-        "miss_explanation": "The passage does not portray Yamamoto as fully confident; it highlights his doubt and the extreme goal he envisions."
+        "confirm": "Exactly: Yamamoto uses the Washington contrast to stress that defeating the U.S. demands total war, while his question signals doubt that politicians are ready for such sacrifices.",
+        "miss_explanation": "Make sure to address both parts: why he raises the stakes from Pacific islands to Washington itself, and what his closing question suggests about the politicians."
       },
       "two_choices": {
-        "prompt": "Which reading best captures Yamamoto’s attitude in the letter?",
+        "prompt": "Which reading best captures what Yamamoto is implying in his January 1941 letter?",
         "options": [
           {
             "key": "A",
-            "text": "Yamamoto was uneasy about war and hoped a bold strike could force the U.S. to capitulate."
+            "text": "He argues that defeating America demands total victory beyond island outposts, while doubting politicians truly accept the sacrifices required."
           },
           {
             "key": "B",
-            "text": "Yamamoto felt fully confident that Japan could win a prolonged conflict easily."
+            "text": "He urges leaders to bypass Pacific islands and invade Washington directly, confident that nationalism will inspire politicians to endure any sacrifice."
           }
         ],
         "correct_key": "A",
-        "why_right": "His letter contains words like “doubt,” “apprehension,” and a goal of capitulation at the White House, showing unease and a desire for a decisive outcome.",
-        "why_wrong": "Yamamoto's letter reveals apprehension and doubt about the politicians' readiness for the sacrifices of war, not easy confidence."
+        "why_right": "Contrasting island seizures with capitulation in Washington highlights the enormous scale of defeating America, and his skeptical question doubts politicians have the resolve for it.",
+        "why_wrong": "Yamamoto's tone of doubt and apprehension shows he is warning against underestimating the war's cost, not confidently advocating a direct invasion of Washington."
       }
     },
     {
@@ -278,35 +293,31 @@
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Considering the entire passage, infer how the sequence of diplomatic tension, economic pressure, internal debate, and strategic planning culminated in the decision to launch the Pearl Harbor attack.",
-      "watch_for": "Trace the chain from embargo to fuel shortage to Yamamoto’s plan and the surprise element.",
-      "target_clue": "An American embargo cut off shipments of scrap steel, raw materials, oil and high-octane gasoline, while freezing Japanese financial assets in the United States ... The Japanese, having only a six-month supply of strategic fuel available for its armed forces, felt the only choice was to initiate the conquest of Southeast Asia, which meant in evitable war with America, Britain, and the Netherlands ... Fearing that the U.S. Pacific Fleet would pose a formidable obstacle to Japanese conquest of Southeast Asia, Admiral Isoruko Yamamoto, the commander in chief of the Japanese Combined Fleet, visualized a bold attack on the Pacific Fleet while it lay at anchor at Pearl Harbor ... if there should be a war between Japan and America, then our aim, of course, ought not to be Guam or the Philippines, nor Hawaii or Hong Kong, but a capitulation at the White House, in Washington itself. ... both Japan and the United States believed an aerial torpedo attack on Pearl Harbor was impossible.",
-      "coaching_guidance": "Ask the student to link the embargo’s effect on fuel, Yamamoto’s fear of the fleet, his doubts, and the belief about torpedo attacks to explain why the attack was chosen.",
+      "prompt": "Putting together Part 1 and Part 3, what can you infer about why Japan committed to the 'Hawaii Operation' despite knowing its military advantage would only last about six months?",
+      "watch_for": "Notice the recurring six-month timeline in Parts 1 and 3 alongside Yamamoto's stated goal for the first day of fighting.",
+      "target_clue": "The Japanese, having only a six-month supply of strategic fuel available for its armed forces, felt the only choice was to initiate the conquest of Southeast Asia, which meant in evitable war with America, Britain, and the Netherlands. ... Yamamoto took a hard look at the navy and Japan's chances, noting he expected to \"run wild\" for six months, with the outcome after that up in the air. In order to hit U.S. forces so hard that America would seek a quick peace, Yamamoto explained to Navy Minster Koshiro Oikawa, \"We should do our very best.., to decide the fate of the war on the very first day.\" ... When negotiations with the United States were deemed unsatisfactory to the Japanese government of Prime Minister Hideki Tojo, official blessing was sought for the \"Hawaii Operation.\"",
+      "coaching_guidance": "Have the student link Japan's six-month fuel supply in Part 1 and failed negotiations in Part 3 to Yamamoto's expectation of 'six months' and his aim to force a 'quick peace' on the 'very first day.' Guide them to explain why Japan treated the strike as a high-stakes gamble rather than a plan for a long war.",
       "grading": {
-        "core_idea": "The passage shows that U.S. sanctions created a fuel shortage that forced Japan toward war; Yamamoto, fearing the Pacific Fleet, devised a surprise attack at Pearl Harbor, despite personal doubts, exploiting the belief that an aerial torpedo attack was impossible, leading to the decision to strike.",
+        "core_idea": "Running out of strategic fuel and out of diplomatic options, Japan gambled that a devastating first-day blow at Pearl Harbor would shock the United States into seeking a quick peace before Japan's six-month window closed.",
         "accept_ideas": [
-          "Sanctions left Japan with limited fuel, prompting a war decision, and Yamamoto’s plan to neutralize the Pacific Fleet used the surprise of an aerial torpedo attack that both sides thought impossible.",
-          "Economic pressure forced Japan into a corner, and Yamamoto’s strategic thinking combined with the misconception about torpedo attacks resulted in the Pearl Harbor strike.",
-          "The embargo’s fuel shortage pushed Japan toward conflict, and Yamamoto’s fear of the fleet and the belief that a torpedo attack was impossible shaped the surprise attack decision."
+          "Because the embargo limited fuel and negotiations failed, Japan felt cornered into risking everything on an opening strike to force America to negotiate peace quickly.",
+          "Knowing it could not sustain a long war past six months, Japan backed the Hawaii Operation hoping a massive first-day hit would make the U.S. settle early.",
+          "Diplomatic breakdown and the six-month fuel limit left Japan betting on psychological shock: hitting hard on day one so America would quit rather than fight a long war."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "U.S. embargo and six-month fuel shortage",
+            "label": "first-day gamble for quick peace",
             "terms": [
-              "embargo",
-              "fuel",
-              "six-month",
-              "sanctions"
-            ]
-          },
-          {
-            "label": "Yamamoto's surprise Pearl Harbor strike",
-            "terms": [
-              "Pearl Harbor",
-              "surprise",
-              "aerial torpedo",
-              "Pacific Fleet"
+              "quick peace",
+              "peace quickly",
+              "settle early",
+              "quit",
+              "gambled",
+              "risking",
+              "betting",
+              "shock",
+              "cornered"
             ]
           }
         ],
@@ -315,35 +326,34 @@
             "terms": [
               "Tripartite Pact",
               "Port Arthur",
-              "Kokusai Domei",
-              "Imperial Conference",
-              "Commander Minoru Genda"
+              "Commander Minoru Genda",
+              "Rear Admiral Shigeru Fukudome"
             ],
-            "note": "These appear in the passage but are not central to the cause-effect chain leading to the attack."
+            "note": "These details appear in the passage but do not explain why Japan backed the strike despite its six-month limit."
           }
         ],
         "not_required": [
-          "the mention of the bolstering of defenses in the Philippines, Hawaii, Guam, Midway and Wake Island",
-          "the reference to Japan’s belief in a divine right to rule Southeast Asia"
+          "the 1940 aerial torpedo exercises under Yamamoto and Fukudome",
+          "Commander Minoru Genda's tactical role in drafting the operational plan"
         ],
-        "confirm": "Exactly, the embargo’s fuel shortage forced Japan toward war, and Yamamoto’s fear of the Pacific Fleet led him to plan a surprise attack that exploited the belief an aerial torpedo strike was impossible.",
-        "miss_explanation": "The passage does not suggest the attack was motivated solely by territorial ambition; it emphasizes sanctions, fuel shortage, strategic fear, and the surprise element."
+        "confirm": "Exactly: facing a six-month fuel limit and failed negotiations, Japan gambled on a devastating day-one blow to shock the U.S. into seeking a quick peace.",
+        "miss_explanation": "Look at how the six-month fuel constraint in Part 1 connects to Yamamoto's admission that he could only 'run wild' for six months and needed to force a 'quick peace' on day one."
       },
       "two_choices": {
-        "prompt": "Which reading accurately captures the passage’s overall implication about the Pearl Harbor attack?",
+        "prompt": "Which inference best synthesizes Japan's decision across Parts 1 and 3?",
         "options": [
           {
             "key": "A",
-            "text": "The embargo’s fuel shortage pushed Japan toward war, and Yamamoto’s fear of the Pacific Fleet led him to plan a surprise attack that exploited the belief an aerial torpedo strike was impossible."
+            "text": "After negotiations failed, Japanese leaders grew confident that their six-month advantage would easily defeat the United States in a sustained Pacific war."
           },
           {
             "key": "B",
-            "text": "Internal naval rivalries and personal ambitions inside Tokyo, completely independent of American economic pressure or resource limits, determined the timing and execution of Japan's decision to launch the strike."
+            "text": "Cornered by dwindling fuel and failed talks, Japan gambled on a devastating first-day strike to shock America into seeking a quick peace."
           }
         ],
-        "correct_key": "A",
-        "why_right": "The combined excerpts link the embargo-induced fuel shortage, Yamamoto’s strategic fear, his doubts, and the misconception about torpedo attacks, showing a clear cause-effect chain to the Pearl Harbor strike.",
-        "why_wrong": "The passage connects U.S. sanctions and the six-month fuel limit directly to Japan's strategic calculation and Yamamoto's surprise-attack plan."
+        "correct_key": "B",
+        "why_right": "The six-month fuel reserve, failed diplomacy, and Yamamoto's aim to force a 'quick peace' on 'the very first day' show Japan was betting on an immediate shock rather than a sustained war.",
+        "why_wrong": "Yamamoto explicitly noted the outcome after six months was 'up in the air,' showing Japan did not expect an easy victory in a sustained war."
       }
     }
   ]

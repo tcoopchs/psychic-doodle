@@ -94,170 +94,182 @@
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "How did Anna Howard Shaw’s organization aim to address the labor shortage created by men’s enlistment?",
-      "watch_for": "Find the description of the committee she created and its purpose for matching women’s skills to national needs.",
-      "target_clue": "She established the Women’s Committee of the Council of National Defense to organize the millions of women eager to serve and to match their skills with the nation’s needs.",
-      "coaching_guidance": "If a response mentions only the committee’s name or only its purpose, confirm that part and ask the student to add the missing detail from the same sentence.",
+      "prompt": "How does the author use evidence about wartime production and men's enlistment in Part 2 to show why Anna Howard Shaw's Women's Committee was necessary rather than optional?",
+      "watch_for": "Pay attention to the specific agricultural and workforce pressures described right before the passage poses a question about replacing departing workers.",
+      "target_clue": "Agriculture was also pushed to full capacity, now tasked with feeding a vast army and navy in addition to civilians at home and allies abroad. Looming over all of this was a critical concern: as men left farms, factories, and offices for military service, who would fill the gap? ... She established the Women’s Committee of the Council of National Defense to organize the millions of women eager to serve and to match their skills with the nation’s needs.",
+      "coaching_guidance": "Guide students to connect the demand pressure in Part 2 - full-capacity agriculture and men leaving farms, factories, and offices - to the committee's job of organizing millions of volunteers and matching their specific skills to national needs, rather than merely naming the committee.",
       "grading": {
-        "core_idea": "Shaw’s Women’s Committee was created to organize millions of willing women and align their abilities with the nation’s labor demands caused by men leaving for military service.",
+        "core_idea": "The passage shows that surging military and food demands collided with men leaving farms, factories, and offices, proving that volunteers could not just act randomly - Shaw's committee was needed to organize millions of women and match their skills to specific shortages.",
         "accept_ideas": [
-          "The passage says Shaw set up the Women’s Committee of the Council of National Defense to coordinate women volunteers and match their skills to the country’s needs.",
-          "Shaw’s organization aimed to fill the gap by organizing eager women and pairing their talents with the nation’s wartime labor requirements."
+          "Because farms, factories, and offices were losing male workers right as supply demands peaked, the text shows Shaw's committee was essential to coordinate millions of willing women and place their skills where the nation needed them most.",
+          "The evidence of full-capacity agriculture and departing male workers creates an urgent labor gap, which justifies Shaw's Women's Committee as a way to systematically align women's abilities with critical wartime roles."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "the creation of a coordinating body",
+            "label": "the urgent labor gap left by departing male workers",
             "terms": [
-              "Women’s Committee",
-              "Council of National Defense",
-              "established"
+              "gap",
+              "shortage",
+              "shortages",
+              "losing",
+              "departing",
+              "capacity"
             ]
           },
           {
-            "label": "the purpose of matching women’s skills to needs",
+            "label": "coordinating and matching women's skills to critical roles",
             "terms": [
-              "organize",
-              "millions",
               "match",
-              "nation’s needs"
+              "align",
+              "coordinate",
+              "organize",
+              "placing",
+              "place"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "warships",
-              "airplanes",
-              "tanks",
-              "rifles"
+              "April 1917",
+              "former NAWSA president",
+              "driving force"
             ],
-            "note": "These production details describe the broader war effort but do not explain Shaw’s specific strategy."
+            "note": "These biographical details identify when Shaw acted and her past role, but do not explain how the labor gap justified her committee's coordinating work."
           }
         ],
         "not_required": [
-          "The statement that agriculture was pushed to full capacity",
-          "The reference to the prevailing belief that “a woman’s place is in the home.”"
+          "The specific list of military goods such as warships, airplanes, tanks, and uniforms",
+          "The later discussion of reassuring the public that women would not become masculinized"
         ],
-        "confirm": "You noted that Shaw formed the Women’s Committee to organize millions of women and to match their skills with the nation’s wartime labor needs.",
-        "miss_explanation": "Shaw’s Women’s Committee was established to organize the millions of women eager to serve and to match their skills with the nation’s needs, addressing the labor gap caused by men’s enlistment."
+        "confirm": "You connected the urgent labor gap from full-capacity production and departing male workers to the committee's role in systematically organizing and matching women's skills to national shortages.",
+        "miss_explanation": "The passage pairs full-capacity farm and factory demands with men leaving civilian jobs to show that filling the gap required Shaw's committee to organize millions of women and match their skills to specific national needs."
       },
       "two_choices": {
-        "prompt": "Which option correctly describes the committee’s role in solving the labor shortage?",
+        "prompt": "Which explanation best shows how Part 2 uses production and enlistment details to support the need for Shaw's committee?",
         "options": [
           {
             "key": "A",
-            "text": "The Women’s Committee was created to promote the suffrage agenda of NAWSA by encouraging women to vote for war measures."
+            "text": "Surging supply demands combined with men leaving farms, factories, and offices created an urgent labor gap that required a committee to organize volunteers and match their skills to shortages."
           },
           {
             "key": "B",
-            "text": "The Women’s Committee organized millions of women volunteers and matched their abilities to the nation’s wartime labor needs."
+            "text": "Factories and farms already had enough workers left behind, so Shaw's committee mainly focused on convincing reluctant women to become interested in helping the war effort."
           }
         ],
-        "correct_key": "B",
-        "why_right": "Choice B accurately reflects the passage’s description of the committee’s purpose and function.",
-        "why_wrong": "Choice A invents a role for the committee that the passage never mentions."
+        "correct_key": "A",
+        "why_right": "Choice A explains how full-capacity production and men's departure created an acute labor gap that made systematic skill-matching essential.",
+        "why_wrong": "Choice B contradicts Part 2, which shows a critical labor shortage and millions of women already eager to serve."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "What quantitative evidence does the passage provide to illustrate the scale of women’s wartime contributions?",
-      "watch_for": "Look for the numbers that describe women’s volunteer work, driving, and other service activities.",
-      "target_clue": "Eight million women volunteered for the American Red Cross in countless roles ... The Red Cross Motor Service, composed almost entirely of women—many using their own vehicles and trained as mechanics— ... By the end of the war, more than 12,000 drivers had logged over 3.5 million miles.",
-      "coaching_guidance": "If a student cites only one of the figures, acknowledge it and prompt them to add the other numbers from the same passage segment.",
+      "prompt": "How does the passage's evidence about the American Red Cross and its Motor Service strengthen the claim that women performed essential, demanding wartime work rather than minor support?",
+      "watch_for": "Look beyond raw headcounts to notice both the scale of participation and the specialized medical or mechanical duties women handled for the military.",
+      "target_clue": "Eight million women volunteered for the American Red Cross in countless roles ... The Red Cross also trained and supplied nearly 20,000 nurses to the Army, Navy, and U.S. Public Health Service. ... The Red Cross Motor Service, composed almost entirely of women—many using their own vehicles and trained as mechanics—provided transportation to canteens, hospitals, and camps. ... By the end of the war, more than 12,000 drivers had logged over 3.5 million miles.",
+      "coaching_guidance": "If a student only lists one number, prompt them to explain how combining massive scale (millions of volunteers, millions of miles) with demanding responsibilities (supplying military nurses, training as mechanics, transporting supplies and personnel) proves the work was vital rather than peripheral.",
       "grading": {
-        "core_idea": "The passage quantifies women’s contributions with figures such as eight million Red Cross volunteers, a motor service made up almost entirely of women, and over 12,000 drivers who logged more than 3.5 million miles.",
+        "core_idea": "The passage pairs massive numbers - eight million Red Cross volunteers and over 12,000 drivers covering 3.5 million miles - with skilled, high-stakes duties like supplying nearly 20,000 military nurses and training women as mechanics, proving their service was vital to military operations.",
         "accept_ideas": [
-          "Eight million women served with the Red Cross, and more than 12,000 women drivers logged over 3.5 million miles for the Motor Service.",
-          "The text notes eight million female Red Cross volunteers and a motor service where over 12,000 women drove a combined 3.5 million miles."
+          "It backs up the claim by combining huge scale (millions of volunteers and 3.5 million miles driven) with specialized, vital responsibilities such as training nearly 20,000 nurses for the military and having women work as mechanics.",
+          "Instead of just saying women helped out, the author cites eight million Red Cross volunteers, nearly 20,000 nurses sent to the Army and Navy, and over 12,000 female drivers trained as mechanics to show the work was large-scale and technically critical."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "volunteer numbers",
+            "label": "massive quantitative scale of service",
             "terms": [
               "eight million",
-              "Red Cross",
-              "volunteered"
+              "3.5 million",
+              "12,000",
+              "20,000",
+              "huge scale",
+              "large-scale"
             ]
           },
           {
-            "label": "driver statistics",
+            "label": "specialized or military-critical duties",
             "terms": [
-              "12,000",
-              "drivers",
-              "3.5 million miles"
+              "nurses",
+              "mechanics",
+              "vital",
+              "specialized",
+              "critical"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "women’s land army",
-              "tens of thousands",
-              "plow"
+              "Women's Land Army",
+              "fields",
+              "orchards",
+              "harvests"
             ],
-            "note": "These details describe another form of service but do not give the specific quantitative figures asked for."
+            "note": "These details describe women's agricultural labor earlier in Part 3 rather than the Red Cross and Motor Service evidence asked about."
           }
         ],
         "not_required": [
-          "The description of women’s stylish and feminine appearance in factories",
-          "The quote about “a woman’s place is in the home.”"
+          "The detail that some Motor Service members served as motorcycle messengers",
+          "The quote from The Woman's Journal about suffragists leading a back to the land movement"
         ],
-        "confirm": "You identified the eight-million Red Cross volunteers and the more-than-12,000 women drivers who together logged over 3.5 million miles.",
-        "miss_explanation": "The passage gives quantitative evidence of women’s scale of service: eight million Red Cross volunteers and over 12,000 drivers who logged more than 3.5 million miles."
+        "confirm": "You showed how combining massive scale - millions of volunteers and miles driven - with demanding duties like military nursing and mechanical training proves women's work was vital.",
+        "miss_explanation": "The passage strengthens its claim by pairing huge numbers (eight million Red Cross volunteers, over 12,000 drivers logging 3.5 million miles) with critical duties such as supplying nearly 20,000 nurses to the armed forces and training women as mechanics."
       },
       "two_choices": {
-        "prompt": "Which statement accurately reflects the numerical evidence of women’s wartime service?",
+        "prompt": "Which choice best explains how the Red Cross and Motor Service details strengthen the passage's argument?",
         "options": [
           {
             "key": "A",
-            "text": "Eight million women served with the Red Cross, and over 12,000 women drivers logged more than 3.5 million miles for the Motor Service."
+            "text": "The figures show that while millions of women volunteered in supportive home-front clubs, technical military duties like hospital care and vehicle repair were still handled almost exclusively by men."
           },
           {
             "key": "B",
-            "text": "Eight million women served as nurses for the Red Cross, but the passage gives no information about drivers or mileage."
+            "text": "Combining huge numbers like eight million volunteers and 3.5 million miles driven with skilled duties like military nursing and mechanics proves women's work was massive and vital."
           }
         ],
-        "correct_key": "A",
-        "why_right": "Choice A repeats the exact figures given in the passage.",
-        "why_wrong": "Choice B misattributes the numbers solely to nurses and omits the driver mileage, contradicting the passage."
+        "correct_key": "B",
+        "why_right": "Choice B connects both the quantitative scale and the specialized nursing and mechanical skills to the claim that women's work was indispensable.",
+        "why_wrong": "Choice A misrepresents the passage, which explicitly notes that women served as military nurses and trained as mechanics in an almost entirely female Motor Service."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "How did newspapers and women’s magazines portray women’s wartime work, and why was that portrayal important according to the passage?",
-      "watch_for": "Find the description of the visual and textual portrayal and the explanation that it was meant to reassure the public.",
-      "target_clue": "Illustrations and articles depicted determined—but always stylish and unmistakably “feminine”—women taking up work on farms, in factories, in munitions plants, and even in military settings. ... To calm concerns about women stepping beyond traditional roles, Shaw’s organization—and many others—went to great lengths to reassure the public that women would not become “masculinized” by taking on jobs normally held by men.",
-      "coaching_guidance": "If a response mentions only the portrayal or only the purpose, validate that part and ask the student to add the missing element from the same excerpt.",
+      "prompt": "How did newspapers and women's magazines visually frame women taking on nontraditional jobs, and what social limitation on women's wartime roles does that framing reveal?",
+      "watch_for": "Notice the contrast between the rugged workplaces listed in Part 3 and the qualities emphasized in the illustrations, alongside the prevailing attitude explained in Part 2.",
+      "target_clue": "To calm concerns about women stepping beyond traditional roles, Shaw’s organization—and many others—went to great lengths to reassure the public that women would not become “masculinized” by taking on jobs normally held by men. ... Illustrations and articles depicted determined—but always stylish and unmistakably “feminine”—women taking up work on farms, in factories, in munitions plants, and even in military settings.",
+      "coaching_guidance": "If a student only describes the stylish, feminine illustrations, prompt them to explain what public fear or cultural norm from Part 2 - that women belonged in the home and might be 'masculinized' - forced publications and organizers to present working women that way.",
       "grading": {
-        "core_idea": "The media presented women as determined yet stylishly feminine workers, a framing intended to ease public anxiety that women might become “masculinized” by entering traditionally male jobs.",
+        "core_idea": "Publications showed women entering factories, farms, and munitions plants as determined yet stylishly 'feminine,' revealing that public acceptance of women's war work was still constrained by traditional gender norms and fears that women would become 'masculinized.'",
         "accept_ideas": [
-          "Newspapers showed women as both industrious and unmistakably feminine, and the passage says this was meant to reassure the public that women would not lose their traditional femininity.",
-          "The text notes that illustrations depicted women as determined but stylishly feminine, and that this portrayal helped calm fears about women becoming “masculinized.”"
+          "Newspapers and magazines portrayed women in male-dominated workplaces as unmistakably feminine and stylish, which shows that society still clung to the belief that women belonged in traditional roles and needed reassurance they would not lose their femininity.",
+          "By depicting munitions and factory workers as determined but always feminine, the press tried to calm public anxiety about women stepping outside the home and becoming 'masculinized.'"
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the media’s depiction of women",
+            "label": "the stylish, feminine portrayal of women in nontraditional workplaces",
             "terms": [
               "stylish",
+              "stylishly",
               "feminine",
-              "determined",
-              "illustrations"
+              "femininity"
             ]
           },
           {
-            "label": "the purpose of that depiction",
+            "label": "the cultural constraint or fear of challenging traditional gender roles",
             "terms": [
-              "reassure",
-              "public",
               "masculinized",
-              "traditional roles"
+              "traditional",
+              "gender",
+              "anxiety",
+              "reassurance",
+              "belonged"
             ]
           }
         ],
@@ -268,105 +280,105 @@
               "hand to the plow",
               "not turning back"
             ],
-            "note": "These quotes show women’s participation but do not describe the media’s visual framing or its purpose."
+            "note": "This quote from The Woman's Journal shows suffragists rallying women to farm work, but does not explain the visual emphasis on femininity or the social fear behind it."
           }
         ],
         "not_required": [
-          "The statistic that tens of thousands of men would have remained in civilian jobs",
-          "The detail that the Red Cross Motor Service used women’s own vehicles"
+          "The detail that women used their own vehicles in the Red Cross Motor Service",
+          "The exact number of NWP members imprisoned for picketing the White House"
         ],
-        "confirm": "You noted that the media showed women as determined yet stylishly feminine, and that this image was used to reassure the public that women would not become “masculinized” by taking on traditionally male work.",
-        "miss_explanation": "The passage explains that illustrations depicted women as determined but unmistakably feminine, and that this portrayal was intended to calm public concerns about women becoming “masculinized” by entering traditionally male roles."
+        "confirm": "You identified both the press's emphasis on stylish femininity in nontraditional workplaces and how that framing reflects public resistance to women stepping beyond traditional gender roles.",
+        "miss_explanation": "Publications portrayed women on farms and in munitions plants as determined yet stylishly 'feminine' because organizers and editors had to calm public anxiety that women leaving the home would become 'masculinized.'"
       },
       "two_choices": {
-        "prompt": "Which option best captures both how the press depicted women’s work and why that depiction mattered?",
+        "prompt": "Which conclusion best captures what the media's portrayal of women workers reveals about wartime society?",
         "options": [
           {
             "key": "A",
-            "text": "The press showed women as determined yet unmistakably feminine, a portrayal meant to reassure the public that women would not become “masculinized” by taking on traditionally male jobs."
+            "text": "Depicting factory and munitions workers as stylishly feminine was a strategy to calm public fears that stepping into men's jobs would break traditional gender norms and masculinize women."
           },
           {
             "key": "B",
-            "text": "Newspapers ignored women’s contributions entirely, focusing only on men’s battlefield heroics."
+            "text": "Depicting women workers as stylishly feminine proves the public had fully abandoned the idea that a woman's place was in the home and welcomed permanent workplace equality."
           }
         ],
         "correct_key": "A",
-        "why_right": "Choice A reflects the passage’s description of the visual framing and its purpose.",
-        "why_wrong": "Choice B contradicts the passage, which explicitly discusses media coverage of women’s work."
+        "why_right": "Choice A recognizes that emphasizing femininity was a deliberate reassurance against public resistance to women leaving traditional domestic roles.",
+        "why_wrong": "Choice B reverses the passage's point, since the need to reassure the public shows traditional domestic norms were still deeply entrenched."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Summarize how the passage combines statistics, organizational actions, and public messaging to argue that women’s wartime labor was indispensable to victory.",
-      "watch_for": "Gather the claim from part 1, the mobilizing committee from part 2, the quantitative figures from part 3, and the media framing also from part 3.",
-      "target_clue": "The contributions made by American women during the First World War are often overlooked, yet women played a crucial and defining role in America’s success and the Allied victory. ... She established the Women’s Committee of the Council of National Defense to organize the millions of women eager to serve and to match their skills with the nation’s needs. ... Eight million women volunteered for the American Red Cross ... By the end of the war, more than 12,000 drivers had logged over 3.5 million miles. ... Illustrations and articles depicted determined—but always stylish and unmistakably “feminine”—women taking up work on farms, in factories, in munitions plants, and even in military settings.",
-      "coaching_guidance": "If a student includes only two of the three evidence types, praise that portion and prompt them to add the missing element from the passage.",
+      "prompt": "Across Parts 1 through 3, how do the passage's organizational and statistical evidence substantiate its opening claim that women were crucial to victory, and how does the suffrage debate in Part 1 add tension to that account of national unity?",
+      "watch_for": "Connect the mobilization and measurable service totals in Parts 2 and 3 to the political conflict over government protest and citizenship described in Part 1.",
+      "target_clue": "Paul supported wartime participation only insofar as it advanced suffrage; if it did not, she was willing to challenge the government directly. Her group’s picketing of the White House—seen by many as unpatriotic or even treasonous—led to the imprisonment of 168 NWP members. ... She established the Women’s Committee of the Council of National Defense to organize the millions of women eager to serve and to match their skills with the nation’s needs. ... Eight million women volunteered for the American Red Cross in countless roles ... By the end of the war, more than 12,000 drivers had logged over 3.5 million miles.",
+      "coaching_guidance": "If a student summarizes only the committee and Red Cross figures, prompt them to add how Alice Paul's NWP protests and arrests in Part 1 complicate the picture by showing that wartime service did not resolve sharp conflict over women's citizenship.",
       "grading": {
-        "core_idea": "The passage argues that women’s labor was indispensable by first stating the claim of their crucial role, then showing how the Women’s Committee organized millions of volunteers, providing massive quantitative evidence (e.g., eight million Red Cross volunteers, 12,000 drivers logging 3.5 million miles), and finally describing media portrayals that framed women’s work as both patriotic and feminine to gain public support.",
+        "core_idea": "Shaw's Women's Committee and huge figures like eight million Red Cross volunteers and 12,000 drivers logging 3.5 million miles prove women's labor was indispensable, while the NWP's White House protests and 168 arrests show women's wartime service unfolded amid fierce conflict over suffrage and citizenship.",
         "accept_ideas": [
-          "The author claims women were essential to victory, backs it up with the creation of a national committee that mobilized millions, cites huge numbers of Red Cross volunteers and drivers, and notes that newspapers presented women as determined yet feminine to reassure the public.",
-          "The text says women’s contributions were crucial, points to Shaw’s committee that matched women’s skills to national needs, gives statistics like eight million volunteers and 12,000 drivers covering 3.5 million miles, and explains that media depictions emphasized femininity to ease public concerns."
+          "The passage proves women were essential by showing how a national committee organized millions and citing eight million Red Cross volunteers and 3.5 million miles driven, yet it also complicates the story with Alice Paul's NWP challenging the government and 168 members facing imprisonment over suffrage.",
+          "By pairing Shaw's coordinating committee with massive numbers like eight million volunteers and 12,000 drivers, the text backs up women's vital role, while the NWP's picketing and arrests reveal sharp political conflict over full citizenship."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the overarching claim of indispensability",
+            "label": "organizational and statistical proof of women's essential labor",
             "terms": [
-              "crucial",
-              "defining",
-              "victory",
+              "committee",
+              "eight million",
+              "3.5 million",
+              "12,000",
+              "essential",
               "indispensable"
             ]
           },
           {
-            "label": "the three strands of evidence (statistics, organization, messaging)",
+            "label": "political conflict over suffrage and government protests",
             "terms": [
-              "Women’s Committee",
-              "eight million",
-              "12,000",
-              "3.5 million miles",
-              "stylish",
-              "feminine",
-              "illustrations"
+              "168",
+              "imprisonment",
+              "arrests",
+              "citizenship",
+              "suffrage",
+              "conflict"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "1917 watershed moment",
-              "industrial boom",
-              "suffrage movement",
-              "NAWSA",
-              "NWP"
+              "1917",
+              "watershed moment",
+              "world power",
+              "shipping enormous quantities"
             ],
-            "note": "These provide context but are not the specific evidence strands the question asks to synthesize."
+            "note": "These details establish America's rising global economic standing in 1917 rather than synthesizing women's wartime proof and suffrage conflict."
           }
         ],
         "not_required": [
-          "The specific quote that “a woman’s place is in the home.”",
-          "The detail that 168 NWP members were imprisoned for picketing."
+          "The specific list of items produced by converted factories such as rifles and uniforms",
+          "The quote from The Woman's Journal about putting a hand to the plow"
         ],
-        "confirm": "You combined the claim of women’s crucial role, the committee’s mobilization of millions, the large volunteer and driver statistics, and the media’s feminine framing to show how the passage argues women’s labor was indispensable.",
-        "miss_explanation": "The passage marshals a claim of women’s crucial role, evidence from the Women’s Committee that organized millions, quantitative data such as eight million Red Cross volunteers and over 12,000 drivers logging 3.5 million miles, and media portrayals that emphasized femininity to reassure the public, together arguing that women’s wartime labor was indispensable to victory."
+        "confirm": "You synthesized how Shaw's committee and massive Red Cross figures prove women's indispensability alongside the Part 1 conflict that led to 168 NWP imprisonments over suffrage.",
+        "miss_explanation": "Across the passage, Shaw's Women's Committee and figures like eight million Red Cross volunteers and 12,000 drivers prove women were vital to victory, while the NWP's White House picketing and 168 arrests show that women's participation coexisted with intense conflict over citizenship."
       },
       "two_choices": {
-        "prompt": "Which answer best captures the way the passage builds its argument that women’s wartime labor was indispensable?",
+        "prompt": "Which synthesis best captures both how the passage proves women's labor was essential and what political tension it reveals?",
         "options": [
           {
             "key": "A",
-            "text": "The passage claims women were essential, shows how a national committee organized millions of volunteers, provides large-scale statistics (e.g., eight million Red Cross volunteers, 12,000 drivers covering 3.5 million miles), and notes that media depictions emphasized femininity to gain public support."
+            "text": "The passage argues that women's wartime work mattered mostly as a symbolic suffrage protest led by the NWP, while organized volunteers and Red Cross drivers played only a minor role in supporting actual military needs."
           },
           {
             "key": "B",
-            "text": "The passage relies solely on newspaper illustrations that depict women as feminine workers, using this portrayal as the only proof of their importance, without mentioning statistics or the Women’s Committee."
+            "text": "Shaw's coordinating committee and massive figures like eight million Red Cross volunteers prove women's labor was essential to victory, even as the NWP's White House protests and 168 arrests show deep conflict over women's citizenship."
           }
         ],
-        "correct_key": "A",
-        "why_right": "Choice A accurately reflects the claim, the organizing committee, the quantitative figures, and the media framing described in the passage.",
-        "why_wrong": "Choice B misrepresents the passage, which emphasizes large-scale organization, statistics, and purposeful media portrayals."
+        "correct_key": "B",
+        "why_right": "Choice B balances the organizational and quantitative evidence of indispensable wartime labor with the political conflict over suffrage and protest.",
+        "why_wrong": "Choice A reverses the evidence by treating Red Cross and committee work as minor and reducing women's impact to NWP protests."
       }
     }
   ]

@@ -22,352 +22,365 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "In Part 1, what does the term “aurora borealis” refer to, and which phrase tells you this?",
-      "watch_for": "Look at the sentence that mentions the North Pole and notice the name that follows it.",
-      "target_clue": "If you're near the North Pole, it is called an aurora borealis or northern lights.",
-      "coaching_guidance": "Accept any answer that identifies aurora borealis as the northern lights seen near the North Pole. If a student mentions only “lights” without the geographic link, point them to the phrase “near the North Pole”.",
+      "prompt": "In Part 1, what does the word \"shields\" mean when the author describes Earth's magnetic field?",
+      "watch_for": "Notice the adjective describing the magnetic field and what people experience as a result.",
+      "target_clue": "The protective magnetic field around Earth shields us from most of the energy and particles, and we don't even notice them.",
+      "coaching_guidance": "Accept answers explaining that 'shields' means protects, guards, or blocks incoming energy and particles from reaching us. If a student only repeats 'protective' without saying what it does, prompt them to check the end of the sentence about what happens to the energy and particles.",
       "grading": {
-        "core_idea": "Aurora borealis is the northern lights, the aurora that appears near the North Pole.",
+        "core_idea": "It means the magnetic field protects us by blocking or keeping out most of the Sun's energy and particles so we do not feel them.",
         "accept_ideas": [
-          "It is the northern lights seen at the North Pole.",
-          "Aurora borealis means the lights of the north.",
-          "The aurora that occurs near the North Pole, called northern lights."
+          "It means the magnetic field blocks most solar energy and particles from reaching us.",
+          "To shield means to protect or guard Earth by keeping away most of the incoming energy and particles.",
+          "It means the field acts like a barrier that stops most of the energy and particles so we don't notice them."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "geographic reference",
+            "label": "protective blocking meaning",
             "terms": [
-              "North"
-            ]
-          },
-          {
-            "label": "synonymous name",
-            "terms": [
-              "borealis"
+              "protect",
+              "protects",
+              "block",
+              "blocks",
+              "blocking",
+              "guard",
+              "barrier",
+              "stops",
+              "keep",
+              "keeping"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "beautiful",
+              "heat",
               "light",
-              "shows",
-              "sky"
+              "lots",
+              "other"
             ],
-            "note": "Describes auroras generally but does not define the term."
+            "note": "Mentions what the Sun sends toward Earth rather than what 'shields' means."
           }
         ],
         "not_required": [
-          "a very special treat"
+          "we don't even notice them"
         ],
-        "confirm": "Correct. Aurora borealis is the northern lights that appear near the North Pole.",
-        "miss_explanation": "The sentence after the North-Pole reference names the phenomenon as “aurora borealis or northern lights.”"
+        "confirm": "Correct. Here, \"shields\" means protects or blocks, keeping most solar energy and particles from affecting us.",
+        "miss_explanation": "The clues \"protective\" and \"we don't even notice them\" show that \"shields\" means blocking or guarding us from incoming solar energy and particles."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings - what does “aurora borealis” mean in Part 1?",
+        "prompt": "Weigh these two readings - which meaning best matches \"shields\" in Part 1?",
         "options": [
           {
             "key": "A",
-            "text": "The northern lights that appear near the North Pole."
+            "text": "Protects Earth by blocking most incoming solar energy and particles."
           },
           {
             "key": "B",
-            "text": "The southern lights that appear near the South Pole."
+            "text": "Pulls in solar energy and particles so they glow brightly."
           }
         ],
         "correct_key": "A",
-        "why_right": "The sentence explicitly links “aurora borealis” with “northern lights” and the North Pole.",
-        "why_wrong": "The southern lights are called aurora australis, not aurora borealis."
+        "why_right": "The clues \"protective\" and \"we don't even notice them\" show the field keeps most energy and particles away.",
+        "why_wrong": "Part 1 states that we do not notice the particles, not that the field pulls them in to glow."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "How does Part 1 describe a “coronal mass ejection,” and which wording signals that description?",
-      "watch_for": "Find the clause that names the solar storm and notice the vivid picture it paints.",
-      "target_clue": "During one kind of solar storm called a coronal mass ejection, the Sun burps out a huge bubble of electrified gas that can travel through space at high speeds.",
-      "coaching_guidance": "Accept any answer that says a coronal mass ejection is a solar storm that ejects a large, charged gas bubble moving quickly. If a student mentions only “solar storm” without the bubble detail, ask them to point to the phrase “huge bubble of electrified gas”.",
+      "prompt": "What does the word \"constant\" mean in the phrase \"constant streaming solar wind,\" and which contrast in Part 1 points to that meaning?",
+      "watch_for": "Compare the steady solar wind to the sentence right before it and the other solar event named right after it.",
+      "target_clue": "But the Sun doesn't send the same amount of energy all the time. There is a constant streaming solar wind and there are also solar storms.",
+      "coaching_guidance": "Accept answers that define 'constant' as steady, continuous, or nonstop and point to either the contrast with 'solar storms' or the earlier note that the Sun 'doesn't send the same amount of energy all the time.' If a student gives only the definition, ask which surrounding phrase sets up a contrast.",
       "grading": {
-        "core_idea": "A coronal mass ejection is a solar storm where the Sun releases a huge bubble of electrified gas that travels through space at high speed.",
+        "core_idea": "\"Constant\" means steady, ongoing, or happening all the time without stopping, shown by the contrast with solar storms and the earlier detail that the Sun doesn't send the same amount of energy all the time.",
         "accept_ideas": [
-          "It is a burst of charged gas from the Sun that moves fast.",
-          "A massive bubble of electrified gas ejected by the Sun at high speeds.",
-          "The Sun “burps out” a large, fast-moving bubble of ionized gas."
+          "It means continuous or always flowing, which contrasts with the Sun's changing energy and occasional solar storms.",
+          "Constant means never stopping or steady, shown because the passage contrasts it with solar storms and uneven energy.",
+          "It means happening nonstop, unlike solar storms that change the amount of energy the Sun sends."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the physical description",
+            "label": "continuous meaning",
             "terms": [
-              "bubble",
-              "gas",
-              "electrified",
-              "huge",
-              "mass",
-              "coronal"
+              "steady",
+              "ongoing",
+              "continuous",
+              "nonstop",
+              "always",
+              "uninterrupted"
             ]
           },
           {
-            "label": "the motion",
+            "label": "contrast clue",
             "terms": [
-              "high",
-              "speeds",
-              "travel",
-              "fast"
+              "contrast",
+              "contrasts",
+              "unlike",
+              "instead",
+              "different",
+              "changing",
+              "uneven",
+              "same amount"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "solar",
-              "wind",
-              "constant",
-              "streaming"
+              "North Pole",
+              "South Pole",
+              "light shows"
             ],
-            "note": "Mentions solar wind, which is different from a coronal mass ejection."
+            "note": "Refers to where auroras appear rather than the meaning of 'constant'."
           }
         ],
         "not_required": [
-          "the Sun sends us more than heat and light"
+          "coronal mass ejection"
         ],
-        "confirm": "Right. A coronal mass ejection is a huge, fast-moving bubble of electrified gas released by the Sun.",
-        "miss_explanation": "The sentence defines it directly: the Sun “burps out a huge bubble of electrified gas that can travel… at high speeds.”"
+        "confirm": "Right. \"Constant\" means steady and ongoing, contrasting with uneven energy and occasional solar storms.",
+        "miss_explanation": "Looking at the contrast with \"doesn't send the same amount of energy all the time\" and \"solar storms\" shows that \"constant\" means steady and continuous."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings - what does “coronal mass ejection” refer to in Part 1?",
+        "prompt": "Weigh these two readings - what does \"constant\" mean in Part 1?",
         "options": [
           {
             "key": "A",
-            "text": "A steady stream of sunlight that warms Earth."
+            "text": "Sudden and brief, like a storm that bursts out unexpectedly."
           },
           {
             "key": "B",
-            "text": "A huge bubble of electrified gas the Sun ejects at high speed."
+            "text": "Steady and ongoing, unlike storms that change the Sun's energy."
           }
         ],
         "correct_key": "B",
-        "why_right": "The passage describes it as a “huge bubble of electrified gas… at high speeds.”",
-        "why_wrong": "The Sun’s steady sunlight is not called a coronal mass ejection."
+        "why_right": "The solar wind is paired with \"streaming\" and contrasted with changing energy and \"solar storms,\" showing it is steady and ongoing.",
+        "why_wrong": "Sudden bursts describe solar storms, not the steady streaming solar wind."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "What role does the “magnetic field” play according to Part 1, and which clause indicates that role?",
-      "watch_for": "Locate the sentence that mentions the field as protective and see what it shields.",
-      "target_clue": "The protective magnetic field around Earth shields us from most of the energy and particles, and we don't even notice them.",
-      "coaching_guidance": "Accept any answer that says Earth’s magnetic field protects us by shielding most solar energy and particles. If a student only mentions “magnetic field” without the shielding idea, point them to the word “shields”.",
+      "prompt": "In Part 1, what does the figurative phrase \"burps out\" suggest about how the Sun releases gas during a coronal mass ejection?",
+      "watch_for": "Think about how a sudden burp differs from a slow, steady stream, and notice the 'huge bubble' detail.",
+      "target_clue": "During one kind of solar storm called a coronal mass ejection, the Sun burps out a huge bubble of electrified gas that can travel through space at high speeds.",
+      "coaching_guidance": "Accept answers explaining that 'burps out' conveys a sudden, forceful burst or eruption of gas (like a big bubble escaping quickly). If a student simply says 'sends out,' ask them how 'burps out' sounds different from 'constant streaming.'",
       "grading": {
-        "core_idea": "Earth’s magnetic field protects us by shielding most of the Sun’s energy and particles.",
+        "core_idea": "It suggests the Sun suddenly and forcefully releases or shoots out a large burst of gas rather than sending it in a smooth, steady flow.",
         "accept_ideas": [
-          "It blocks the majority of solar particles and energy.",
-          "The field acts as a shield against incoming solar energy and particles.",
-          "It keeps most of the Sun’s energy and particles away from us."
+          "It means the Sun erupts or blasts out a big pocket of gas all at once.",
+          "The phrase shows the Sun abruptly pushes out a huge burst of gas at high speed.",
+          "It pictures the Sun suddenly ejecting a large bubble of gas instead of releasing it steadily."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "protective action",
+            "label": "sudden forceful release",
             "terms": [
-              "shields",
-              "protect",
-              "protective",
-              "blocks"
-            ]
-          },
-          {
-            "label": "what is shielded",
-            "terms": [
-              "energy",
-              "particles",
-              "solar",
-              "Sun"
+              "sudden",
+              "suddenly",
+              "erupts",
+              "blasts",
+              "shoots",
+              "burst",
+              "ejecting",
+              "pushes",
+              "forcefully",
+              "all at once",
+              "abruptly"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "coronal",
-              "mass",
-              "ejection",
-              "bubble"
+              "heat",
+              "light",
+              "notice"
             ],
-            "note": "Describes a solar storm, not the magnetic field’s function."
+            "note": "Refers to the Sun's ordinary energy and light rather than what 'burps out' suggests."
           }
         ],
         "not_required": [
-          "we don't even notice them"
+          "constant streaming solar wind"
         ],
-        "confirm": "Correct. The magnetic field shields Earth from most solar energy and particles.",
-        "miss_explanation": "The sentence says the “protective magnetic field… shields us from most of the energy and particles.”"
+        "confirm": "Correct. Saying the Sun \"burps out\" a huge bubble highlights a sudden, forceful burst of gas.",
+        "miss_explanation": "Comparing \"burps out a huge bubble... at high speeds\" with a steady stream shows the phrase means suddenly erupting or shooting out a burst of gas."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings - what does the magnetic field do in Part 1?",
+        "prompt": "Weigh these two readings - what does \"burps out\" suggest in Part 1?",
         "options": [
           {
             "key": "A",
-            "text": "It shields Earth from most of the Sun’s energy and particles."
+            "text": "The Sun suddenly erupts and blasts out a large burst of gas."
           },
           {
             "key": "B",
-            "text": "It creates the colorful lights directly."
+            "text": "The Sun quietly absorbs gas from space during a calm period."
           }
         ],
         "correct_key": "A",
-        "why_right": "The passage explicitly calls it a “protective magnetic field… shields us.”",
-        "why_wrong": "The lights are produced later, after particles travel along field lines."
+        "why_right": "Pairing \"burps out\" with \"huge bubble\" and \"high speeds\" suggests a sudden, forceful eruption of gas.",
+        "why_wrong": "The Sun is releasing gas outward during a storm, not quietly absorbing it."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "In Part 2, what happens to the particles after they become trapped, and which sentence shows this?",
-      "watch_for": "Find the clause that follows the trapping description and note the verbs applied to the particles.",
-      "target_clue": "There, some of the particles gain energy before traveling down magnetic field lines near the North and South Poles into Earth's atmosphere.",
-      "coaching_guidance": "Accept any answer that says the trapped particles become energized and then move down magnetic field lines toward the poles into the atmosphere. If a student mentions only “trapped” without the gain-energy step, ask them to locate the verb “gain”.",
+      "prompt": "In Part 2, what does the word \"interact\" mean, and which detail about atmospheric gases helps reveal that meaning?",
+      "watch_for": "Look right after 'interact' for the cause-and-effect wording and the specific gas examples that follow.",
+      "target_clue": "There, the particles interact with gases in our atmosphere resulting in beautiful displays of light in the sky. Oxygen gives off green and red light. Nitrogen glows blue and purple.",
+      "coaching_guidance": "Accept answers explaining that 'interact' means react with, collide with, or affect each other, supported by one clear clue such as 'resulting in beautiful displays of light,' oxygen giving off green/red light, or nitrogen glowing blue/purple. Do not require naming both oxygen and nitrogen.",
       "grading": {
-        "core_idea": "After being trapped, some particles gain energy and travel down magnetic field lines toward the North and South Poles into Earth’s atmosphere.",
+        "core_idea": "\"Interact\" means the particles come into contact with and react with or affect the gases, shown by the result that oxygen gives off green and red light or nitrogen glows blue and purple.",
         "accept_ideas": [
-          "They become energized and move along field lines into the atmosphere near the poles.",
-          "The particles gain energy then travel down magnetic lines to the poles.",
-          "Energy-boosted particles descend the field lines into Earth’s atmosphere."
+          "It means the particles meet and trigger a reaction in the gases, which we see because oxygen emits green and red light.",
+          "Interact means the particles act on and affect the gases, causing nitrogen to glow blue and purple.",
+          "It means the particles collide with or affect atmospheric gases so they produce colored light displays."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "energy gain",
+            "label": "reaction meaning",
             "terms": [
-              "gain",
-              "energy",
-              "energized"
+              "react",
+              "reaction",
+              "affect",
+              "collide",
+              "contact",
+              "act on",
+              "trigger"
             ]
           },
           {
-            "label": "movement toward poles",
+            "label": "supporting light clue",
             "terms": [
-              "travel",
-              "field",
-              "lines",
-              "poles",
-              "atmosphere"
+              "oxygen",
+              "nitrogen",
+              "green",
+              "red",
+              "blue",
+              "purple",
+              "glow",
+              "glows",
+              "gives off",
+              "displays"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Oxygen",
-              "gives",
-              "green",
-              "red"
+              "Jupiter",
+              "Saturn",
+              "other planets"
             ],
-            "note": "Describes the light emission, not the particle energizing step."
+            "note": "States where else auroras happen rather than what 'interact' means."
           }
         ],
         "not_required": [
-          "some of the particles"
+          "auroras on Jupiter and Saturn"
         ],
-        "confirm": "Right. The trapped particles gain energy and then travel down magnetic field lines into the atmosphere near the poles.",
-        "miss_explanation": "The passage says the particles “gain energy before traveling down magnetic field lines… into Earth's atmosphere.”"
+        "confirm": "Correct. \"Interact\" means the particles react with the atmospheric gases, which makes oxygen and nitrogen give off colored light.",
+        "miss_explanation": "The phrase \"resulting in beautiful displays of light\" and the examples of oxygen and nitrogen glowing show that \"interact\" means reacting with or affecting the gases."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings - what do the trapped particles do next in Part 2?",
+        "prompt": "Weigh these two readings - what does \"interact\" mean in Part 2?",
         "options": [
           {
             "key": "A",
-            "text": "They immediately bounce back into space unchanged."
+            "text": "The particles pass through the gases without causing any change."
           },
           {
             "key": "B",
-            "text": "They become energized and move down magnetic field lines toward the poles into the atmosphere."
+            "text": "The particles react with the gases and make them emit colored light."
           }
         ],
         "correct_key": "B",
-        "why_right": "The sentence specifies that particles “gain energy before traveling down magnetic field lines… into Earth's atmosphere.”",
-        "why_wrong": "The passage never says particles bounce back unchanged."
+        "why_right": "The passage explains that this interaction results in light displays where oxygen and nitrogen glow in specific colors.",
+        "why_wrong": "If the particles caused no change, the gases would not glow green, red, blue, or purple."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Considering the whole passage, describe the chain of events that leads from a solar storm to the colored lights we see, and cite the parts that support each step.",
-      "watch_for": "Connect the description of a coronal mass ejection, the particle energizing, the travel to the poles, and the gas-light reactions.",
-      "target_clue": "During one kind of solar storm called a coronal mass ejection, the Sun burps out a huge bubble of electrified gas that can travel through space at high speeds ... There, some of the particles gain energy before traveling down magnetic field lines near the North and South Poles into Earth's atmosphere ... There, the particles interact with gases in our atmosphere resulting in beautiful displays of light in the sky. Oxygen gives off green and red light. Nitrogen glows blue and purple.",
-      "coaching_guidance": "Look for the cause-effect links: storm → charged gas → energized particles → travel to poles → collide with gases → colored light. Accept any answer that includes those steps in order, even if phrased slightly differently.",
+      "prompt": "In Part 2, the passage says storm particles \"become trapped\" in Earth's magnetic field. What does \"trapped\" mean in this context, and how does it differ from what the magnetic field normally does in Part 1?",
+      "watch_for": "Contrast what happens to 'most' particles in Part 1 with where storm particles go next in Part 2.",
+      "target_clue": "The protective magnetic field around Earth shields us from most of the energy and particles, and we don't even notice them. ... When a solar storm comes toward us, some of the energy and small particles become trapped in Earth's magnetic field. There, some of the particles gain energy before traveling down magnetic field lines near the North and South Poles into Earth's atmosphere.",
+      "coaching_guidance": "Accept answers explaining that 'trapped' means caught or held within the magnetic field (and guided toward the poles) rather than being blocked out harmlessly as in Part 1. If a student only defines 'trapped' as stuck, ask what happens to those particles next and how that differs from Part 1.",
       "grading": {
-        "core_idea": "A coronal mass ejection ejects a bubble of electrified gas; particles from that bubble become trapped, gain energy, and travel down magnetic field lines to the poles where they collide with atmospheric oxygen and nitrogen, causing green/red and blue/purple lights that form an aurora.",
+        "core_idea": "\"Trapped\" means the storm particles are caught and held inside Earth's magnetic field (where they gain energy and travel toward the poles), instead of being blocked away unnoticed as most particles normally are.",
         "accept_ideas": [
-          "The Sun’s coronal mass ejection sends charged gas that energizes particles; the particles move along field lines to the poles and excite oxygen (green/red) and nitrogen (blue/purple), producing auroras.",
-          "A solar storm releases a fast-moving gas bubble; trapped particles gain energy, descend the magnetic lines to the atmosphere, and make oxygen glow green/red and nitrogen glow blue/purple.",
-          "During a coronal mass ejection, the Sun throws out electrified gas; the resulting particles are energized, travel to the poles, hit atmospheric gases, and create colored lights."
+          "It means the particles get caught inside the magnetic field and directed to the poles, rather than being kept out like usual.",
+          "Trapped means held within the field so they gain energy and move down field lines, unlike the particles that are normally deflected away.",
+          "It means the particles are captured inside the magnetic field instead of being shielded out before we can notice them."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "solar storm and particle energizing",
+            "label": "caught inside field",
             "terms": [
-              "coronal",
-              "mass",
-              "ejection",
-              "bubble",
-              "electrified",
-              "gain",
-              "energy",
-              "particles"
+              "caught",
+              "held",
+              "captured",
+              "inside",
+              "within",
+              "directed",
+              "travel",
+              "move down",
+              "poles"
             ]
           },
           {
-            "label": "atmospheric gas reactions and colors",
+            "label": "contrast with normal shielding",
             "terms": [
-              "oxygen",
-              "green",
-              "red",
-              "nitrogen",
-              "blue",
-              "purple",
-              "light"
+              "blocked",
+              "kept out",
+              "deflected",
+              "shielded",
+              "instead",
+              "rather than",
+              "unlike",
+              "unnoticed"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Auroras are not just something that happen on Earth",
               "Jupiter",
-              "Saturn"
+              "Saturn",
+              "planet"
             ],
-            "note": "True statement about other planets but not part of the cause-effect chain."
+            "note": "Mentions auroras on other planets rather than explaining what 'trapped' means."
           }
         ],
         "not_required": [
-          "If a planet has an atmosphere and magnetic field, they probably have auroras."
+          "green and red light from oxygen"
         ],
-        "confirm": "Exactly. The passage links a coronal mass ejection to energized particles that travel to the poles and make oxygen and nitrogen emit green/red and blue/purple light, creating auroras.",
-        "miss_explanation": "The chain is spelled out across the sentences: the ejection releases gas, particles gain energy, travel down field lines, interact with gases, and the gases emit colored light."
+        "confirm": "Exactly. \"Become trapped\" means storm particles are caught inside the magnetic field and guided to the poles instead of being shielded away.",
+        "miss_explanation": "Comparing Part 1 and Part 2 shows that instead of blocking these particles away, the magnetic field catches and holds them so they gain energy and travel toward the poles."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings - which description correctly captures the full cause-effect sequence from a solar storm to the colored aurora lights?",
+        "prompt": "Weigh these two readings - what does \"become trapped\" mean for storm particles in Part 2?",
         "options": [
           {
             "key": "A",
-            "text": "The Sun’s heat directly warms the atmosphere, making it glow green and red."
+            "text": "They get caught inside the magnetic field and routed toward the poles instead of being blocked away."
           },
           {
             "key": "B",
-            "text": "A coronal mass ejection sends a bubble of electrified gas; particles gain energy, travel to the poles, and excite oxygen (green/red) and nitrogen (blue/purple), producing the aurora."
+            "text": "They stay frozen in one spot outside the magnetic field and never reach Earth's atmosphere."
           }
         ],
-        "correct_key": "B",
-        "why_right": "Option B follows the exact steps described in the passage, from the ejection to the gas-light reactions.",
-        "why_wrong": "Option A misattributes the colors to simple heating, which the passage never states."
+        "correct_key": "A",
+        "why_right": "Part 2 shows the trapped particles are held in the magnetic field, gain energy, and travel down field lines into Earth's atmosphere.",
+        "why_wrong": "The particles are neither outside the field nor stuck motionless; they travel down magnetic field lines to the poles."
       }
     }
   ]

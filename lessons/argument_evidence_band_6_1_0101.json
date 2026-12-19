@@ -97,33 +97,36 @@
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "How does the passage compare the heat-storage ability of the ocean’s surface layer to that of the entire atmosphere?",
-      "watch_for": "Find the sentence that gives a quantitative comparison between ocean water and air.",
-      "target_clue": "Water is excellent at storing heat. Water has a high heat capacity—it absorbs a lot of heat before it begins to get hot. Air, on the other hand, is not so great at storing heat. To compare, the top few meters of the ocean store as much heat as Earth's entire atmosphere.",
-      "coaching_guidance": "If a student notes only that water stores heat well, ask them to look for the part that gives the specific comparison with the atmosphere.",
+      "prompt": "Why does the author compare the top few meters of the ocean to Earth's entire atmosphere? Explain what claim about water and air this evidence proves.",
+      "watch_for": "Notice the contrast the author sets up right before the 'To compare' sentence, and think about what quality of water that huge comparison is meant to prove.",
+      "target_clue": "Water has a high heat capacity—it absorbs a lot of heat before it begins to get hot. Air, on the other hand, is not so great at storing heat. To compare, the top few meters of the ocean store as much heat as Earth's entire atmosphere.",
+      "coaching_guidance": "Guide the student to connect the 'To compare' example back to the sentences right before it. If they only restate that the top meters hold as much heat as the atmosphere, ask what that comparison proves about water compared with air.",
       "grading": {
-        "core_idea": "The top few meters of the ocean store as much heat as the entire atmosphere, illustrating water’s high heat capacity compared with air.",
+        "core_idea": "The comparison proves that water is much better at storing heat than air because it has a high heat capacity.",
         "accept_ideas": [
-          "The passage says the upper ocean holds as much heat as all of Earth’s atmosphere, showing water stores heat far better than air.",
-          "It compares the top few meters of ocean heat storage to the whole atmosphere, highlighting water’s superior heat capacity."
+          "It backs up the claim that water holds far more heat before warming up than air does.",
+          "A thin layer of ocean holding as much heat as the whole atmosphere shows water stores heat much better than air."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "the quantitative comparison of heat storage",
+            "label": "water's high heat capacity and superior heat storage",
             "terms": [
-              "top few meters",
-              "store as much heat",
-              "entire atmosphere",
-              "compare"
+              "heat capacity",
+              "storing heat",
+              "stores heat",
+              "store heat",
+              "holds",
+              "absorbs"
             ]
           },
           {
-            "label": "the explanation that water’s heat capacity is higher than air’s",
+            "label": "how water compares favorably to air",
             "terms": [
-              "high heat capacity",
-              "excellent at storing heat",
-              "air not so great"
+              "better",
+              "more heat",
+              "before",
+              "higher"
             ]
           }
         ],
@@ -135,65 +138,134 @@
               "rainy",
               "dry"
             ],
-            "note": "These ideas appear earlier in the paragraph but do not give the specific heat-storage comparison."
+            "note": "These ideas come from the first paragraph of Part 2 and do not explain what the heat-storage comparison proves about water and air."
           }
         ],
         "not_required": [
-          "The statement that water absorbs a lot of heat before it gets hot",
-          "The mention that air is not so great at storing heat"
+          "The explanation that temperature affects whether a place is hot, cold, rainy, or dry",
+          "The detail that climate influences what life thrives in a location"
         ],
-        "confirm": "You noted the exact comparison—top meters of ocean store as much heat as the whole atmosphere—and linked it to water’s high heat capacity.",
-        "miss_explanation": "The passage compares the top few meters of the ocean to Earth’s entire atmosphere, showing water’s superior heat-storage ability."
+        "confirm": "You connected the atmosphere comparison to the author's claim that water has a high heat capacity and stores heat far better than air.",
+        "miss_explanation": "The author uses the comparison between the ocean's top few meters and the entire atmosphere to prove that water has a high heat capacity and stores heat much better than air."
       },
       "two_choices": {
-        "prompt": "Which statement correctly reflects the passage’s comparison of ocean and atmospheric heat storage?",
+        "prompt": "Which statement best explains what the author's comparison proves?",
         "options": [
           {
             "key": "A",
-            "text": "The ocean’s surface layer absorbs sunlight directly, storing more heat than the atmosphere because it receives more solar radiation."
+            "text": "It proves that the ocean warms up faster than the air because water sits closer to sunlight at Earth's surface."
           },
           {
             "key": "B",
-            "text": "The top few meters of the ocean store as much heat as Earth’s entire atmosphere, highlighting water’s high heat capacity."
+            "text": "It proves that water has a much higher heat capacity than air, absorbing far more heat before it begins to warm."
           }
         ],
         "correct_key": "B",
-        "why_right": "Choice B repeats the exact quantitative comparison from the text.",
-        "why_wrong": "Choice A confuses the heat-capacity comparison with the earlier claim about sunlight absorption, which the passage does not link to the quantitative statement."
+        "why_right": "Choice B connects the comparison directly to the passage's claim that water has a high heat capacity and stores much more heat than air.",
+        "why_wrong": "Choice A reverses the passage's point - high heat capacity means water absorbs a lot of heat before getting hot, not that it warms up faster."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "What is the “great ocean conveyor belt,” and why does the passage say it matters for climate and weather?",
-      "watch_for": "Identify the sentence that names the conveyor belt and explains its climatic role.",
-      "target_clue": "One group of ocean currents that does this is known as the “great ocean conveyor belt.” This is a large driver of Earth’s climate. It can impact weather too, like where it rains.",
-      "coaching_guidance": "If a student mentions only the name or only the effect, prompt them to locate the sentence that links the two.",
+      "prompt": "How does the passage use Earth's uneven sunlight to explain why the 'great ocean conveyor belt' is a major driver of climate, and what specific weather effect does it cite as evidence?",
+      "watch_for": "Trace the cause-and-effect chain in the first paragraph: notice the problem caused by Earth's shape, what the currents do about it, and the concrete weather detail at the end.",
+      "target_clue": "That means that the middle, or tropics, get more direct sunlight than the top and bottom (poles). But the ocean moves the heat around through ocean currents to make it more even. ... It can impact weather too, like where it rains.",
+      "coaching_guidance": "If a student mentions only how currents spread heat or only the rainfall example, credit that part and prompt them to connect Earth's tropics-to-poles sunlight gap to the weather detail at the end of the paragraph.",
       "grading": {
-        "core_idea": "The great ocean conveyor belt is a system of currents that moves heat around the planet, acting as a major driver of Earth’s climate and influencing weather patterns such as rainfall.",
+        "core_idea": "Because the tropics receive more direct sunlight than the poles, the conveyor belt currents spread heat to make temperatures more even, which can affect where it rains.",
         "accept_ideas": [
-          "It is a group of currents called the great ocean conveyor belt that redistributes heat, shaping climate and affecting where it rains.",
-          "The passage describes the conveyor belt as a large driver of climate that can also affect weather like rainfall."
+          "The tropics get stronger sunlight than the poles, so the conveyor belt redistributes heat across the planet and influences rainfall.",
+          "Currents even out the extra heat from direct tropical sunlight compared with the poles, shaping climate and affecting where rain falls."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the identification of the conveyor belt as a group of currents",
+            "label": "evening out heat between the sunnier tropics and the poles",
             "terms": [
-              "great ocean conveyor belt",
-              "group of ocean currents",
-              "conveyor belt"
+              "tropics",
+              "poles",
+              "more even",
+              "spread",
+              "moves",
+              "redistributes",
+              "even out"
             ]
           },
           {
-            "label": "the claim that it drives climate and can affect weather such as rain",
+            "label": "the weather evidence about rainfall",
             "terms": [
-              "large driver",
-              "climate",
-              "impact weather",
+              "rain",
               "rains",
-              "affect"
+              "rainfall"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "greenhouse gases",
+              "90%",
+              "extra heat",
+              "collects"
+            ],
+            "note": "These details come from the second paragraph about trapping greenhouse-gas heat rather than how currents balance uneven sunlight."
+          }
+        ],
+        "not_required": [
+          "The explanation that Earth is shaped like a sphere",
+          "The fact that the ocean absorbs incoming sunlight before moving it"
+        ],
+        "confirm": "You explained how the conveyor belt evens out uneven sunlight between the tropics and poles and noted its effect on where it rains.",
+        "miss_explanation": "Because the tropics get more direct sunlight than the poles, the conveyor belt moves heat around to make it more even - and the passage cites where it rains as weather evidence."
+      },
+      "two_choices": {
+        "prompt": "Which explanation best matches the passage's reasoning about the conveyor belt's role?",
+        "options": [
+          {
+            "key": "A",
+            "text": "It evens out heat because the tropics get more direct sunlight than the poles, and it can influence weather such as where it rains."
+          },
+          {
+            "key": "B",
+            "text": "It blocks direct sunlight from overheating the tropics and pushes cold water to the poles, stopping strong storms from forming over land."
+          }
+        ],
+        "correct_key": "A",
+        "why_right": "Choice A accurately links the tropics-versus-poles sunlight imbalance to heat redistribution and cites rainfall as the weather effect.",
+        "why_wrong": "Choice B misstates how the currents work and introduces storms over land, which is not the evidence given in the passage."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "In the final paragraph, the author uses the statistic 'around 90%' to prove the ocean collects extra greenhouse-gas heat. Why might the author include the phrase 'so far' right before giving that statistic?",
+      "watch_for": "Look closely at the time qualifier in the sentence right before the 90% statistic, and ask what it tells you about whether that pattern is guaranteed to stay the same.",
+      "target_clue": "It turns out that so far, it's the ocean that’s taken in most of it. In fact, the ocean has absorbed around 90% of the extra heat.",
+      "coaching_guidance": "Help the student notice that 'so far' is a time limit on the claim. Ask whether 'so far' describes a permanent rule or just what has happened up to the present moment.",
+      "grading": {
+        "core_idea": "The phrase 'so far' shows the 90% figure describes what has happened up to now and could change in the future as more heat builds up.",
+        "accept_ideas": [
+          "It means that up to this point the ocean has taken in most of the extra heat, though that might not stay the same later.",
+          "Adding 'so far' limits the claim to the present time, showing it is not guaranteed to continue forever."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "limiting the claim to the present and signaling possible change",
+            "terms": [
+              "up to now",
+              "up to this point",
+              "present",
+              "for now",
+              "could change",
+              "might not",
+              "future",
+              "later",
+              "continue",
+              "not guaranteed"
             ]
           }
         ],
@@ -202,182 +274,112 @@
             "terms": [
               "tropics",
               "poles",
-              "direct sunlight",
-              "sphere"
+              "conveyor belt",
+              "rains"
             ],
-            "note": "These details describe where sunlight falls but do not explain the conveyor belt’s role."
+            "note": "These details come from the earlier paragraph about currents and do not explain why the author says 'so far'."
           }
         ],
         "not_required": [
-          "The fact that sunlight is more direct in the tropics",
-          "The description of Earth as a sphere"
+          "The explanation that sunlight hits the tropics more directly than the poles",
+          "The definition of the great ocean conveyor belt"
         ],
-        "confirm": "You correctly identified the conveyor belt as a current system that moves heat and explained its importance for climate and rainfall.",
-        "miss_explanation": "The passage calls the great ocean conveyor belt a large driver of Earth’s climate that can also impact weather, such as where it rains."
+        "confirm": "You recognized that 'so far' qualifies the 90% statistic as what has happened up to now, not a guarantee for the future.",
+        "miss_explanation": "Including 'so far' signals that the 90% figure reflects what has happened up to the present time and does not guarantee the ocean will always absorb heat the same way."
       },
       "two_choices": {
-        "prompt": "Which option accurately captures both the definition and the climatic significance of the conveyor belt?",
+        "prompt": "Why does the author include the phrase 'so far' before sharing the 90% statistic?",
         "options": [
           {
             "key": "A",
-            "text": "It is a set of ocean currents called the great ocean conveyor belt that moves heat around, acting as a major driver of climate and influencing where rain falls."
+            "text": "It shows that the ocean only started absorbing greenhouse-gas heat recently and has not taken in much compared with the air."
           },
           {
             "key": "B",
-            "text": "It is the variation in sunlight between the tropics and poles that drives climate, not the ocean currents."
-          }
-        ],
-        "correct_key": "A",
-        "why_right": "Choice A repeats the passage’s description of the conveyor belt and its climate-driving role.",
-        "why_wrong": "Choice B attributes the climate-driving role to sunlight variation rather than to the ocean currents, which misrepresents the passage."
-      }
-    },
-    {
-      "id": "q4",
-      "type": "short_answer",
-      "show_part": "part_3",
-      "prompt": "According to the passage, what proportion of the extra heat trapped by greenhouse gases has the ocean taken in?",
-      "watch_for": "Find the sentence that gives a numeric estimate of the ocean’s uptake of additional heat.",
-      "target_clue": "In fact, the ocean has absorbed around 90% of the extra heat.",
-      "coaching_guidance": "If a student mentions only “most of the heat” or only “90%,” ask them to combine the two ideas as presented in the same sentence.",
-      "grading": {
-        "core_idea": "The ocean has absorbed roughly 90 % of the extra heat generated by increased greenhouse gases.",
-        "accept_ideas": [
-          "About ninety percent of the additional heat is taken up by the ocean.",
-          "The passage says the ocean has absorbed around 90 % of the extra heat."
-        ],
-        "require_both_parts": true,
-        "key_concepts": [
-          {
-            "label": "the quantitative estimate of heat uptake",
-            "terms": [
-              "90",
-              "ninety",
-              "around 90",
-              "percentage",
-              "absorbed"
-            ]
-          },
-          {
-            "label": "the reference to extra heat from greenhouse gases",
-            "terms": [
-              "extra heat",
-              "greenhouse",
-              "trapped",
-              "additional heat"
-            ]
-          }
-        ],
-        "true_off_target_examples": [
-          {
-            "terms": [
-              "great ocean conveyor belt",
-              "climate driver",
-              "rain"
-            ],
-            "note": "These are about currents and weather, not the heat-uptake statistic."
-          }
-        ],
-        "not_required": [
-          "The statement that the ocean moves heat around via currents",
-          "The description of sunlight absorption"
-        ],
-        "confirm": "You captured both the 90 % figure and the fact that it refers to extra heat from greenhouse gases.",
-        "miss_explanation": "The passage reports that the ocean has absorbed around 90 % of the extra heat trapped by greenhouse gases."
-      },
-      "two_choices": {
-        "prompt": "Which answer correctly states the ocean’s share of the extra heat described in the passage?",
-        "options": [
-          {
-            "key": "A",
-            "text": "The ocean’s currents have taken up about 90% of the extra heat, showing their role in moving heat around."
-          },
-          {
-            "key": "B",
-            "text": "The ocean has taken in about 90% of the extra heat caused by greenhouse-gas warming."
+            "text": "It signals that the 90% figure describes what has happened up to now, rather than guaranteeing the ocean will keep absorbing the same share."
           }
         ],
         "correct_key": "B",
-        "why_right": "Choice B repeats the passage’s 90 % figure and links it to extra heat from greenhouse gases.",
-        "why_wrong": "Choice A incorrectly links the 90 % figure to ocean currents instead of to extra heat from greenhouse gases."
+        "why_right": "Choice B explains that 'so far' limits the evidence to the present time without promising the same pattern will hold forever.",
+        "why_wrong": "Choice A misreads 'so far' as meaning very little heat has been absorbed, which contradicts the 90% statistic."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Summarize how the passage uses three different pieces of quantitative evidence to explain why the ocean is a key regulator of Earth’s climate.",
-      "watch_for": "Look for the three numbers or comparisons the author provides and how each supports the overall claim about the ocean’s climate role.",
-      "target_clue": "The ocean covers about 70% of Earth’s surface. ... the top few meters of the ocean store as much heat as Earth's entire atmosphere. ... In fact, the ocean has absorbed around 90% of the extra heat.",
-      "coaching_guidance": "If a student mentions only one or two of the statistics, acknowledge that and ask them to locate the missing number(s) in the passage to complete the explanation.",
+      "prompt": "How do the passage's heat-storage comparison (the top few meters of the ocean vs. the entire atmosphere) and the 90% statistic work together to prove the ocean regulates climate, and what harmful effects in Part 1 show there is a cost when the ocean warms?",
+      "watch_for": "Combine the heat-storage evidence from Parts 2 and 3 with the cause-and-effect warning in the first paragraph of Part 1.",
+      "target_clue": "As Earth’s atmosphere warms, so does the ocean. This causes sea levels to rise. It also impacts plants and animals that live in the ocean. ... To compare, the top few meters of the ocean store as much heat as Earth's entire atmosphere. ... In fact, the ocean has absorbed around 90% of the extra heat.",
+      "coaching_guidance": "If a student explains only what the heat numbers prove or only the harms from Part 1, acknowledge that piece and ask them to look at the other part to show both the ocean's heat-absorbing power and its consequences.",
       "grading": {
-        "core_idea": "The passage argues that the ocean regulates climate because it covers roughly 70 % of the planet, its surface layer stores as much heat as the whole atmosphere, and it has taken in about 90 % of the extra heat from greenhouse gases.",
+        "core_idea": "The comparison and 90% figure show the ocean has huge heat-storage capacity and has absorbed most extra greenhouse-gas heat, but Part 1 warns this warming raises sea levels and impacts marine plants and animals.",
         "accept_ideas": [
-          "By covering 70 % of Earth, storing heat comparable to the entire atmosphere, and absorbing around 90 % of extra greenhouse-gas heat, the ocean acts as a major climate regulator.",
-          "The author cites three numbers—70 % surface coverage, heat storage equal to the whole atmosphere, and 90 % of extra heat uptake—to show the ocean’s central role in climate."
+          "The ocean holds massive amounts of heat and takes in nearly all extra heat, yet warming it causes rising seas and affects ocean wildlife.",
+          "Those facts prove the ocean absorbs huge amounts of heat, at the cost of sea-level rise and harm to ocean plants and animals."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "coverage, heat-capacity, and heat-uptake statistics",
+            "label": "heat-storage capacity and absorption of extra heat",
             "terms": [
-              "70",
-              "seventy",
-              "covers",
-              "surface",
-              "top few meters",
-              "store as much heat",
-              "entire atmosphere",
-              "90",
-              "ninety",
+              "absorbs",
               "absorbed",
-              "extra heat"
+              "takes in",
+              "taken in",
+              "holds",
+              "heat-storage",
+              "storage capacity",
+              "massive"
             ]
           },
           {
-            "label": "the overall claim that these facts show the ocean’s climate-regulating function",
+            "label": "the cost of sea-level rise and impacts on ocean life",
             "terms": [
-              "key regulator",
-              "climate",
-              "large part",
-              "driver",
-              "influence",
-              "role"
+              "plants",
+              "animals",
+              "wildlife",
+              "marine life",
+              "ocean life",
+              "rising seas",
+              "sea-level",
+              "sea levels"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "great ocean conveyor belt",
-              "rain",
-              "weather"
+              "fish",
+              "marine mammals",
+              "food source",
+              "birds"
             ],
-            "note": "These describe heat movement but are not the three quantitative pieces the question asks for."
+            "note": "These details show the ocean is a home and food source, rather than how heat storage works or the harms of warming."
           }
         ],
         "not_required": [
-          "The description of how sunlight varies between tropics and poles",
-          "The statement that water has a high heat capacity"
+          "The statistic that the ocean covers about 70% of Earth's surface",
+          "The description of how sunlight varies between the tropics and poles"
         ],
-        "confirm": "You linked the 70 % coverage, the heat-storage comparison, and the 90 % extra-heat absorption to the passage’s claim that the ocean is a major climate regulator.",
-        "miss_explanation": "The passage uses three numbers—70 % surface coverage, heat storage equal to the whole atmosphere, and about 90 % of extra heat absorbed—to explain why the ocean is a key regulator of Earth’s climate."
+        "confirm": "You synthesized how the ocean's huge heat capacity and 90% uptake prove its climate role while recognizing the costs of rising sea levels and impacts on ocean life.",
+        "miss_explanation": "Together, the atmosphere comparison and 90% figure prove the ocean can hold and absorb massive amounts of heat, while Part 1 shows that warming the ocean causes sea levels to rise and impacts marine plants and animals."
       },
       "two_choices": {
-        "prompt": "Which summary best reflects the three quantitative pieces of evidence the passage uses to support the ocean’s climate role?",
+        "prompt": "Which statement best synthesizes what the passage's heat evidence proves and what cost Part 1 identifies?",
         "options": [
           {
             "key": "A",
-            "text": "The ocean covers about 70% of Earth, its top meters store as much heat as the entire atmosphere, and it has absorbed roughly 90% of the extra heat from greenhouse gases, showing it is a major climate regulator."
+            "text": "Together they prove the ocean holds huge amounts of heat and takes in most extra greenhouse-gas heat, though warming it causes sea-level rise and harms ocean life."
           },
           {
             "key": "B",
-            "text": "The ocean’s currents move water around the globe, the conveyor belt determines rainfall patterns, and the ocean provides food for marine life, all of which control Earth’s climate."
+            "text": "Together they prove the ocean moves heat quickly into the air above it, while Part 1 says sea-level rise happens because the ocean covers 70% of Earth."
           }
         ],
         "correct_key": "A",
-        "why_right": "Choice A repeats the three quantitative facts (70 %, heat-storage equal to atmosphere, 90 % extra heat) that the passage uses to argue the ocean’s climate importance.",
-        "why_wrong": "Choice B lists functional descriptions but omits the specific numbers the question asks for."
+        "why_right": "Choice A accurately combines the ocean's heat-storage capacity and 90% absorption with Part 1's warning about rising sea levels and impacts on ocean life.",
+        "why_wrong": "Choice B misstates how the ocean stores heat and incorrectly links sea-level rise to the 70% coverage statistic instead of ocean warming."
       }
     }
   ]

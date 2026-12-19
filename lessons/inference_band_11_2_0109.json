@@ -84,256 +84,297 @@
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "What inference can you draw about how the Airmen’s demanding training schedule might have contributed to their combat performance?",
-      "watch_for": "Look for details about daily hours, length of training, and the combat record mentioned later in the same part.",
-      "target_clue": "These men were up at 5:00 am and did not go to bed at night until after 10:00 pm, Monday through Saturday, for eight months ... The airmen flew over 180 combat sorties (missions) without losing a single bomber.",
-      "coaching_guidance": "Encourage the student to link the extreme daily routine with the impressive record of zero bomber losses, suggesting a cause-and-effect relationship.",
+      "prompt": "What can you infer about how the Airmen's training routine and racial pressures at Tuskegee shaped their performance in combat?",
+      "watch_for": "Connect the daily demands and racial hurdles described in training with the specific mission outcome reported later in Part 2.",
+      "target_clue": "These men were up at 5:00 am and did not go to bed at night until after 10:00 pm, Monday through Saturday, for eight months. The airmen endured the pressure of being the first African American fighter pilots and being in the segregated American South ... The airmen flew over 180 combat sorties (missions) without losing a single bomber.",
+      "coaching_guidance": "Have the student note both the 17-hour training days over eight months and the strain of segregation, then ask what qualities those conditions forged to produce over 180 sorties with zero bomber losses.",
       "grading": {
-        "core_idea": "The grueling eight-month schedule of long days prepared the pilots to execute missions flawlessly, as shown by their record of no bomber losses.",
+        "core_idea": "Enduring grueling daily training hours under constant racial scrutiny built the extraordinary discipline, skill, and resilience that enabled the Airmen to fly over 180 missions without losing a bomber.",
         "accept_ideas": [
-          "Their intense daily schedule helped the pilots achieve a perfect bomber-protection record.",
-          "The demanding schedule built the skill and stamina that led to zero bomber losses.",
-          "Long, rigorous training contributed directly to their flawless combat performance."
+          "The exhausting schedule and pressure of segregation forged the mental toughness and technical skill needed for their flawless bomber-protection record.",
+          "Working from 5:00 am to 10:00 pm while facing racism prepared them to stay focused and protect every bomber in battle.",
+          "Their rigorous training and perseverance under racial pressure produced the high level of readiness shown by zero bomber losses."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "rigorous training and combat success",
+            "label": "discipline and skill forged in training",
             "terms": [
-              "5:00 am",
-              "10:00 pm",
-              "eight months",
-              "180 combat sorties",
-              "no bomber"
+              "discipline",
+              "toughness",
+              "perseverance",
+              "skill",
+              "prepared",
+              "ready"
+            ]
+          },
+          {
+            "label": "flawless combat execution",
+            "terms": [
+              "bomber",
+              "missions",
+              "flawless",
+              "spotless"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "994 pilots",
-              "eighteen weeks of basic and advanced flight training",
-              "pressure of being the first African American fighter pilots"
+              "994 Tuskegee Airmen pilots",
+              "eight weeks of primary training",
+              "eighteen weeks of basic and advanced flight training"
             ],
-            "note": "These facts are true but do not directly explain the link between training intensity and combat record."
+            "note": "These facts describe the structure and size of the program in Part 2 but do not infer how training conditions shaped combat performance."
           }
         ],
         "not_required": [
-          "the fact that they were the first African American fighter pilots",
-          "the mention of the segregated American South"
+          "the exact number of graduating pilots",
+          "the breakdown of primary versus advanced weeks"
         ],
-        "confirm": "Exactly, the passage suggests that the extreme training prepared them for flawless combat performance.",
-        "miss_explanation": "The passage does not claim they had modern planes; it links the training schedule to the perfect bomber-protection record."
+        "confirm": "Exactly-the grueling schedule and constant racial pressure built the discipline and skill behind their spotless bomber-protection record.",
+        "miss_explanation": "Look at how the long daily hours and racial scrutiny worked as demanding preparation that translated into protecting every bomber across more than 180 missions."
       },
       "two_choices": {
-        "prompt": "Which interpretation correctly reflects the passage’s implication about training and combat outcomes?",
+        "prompt": "Which inference best explains the connection between the Airmen's training conditions and their combat record?",
         "options": [
           {
             "key": "A",
-            "text": "The training schedule was unrelated to their combat success."
+            "text": "Their intense training and racial pressures acted only as exhausting obstacles that they succeeded in spite of, not sources of readiness."
           },
           {
             "key": "B",
-            "text": "The intense daily schedule helped the pilots achieve a perfect bomber-protection record."
+            "text": "Enduring long daily hours under constant racial scrutiny built the exceptional discipline and skill behind their flawless bomber protection."
           }
         ],
         "correct_key": "B",
-        "why_right": "Option B directly mirrors the passage’s connection between the demanding schedule and the zero-bomber-loss record.",
-        "why_wrong": "Option A ignores the explicit link made in the passage between rigorous training and flawless combat performance."
+        "why_right": "Option B connects the demanding schedule and high-stakes pressure directly to the skill and discipline reflected in zero bomber losses.",
+        "why_wrong": "Option A treats the rigorous training solely as a hindrance rather than recognizing how those intense conditions forged elite combat readiness."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "How does the passage suggest the support personnel (mechanics, crew chiefs) affected the Airmen’s ability to complete missions?",
-      "watch_for": "Pay attention to the description of the aircraft’s condition and the actions of the support staff.",
-      "target_clue": "When the airmen were first deployed during WWII they did not have the best or up to date airplanes to use. However, the crew chiefs, line chiefs, and mechanics were very creative in finding ways to fix the airplanes so they could head back out to complete the missions that they were assigned.",
-      "coaching_guidance": "Prompt the student to explain why the creativity of the support crew was crucial despite the lack of modern planes.",
+      "prompt": "Why does the passage emphasize that the Tuskegee Airmen initially lacked modern airplanes right before explaining who counts as a 'Tuskegee Airman'?",
+      "watch_for": "Notice how the description of the aircraft's condition leads directly into a broader definition of who belongs to the Airmen's legacy.",
+      "target_clue": "When the airmen were first deployed during WWII they did not have the best or up to date airplanes to use. However, the crew chiefs, line chiefs, and mechanics were very creative in finding ways to fix the airplanes so they could head back out to complete the missions that they were assigned. This illustrates that the airmen weren’t only the pilots who flew combat missions overseas, but they were also the support men (overseas combat) and women (stateside preparations, civilian mechanics) who make up the legacy of the Tuskegee Airmen.",
+      "coaching_guidance": "Guide the student to connect the inferior equipment to what had to happen on the ground for missions to continue, and then infer why the passage expands the title 'Tuskegee Airmen' beyond the pilots.",
       "grading": {
-        "core_idea": "The ingenuity of the crew chiefs, line chiefs, and mechanics enabled the Airmen to maintain operational aircraft and successfully complete missions despite outdated equipment.",
+        "core_idea": "Flying outdated aircraft meant the pilots relied on the ingenuity of mechanics and support crews to keep planes mission-ready, showing that the Airmen's legacy was a collective effort including support men and women.",
         "accept_ideas": [
-          "Support staff’s creative repairs kept the planes flyable, allowing missions to continue.",
-          "Mechanics’ ingenuity compensated for the lack of modern aircraft, ensuring mission success.",
-          "The Airmen’s success depended on the support crew’s ability to fix and ready the planes."
+          "Because the planes were not modern, creative mechanics and ground crews were essential to completing missions, earning an equal place in the legacy.",
+          "Inferior equipment made behind-the-scenes repairs crucial, proving the Airmen's achievements belonged to support men and women as well as pilots.",
+          "Without inventive mechanics and stateside support staff fixing old aircraft, the pilots could not have succeeded, making support crews vital to the legacy."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "support staff ingenuity",
+            "label": "dependence on mechanic ingenuity",
             "terms": [
               "mechanics",
-              "crew chiefs",
+              "ingenuity",
               "creative",
-              "fix",
-              "airplanes"
+              "inventive",
+              "crucial",
+              "essential",
+              "vital",
+              "relied"
+            ]
+          },
+          {
+            "label": "shared legacy beyond pilots",
+            "terms": [
+              "collective",
+              "equal",
+              "legacy",
+              "pilots",
+              "ground"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "994 pilots",
-              "eighteen weeks of basic and advanced flight training",
-              "up at 5:00 am"
+              "over 180 combat sorties",
+              "Monday through Saturday, for eight months"
             ],
-            "note": "These details are accurate but do not address the role of support personnel."
+            "note": "These details from Part 2 are accurate but do not explain why the outdated planes lead into the expanded definition of the Airmen."
           }
         ],
         "not_required": [
-          "the number of combat sorties flown",
-          "the fact that they were the first African American fighter pilots"
+          "the exact titles of crew chiefs and line chiefs",
+          "the distinction between stateside and overseas duties"
         ],
-        "confirm": "Exactly, the passage credits the creative work of the support crew with keeping the missions possible.",
-        "miss_explanation": "The passage does not say the pilots themselves repaired the planes; it highlights the support staff’s creativity."
+        "confirm": "Well reasoned-outdated planes meant mission success depended on resourceful ground crews, proving the Airmen's legacy belongs to support men and women as well as pilots.",
+        "miss_explanation": "Notice how the outdated aircraft created a problem only creative mechanics and support staff could solve, which is why the passage includes them in the Airmen's legacy."
       },
       "two_choices": {
-        "prompt": "Which reading best captures the passage’s point about the mechanics and crew chiefs?",
+        "prompt": "Which reading best explains why the passage pairs outdated airplanes with the expanded definition of the Tuskegee Airmen?",
         "options": [
           {
             "key": "A",
-            "text": "Their creativity in fixing outdated planes was essential for mission completion."
+            "text": "Because outdated planes needed constant, creative repairs, mission success depended on support crews and women as much as pilots."
           },
           {
             "key": "B",
-            "text": "The pilots could fly regardless of the aircraft’s condition, so the support staff was unnecessary."
+            "text": "Because the military later replaced the old planes, support workers only played a minor temporary role at first."
           }
         ],
         "correct_key": "A",
-        "why_right": "The excerpt explicitly states that the crew chiefs and mechanics were very creative in fixing the airplanes so missions could be completed.",
-        "why_wrong": "Option B contradicts the passage, which emphasizes the importance of the support staff."
+        "why_right": "Option A captures the logical bridge: inferior aircraft made creative ground support essential, justifying why support men and women share the legacy.",
+        "why_wrong": "Option B misreads 'first deployed' to minimize the support staff, whereas the passage stresses that they form a lasting part of the Airmen's legacy."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "What inference can you make about the meaning of the “Double Victory” concept and its relevance to civil-rights progress?",
-      "watch_for": "Identify the definition of “Double Victory” and the passage’s comment on its hoped-for impact back home.",
-      "target_clue": "The Tuskegee Airmen prescribed to the theory of winning a “Double Victory”, which meant winning the fight against fascism and racism ... with the hope that their actions would help to open doors for all Americans back home in the United States.",
-      "coaching_guidance": "Ask the student to connect the dual fight against fascism and racism with the broader goal of advancing civil-rights for African Americans.",
+      "prompt": "How does the passage imply that fighting for freedom 'under strenuous (racial) conditions' gave the Airmen's wartime service power to advance civil rights at home?",
+      "watch_for": "Look at the contrast between what the Airmen were fighting for abroad and the racial conditions they endured while doing it.",
+      "target_clue": "The Tuskegee Airmen prescribed to the theory of winning a “Double Victory”, which meant winning the fight against fascism and racism. ... The Airmen, along with the various other African American units that fought during WWII not only demonstrated that African Americans were willing to fight for the freedom, but they were also willing to fight under strenuous (racial) conditions, with the hope that their actions would help to open doors for all Americans back home in the United States.",
+      "coaching_guidance": "Ask the student to infer what it proved to the nation when Black service members risked their lives for American freedom despite facing racism themselves, and why that could 'open doors' afterward.",
       "grading": {
-        "core_idea": "The “Double Victory” meant defeating both external fascism and internal racism, and the Airmen hoped their success would open civil-rights opportunities for all Americans.",
+        "core_idea": "By risking their lives to defend freedom while enduring racial discrimination themselves, the Airmen proved their equal commitment as citizens and exposed the injustice of segregation, creating moral momentum for civil rights.",
         "accept_ideas": [
-          "Their goal was to win the war abroad and also combat racism at home, advancing civil-rights.",
-          "The concept linked military success with progress toward racial equality in the United States.",
-          "By fighting fascism and racism simultaneously, they aimed to create broader civil-rights change."
+          "Serving loyally under racist conditions demonstrated their equal worth and patriotism, making it harder to justify denying them rights at home.",
+          "Willingly defending the nation despite discrimination showed the hypocrisy of segregation and strengthened the push for equality.",
+          "Their sacrifice for freedom while facing prejudice proved they deserved full equality and built pressure to dismantle barriers."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "double victory and civil-rights hope",
+            "label": "moral proof and exposure of hypocrisy",
             "terms": [
-              "fighting fascism",
-              "challenging racism",
-              "open doors",
-              "hope"
+              "proved",
+              "demonstrated",
+              "hypocrisy",
+              "injustice",
+              "equal",
+              "equality",
+              "worth",
+              "patriotism",
+              "citizenship"
+            ]
+          },
+          {
+            "label": "leverage from sacrifice",
+            "terms": [
+              "sacrifice",
+              "risking",
+              "loyally",
+              "justify",
+              "momentum",
+              "pressure",
+              "dismantle",
+              "push"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "overcoming obstacles",
-              "legendary status",
-              "combat records"
+              "visitors that visit the Tuskegee Airmen site",
+              "more than the airplanes they flew"
             ],
-            "note": "These are true statements from Part 3 but do not address the specific inference about the Double Victory concept."
+            "note": "These details come from Part 3, but they do not explain how fighting under racial strain gave their service power to advance civil rights."
           }
         ],
         "not_required": [
-          "the legacy being about more than airplanes",
-          "the mention of visitors not making the connection"
+          "naming the Double Victory slogan explicitly",
+          "mentioning visitors at the historic site"
         ],
-        "confirm": "Exactly, the passage defines Double Victory as fighting fascism and racism and shows the Airmen hoped this would open doors for civil-rights progress.",
-        "miss_explanation": "The passage does not claim they were only interested in fame; it emphasizes the dual fight and its hoped-for impact."
+        "confirm": "Exactly-defending freedom while enduring racism proved their equal citizenship and exposed the injustice of segregation at home.",
+        "miss_explanation": "Think about the contradiction the Airmen highlighted: risking their lives for the country's freedom while facing racial barriers made segregation harder to defend."
       },
       "two_choices": {
-        "prompt": "Which interpretation aligns with the passage’s explanation of “Double Victory”?",
+        "prompt": "Which inference best explains how wartime service under racial restrictions could 'open doors' in the United States?",
         "options": [
           {
             "key": "A",
-            "text": "It means achieving military success only, without any connection to civil-rights."
+            "text": "By earning fame solely for aerial combat, African American units gained influence by avoiding disputes over segregation."
           },
           {
             "key": "B",
-            "text": "It refers to defeating fascism abroad while also challenging racism at home, aiming to advance civil-rights."
+            "text": "By sacrificing for American freedom despite facing racism, they proved their equal citizenship and challenged segregation's legitimacy."
           }
         ],
         "correct_key": "B",
-        "why_right": "Option B captures the passage’s definition that Double Victory involves fighting both fascism and racism, with the hope of opening civil-rights doors.",
-        "why_wrong": "Option A ignores the explicit link between the Double Victory concept and civil-rights aspirations."
+        "why_right": "Option B explains the moral logic implied by the passage: enduring racism while defending freedom proved equal devotion and undermined the justification for segregation.",
+        "why_wrong": "Option A misreads their 'Double Victory' stance, which directly confronted racism rather than avoiding the issue."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Considering the entire passage, how would you infer the overall way the Airmen’s training, combat record, and “Double Victory” philosophy together illustrate their role in overcoming segregation and advancing civil-rights goals?",
-      "watch_for": "Synthesize evidence from the training rigor in Part 2, the flawless combat performance, and the Double Victory idea in Part 3.",
-      "target_clue": "These men were up at 5:00 am and did not go to bed at night until after 10:00 pm, Monday through Saturday, for eight months ... The airmen flew over 180 combat sorties (missions) without losing a single bomber ... The Tuskegee Airmen prescribed to the theory of winning a “Double Victory”, which meant winning the fight against fascism and racism ... with the hope that their actions would help to open doors for all Americans back home in the United States.",
-      "coaching_guidance": "Prompt the student to explain how the demanding training prepared them for flawless combat, and how that success fed into the Double Victory goal of challenging racism at home.",
+      "prompt": "Why does the author argue that the Tuskegee Airmen's legacy cannot be captured simply by their airplanes, combat records, or movies, and how do Parts 2 and 3 illustrate that broader legacy?",
+      "watch_for": "Trace the author's claim across the whole passage from the 'before, during, and after WWII' remark in Part 1 to the barriers in Part 2 and the Civil Rights link in Part 3.",
+      "target_clue": "The legacy of the Tuskegee Airmen spans the time before, during, and after WWII. ... The airmen endured the pressure of being the first African American fighter pilots and being in the segregated American South, along with many other hurdles that they had to overcome, and in spite of those hurdles, they became legends. ... The legacy of the Tuskegee Airmen is about more than the airplanes they flew, their combat records, or their fame. ... Many of the visitors that visit the Tuskegee Airmen site don’t initially make the connection between the success of the airmen and the role they played in the Civil Rights Movement.",
+      "coaching_guidance": "Prompt the student to address both halves: first, what gets left out if we only focus on planes and battle stats, and second, how Part 2's segregation hurdles and Part 3's Civil Rights role show a wider before-during-after legacy.",
       "grading": {
-        "core_idea": "The Airmen’s extreme training produced a flawless combat record, which, combined with the Double Victory philosophy, demonstrated that African Americans could excel under segregation and thereby propelled civil-rights advances.",
+        "core_idea": "Focusing only on planes or combat statistics reduces their story to military feats, whereas their deeper legacy lies in overcoming systemic segregation during training and inspiring post-war Civil Rights progress.",
         "accept_ideas": [
-          "Their grueling schedule led to a perfect bomber-protection record, and the Double Victory aim linked that success to fighting racism at home.",
-          "Intensive training and zero bomber losses proved their capability, supporting the goal of defeating fascism and racism and opening civil-rights doors.",
-          "The rigorous preparation and flawless missions embodied the Double Victory, showing that African Americans could overcome segregation and push civil-rights forward."
+          "Movies and battle records capture only their wartime flying, leaving out the racial barriers they defeated and their lasting impact on the Civil Rights Movement.",
+          "Their legacy goes beyond aerial feats because it includes breaking through segregation in the South and helping drive later civil-rights change.",
+          "Merely counting sorties misses how their struggle against racism and prejudice helped spark broader civil-rights advancement after the war."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "rigorous training and flawless combat",
+            "label": "limits of military focus and overcoming racial barriers",
             "terms": [
-              "hours",
-              "eight months",
-              "sorties",
-              "bomber",
-              "record"
+              "feats",
+              "military",
+              "racial",
+              "racism",
+              "segregation",
+              "barriers",
+              "prejudice"
             ]
           },
           {
-            "label": "double victory civil-rights aim",
+            "label": "post-war civil-rights impact",
             "terms": [
-              "double victory",
-              "fascism",
-              "racism",
-              "open doors",
-              "civil-rights"
+              "civil",
+              "rights",
+              "post-war",
+              "advancement"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "the movies “Red Tails” and “Tuskegee Airmen”",
-              "the legacy spanning before, during, and after WWII"
+              "Red Tails",
+              "crème of the crop",
+              "bachelors and masters degrees"
             ],
-            "note": "These are true details from the passage but do not directly address the combined inference about training, combat, and civil-rights impact."
+            "note": "These details from Part 1 are true, but by themselves they do not synthesize why combat records miss the segregation hurdles of Part 2 and Civil Rights impact of Part 3."
           }
         ],
         "not_required": [
-          "the fact that many Airmen held bachelor’s and master’s degrees",
-          "the mention that they fought two wars and won both"
+          "the exact titles of both movies",
+          "the number of combat sorties flown"
         ],
-        "confirm": "Exactly, the passage shows that their demanding preparation and perfect combat performance, together with the Double Victory goal, illustrate how they challenged segregation and advanced civil-rights aspirations.",
-        "miss_explanation": "The passage does not claim they were merely famous; it ties their rigorous training and flawless record to a broader civil-rights purpose."
+        "confirm": "Great synthesis-planes and battle stats miss both the systemic racism they overcame in Part 2 and the Civil Rights progress they helped propel in Part 3.",
+        "miss_explanation": "Make sure you explain both why combat details alone fall short and how the segregation hurdles in Part 2 plus the Civil Rights role in Part 3 widen their legacy."
       },
       "two_choices": {
-        "prompt": "Which synthesis best reflects the passage’s overall implication about the Airmen’s role in civil-rights progress?",
+        "prompt": "Which synthesis best explains why the Airmen's legacy goes beyond airplanes, combat records, and movies?",
         "options": [
           {
             "key": "A",
-            "text": "Their intense training produced a flawless combat record, and the Double Victory philosophy linked that success to fighting racism, helping to advance civil-rights."
+            "text": "Combat statistics leave out the systemic racial hurdles they overcame and how their wartime success fueled later civil-rights progress."
           },
           {
             "key": "B",
-            "text": "Their training and combat achievements were solely about military victory and had no connection to civil-rights goals."
+            "text": "Movies focus only on the pilots' fame while omitting technical flight details like their eight months of training and 180 sorties."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A captures the combined evidence of rigorous training, perfect bomber protection, and the Double Victory aim to fight racism and open doors at home.",
-        "why_wrong": "Option B ignores the explicit passage linking combat success to civil-rights aspirations."
+        "why_right": "Option A captures both the limits of a purely military view and the broader arc from overcoming segregation in Part 2 to advancing civil rights in Part 3.",
+        "why_wrong": "Option B focuses only on technical training and mission stats, missing the deeper social barriers and Civil Rights impact emphasized across the passage."
       }
     }
   ]

@@ -23,16 +23,19 @@ from coach.benchmark import (
     format_benchmark,
     run_benchmark,
 )
-from coach.engine import LessonEngine, TokenSigner
+from coach.engine import LessonEngine, TokenSigner, is_refusal
 from coach.grader import (
+    ATTEMPT_2_ADDENDUM,
     GEMINI_RESPONSE_SCHEMA,
     HARD_MAX_OUTPUT_TOKENS,
     SYSTEM_PROMPT,
     VALID_VERDICTS,
     SemanticGrader,
+    _sanitize_attempt_2_miss_feedback,
     build_grading_payload,
     get_max_output_tokens,
     load_dotenv,
+    system_prompt_for_attempt,
 )
 from coach.progression import LessonOutcome, evaluate_progression
 from coach.schema import (
@@ -58,6 +61,112 @@ class TestLearnLMGraderConfig(unittest.TestCase):
         # Attempt 2 must not spoil the A/B weigh-in, and internal "target clue" jargon must never leak
         self.assertIn("do not spoil the a/b answer", lower)
         self.assertIn("without ever saying \"target clue\"", lower)
+        # Multi-part Try-1 guardrail (prevents narrowing nudge to 1 half when both parts are required)
+        self.assertIn("prompt for both required parts", lower)
+        # Stage-specific system prompt adds ATTEMPT_2_ADDENDUM only on attempt >= 2
+        self.assertEqual(system_prompt_for_attempt(1), SYSTEM_PROMPT)
+        self.assertIn(ATTEMPT_2_ADDENDUM, system_prompt_for_attempt(2))
+
+    def test_attempt_2_miss_payload_and_post_guard_prevent_try1_drift(self):
+        p1 = build_grading_payload(
+            skill_name="Evaluating Claims & Evidence",
+            learning_goal="Evaluate claims.",
+            attempt_number=1,
+            passage_excerpt="Sample text.",
+            prompt="Why?",
+            target_clue="Sample text.",
+            coaching_guidance="",
+            grading_rubric={"core_idea": "Because X."},
+            student_answer="Guess.",
+        )
+        p2 = build_grading_payload(
+            skill_name="Evaluating Claims & Evidence",
+            learning_goal="Evaluate claims.",
+            attempt_number=2,
+            passage_excerpt="Sample text.",
+            prompt="Why?",
+            target_clue="Sample text.",
+            coaching_guidance="",
+            grading_rubric={"core_idea": "Because X."},
+            student_answer="Still guessing.",
+            previous_attempt="Guess.",
+            previous_coaching="Look again at the highlighted line below: why did X happen?",
+        )
+        self.assertEqual(p1["turn_mode"], "ATTEMPT_1_OPEN_COACHING")
+        self.assertEqual(p2["turn_mode"], "ATTEMPT_2_FINAL_BEFORE_TWO_CHOICE")
+
+        rubric = {"core_idea": "Because X.", "confirm": "Right."}
+        # Real drifted output observed in pilot testing: keep gap diagnosis, strip Try-1 question & highlighted-line directive
+        drifted = (
+            "This still counts as a miss because your answers describe what soft and hard boundaries are, "
+            "but they don't explain why researchers needed to test both kinds. "
+            "Look at the highlighted line with the barbecue example: what would researchers learn?"
+        )
+        cleaned = _sanitize_attempt_2_miss_feedback(drifted, "partial", 2, rubric)
+        self.assertIn("still counts as a miss", cleaned.lower())
+        self.assertNotIn("?", cleaned)
+        self.assertNotIn("highlighted line", cleaned.lower())
+        self.assertIn("two choices below", cleaned.lower())
+
+        # Try-1 coaching and Try-2 correct feedback must remain untouched
+        try1_msg = "Look at the highlighted line below: what downside do they point out?"
+        self.assertEqual(_sanitize_attempt_2_miss_feedback(try1_msg, "miss", 1, rubric), try1_msg)
+        try2_ok = "You nailed it — nice connection!"
+        self.assertEqual(_sanitize_attempt_2_miss_feedback(try2_ok, "correct", 2, rubric), try2_ok)
+
+        # Verify SemanticGrader sends ATTEMPT_2_ADDENDUM and sanitizes mocked OpenRouter Try-2 miss
+        captured_bodies: list[dict] = []
+
+        def fake_post(url, headers, body, timeout):
+            captured_bodies.append(body)
+            return {
+                "choices": [{
+                    "message": {
+                        "content": json.dumps({
+                            "reason": "Missing part 2.",
+                            "verdict": "partial",
+                            "student_feedback": (
+                                "You identified part 1, but your answer still misses part 2. "
+                                "Look again at the highlighted line below and explain part 2?"
+                            ),
+                        })
+                    }
+                }]
+            }
+
+        prev_key = os.environ.get("OPENROUTER_API_KEY")
+        os.environ["OPENROUTER_API_KEY"] = "test-key"
+        try:
+            grader = SemanticGrader("openrouter", http_post=fake_post)
+            res = grader.grade_and_coach(
+                skill_name="Evaluating Claims & Evidence",
+                learning_goal="Evaluate claims.",
+                attempt_number=2,
+                passage_excerpt="Sample text.",
+                prompt="Why?",
+                target_clue="Sample text.",
+                coaching_guidance="",
+                grading_rubric=rubric,
+                student_answer="Only part 1.",
+                previous_attempt="Off target.",
+                previous_coaching="Look at the highlighted line below: what is part 1?",
+            )
+            self.assertEqual(len(captured_bodies), 1)
+            sys_msg = captured_bodies[0]["messages"][0]["content"]
+            self.assertIn("ACTIVE TURN OVERRIDE: ATTEMPT 2 OF 2", sys_msg)
+            self.assertNotIn("?", res.student_feedback)
+            self.assertNotIn("highlighted line", res.student_feedback.lower())
+            self.assertIn("two choices below", res.student_feedback.lower())
+        finally:
+            if prev_key is None:
+                os.environ.pop("OPENROUTER_API_KEY", None)
+            else:
+                os.environ["OPENROUTER_API_KEY"] = prev_key
+
+    def test_refusal_variants_handled_deterministically(self):
+        for phrase in ("idk", "idn", "dunno", "no idea", "i have no idea", "not sure", "i'm not sure", "im not sure"):
+            self.assertTrue(is_refusal(phrase), f"Expected {phrase!r} to be treated as refusal")
+        self.assertFalse(is_refusal("I am not sure whether it means shade or moisture, maybe shade"))
 
     def test_gemini_schema_orders_reason_before_verdict_and_feedback(self):
         self.assertEqual(

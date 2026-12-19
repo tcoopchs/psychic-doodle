@@ -23,38 +23,37 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "How does the passage describe weather and climate, and what example illustrates their difference?",
-      "watch_for": "Look for two separate ideas: the definition of weather, the definition of climate, and the concrete illustration that shows they are not the same.",
+      "prompt": "How does the author use the example of rain in Part 1 to show that weather and climate are different?",
+      "watch_for": "Notice how the author connects rain to two different timeframes: what is happening at one moment versus what usually happens in a place.",
       "target_clue": "Weather describes the conditions outside right now in a specific place. For example, if you see that it’s raining outside right now, that’s a way to describe today’s weather. ... Climate, on the other hand, is more than just one or two rainy days. Climate describes the weather conditions that are expected in a region.",
-      "coaching_guidance": "If a student mentions only the definition of one term, acknowledge it and prompt them to locate the other definition and the example that follows. If they cite a true detail like “satellites” but miss the definitions, validate the detail and redirect to the sentences that define weather and climate.",
+      "coaching_guidance": "If a student explains only what rain shows about weather, ask them to look at the next paragraph for what the author says about 'one or two rainy days' and climate. If they mention satellites or instruments from the first paragraph, acknowledge that true detail and redirect them to the rain example comparing weather and climate.",
       "grading": {
-        "core_idea": "Weather is the immediate condition (e.g., rain right now), while climate is the long-term expected pattern for a region.",
+        "core_idea": "Rain falling right now is an example of current weather, whereas climate is the pattern expected over time and cannot be judged from just one or two rainy days.",
         "accept_ideas": [
-          "Weather refers to what’s happening at the moment, such as rain, whereas climate refers to the typical, long-term weather patterns expected in an area.",
-          "The passage says weather describes current conditions like a rainstorm, and climate describes the average conditions that are expected over time."
+          "Seeing rain today only shows today's weather, while climate describes the conditions usually expected in a region rather than a couple of rainy days.",
+          "The author shows that rain right now counts as weather, not climate, because climate is more than just one or two rainy days."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "definition of weather",
+            "label": "what rain shows about weather",
             "terms": [
-              "weather",
               "right now",
+              "today's",
               "current",
-              "conditions",
-              "raining",
-              "rain"
+              "immediate",
+              "moment"
             ]
           },
           {
-            "label": "definition of climate",
+            "label": "how climate differs from short-term rain",
             "terms": [
-              "climate",
-              "more than",
               "expected",
-              "region",
-              "weather conditions",
-              "average"
+              "more than",
+              "over time",
+              "usually",
+              "couple",
+              "pattern"
             ]
           }
         ],
@@ -63,34 +62,35 @@
             "terms": [
               "satellites",
               "instruments",
-              "collect information",
-              "planet is warming"
+              "planet is warming",
+              "hurricanes",
+              "tornadoes"
             ],
-            "note": "These details appear in part 1 but do not answer the question about weather vs. climate definitions."
+            "note": "These details appear in Part 1, but they do not explain how the rain example separates weather from climate."
           }
         ],
         "not_required": [
-          "The mention of temperature or rainfall as examples of climate change",
-          "The phrase “average conditions over a long period of time”"
+          "The list of other weather events such as wind and snow",
+          "The exact phrase 'conditions outside right now in a specific place'"
         ],
-        "confirm": "You captured both halves: weather is the now-moment condition, and climate is the long-term expected pattern.",
-        "miss_explanation": "The passage defines weather as the immediate condition (e.g., rain right now) and climate as the expected long-term pattern for a region."
+        "confirm": "Nice work! You showed how rain right now represents immediate weather, while climate is the expected pattern over more than a couple of rainy days.",
+        "miss_explanation": "The author uses rain right now as an example of today's weather, then explains that climate is more than one or two rainy days - it is the pattern expected in a region."
       },
       "two_choices": {
-        "prompt": "Which statement accurately reflects both definitions and the illustration given?",
+        "prompt": "Which explanation best shows how the author uses the rain example to separate weather and climate?",
         "options": [
           {
             "key": "A",
-            "text": "Weather refers to what’s happening right now, like rain at this moment, while climate refers to the typical, long-term weather patterns expected in a region."
+            "text": "Rain falling right now illustrates immediate weather, while climate is the pattern expected in a region across more than a couple of rainy days."
           },
           {
             "key": "B",
-            "text": "Weather and climate are the same thing; both describe the average temperature over many years."
+            "text": "Rain falling right now shows today's weather, while climate describes major storms like hurricanes and tornadoes that affect an entire region."
           }
         ],
         "correct_key": "A",
-        "why_right": "Choice A names the immediate-condition definition of weather and the long-term-average definition of climate, matching the passage.",
-        "why_wrong": "Choice B conflates weather and climate, which the passage explicitly separates."
+        "why_right": "Choice A explains both halves of the contrast: current rain is weather, whereas climate is the expected pattern over more than a couple of rainy days.",
+        "why_wrong": "Choice B mistakes severe weather events from Part 1 (hurricanes and tornadoes) for climate, which the passage actually defines as expected regional conditions over time."
       }
     },
     {
@@ -170,248 +170,197 @@
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "What does the passage say about climate change, and which historical example does it use to illustrate a long-term shift?",
-      "watch_for": "Find the definition of climate change and the specific past condition that shows a major change in average climate.",
-      "target_clue": "Climate change describes a change in the average conditions over a long period of time. These include changes to things like temperature or rainfall. ... For example, 20,000 years ago during the last ice age, much of the United States was covered in glaciers. That would be a much colder climate than what we are used to today.",
-      "coaching_guidance": "If a student mentions only the definition or only the ice-age example, acknowledge it and prompt them to locate the missing piece in the same passage.",
+      "prompt": "Why does the author bring up glaciers covering much of the United States 20,000 years ago?",
+      "watch_for": "Look at the claim right before the glacier example and the comparison to 'today' right after it.",
+      "target_clue": "Climate change describes a change in the average conditions over a long period of time. ... For example, 20,000 years ago during the last ice age, much of the United States was covered in glaciers. That would be a much colder climate than what we are used to today.",
+      "coaching_guidance": "If a student simply repeats that glaciers covered the United States during the ice age, ask what big idea that example is meant to prove. Guide them to connect the colder past climate to the claim that average conditions can change over long periods of time.",
       "grading": {
-        "core_idea": "Climate change is a long-term shift in average temperature or rainfall, illustrated by the last ice age when glaciers covered much of the United States, creating a much colder climate.",
+        "core_idea": "The author uses the ice-age glacier example to prove that average climate conditions can shift dramatically over a long period of time, since the U.S. used to be much colder than it is today.",
         "accept_ideas": [
-          "The passage defines climate change as a long-term change in average conditions and cites the last ice age—when glaciers covered much of the U.S.—as an example of a colder climate.",
-          "Climate change means average temperature or rainfall changes over many years, and the text points to the ice age 20,000 years ago as a historic cold period."
+          "It gives evidence of climate change by showing how much colder the United States was 20,000 years ago compared to today's average conditions.",
+          "The example supports the idea that a region's average temperature can change over thousands of years, turning a glacier-covered area into today's warmer climate."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "definition of climate change",
+            "label": "proving long-term shift in average climate",
             "terms": [
+              "average",
+              "colder",
+              "shift",
+              "changed",
               "climate change",
-              "average conditions",
               "long period",
-              "temperature",
-              "rainfall",
-              "change"
-            ]
-          },
-          {
-            "label": "ice-age illustration",
-            "terms": [
-              "20,000 years ago",
-              "last ice age",
-              "glaciers",
-              "much colder climate",
-              "United States"
+              "long time"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "video",
-              "Take a look at this video",
-              "Phoenix"
+              "Phoenix",
+              "desert climate",
+              "30 years",
+              "video"
             ],
-            "note": "These appear elsewhere in part 2 but do not address the definition or the ice-age example."
+            "note": "These details appear earlier in Part 2, not in the explanation of the ice-age glacier example."
           }
         ],
         "not_required": [
-          "The phrase “climate change describes a change in the average conditions over a long period of time” (exact wording)",
-          "The mention of “rainfall” as a type of change"
+          "The exact number '20,000 years ago'",
+          "The mention of rainfall as another type of climate change"
         ],
-        "confirm": "You captured both the definition of climate change and the ice-age example that shows a historic long-term shift.",
-        "miss_explanation": "The passage defines climate change as a long-term shift in average conditions and uses the last ice age—when glaciers covered much of the U.S.—as a historical illustration."
+        "confirm": "Exactly right - the ice-age glaciers serve as concrete evidence that average climate conditions can shift dramatically over long periods compared to today.",
+        "miss_explanation": "The author includes the glacier example to prove that average climate conditions can change over long periods, since the U.S. was once much colder than today."
       },
       "two_choices": {
-        "prompt": "Which statement correctly combines the definition and the historical illustration?",
+        "prompt": "Which statement best explains why the author includes the ice-age glacier example?",
         "options": [
           {
             "key": "A",
-            "text": "The passage defines climate change as a long-term shift in average temperature or rainfall, and cites the last ice age—when glaciers covered much of the United States—as an example of a much colder climate."
+            "text": "It provides historical evidence that average climate conditions can shift greatly over long periods, because the U.S. was much colder then than it is today."
           },
           {
             "key": "B",
-            "text": "Climate change is described as a short-term weather event like a storm, illustrated by a recent rainstorm in Phoenix."
+            "text": "It shows that a week of cold weather in the United States can still happen today even in regions with warm climates."
           }
         ],
         "correct_key": "A",
-        "why_right": "Choice A includes both the definition of climate change and the ice-age example exactly as the passage states.",
-        "why_wrong": "Choice B mischaracterizes climate change as a short-term event and gives an unrelated example."
+        "why_right": "Choice A connects the glacier example to the author's claim that average climate conditions change over long periods of time.",
+        "why_wrong": "Choice B confuses a long-term climate shift from the ice age with short-term weather, which is the Phoenix concept earlier in Part 2."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "Summarize what the passage identifies as the main components of global climate change and how the current rate of change compares to the past.",
-      "watch_for": "Identify the listed impacts (temperature, precipitation, ice melt) and the comparison of speed (now faster than thousand-year cycles).",
-      "target_clue": "When changes happen that impact the entire planet, it is called global climate change. These changes include warming global temperatures and shifts in precipitation. Plus, when the planet warms, it affects other parts of the Earth, such as:\n\nIce melting at a faster rate than usual in Greenland, Antarctica, and the Arctic\n\nEarth’s climate has constantly been changing — even long before humans came into the picture. However, scientists have observed a shift in the speed at which Earth’s climate is changing. Previously, it has taken thousands of years for Earth’s climate to switch between more ice and less ice. But now, observations show that Earth's temperature is increasing much more quickly.",
-      "coaching_guidance": "If a response mentions only the impacts or only the speed comparison, praise that part and ask the student to locate the missing element in the same paragraph.",
+      "prompt": "The passage admits that Earth's climate has always been changing, even before humans. What evidence does the author give to show that today's climate change is still unusual?",
+      "watch_for": "Look for the word 'However' in Part 3 and pay attention to how scientists compare the past and the present.",
+      "target_clue": "Ice melting at a faster rate than usual in Greenland, Antarctica, and the Arctic ... Earth’s climate has constantly been changing — even long before humans came into the picture. However, scientists have observed a shift in the speed at which Earth’s climate is changing. Previously, it has taken thousands of years for Earth’s climate to switch between more ice and less ice. But now, observations show that Earth's temperature is increasing much more quickly.",
+      "coaching_guidance": "If a student simply says the planet is warming or changing, acknowledge that and ask what is different about how fast it is happening now compared to the past. Point them to the comparison between 'thousands of years' ago and what observations show now.",
       "grading": {
-        "core_idea": "Global climate change involves worldwide warming, altered precipitation, and faster ice melt in polar regions, and the current warming is happening much more quickly than the thousand-year cycles of the past.",
+        "core_idea": "Scientists observe that Earth's temperature is now increasing much more quickly - and polar ice is melting faster than usual - whereas past shifts between more and less ice took thousands of years.",
         "accept_ideas": [
-          "The passage says global climate change includes rising temperatures, shifting precipitation, accelerated ice melt in Greenland, Antarctica and the Arctic, and that today’s warming is occurring far faster than the millennial cycles that previously governed climate shifts.",
-          "It lists warming, precipitation changes, and rapid ice melt as components, and notes that Earth’s temperature is now increasing much more quickly than the thousands-year intervals of past climate changes."
+          "Even though climate always changed before, the speed is much faster today than the thousands of years past ice shifts took.",
+          "Today's climate change is unusual because temperatures are rising much faster than in the past and ice in places like Greenland and Antarctica is melting at a faster rate than usual."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "components of global climate change",
+            "label": "faster speed compared to the past",
             "terms": [
-              "global climate change",
-              "global",
-              "worldwide",
-              "warming",
-              "temperature",
-              "global temperatures",
-              "precipitation",
-              "shifts in precipitation",
-              "ice melt",
-              "ice melting",
-              "faster rate",
-              "polar",
-              "Greenland",
-              "Antarctica",
-              "Arctic"
-            ]
-          },
-          {
-            "label": "comparison of speed",
-            "terms": [
+              "speed",
+              "quickly",
+              "faster",
               "thousands of years",
-              "thousands",
-              "years",
-              "now",
-              "now increasing",
-              "much more quickly",
-              "faster than usual",
-              "shift in the speed",
-              "observations show"
+              "faster rate"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "last ice age",
-              "20,000 years ago",
-              "glaciers"
+              "shifts in precipitation",
+              "impact the entire planet",
+              "before humans"
             ],
-            "note": "These historical details appear earlier in the passage but are not part of the global-change speed comparison."
+            "note": "These are true details in Part 3, but they do not explain what evidence shows today's change is unusually fast."
           }
         ],
         "not_required": [
-          "The statement that Earth’s climate has always been changing",
-          "The phrase “even long before humans came into the picture”"
+          "Naming all three polar locations (Greenland, Antarctica, and the Arctic)",
+          "The phrase 'shifts in precipitation'"
         ],
-        "confirm": "You identified both the listed impacts of global climate change and the fact that the present warming is occurring far faster than past thousand-year cycles.",
-        "miss_explanation": "The passage lists warming, precipitation shifts, and accelerated ice melt as parts of global climate change, and notes that today’s temperature rise is happening much more quickly than the millennial cycles of the past."
+        "confirm": "Well spotted! You identified the key evidence: today's warming and ice melt are happening much faster than the thousands-of-years shifts of the past.",
+        "miss_explanation": "Although Earth's climate has always changed, scientists point to evidence of speed: temperatures are rising much more quickly now and ice is melting faster than usual compared to past thousand-year cycles."
       },
       "two_choices": {
-        "prompt": "Which answer accurately captures both the impacts and the speed comparison?",
+        "prompt": "Which piece of evidence best shows why scientists view today's climate change as unusual?",
         "options": [
           {
             "key": "A",
-            "text": "Global climate change is described only as the Earth getting hotter, without mention of ice melt or how fast the change is happening."
+            "text": "Observations show Earth's temperature is rising much more quickly now - and polar ice is melting faster than usual - compared to past shifts that took thousands of years."
           },
           {
             "key": "B",
-            "text": "The passage says global climate change includes rising temperatures, altered precipitation, faster ice melt in polar regions, and that the current warming is occurring much more quickly than the thousand-year cycles of the past."
+            "text": "Scientists found that precipitation is shifting and global temperatures are warming today, whereas Earth's climate never switched between ice ages before humans arrived."
           }
         ],
-        "correct_key": "B",
-        "why_right": "Choice B includes both the specific impacts (temperature, precipitation, ice melt) and the comparison of current speed to past millennial cycles.",
-        "why_wrong": "Choice A omits the listed impacts and the speed comparison, contradicting the passage."
+        "correct_key": "A",
+        "why_right": "Choice A highlights the speed comparison - much faster warming and ice melt today versus thousands of years in the past.",
+        "why_wrong": "Choice B contradicts the passage, which states that Earth's climate was constantly changing even long before humans arrived."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Using the whole passage, explain how the author distinguishes weather, climate, and climate change, and cite the specific evidence given for each concept.",
-      "watch_for": "Look for three separate ideas: the definition of weather, the definition of climate with its measurement method, and the definition of climate change with its historical and modern evidence.",
-      "target_clue": "Weather describes the conditions outside right now in a specific place. For example, if you see that it’s raining outside right now, that’s a way to describe today’s weather. ... Climate, on the other hand, is more than just one or two rainy days. Climate describes the weather conditions that are expected in a region. ... A region’s climate is determined by observing its weather over a period of many years. Generally 30 years or more is used. ... Climate change describes a change in the average conditions over a long period of time. ... For example, 20,000 years ago during the last ice age, much of the United States was covered in glaciers. ... When changes happen that impact the entire planet, it is called global climate change. These changes include warming global temperatures and shifts in precipitation. ... Ice melting at a faster rate than usual in Greenland, Antarctica, and the Arctic ... But now, observations show that Earth's temperature is increasing much more quickly.",
-      "coaching_guidance": "If a student provides only two of the three distinctions or omits the supporting evidence, acknowledge what they have and ask them to revisit the passage for the missing piece.",
+      "prompt": "Across the whole passage, why do scientists rely on long-term data - from 30 years to thousands of years - instead of short-term weather when making claims about climate change?",
+      "watch_for": "Connect how long it takes to know a region's normal climate (Part 2) with how scientists spot an unusual change in speed today (Part 3).",
+      "target_clue": "A region’s climate is determined by observing its weather over a period of many years. Generally 30 years or more is used. ... Previously, it has taken thousands of years for Earth’s climate to switch between more ice and less ice. But now, observations show that Earth's temperature is increasing much more quickly.",
+      "coaching_guidance": "If a student mentions only the 30-year rule or only the thousands-of-years comparison, praise that half and ask how the two timeframes work together. Help them see that 30+ years shows what is normal for a region, while thousands of years of past data proves today's warming is speeding up.",
       "grading": {
-        "core_idea": "The author defines weather as immediate conditions, climate as long-term averaged conditions measured over at least 30 years, and climate change as a shift in those long-term averages, illustrated by the ice-age glaciers and the current faster warming and ice melt worldwide.",
+        "core_idea": "Short-term weather does not show climate, so scientists need at least 30 years of data to know a region's normal climate, and thousands of years of climate history to prove that Earth's temperature is now increasing much more quickly than in the past.",
         "accept_ideas": [
-          "Weather is what we experience right now (e.g., rain), climate is the expected long-term pattern determined by at least 30 years of data, and climate change is a long-term shift shown by the ice-age glaciers and today’s rapid warming and accelerated ice melt.",
-          "The passage says weather describes current conditions, climate is the average over many years (30 +), and climate change is a change in those averages, with evidence from the last ice age and the present-day faster temperature rise and polar ice melt."
+          "Observing 30 or more years shows what weather is usually expected in a place, while comparing today to thousands of years ago proves that global temperatures are rising faster now.",
+          "Because short-term weather changes quickly, scientists use 30+ years to define normal climate and thousands of years of past climate records to see that today's warming is unusually rapid."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "weather definition and example",
+            "label": "establishing normal climate over 30+ years",
             "terms": [
-              "weather",
-              "right now",
-              "raining",
-              "current conditions",
-              "today’s weather"
+              "normal",
+              "expected",
+              "define",
+              "short-term",
+              "usually"
             ]
           },
           {
-            "label": "climate definition, measurement, and Phoenix illustration",
+            "label": "proving warming is faster than the past",
             "terms": [
-              "climate",
-              "30 years",
-              "many years",
-              "Phoenix",
-              "dry desert climate",
-              "expected"
-            ]
-          },
-          {
-            "label": "climate change definition and evidence (ice age & modern speed)",
-            "terms": [
-              "climate change",
-              "average conditions",
-              "long period",
-              "20,000 years ago",
-              "last ice age",
-              "glaciers",
-              "global climate change",
-              "warming",
-              "faster rate",
-              "Greenland",
-              "Antarctica",
-              "Arctic",
-              "increasing much more quickly"
+              "more quickly",
+              "faster",
+              "rapid",
+              "speed",
+              "quickly"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "satellites",
-              "instruments",
-              "collect information",
-              "planet is warming"
+              "glaciers",
+              "hurricanes",
+              "tornadoes",
+              "video"
             ],
-            "note": "These appear in part 1 but are not part of the three-concept distinction asked for."
+            "note": "These are real details from the passage, but listing them does not explain why scientists need both 30-year and multi-thousand-year timeframes."
           }
         ],
         "not_required": [
-          "The mention of a video link in part 2",
-          "The phrase “Earth’s climate has constantly been changing”"
+          "Naming specific weather events such as hurricanes or tornadoes",
+          "The Phoenix rainy-week example from Part 2"
         ],
-        "confirm": "You correctly identified weather, climate, and climate change, and you cited the rain example, the 30-year averaging (Phoenix), the ice-age glaciers, and today’s rapid warming and ice melt as evidence.",
-        "miss_explanation": "The passage distinguishes weather as immediate conditions, climate as long-term averages measured over at least 30 years (e.g., Phoenix’s desert classification), and climate change as a shift in those averages, supported by the ice-age glaciers and the current faster warming and accelerated polar ice melt."
+        "confirm": "Great synthesis! You connected the 30-year rule for defining normal climate with the thousand-year comparison that shows today's warming is speeding up.",
+        "miss_explanation": "Scientists use 30 or more years to establish a region's normal climate rather than reacting to short-term weather, and they compare today's measurements with thousands of years of past climate to prove Earth is warming much more quickly now."
       },
       "two_choices": {
-        "prompt": "Which summary best reflects the three concepts and the evidence the author provides?",
+        "prompt": "Which explanation best connects the passage's short-term and long-term evidence?",
         "options": [
           {
             "key": "A",
-            "text": "Weather is what we experience right now; climate is the long-term average measured over at least 30 years (shown by Phoenix’s desert climate); and climate change is a shift in those averages, illustrated by the ice-age glaciers and today’s rapid warming and faster ice melt in the Arctic."
+            "text": "Scientists need 30 years of data to track daily weather events like tornadoes, and thousands of years of data to predict whether next week will be rainy in Phoenix."
           },
           {
             "key": "B",
-            "text": "Weather and climate are the same thing—both describe long-term temperature trends—and climate change is just another word for a particularly hot summer."
+            "text": "Scientists observe 30 or more years to identify a region's normal climate, and compare today's data against thousands of years of history to show that Earth's warming is happening much faster now."
           }
         ],
-        "correct_key": "A",
-        "why_right": "Choice A includes the distinct definitions of weather, climate (with the 30-year rule and Phoenix example), and climate change, plus the historical ice-age and modern warming/ice-melt evidence exactly as the passage states.",
-        "why_wrong": "Choice B conflates weather and climate and reduces climate change to a single hot summer, which contradicts the passage’s detailed distinctions and evidence."
+        "correct_key": "B",
+        "why_right": "Choice B explains how both timeframes support scientific claims: 30+ years defines normal climate, and thousands of years of history reveals that today's warming is much faster.",
+        "why_wrong": "Choice A mixes up climate timeframes with weather forecasting; 30-year and thousand-year records are not used to track single storms or predict next week's rain."
       }
     }
   ]

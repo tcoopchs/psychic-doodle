@@ -23,325 +23,189 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "In Part 1, what does the word “exhaust” refer to, and which phrase tells you this?",
-      "watch_for": "Look at the list of pollution sources and notice how “exhaust” is paired with vehicles.",
-      "target_clue": "exhaust from cars and trucks",
-      "coaching_guidance": "Accept any clear statement that “exhaust” means the gases released by the engines of cars and trucks. If a response mentions only “cars” without the idea of released gases, prompt the student to point to the word “exhaust” and the phrase that follows it.",
+      "prompt": "In Part 1, what does \"exhaust\" refer to based on the surrounding clues?",
+      "watch_for": "Notice both what air pollution is made of at the start of Part 1 and what \"exhaust\" is connected to.",
+      "target_clue": "Air pollution is caused by tiny solid and liquid particles floating in the air, and by certain gases. ... These include exhaust from cars and trucks, pollution from factories, and smoke from wildfires.",
+      "coaching_guidance": "Accept any accurate explanation that \"exhaust\" refers to the waste gases or fumes released into the air by cars and trucks. If a student only says \"something from cars,\" prompt them to check the first sentence to identify what form of pollution vehicles release.",
       "grading": {
-        "core_idea": "Exhaust means the gases released by the engines of cars and trucks.",
+        "core_idea": "Exhaust refers to the waste gases and fumes released into the air by cars and trucks.",
         "accept_ideas": [
-          "The gases that come out of vehicle engines.",
-          "Emissions from cars and trucks.",
-          "The polluted air produced by automobile engines."
+          "The polluted gases that come out of cars and trucks.",
+          "Gases or emissions given off by vehicles.",
+          "Air-polluting fumes released from cars and trucks."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "gases emitted by vehicles",
+            "label": "gases or fumes",
             "terms": [
-              "exhaust",
+              "gas",
               "gases",
-              "vehicle",
+              "fume",
+              "fumes",
+              "emission",
+              "emissions",
+              "pollut"
+            ]
+          },
+          {
+            "label": "from cars and trucks",
+            "terms": [
               "car",
+              "cars",
               "truck",
-              "emissions"
+              "trucks",
+              "vehicle",
+              "vehicles",
+              "engine",
+              "engines"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "pollution",
-              "factories"
+              "air",
+              "quality",
+              "measurement"
             ],
-            "note": "This phrase appears in Part 1 but describes a different source, not the meaning of “exhaust.”"
+            "note": "This describes how clean outside air is measured in Part 1, not what exhaust means."
           }
         ],
         "not_required": [
           "smoke from wildfires",
-          "ash from volcanic eruptions"
+          "pollution from factories"
         ],
-        "confirm": "Right. In the passage, “exhaust” refers to the gases released by the engines of cars and trucks.",
-        "miss_explanation": "The sentence lists “exhaust from cars and trucks” as one of the pollution sources, defining the word directly."
+        "confirm": "Right. Combining the opening clue about gases with \"from cars and trucks\" shows that exhaust is the waste gases released by vehicles.",
+        "miss_explanation": "Look at the first sentence describing \"certain gases\" and then connect it to the phrase \"exhaust from cars and trucks.\""
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — what does “exhaust” refer to in Part 1?",
+        "prompt": "Weigh these two readings - what does \"exhaust\" refer to in Part 1?",
         "options": [
           {
             "key": "A",
-            "text": "The gases released by the engines of cars and trucks."
+            "text": "Solid dust and ash blown into the air by desert winds or volcanoes."
           },
           {
             "key": "B",
-            "text": "The solid ash that settles after a volcanic eruption."
+            "text": "Waste gases and fumes released into the air by cars and trucks."
           }
         ],
-        "correct_key": "A",
-        "why_right": "The passage pairs “exhaust” with “cars and trucks,” indicating it is the gases they emit.",
-        "why_wrong": "Volcanic ash is mentioned elsewhere, but it is not linked to the word “exhaust.”"
+        "correct_key": "B",
+        "why_right": "The opening sentence explains that air pollution includes gases, and Part 1 pairs \"exhaust\" directly with cars and trucks.",
+        "why_wrong": "Dust from deserts and ash from volcanoes are listed separately as other sources of air pollution, not as exhaust."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "How does Part 2 define the term “aerosol,” and what part of the sentence signals that meaning?",
-      "watch_for": "Read the opening sentence of Part 2; notice the description of what can be called an aerosol.",
-      "target_clue": "Any tiny particle that gets picked up by the wind or gets formed from chemical reactions in the air can be an aerosol.",
-      "coaching_guidance": "Accept any answer that says an aerosol is a very small particle suspended in the air, whether lifted by wind or created by chemical reactions. If a student mentions only “wind” or only “chemical reactions,” ask them to combine both ideas as the passage does.",
+      "prompt": "In Part 2, what does it mean when chemicals \"react\" with sunlight, and which clue in that sentence shows the result?",
+      "watch_for": "Look at what happens before and after the chemicals meet sunlight in the air.",
+      "target_clue": "Any tiny particle that gets picked up by the wind or gets formed from chemical reactions in the air can be an aerosol. ... Other particles form when chemicals — like the exhaust from our cars — react in the air with sunlight.",
+      "coaching_guidance": "Accept any explanation that \"react\" means the chemicals interact or combine chemically with sunlight, supported by one clear textual clue such as \"Other particles form\" or the earlier mention of \"chemical reactions.\" Do not require the student to list both clues.",
       "grading": {
-        "core_idea": "An aerosol is any tiny particle suspended in the air, whether lifted by wind or formed by chemical reactions.",
+        "core_idea": "In this context, \"react\" means the chemicals interact chemically with sunlight to change, shown by the clue that \"Other particles form\" when this happens.",
         "accept_ideas": [
-          "A small particle that floats in the air.",
-          "A minute particle carried by wind or created by reactions.",
-          "A suspended particle from wind or chemical processes."
+          "It means the chemicals combine or change when they hit sunlight, and we know because new particles form from it.",
+          "To react means to go through a chemical change with sunlight; the sentence says particles form when this happens.",
+          "The chemicals mix and change chemically with sunlight, shown by the phrase \"chemical reactions\" and \"Other particles form.\""
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "tiny suspended particle",
+            "label": "chemical interaction or change",
             "terms": [
-              "tiny",
-              "particle",
-              "small",
-              "suspended"
+              "interact",
+              "combin",
+              "chang",
+              "mix",
+              "chemical",
+              "transform"
             ]
           },
           {
-            "label": "origin by wind or reaction",
+            "label": "clue that particles form",
             "terms": [
-              "wind",
-              "chemical",
-              "reaction",
-              "formed",
-              "picked up"
+              "form",
+              "creat",
+              "produc",
+              "new",
+              "particle",
+              "reaction"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "burn",
-              "coal",
-              "oil",
-              "wood"
+              "sea",
+              "salt",
+              "ocean"
             ],
-            "note": "These are examples of how aerosols can be produced, but they are not the definition itself."
+            "note": "Sea salt is an aerosol lifted by wind over the ocean, not an explanation of what \"react\" means."
           }
         ],
         "not_required": [
-          "sea salt that gets picked up when the wind blows over the ocean",
+          "burning coal, oil, and wood",
           "dust, pollen, and mold spores"
         ],
-        "confirm": "Correct. The passage defines an aerosol as any tiny particle that can be lifted by wind or formed by chemical reactions in the air.",
-        "miss_explanation": "The opening sentence of Part 2 spells out exactly what counts as an aerosol."
+        "confirm": "Correct. Here, \"react\" means the chemicals undergo a chemical change with sunlight, which we can tell because \"Other particles form\" as a result.",
+        "miss_explanation": "Read the beginning of the sentence - \"Other particles form\" - to see what happens when exhaust chemicals meet sunlight."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — what does “aerosol” mean in Part 2?",
+        "prompt": "Weigh these two readings - what does \"react\" mean in Part 2?",
         "options": [
           {
             "key": "A",
-            "text": "A large cloud of water vapor that forms only over oceans."
+            "text": "They interact chemically with sunlight to create new particles in the air."
           },
           {
             "key": "B",
-            "text": "A tiny particle that can be lifted by wind or created by chemical reactions in the air."
+            "text": "They fade away and vanish as soon as bright sunlight warms the air."
           }
         ],
-        "correct_key": "B",
-        "why_right": "The sentence explicitly describes an aerosol as a tiny particle moved by wind or formed by reactions.",
-        "why_wrong": "The passage never links “aerosol” to a large water-vapor cloud."
+        "correct_key": "A",
+        "why_right": "The sentence explains that \"Other particles form\" when chemicals react with sunlight, showing a chemical change that makes new particles.",
+        "why_wrong": "Instead of vanishing, the chemicals form new aerosol particles when they interact with sunlight."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "What does the passage say about “ozone” in the atmosphere, and how does it distinguish its two roles?",
-      "watch_for": "Compare the sentences that talk about ozone high up with those that talk about ozone near the surface.",
-      "target_clue": "a gas called ozone is a major cause of air pollution ... Ozone that occurs high up in Earth’s atmosphere is helpful",
-      "coaching_guidance": "Accept any answer that notes ozone can be harmful near the ground (causing pollution) and beneficial high in the atmosphere (blocking UV). If a student mentions only one role, ask them to locate the other sentence that describes the opposite effect.",
+      "prompt": "Why does Part 3 call high-altitude ozone a \"layer of protection\"?",
+      "watch_for": "Look at the sentence right before the phrase to see what this high-up ozone does to sunlight.",
+      "target_clue": "Ozone that occurs high up in Earth’s atmosphere is helpful. It blocks out most of the harmful ultraviolet, or UV, radiation from the Sun. Without this layer of protection, plants, animals, and even humans, wouldn’t be able to survive.",
+      "coaching_guidance": "Accept any answer explaining that high-altitude ozone acts like a shield by blocking harmful ultraviolet (UV) radiation from the Sun so living things can survive. If a student only says \"it is helpful,\" prompt them to name the danger it stops from reaching Earth.",
       "grading": {
-        "core_idea": "Ozone is a gas that harms air quality near Earth’s surface but protects life high up by blocking ultraviolet radiation.",
+        "core_idea": "It acts like a shield around Earth that blocks out most of the Sun's harmful UV radiation so plants, animals, and humans can survive.",
         "accept_ideas": [
-          "A gas that pollutes at low levels yet shields the planet from UV when it’s high in the sky.",
-          "The same gas that forms smog near the ground but forms a protective UV-blocking layer aloft."
+          "Because it shields Earth by stopping dangerous ultraviolet radiation from reaching living things.",
+          "It works as a protective barrier high in the sky that blocks harmful UV rays so life can survive.",
+          "High-up ozone keeps living things safe by blocking most of the Sun's harmful radiation."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "harmful near surface",
+            "label": "shields or blocks",
             "terms": [
-              "ground",
-              "surface",
-              "low",
-              "pollution",
-              "unhealthy",
-              "smog"
+              "block",
+              "stop",
+              "shield",
+              "barrier",
+              "safe",
+              "survive"
             ]
           },
           {
-            "label": "helpful high up",
+            "label": "harmful UV radiation",
             "terms": [
-              "high",
-              "upper",
-              "protect",
-              "UV",
               "radiation",
-              "layer"
-            ]
-          }
-        ],
-        "true_off_target_examples": [
-          {
-            "terms": [
-              "sunlight",
-              "reacts",
-              "chemicals",
-              "cars",
-              "factories"
-            ],
-            "note": "These details explain how low-level ozone forms, but they do not state the dual role of ozone."
-          }
-        ],
-        "not_required": [
-          "Without this layer of protection, plants, animals, and even humans, wouldn’t be able to survive."
-        ],
-        "confirm": "Exactly. The passage contrasts ozone that is harmful near the ground with ozone that is helpful high in the atmosphere.",
-        "miss_explanation": "One sentence calls ozone a major cause of air pollution, while another says high-altitude ozone blocks UV radiation."
-      },
-      "two_choices": {
-        "prompt": "Weigh these two readings — what does “ozone” mean in Part 3?",
-        "options": [
-          {
-            "key": "A",
-            "text": "It is a gas that harms air quality near Earth’s surface but protects life high up by blocking ultraviolet radiation."
-          },
-          {
-            "key": "B",
-            "text": "It is a gas that only exists in space far above the clouds and has no role in weather."
-          }
-        ],
-        "correct_key": "A",
-        "why_right": "The passage explicitly says low-level ozone is a cause of pollution and high-altitude ozone blocks UV.",
-        "why_wrong": "The passage describes ozone as harmful near the surface, so it is not harmless."
-      }
-    },
-    {
-      "id": "q4",
-      "type": "short_answer",
-      "show_part": "part_3",
-      "prompt": "According to Part 3, what is “smog” and how is it formed?",
-      "watch_for": "Find the sentence that introduces smog and the one that explains how it appears.",
-      "target_clue": "When particles in the air combine with ozone, they can create smog. Smog is a type of air pollution that looks like smoky fog and makes it difficult to see and breathe.",
-      "coaching_guidance": "Accept any answer that defines smog as a smoky-looking fog, a form of air pollution, and notes that it forms when particles mix with ozone. If a student mentions only the appearance, ask them to add the cause (particles + ozone).",
-      "grading": {
-        "core_idea": "Smog is smoky fog, a type of air pollution that forms when airborne particles combine with ozone.",
-        "accept_ideas": [
-          "A smoky fog created by particles reacting with ozone.",
-          "Air pollution that looks like fog and is hard to see through, made when particles and ozone mix."
-        ],
-        "require_both_parts": false,
-        "key_concepts": [
-          {
-            "label": "definition as smoky fog",
-            "terms": [
-              "smoky",
-              "fog",
-              "looks like",
-              "air pollution"
-            ]
-          },
-          {
-            "label": "formation from particles and ozone",
-            "terms": [
-              "particles",
-              "combine",
-              "ozone",
-              "create"
-            ]
-          }
-        ],
-        "true_off_target_examples": [
-          {
-            "terms": [
-              "high",
-              "up",
-              "protect",
-              "UV"
-            ],
-            "note": "These describe ozone’s protective role, not smog."
-          }
-        ],
-        "not_required": [
-          "makes it difficult to see and breathe"
-        ],
-        "confirm": "Right. The passage says smog is a smoky fog that results when particles combine with ozone.",
-        "miss_explanation": "The two sentences together give the definition and the cause of smog."
-      },
-      "two_choices": {
-        "prompt": "Weigh these two readings — what does “smog” refer to in Part 3?",
-        "options": [
-          {
-            "key": "A",
-            "text": "A clear, odorless gas that rises high above the clouds and has no health impact."
-          },
-          {
-            "key": "B",
-            "text": "A smoky fog that results when airborne particles react with ozone, creating a visible form of air pollution."
-          }
-        ],
-        "correct_key": "B",
-        "why_right": "The passage directly links smog to particles combining with ozone and describes it as smoky fog.",
-        "why_wrong": "The passage never describes smog as a clear, harmless gas."
-      }
-    },
-    {
-      "id": "q5",
-      "type": "short_answer",
-      "show_part": "all",
-      "prompt": "Summarize how the passage contrasts the two types of ozone and list the human and natural sources that create aerosols.",
-      "watch_for": "Combine the sentences about ozone’s two roles with the examples of aerosol origins from Part 2.",
-      "target_clue": "Ozone that occurs high up in Earth’s atmosphere is helpful ... Ozone can also form near Earth’s surface ... Many aerosols enter the atmosphere when we burn things like coal, oil, and wood ... Other particles form when chemicals — like the exhaust from our cars — react in the air with sunlight ... ash from an erupting volcano, or sea salt ... Dust, pollen from plants, and mold spores are also examples of aerosols.",
-      "coaching_guidance": "Accept any answer that (1) says high-altitude ozone blocks UV radiation while ground-level ozone is created by sunlight reacting with pollutants and is unhealthy, and (2) mentions at least one human source (e.g., burning coal, oil, wood, car exhaust) and one natural source (e.g., volcanic ash, sea spray, dust, pollen, mold spores). If a student lists only one category of source, prompt them to look back for the other.",
-      "grading": {
-        "core_idea": "High-altitude ozone protects against UV radiation, whereas ground-level ozone forms from sunlight reacting with pollutants and is harmful; aerosols are produced both by human activities such as burning coal, oil, wood, and car exhaust, and by natural events like volcanic eruptions, sea spray, dust, pollen, and mold spores.",
-        "accept_ideas": [
-          "The passage says ozone high up blocks UV light, while ozone near the surface is created by sunlight and chemicals and is unhealthy; aerosols come from burning fuels and car exhaust as well as volcanoes, sea spray, dust, pollen and spores.",
-          "Ozone aloft is a protective UV shield, ozone at ground level is a pollutant formed by sunlight-driven reactions, and aerosols arise from both anthropogenic sources (coal, oil, wood, exhaust) and natural sources (volcano ash, sea spray, dust, pollen, mold)."
-        ],
-        "require_both_parts": true,
-        "key_concepts": [
-          {
-            "label": "ozone contrast high vs low",
-            "terms": [
-              "high",
-              "upper",
-              "protect",
-              "UV",
-              "low",
-              "surface",
-              "unhealthy",
-              "harmful"
-            ]
-          },
-          {
-            "label": "human and natural aerosol sources",
-            "terms": [
-              "burn",
-              "coal",
-              "oil",
-              "wood",
-              "exhaust",
-              "cars",
-              "factory",
-              "volcano",
-              "ash",
-              "sea",
-              "salt",
-              "dust",
-              "pollen",
-              "spores"
+              "ultraviolet",
+              "uv",
+              "rays",
+              "sun"
             ]
           }
         ],
@@ -352,31 +216,183 @@
               "smoky",
               "fog"
             ],
-            "note": "Describes a type of pollution but does not address the ozone contrast or aerosol sources."
+            "note": "Smog forms near Earth's surface, whereas \"layer of protection\" refers to ozone high up in the atmosphere."
           }
         ],
         "not_required": [
-          "the video about air quality",
-          "the statement that good air quality means little pollution"
+          "ozone that forms near Earth's surface",
+          "how sunlight reacts with car chemicals"
         ],
-        "confirm": "Exactly. The passage contrasts protective high-altitude ozone with harmful ground-level ozone and lists both human and natural ways aerosols are created.",
-        "miss_explanation": "One set of sentences explains ozone’s dual role; another set lists human and natural aerosol origins."
+        "confirm": "Exactly. Calling it a \"layer of protection\" highlights how high-altitude ozone shields Earth by blocking harmful UV radiation.",
+        "miss_explanation": "The sentence right before \"layer of protection\" explains that high-up ozone blocks out most harmful UV radiation from the Sun."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — which summary correctly captures the ozone contrast and aerosol sources?",
+        "prompt": "Weigh these two readings - why is high-altitude ozone called a \"layer of protection\" in Part 3?",
         "options": [
           {
             "key": "A",
-            "text": "High-altitude ozone blocks ultraviolet radiation, while ground-level ozone forms from sunlight reacting with pollutants and is unhealthy; aerosols arise from human activities such as burning coal, oil, wood, and car exhaust, as well as natural events like volcanic ash, sea spray, dust, pollen, and mold spores."
+            "text": "It traps warm air close to Earth's surface so plants and animals stay warm."
           },
           {
             "key": "B",
-            "text": "Both types of ozone are equally harmful, and aerosols are produced only by natural events such as volcanoes, dust storms, and sea spray, with no contribution from human activities."
+            "text": "It acts like a shield that blocks harmful UV radiation so life can survive."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "The surrounding sentences state that high-up ozone blocks harmful UV radiation and keeps plants, animals, and humans alive.",
+        "why_wrong": "Part 3 explains that high-altitude ozone blocks UV radiation from the Sun, not that it traps warm air near the surface."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "In Part 3, what does \"combine\" mean in the sentence about smog, and what clue shows how it works?",
+      "watch_for": "Notice what happens to the particles and ozone after they meet, and what the result looks like.",
+      "target_clue": "When particles in the air combine with ozone, they can create smog. Smog is a type of air pollution that looks like smoky fog and makes it difficult to see and breathe.",
+      "coaching_guidance": "Accept any explanation that \"combine\" means to mix or join together, supported by one clear clue such as \"they can create smog\" or that smog looks like \"smoky fog\" (a blend of smoke/particles and fog). Do not require both clues.",
+      "grading": {
+        "core_idea": "\"Combine\" means to mix or join together, shown by the clue that particles and ozone \"create smog,\" which looks like \"smoky fog.\"",
+        "accept_ideas": [
+          "It means mix together; we can tell because together they create a new type of pollution called smog.",
+          "To combine means to join up, shown by the clue that the result looks like \"smoky fog.\"",
+          "Particles and ozone blend together to make something new, which the passage shows when they create smog."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "mix or join together",
+            "terms": [
+              "mix",
+              "join",
+              "blend",
+              "merg",
+              "unit",
+              "together"
+            ]
+          },
+          {
+            "label": "clue of creating smoky fog",
+            "terms": [
+              "creat",
+              "smog",
+              "smoky",
+              "fog",
+              "make",
+              "produc",
+              "new"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "ultraviolet",
+              "radiation",
+              "sun"
+            ],
+            "note": "UV radiation relates to high-altitude ozone, not how particles and ozone combine to create smog."
+          }
+        ],
+        "not_required": [
+          "makes it difficult to see and breathe",
+          "high-altitude ozone blocking UV rays"
+        ],
+        "confirm": "Right. \"Combine\" means to mix or join together, which is shown by particles and ozone creating smog that looks like smoky fog.",
+        "miss_explanation": "Look at the result of the action: \"they can create smog,\" which looks like a mix called \"smoky fog.\""
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings - what does \"combine\" mean in Part 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Mix or join together to produce something new, shown by creating smog."
+          },
+          {
+            "key": "B",
+            "text": "Float side by side in the sky without changing into anything else."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A reflects the passage’s description of protective high ozone, harmful low ozone, and lists both anthropogenic and natural aerosol sources.",
-        "why_wrong": "Option B misstates the passage by saying both ozone types are equally harmful and ignores human aerosol sources."
+        "why_right": "The sentence shows particles and ozone joining to \"create smog,\" a blended pollution described as \"smoky fog.\"",
+        "why_wrong": "If they merely floated side by side unchanged, they would not create a new form of air pollution like smog."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Looking across Parts 2 and 3, what does the word \"atmosphere\" mean, and which clue from the passage supports your meaning?",
+      "watch_for": "Compare where pollutants go in Part 2 with the contrast between heights in Part 3.",
+      "target_clue": "Many aerosols enter the atmosphere when we burn things like coal, oil, and wood. Other particles form when chemicals — like the exhaust from our cars — react in the air with sunlight. ... Ozone that occurs high up in Earth’s atmosphere is helpful. ... Ozone can also form near Earth’s surface.",
+      "coaching_guidance": "Accept any answer that defines \"atmosphere\" as the layer of air and gases surrounding Earth, supported by one clear clue from Parts 2 or 3 (such as particles reacting \"in the air,\" smoke entering it when fuels burn, or its contrast between \"high up\" and \"near Earth's surface\"). Do not penalize a student for giving one accurate clue rather than multiple clues.",
+      "grading": {
+        "core_idea": "\"Atmosphere\" means the layer of air and gases surrounding Earth, shown by clues like chemicals reacting \"in the air\" or ozone existing \"high up\" above Earth's surface.",
+        "accept_ideas": [
+          "It is the air surrounding Earth; Part 2 shows aerosols enter it and react in the air.",
+          "The blanket of gases around the planet, which stretches from near the surface to high up in the sky as shown in Part 3.",
+          "Earth's surrounding air, supported by the clue that gases and aerosols rise into it when we burn coal, oil, and wood."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "layer of air or gases around Earth",
+            "terms": [
+              "air",
+              "gas",
+              "gases",
+              "layer",
+              "blanket",
+              "sky",
+              "surround"
+            ]
+          },
+          {
+            "label": "supporting textual clue",
+            "terms": [
+              "enter",
+              "burn",
+              "react",
+              "high",
+              "surface",
+              "ozone",
+              "aerosol",
+              "part"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "smoky",
+              "fog",
+              "breathe"
+            ],
+            "note": "Describing smog is true to Part 3, but it does not define what the atmosphere is."
+          }
+        ],
+        "not_required": [
+          "the 60-second video about air quality",
+          "sea salt from ocean winds"
+        ],
+        "confirm": "Exactly. Clues across Parts 2 and 3 show that \"atmosphere\" refers to the layer of air and gases surrounding Earth from the surface high into the sky.",
+        "miss_explanation": "Notice how Part 2 pairs \"enter the atmosphere\" with \"in the air,\" and Part 3 contrasts \"high up in Earth's atmosphere\" with \"near Earth's surface.\""
+      },
+      "two_choices": {
+        "prompt": "Weigh these two readings - what does \"atmosphere\" mean across Parts 2 and 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Only the polluted smoke inside city factories, shown by burning coal and oil."
+          },
+          {
+            "key": "B",
+            "text": "The layer of air and gases around Earth, stretching from the surface high up."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Part 2 connects the atmosphere to reactions \"in the air,\" and Part 3 shows it extends from near Earth's surface to high up above the planet.",
+        "why_wrong": "The atmosphere is not limited to smoke inside factories; natural aerosols like sea salt and helpful high-altitude ozone are also in the atmosphere."
       }
     }
   ]

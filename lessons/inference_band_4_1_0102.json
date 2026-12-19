@@ -22,239 +22,252 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "What can you infer about the elder sister’s attitude toward her own life based on how she describes it?",
-      "watch_for": "Notice the list of comforts, clothing, food, and entertainments the elder sister mentions.",
-      "target_clue": "saying how comfortably they lived there, how well they dressed, what fine clothes her children wore, what good things they ate and drank, and how she went to the theatre, promenades, and entertainments.",
-      "coaching_guidance": "If the student points to any of the listed comforts and says the elder feels proud or confident, affirm. If they only note the items without interpreting her attitude, ask how a speaker feels when they list such benefits. If they bring up unrelated details (e.g., the younger sister’s proverb), acknowledge the detail and redirect to the elder’s boasting.",
+      "prompt": "When the elder sister visits her sister in the country, why does she list so many details about fine clothes, good food, and entertainments?",
+      "watch_for": "Pay attention to who the elder sister is talking to and what kinds of details she chooses to highlight over tea.",
+      "target_clue": "The elder was married to a tradesman in town, the younger to a peasant in the village. As the sisters sat over their tea talking, the elder began to boast of the advantages of town life: saying how comfortably they lived there, how well they dressed, what fine clothes her children wore, what good things they ate and drank, and how she went to the theatre, promenades, and entertainments.",
+      "coaching_guidance": "If the student explains that she is showing off her status or trying to prove town life is better than village life, affirm. If they only repeat the items she mentions, ask why she would bring up those luxuries in front of a sister married to a peasant. If they bring up the younger sister's reply, redirect them to the elder sister's motives.",
       "grading": {
-        "core_idea": "She feels proud and confident, viewing her town life as superior and enjoyable.",
+        "core_idea": "She wants to show off her wealth and status and make her town life look superior to her sister's village life.",
         "accept_ideas": [
-          "She is proud of her comfortable, stylish life.",
-          "She feels confident and satisfied with the comforts she lists.",
-          "She sees her town life as better and enjoys its luxuries."
+          "She is bragging to impress her sister and prove that living in town is better.",
+          "She wants to show off her comfort and higher status compared with peasant life.",
+          "She is trying to boast about her luxuries so her sister sees town life as superior."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "boasting details that reveal pride",
+            "label": "showing off superiority",
             "terms": [
-              "proud",
-              "confident",
-              "superior",
+              "show off",
+              "showing off",
+              "brag",
+              "bragging",
+              "impress",
               "status",
-              "pride",
-              "satisfied"
+              "superior",
+              "better"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "the younger sister",
               "proverb",
-              "peasant"
+              "begging their bread",
+              "safer"
             ],
-            "note": "These appear later in the passage but do not explain the elder’s attitude."
+            "note": "These come from the younger sister's response and do not explain the elder sister's motive."
           },
           {
             "terms": [
               "theatre",
               "promenades",
-              "entertainments"
+              "children"
             ],
-            "note": "These are true details of what she mentions, yet they are not the inference asked for."
+            "note": "These are real details she mentions, but listing them does not explain why she brings them up."
           }
         ],
         "not_required": [
-          "the exact list of fine clothes",
-          "the specific entertainments"
+          "the exact names of the entertainments",
+          "the detail that they sat over tea"
         ],
-        "confirm": "Right. She is proud and confident about her comfortable, stylish town life.",
-        "miss_explanation": "The passage shows she boasts about many comforts, which signals pride and a sense of superiority, not just a neutral description."
+        "confirm": "Right. She is showing off her comforts to prove her town life is superior to her sister's village life.",
+        "miss_explanation": "Because she is married to a town tradesman visiting a village peasant, boasting about luxury shows she wants to impress her sister and claim superiority."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — which one matches what the passage actually says about the elder sister’s attitude?",
+        "prompt": "Which explanation best matches why the elder sister lists all those town comforts?",
         "options": [
           {
             "key": "A",
-            "text": "She feels ashamed of her comfortable life."
+            "text": "She wants to invite her sister's children to come live with her in town."
           },
           {
             "key": "B",
-            "text": "She feels proud and confident about her comfortable, stylish life."
+            "text": "She wants to show off her wealth and prove that town life is better."
           }
         ],
         "correct_key": "B",
-        "why_right": "The text lists many comforts and pleasures, which signals pride and confidence in her town lifestyle.",
-        "why_wrong": "The passage never suggests shame; it highlights enjoyment and status."
+        "why_right": "The text says she began to boast while talking to her peasant sister, showing she wants to brag and look superior.",
+        "why_wrong": "She mentions her own children's fine clothes to boast, not to invite her sister's family to move."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "Based on the younger sister’s reply, what does she consider most important in a life?",
-      "watch_for": "Look at the younger sister’s contrast between anxiety-free living and the risk of losing wealth.",
-      "target_clue": "'I would not change my way of life for yours,' said she. 'We may live roughly, but at least we are free from anxiety. You live in better style than we do, but though you often earn more than you need, you are very likely to lose all you have. You know the proverb, \"Loss and gain are brothers twain.\" It often happens that people who are wealthy one day are begging their bread the next. Our way is safer. Though a peasant's life is not a fat one, it is a long one. We shall never grow rich, but we shall always have enough to eat.'",
-      "coaching_guidance": "If the student mentions security, freedom from anxiety, or a steady enough life, confirm. If they only repeat the proverb without linking it to her values, ask what she says about “free from anxiety” and “always have enough to eat.” If they bring up the elder’s boasting, acknowledge but steer back to the younger’s priorities.",
+      "prompt": "Why does the younger sister say that a peasant's life 'is not a fat one, it is a long one'?",
+      "watch_for": "Look at the contrast between rich people losing everything and peasants always having enough to eat.",
+      "target_clue": "It often happens that people who are wealthy one day are begging their bread the next. Our way is safer. Though a peasant's life is not a fat one, it is a long one. We shall never grow rich, but we shall always have enough to eat.",
+      "coaching_guidance": "If the student explains that peasants never get rich but stay safe and fed over time, affirm. If they take 'fat' or 'long' literally as body size or work hours, ask them to look at the next sentence about never growing rich but always having enough to eat. If they only quote the elder sister's boasts, guide them back to the younger sister's comparison.",
       "grading": {
-        "core_idea": "She values security, freedom from anxiety, and a long, steady life over wealth and luxury.",
+        "core_idea": "Peasants will never have riches or luxury, yet their steady, safer way of life lets them survive reliably.",
         "accept_ideas": [
-          "She prefers a safe, anxiety-free existence.",
-          "She values a steady, long life with enough to eat.",
-          "Security and peace are more important to her than riches."
+          "She means peasants do not get rich, but they stay safe and always have food to last.",
+          "A peasant's life has no luxury, yet it is steady and protects them from losing everything.",
+          "They will not become wealthy, but their reliable way of living keeps them going safely."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "values security and peace",
+            "label": "modest but lasting survival",
             "terms": [
-              "security",
-              "safety",
-              "peace",
-              "free from anxiety",
               "steady",
-              "enough to eat",
-              "long life"
+              "safe",
+              "safer",
+              "survive",
+              "reliable",
+              "reliably",
+              "last",
+              "protect",
+              "protects",
+              "enough"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "the elder sister",
               "theatre",
-              "fine clothes"
+              "fine clothes",
+              "tradesman"
             ],
-            "note": "These details belong to the elder’s description, not the younger’s values."
+            "note": "These details describe town life rather than explaining the younger sister's comparison."
           },
           {
             "terms": [
-              "cards",
-              "wine",
-              "women"
+              "piqued",
+              "brothers twain"
             ],
-            "note": "These appear later in part 2 and are not part of the younger’s core values in part 1."
+            "note": "These appear earlier in her reaction, but they do not explain what 'not a fat one, it is a long one' means."
           }
         ],
         "not_required": [
-          "the exact wording of the proverb",
-          "the mention of peasants"
+          "the proverb 'Loss and gain are brothers twain'",
+          "the exact phrase 'begging their bread'"
         ],
-        "confirm": "Right. She cares most about security, a life free from anxiety, and having enough to eat.",
-        "miss_explanation": "The passage emphasizes her preference for a safe, steady existence rather than wealth or luxury."
+        "confirm": "Right. She means peasants won't become rich, but their steady life keeps them safe and fed over time.",
+        "miss_explanation": "Comparing 'not a fat one' with 'never grow rich' and 'a long one' with 'safer' and 'always have enough to eat' shows she values lasting safety over luxury."
       },
       "two_choices": {
-        "prompt": "Which interpretation best fits the younger sister’s stated priorities?",
+        "prompt": "Which explanation best captures what the younger sister means by 'not a fat one, it is a long one'?",
         "options": [
           {
             "key": "A",
-            "text": "She values security, a steady life, and freedom from anxiety above wealth."
+            "text": "Peasants do not get rich, yet their steady way of life keeps them safe over time."
           },
           {
             "key": "B",
-            "text": "She values wealth and luxury above all else."
+            "text": "Peasants eat very little food, so they must work harder and longer hours each day."
           }
         ],
         "correct_key": "A",
-        "why_right": "Her speech repeatedly mentions freedom from anxiety, safety, and enough to eat, showing she prioritizes security.",
-        "why_wrong": "She never praises wealth; she actually warns that wealth can be lost."
+        "why_right": "Right after that line, she contrasts never growing rich with always having enough to eat and living safely.",
+        "why_wrong": "She is not talking about working longer hours; she is contrasting sudden loss of wealth with steady survival."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "How does the elder sister react to the younger sister’s claim about peasant life, and what can you infer about her view of that lifestyle?",
-      "watch_for": "Notice the elder’s sarcastic retort about sharing with pigs and dying on a dung heap.",
-      "target_clue": "'Enough? Yes, if you like to share with the pigs and the calves! What do you know of elegance or manners! However much your good man may slave, you will die as you are living—on a dung heap—and your children the same.'",
-      "coaching_guidance": "If the student points out the elder’s description of peasants as dirty and lacking elegance, affirm. If they only repeat the quote without interpretation, ask what the imagery (pigs, dung heap) suggests about her opinion. If they bring up earlier boasting, acknowledge but keep focus on this reaction.",
+      "prompt": "What does the elder sister imply about peasant hard work when she claims her sister's family will die 'on a dung heap'?",
+      "watch_for": "Notice what she says right before 'you will die as you are living' about her brother-in-law's labor and their children.",
+      "target_clue": "What do you know of elegance or manners! However much your good man may slave, you will die as you are living—on a dung heap—and your children the same.",
+      "coaching_guidance": "If the student recognizes she is saying that even endless hard work will never lift the family out of poverty or improve their children's lives, affirm. If they only say she thinks peasants are dirty, ask why she mentions 'However much your good man may slave' and 'your children the same.' If they jump to the younger sister's reply about temptations, redirect to the elder sister's claim.",
       "grading": {
-        "core_idea": "She portrays peasant life as grim, dirty, and lacking refinement.",
+        "core_idea": "She implies that peasant labor is hopeless because even nonstop hard work cannot lift the family or their children out of poverty.",
         "accept_ideas": [
-          "She thinks peasant life is coarse and unsanitary.",
-          "She suggests it lacks elegance and leads to hardship.",
-          "She describes it as living on a dung heap."
+          "She believes that no matter how hard the husband works, the family will stay poor forever.",
+          "She thinks peasant work cannot improve their social standing or give their children a better life.",
+          "She is claiming their hard labor is useless because nothing will change for them or their kids."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "negative view of peasant life",
+            "label": "hard work cannot change their poverty",
             "terms": [
-              "dirty",
-              "dung heap",
-              "coarse",
-              "lacks elegance",
-              "grim",
-              "hardship"
+              "hopeless",
+              "useless",
+              "poverty",
+              "escape",
+              "improve",
+              "better",
+              "nothing",
+              "forever",
+              "trapped"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "the younger sister",
-              "proverb",
-              "brothers twain"
+              "pigs",
+              "calves"
             ],
-            "note": "These appear earlier and are not part of the elder’s reaction in part 2."
+            "note": "These details show her disgust with farm life, but they do not explain what she implies about hard work."
           },
           {
             "terms": [
-              "the oven",
-              "Pahóm"
+              "cards",
+              "wine",
+              "women"
             ],
-            "note": "These are from the next sentence and do not explain the elder’s attitude."
+            "note": "These come from the younger sister's warning later in part 2."
           }
         ],
         "not_required": [
-          "the exact phrase \"share with the pigs and the calves\""
+          "the phrase 'elegance or manners'",
+          "the specific mention of pigs and calves"
         ],
-        "confirm": "Right. She paints peasant life as dirty and lacking refinement.",
-        "miss_explanation": "Her sarcastic language about pigs, dung, and lack of manners signals a negative view of the peasant lifestyle."
+        "confirm": "Right. She implies that no matter how hard peasants work, they and their children are trapped in poverty.",
+        "miss_explanation": "Saying that even if her husband slaves away, both parents and children will die the same way implies their hard work cannot change their future."
       },
       "two_choices": {
-        "prompt": "Which reading matches the elder sister’s attitude toward peasant life?",
+        "prompt": "Which inference best matches what the elder sister implies about peasant hard work?",
         "options": [
           {
             "key": "A",
-            "text": "She portrays peasant life as grim and lacking refinement."
+            "text": "Even nonstop hard work will never lift a peasant family or their children out of poverty."
           },
           {
             "key": "B",
-            "text": "She praises peasant life as noble and pure."
+            "text": "Peasant farmers struggle only because they refuse to work as steadily as tradesmen in town."
           }
         ],
         "correct_key": "A",
-        "why_right": "The quote uses images of pigs, dung, and a lack of elegance, indicating a negative view.",
-        "why_wrong": "The passage never praises peasant life; it contains sarcasm and criticism."
+        "why_right": "Saying 'However much your good man may slave' followed by 'you will die as you are living' implies their labor cannot change their condition.",
+        "why_wrong": "She actually admits her brother-in-law may 'slave' at work, so she is not claiming peasants are lazy."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "What might Pahóm’s quiet presence on the oven suggest about his role in the sisters’ conversation?",
-      "watch_for": "Observe that Pahóm is described as “lying on the top of the oven” and “listened to the women's chatter.”",
+      "prompt": "Even though Pahóm is called 'the master of the house,' he stays on top of the oven and says nothing. What can you infer from the fact that he 'listened to the women's chatter'?",
+      "watch_for": "Think about the contrast between his role in the household and how he responds while the sisters argue.",
       "target_clue": "Pahóm, the master of the house, was lying on the top of the oven, and he listened to the women's chatter.",
-      "coaching_guidance": "If the student says he is silently observing or weighing the arguments, confirm. If they claim he is actively intervening, ask where the text shows any spoken response. If they mention the oven’s heat, acknowledge but redirect to his listening.",
+      "coaching_guidance": "If the student says he is staying out of the argument on purpose while quietly taking in what both sisters say, affirm. If they claim he is ignoring them or asleep, point back to the verb 'listened.' If they bring up earlier insults without connecting them to his silence, ask why a household leader might stay quiet.",
       "grading": {
-        "core_idea": "His silent listening indicates he is a quiet observer, possibly forming his own judgment.",
+        "core_idea": "Although he leads the household, he chooses to stay out of the argument while quietly paying attention to both sisters' ideas.",
         "accept_ideas": [
-          "He is watching the debate without speaking.",
-          "He is quietly taking in both sides.",
-          "He may be preparing to act later based on what he hears."
+          "He does not take sides right away, but he is carefully hearing what both women say.",
+          "Even as the head of the home, he keeps quiet and takes in their debate without interrupting.",
+          "He lets the sisters argue without stepping in while paying close attention to their points."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "silent observer role",
+            "label": "staying out while paying attention",
             "terms": [
-              "listening",
-              "silent",
-              "observing",
-              "watching",
-              "quiet"
+              "paying attention",
+              "close attention",
+              "taking in",
+              "takes in",
+              "hearing",
+              "stay out",
+              "not take sides",
+              "without interrupting",
+              "without stepping in",
+              "observing"
             ]
           }
         ],
@@ -262,129 +275,130 @@
           {
             "terms": [
               "the oven",
-              "heat",
-              "cooking"
+              "lying"
             ],
-            "note": "These are true details about where he is, but they do not explain his role in the conversation."
+            "note": "These describe where he is resting, not what his quiet listening suggests."
           },
           {
             "terms": [
-              "the younger sister",
-              "proverb"
+              "dung heap",
+              "rough and coarse"
             ],
-            "note": "These appear elsewhere and are unrelated to Pahóm’s behavior."
+            "note": "These are details from the sisters' speeches rather than Pahóm's behavior."
           }
         ],
         "not_required": [
-          "the exact position on the oven"
+          "why he was on top of the oven",
+          "what Pahóm might do next in the story"
         ],
-        "confirm": "Right. He is quietly observing, likely forming his own opinion.",
-        "miss_explanation": "The passage says he “listened” while lying on the oven, which shows a silent, observant stance."
+        "confirm": "Right. He stays out of the argument on purpose while quietly taking in what both sisters say.",
+        "miss_explanation": "Calling him 'the master of the house' who 'listened' shows he is not asleep or ignoring them - he is quietly taking in their debate without jumping in."
       },
       "two_choices": {
-        "prompt": "Which interpretation best fits Pahóm’s behavior?",
+        "prompt": "Which interpretation best fits Pahóm's silence at the end of the passage?",
         "options": [
           {
             "key": "A",
-            "text": "He is quietly observing, possibly forming his own opinion."
+            "text": "He thinks the sisters' argument is silly gossip and is ignoring everything they say about wealth."
           },
           {
             "key": "B",
-            "text": "He is actively arguing with the sisters."
+            "text": "Although he leads the household, he stays out of the argument while paying attention to their ideas."
           }
         ],
-        "correct_key": "A",
-        "why_right": "The text explicitly says he listened, indicating a silent observer.",
-        "why_wrong": "There is no indication he speaks or argues; he is only described as listening."
+        "correct_key": "B",
+        "why_right": "The narrator specifically notes both his authority as 'master of the house' and that he 'listened,' showing silent attention rather than dismissal.",
+        "why_wrong": "The text explicitly says he 'listened,' which shows he is paying attention rather than ignoring the conversation."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Considering both sisters’ arguments and Pahóm’s quiet attention, what inference can you draw about the story’s underlying message regarding wealth and security?",
-      "watch_for": "Connect the elder’s boast of luxury, the younger’s proverb about loss and gain, and Pahóm’s silent listening as a hint toward a moral judgment.",
-      "target_clue": "saying how comfortably they lived there, how well they dressed, what fine clothes her children wore, what good things they ate and drank, and how she went to the theatre, promenades, and entertainments. ... \"Loss and gain are brothers twain.\" ... Pahóm, the master of the house, was lying on the top of the oven, and he listened to the women's chatter.",
-      "coaching_guidance": "If the student says the passage suggests modest, secure living is wiser than chasing wealth, affirm. If they claim the story endorses wealth as the safest path, point back to the proverb and the younger’s emphasis on anxiety-free life. Encourage them to cite at least two different parts of the text.",
+      "prompt": "Looking across the whole passage, what overall lesson does the sisters' debate suggest about chasing riches versus living modestly?",
+      "watch_for": "Compare what the younger sister says can happen to town earnings and husbands with what she says about peasant life.",
+      "target_clue": "We may live roughly, but at least we are free from anxiety. You live in better style than we do, but though you often earn more than you need, you are very likely to lose all you have. ... Our way is safer. ... But you, in your towns, are surrounded by temptations; to-day all may be right, but to-morrow the Evil One may tempt your husband with cards, wine, or women, and all will go to ruin.",
+      "coaching_guidance": "Ask the student to explain BOTH sides of the lesson: why chasing extra wealth is risky and why a modest life is better. If they only mention one side (for example, only saying town temptations cause ruin), prompt them to add what the passage says about peasant safety and freedom from anxiety.",
       "grading": {
-        "core_idea": "The passage implies that a modest, secure life is wiser than the risky pursuit of wealth.",
+        "core_idea": "Extra wealth can easily be lost or lead to ruin, so a simple, steady life free from worry is safer and wiser.",
         "accept_ideas": [
-          "It suggests that wealth can be lost quickly, while security brings lasting peace.",
-          "The story favors a steady, anxiety-free existence over flashy riches.",
-          "Through the proverb and the sisters’ debate, the moral leans toward valuing security."
+          "Town money brings temptation and risk, while a plain life gives lasting safety and peace of mind.",
+          "Pursuing riches can end in loss and ruin, whereas living simply keeps a family secure without anxiety.",
+          "Wealth is unstable, so having just enough with security is better."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "wealth is risky and can be lost",
+            "label": "riches bring risk or ruin",
             "terms": [
               "wealth",
-              "gain",
+              "money",
+              "rich",
+              "lose",
               "loss",
               "risk",
               "risky",
               "ruin",
+              "temptation",
               "temptations",
-              "cards",
-              "wine",
-              "women"
+              "unstable"
             ]
           },
           {
-            "label": "security and modest living are valued",
+            "label": "modest living brings safety and peace",
             "terms": [
-              "security",
-              "secure",
-              "free from anxiety",
-              "enough to eat",
-              "long life",
-              "steady",
               "safe",
-              "modest",
-              "wiser"
+              "safer",
+              "safety",
+              "secure",
+              "security",
+              "steady",
+              "anxiety",
+              "worry",
+              "peace",
+              "peace of mind"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "the oven",
-              "Pahóm",
-              "lying"
+              "theatre",
+              "promenades",
+              "fine clothes"
             ],
-            "note": "These describe his position but do not convey the moral about wealth versus security."
+            "note": "These are examples of town luxuries, not the overall lesson about risk and security."
           },
           {
             "terms": [
-              "theatre",
-              "promenades",
-              "entertainments"
+              "oven",
+              "Pahóm"
             ],
-            "note": "These are examples of luxury, not the inferred lesson."
+            "note": "This describes where Pahóm is sitting, not the message about wealth and safety."
           }
         ],
         "not_required": [
-          "the exact wording of the proverb",
-          "the specific mention of cards or wine"
+          "the proverb 'Loss and gain are brothers twain'",
+          "the exact list of cards, wine, and women"
         ],
-        "confirm": "Right. The story leans toward the idea that a modest, secure life is wiser than chasing risky wealth.",
-        "miss_explanation": "By juxtaposing the elder’s boast, the younger’s proverb about loss and gain, and Pahóm’s silent listening, the passage signals that security and steadiness are preferable to fleeting riches."
+        "confirm": "Right. The passage suggests that chasing extra wealth brings risk and temptation, while a modest life offers lasting safety and peace.",
+        "miss_explanation": "Both parts of the younger sister's argument work together: town wealth can be lost to temptations and ruin, whereas a plain life provides steady safety free from anxiety."
       },
       "two_choices": {
-        "prompt": "Which inference aligns with the overall message of the passage?",
+        "prompt": "Which statement best captures the overall lesson suggested by the sisters' debate?",
         "options": [
           {
             "key": "A",
-            "text": "A modest, secure life is wiser than the risky pursuit of wealth."
+            "text": "Extra money can quickly bring loss or ruin, so a steady life free from worry is wiser."
           },
           {
             "key": "B",
-            "text": "Wealth guarantees happiness and security always."
+            "text": "Town comforts are worth the danger because peasant families work hard without ever enjoying luxuries."
           }
         ],
         "correct_key": "A",
-        "why_right": "The proverb about loss and gain, the younger’s emphasis on anxiety-free living, and the elder’s risky temptations all point to security being preferable.",
-        "why_wrong": "The passage shows wealth can be lost and highlights anxiety-free security, not that wealth guarantees happiness."
+        "why_right": "The passage highlights how easily town wealth can be lost to temptation, while peasant life stays safer and free from anxiety.",
+        "why_wrong": "The younger sister warns that town luxuries can lead to total ruin, not that they are worth the risk."
       }
     }
   ]

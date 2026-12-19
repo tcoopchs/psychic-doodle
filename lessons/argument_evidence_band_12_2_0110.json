@@ -23,32 +23,39 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "What two reasons does Tacitus give for the impairment of historical truth in his opening paragraph?",
-      "watch_for": "Look for the two separate causes listed after he says “the truthfulness of history was impaired”.",
-      "target_clue": "through men's ignorance of public affairs, which were now wholly strange to them, then, through their passion for flattery, or, on the other hand, their hatred of their masters.",
-      "coaching_guidance": "If a response mentions only one of the reasons, acknowledge it and ask the student to find the other cause in the same sentence.",
+      "prompt": "How does Tacitus explain his claim that centering all power in one man after Actium impaired the truthfulness of history - what two types of corruption in writers does he identify?",
+      "watch_for": "Notice what Tacitus says happened to historical writing right after authority shifted to a single ruler.",
+      "target_clue": "After the conflict at Actium, and when it became essential to peace, that all power should be centered in one man, these great intellects passed away. Then too the truthfulness of history was impaired in many ways; at first, through men's ignorance of public affairs, which were now wholly strange to them, then, through their passion for flattery, or, on the other hand, their hatred of their masters.",
+      "coaching_guidance": "If a student mentions only the loss of familiarity with public affairs or only the bias toward rulers (flattery or hatred), validate that part and ask them to locate the second cause in the same sentence.",
       "grading": {
-        "core_idea": "Tacitus says history is impaired first by ignorance of public affairs and then by either flattery or hatred of masters.",
+        "core_idea": "Tacitus argues that autocratic rule made citizens ignorant of public affairs and pushed writers into distorting history out of flattery or hatred toward their rulers.",
         "accept_ideas": [
-          "He blames ignorance of public affairs and the writers’ passion for flattery or hatred of their masters for corrupting history.",
-          "The passage notes that men’s ignorance of public affairs and their flattery or hatred of masters damage truthful history."
+          "Once one ruler held all power, people no longer understood public affairs, and historians wrote dishonestly either to flatter their masters or out of spite toward them.",
+          "He links the loss of truthful history to unfamiliarity with politics and to writers acting from servile praise or bitter hostility against rulers."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "first cause - ignorance of public affairs",
+            "label": "unfamiliarity with public affairs",
             "terms": [
+              "ignorant",
               "ignorance",
-              "public",
-              "affairs"
+              "understood",
+              "unfamiliar",
+              "unfamiliarity",
+              "public affairs",
+              "politics"
             ]
           },
           {
-            "label": "second cause - flattery or hatred",
+            "label": "bias through flattery or hostility",
             "terms": [
               "flattery",
+              "flatter",
+              "praise",
               "hatred",
-              "masters"
+              "spite",
+              "hostility"
             ]
           }
         ],
@@ -61,140 +68,140 @@
               "Titus",
               "Vinius"
             ],
-            "note": "Names of political figures appear in part_1 but do not answer the question about why history is impaired."
+            "note": "These names establish when Tacitus's history begins in Part 1, not how one-man rule corrupted historical writing."
           }
         ],
         "not_required": [
-          "The mention that the author knew nothing of Galba, Otho, or Vitellius.",
-          "The statement about his own elevation by Vespasian, Titus, and Domitian."
+          "Tacitus's own political advancement under Vespasian, Titus, and Domitian.",
+          "His plan to write about Nerva and Trajan in his old age."
         ],
-        "confirm": "You identified both the ignorance of public affairs and the writers’ flattery or hatred of their masters as the reasons history is impaired.",
-        "miss_explanation": "Tacitus says the truthfulness of history was impaired first by men’s ignorance of public affairs, then by their passion for flattery or hatred of their masters."
+        "confirm": "You connected Tacitus's claim about one-man rule to both causes he identifies: unfamiliarity with public affairs and bias through flattery or hatred.",
+        "miss_explanation": "Tacitus explains that after power was centered in one man, historical truth suffered first from ignorance of public affairs and then from writers' flattery or hatred of their rulers."
       },
       "two_choices": {
-        "prompt": "Which statement accurately captures both reasons Tacitus gives for the corruption of historical truth?",
+        "prompt": "Which statement best captures how Tacitus supports his claim that one-man rule damaged historical truth?",
         "options": [
           {
             "key": "A",
-            "text": "History is corrupted because writers are too busy recording battles and because the empire has too many governors."
+            "text": "Writers lost interest in Rome's earlier 820-year history and refused to record events from the reigns of Galba, Otho, and Vitellius."
           },
           {
             "key": "B",
-            "text": "History is impaired first by men’s ignorance of public affairs and then by their passion for flattery or hatred of their masters."
+            "text": "Citizens grew ignorant of public affairs under one-man rule, and writers distorted the record through either flattery or hatred of their rulers."
           }
         ],
         "correct_key": "B",
-        "why_right": "Choice B names both the ignorance of public affairs and the flattery/hatred motive, matching the passage.",
-        "why_wrong": "Choice A invents reasons (recording battles, many governors) that are not mentioned as causes of historical corruption."
+        "why_right": "Choice B identifies both mechanisms Tacitus cites after Actium: ignorance of public affairs and bias driven by flattery or hatred.",
+        "why_wrong": "Choice A misuses names and time spans from Part 1; earlier authors covered the 820 years well, and Tacitus never says writers refused to cover Galba, Otho, or Vitellius."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "Describe the specific disasters that Tacitus says struck Italy, especially concerning Rome and the surrounding plains.",
-      "watch_for": "Find the clause that lists the swallowed cities, the burning of Rome, and the fate of its temples and Capitol.",
-      "target_clue": "cities in Campania's richest plains were swallowed up and overwhelmed; Rome was wasted by conflagrations, its oldest temples consumed, and the Capitol itself fired by the hands of citizens.",
-      "coaching_guidance": "If a student mentions only the swallowed cities or only the burning of Rome, prompt them to locate the other details within the same sentence.",
+      "prompt": "Tacitus claims that inside Rome there were 'yet worse horrors' than foreign wars or burning cities. What evidence of social and political breakdown does he give to justify calling peacetime life in the capital worse?",
+      "watch_for": "Look past the list of military battles and fires to see what happened to virtue, public office, and personal loyalty inside the city.",
+      "target_clue": "In the capital there were yet worse horrors. Nobility, wealth, the refusal or the acceptance of office, were grounds for accusation, and virtue ensured destruction. ... Slaves were bribed to turn against their masters, and freedmen to betray their patrons; and those who had not an enemy were destroyed by friends.",
+      "coaching_guidance": "Guide the student to look at the final sentences of Part 2 and ask how rewards for informers, attacks on virtue, or betrayals within households support the claim that life in the capital was worse than war.",
       "grading": {
-        "core_idea": "Italy suffered disasters including cities in Campania being swallowed, Rome being wasted by fire, its oldest temples consumed, and the Capitol set ablaze by citizens.",
+        "core_idea": "He shows that civic life inverted into terror and betrayal: wealth, status, holding or refusing office invited accusations, virtue ensured destruction, and enslaved people, freedmen, and friends betrayed those closest to them.",
         "accept_ideas": [
-          "Tacitus notes that cities in Campania were swallowed, Rome was burned, its ancient temples were consumed, and the Capitol was set on fire by the people.",
-          "The passage describes Campanian cities being overwhelmed, Rome devastated by conflagrations, temples destroyed, and the Capitol ignited by citizens."
+          "Tacitus supports his claim by describing how nobility and virtue became deadly liabilities under informers and how household and social bonds collapsed as slaves, freedmen, and friends turned traitor.",
+          "He points to the inversion of justice and loyalty in Rome, where innocent or virtuous citizens faced ruin on fabricated charges and people were destroyed even by their own friends and dependents."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "disasters in Campania",
+            "label": "evidence of civic inversion and betrayal",
             "terms": [
-              "Campania",
-              "swallowed",
-              "overwhelmed"
-            ]
-          },
-          {
-            "label": "Rome’s destruction",
-            "terms": [
-              "Rome",
-              "wasted",
-              "conflagrations",
-              "temples",
-              "consumed",
-              "Capitol",
-              "fired"
+              "virtue",
+              "virtuous",
+              "accusation",
+              "accusations",
+              "charges",
+              "destruction",
+              "ruin",
+              "betrayed",
+              "betrayal",
+              "traitor",
+              "informers",
+              "friends"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Four emperors perished by the sword",
-              "civil wars",
-              "foreign enemies"
+              "Campania",
+              "swallowed",
+              "conflagrations",
+              "Capitol"
             ],
-            "note": "These broader war details are in part_2 but do not describe the specific Italian disasters asked for."
+            "note": "These are real disasters from Part 2, but they precede the specific evidence Tacitus gives for 'yet worse horrors' in civic life."
           }
         ],
         "not_required": [
-          "The mention of disturbances in Illyricum and the Suevi and Sarmatae rising against Rome.",
-          "The description of the sea being crowded with exiles."
+          "The names of foreign tribes such as the Suevi, Sarmatae, or Dacians.",
+          "The specific count of four emperors dying by the sword and three civil wars."
         ],
-        "confirm": "You identified both the Campanian cities being swallowed and the multiple ways Rome itself was devastated—fire, temple consumption, and the Capitol’s burning.",
-        "miss_explanation": "Tacitus reports that cities in Campania's richest plains were swallowed up and overwhelmed; Rome was wasted by conflagrations, its oldest temples consumed, and the Capitol itself fired by the hands of citizens."
+        "confirm": "You pinpointed the social and political evidence Tacitus uses: virtue and status invited ruin, and loyalty collapsed as dependents and friends betrayed each other.",
+        "miss_explanation": "To prove Rome held 'yet worse horrors,' Tacitus cites accusations targeting nobility, wealth, and virtue, informers seizing offices as spoils, and betrayals by enslaved people, freedmen, and friends."
       },
       "two_choices": {
-        "prompt": "Which answer correctly lists the Italian calamities Tacitus highlights?",
+        "prompt": "Which option accurately explains the evidence Tacitus uses to support his claim about 'yet worse horrors' inside Rome?",
         "options": [
           {
             "key": "A",
-            "text": "Cities in Campania were swallowed, Rome was burned, its temples were destroyed, and the Capitol was set on fire by citizens."
+            "text": "He shows that basic civic standards and personal loyalties inverted: virtue brought ruin, holding or refusing office invited charges, and enslaved people, freedmen, and friends betrayed those closest to them."
           },
           {
             "key": "B",
-            "text": "Italy suffered only a shortage of grain and a series of minor earthquakes that left the countryside untouched."
+            "text": "He argues that the capital suffered worse military losses than the frontier because foreign tribes from Illyricum, Gaul, and Britain attacked Rome's oldest temples directly."
           }
         ],
         "correct_key": "A",
-        "why_right": "Choice A directly mirrors the passage’s description of the swallowed cities, Rome’s conflagrations, temple consumption, and the Capitol fire.",
-        "why_wrong": "Choice B invents problems (grain shortage, minor earthquakes) that are not mentioned in the excerpt."
+        "why_right": "Choice A captures the moral and political breakdown Tacitus cites—punishing virtue and turning households and friendships into traps.",
+        "why_wrong": "Choice B misreads the frontier disturbances in Part 2; foreign tribes did not burn Rome's temples, and the 'worse horrors' refer to internal terror and betrayal."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "Even amid the horrors, Tacitus lists several examples of virtue. What are three distinct groups he mentions that display such virtue?",
-      "watch_for": "Locate the series of clauses that begin with “Mothers accompanied…”, “wives followed…”, and continue with other virtuous actors.",
-      "target_clue": "Mothers accompanied the flight of their sons; wives followed their husbands into exile; there were brave kinsmen and faithful sons in law; there were slaves whose fidelity defied even torture; there were illustrious men driven to the last necessity, and enduring it with fortitude; there were closing scenes that equalled the famous deaths of antiquity.",
-      "coaching_guidance": "If a response lists only one group (e.g., mothers) ask the student to find at least two additional groups within the same passage.",
+      "prompt": "After emphasizing betrayal and corruption in Part 2, what qualifying claim does Tacitus make at the start of Part 3, and what evidence does he cite to keep his portrait of the era from seeming wholly one-sided?",
+      "watch_for": "Notice the contrast word that opens Part 3 and how the examples that follow answer the betrayals described earlier.",
+      "target_clue": "Yet the age was not so barren in noble qualities, as not also to exhibit examples of virtue. Mothers accompanied the flight of their sons; wives followed their husbands into exile; there were brave kinsmen and faithful sons in law; there were slaves whose fidelity defied even torture; there were illustrious men driven to the last necessity, and enduring it with fortitude; there were closing scenes that equalled the famous deaths of antiquity.",
+      "coaching_guidance": "If a student names only the qualifying claim or only the examples of virtue, prompt them to pair the opening claim with concrete examples Tacitus offers as counter-evidence.",
       "grading": {
-        "core_idea": "Tacitus cites mothers, wives, brave kinsmen/faithful sons-in-law, faithful slaves, illustrious men with fortitude, and heroic closing scenes as examples of virtue.",
+        "core_idea": "Tacitus qualifies his bleak portrait by claiming the era was not barren of noble qualities, citing loyal mothers, wives, and relatives, enslaved people faithful under torture, and prominent men facing death with fortitude.",
         "accept_ideas": [
-          "He mentions mothers, wives, brave kinsmen, faithful sons-in-law, slaves who endure torture, and illustrious men who show fortitude.",
-          "The passage lists mothers, wives, courageous relatives, loyal slaves, and noble men who face death with fortitude as virtuous examples."
+          "He concedes that the age still displayed virtue, supporting this with examples of families sharing exile, slaves staying loyal despite torture, and noble citizens enduring death bravely.",
+          "Rather than depicting total moral ruin, he argues the period produced courageous acts, pointing to devoted relatives, faithful enslaved people, and illustrious figures showing fortitude in their final moments."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "family members showing virtue",
+            "label": "qualifying claim about remaining virtue",
             "terms": [
-              "mothers",
-              "wives",
-              "kinsmen",
-              "sons",
-              "law"
+              "noble",
+              "virtue",
+              "courageous"
             ]
           },
           {
-            "label": "other virtuous actors",
+            "label": "concrete examples of loyalty and fortitude",
             "terms": [
-              "slaves",
-              "fidelity",
+              "loyal",
+              "loyalty",
+              "devoted",
+              "faithful",
               "torture",
-              "illustrious",
               "fortitude",
-              "closing",
-              "scenes"
+              "bravely",
+              "mothers",
+              "wives",
+              "slaves",
+              "enslaved"
             ]
           }
         ],
@@ -203,178 +210,178 @@
             "terms": [
               "prodigies in heaven",
               "thunder",
-              "intimations of the future"
+              "gods"
             ],
-            "note": "These supernatural details appear later in part_3 but are not examples of human virtue."
+            "note": "The omens and remarks about the gods appear after the examples of human virtue and do not qualify Part 2's moral portrait."
           }
         ],
         "not_required": [
-          "The claim that the gods take no thought for our happiness.",
-          "The statement that the age was not barren in noble qualities."
+          "Naming every single virtuous group in Tacitus's list.",
+          "The later discussion of heavenly omens and thunder."
         ],
-        "confirm": "You identified multiple groups—mothers, wives, brave relatives, faithful slaves, and illustrious men with fortitude—as the virtuous examples Tacitus highlights.",
-        "miss_explanation": "Tacitus lists mothers, wives, brave kinsmen and faithful sons-in-law, slaves whose fidelity defied torture, illustrious men with fortitude, and closing scenes equal to famous deaths as examples of virtue."
+        "confirm": "You identified both Tacitus's qualifying claim that the age still held noble qualities and the concrete examples of loyalty and fortitude he uses to support it.",
+        "miss_explanation": "Tacitus qualifies his dark account by stating the age was not barren of noble qualities, then cites devoted mothers, wives, and relatives, enslaved people loyal under torture, and men enduring death with fortitude."
       },
       "two_choices": {
-        "prompt": "Which selection best reflects the range of virtuous examples Tacitus provides?",
+        "prompt": "Which statement best captures how Tacitus qualifies his portrayal of the era at the beginning of Part 3?",
         "options": [
           {
             "key": "A",
-            "text": "Mothers, wives, brave kinsmen, faithful slaves, and illustrious men who endure with fortitude."
+            "text": "He shifts from criticizing Rome to claiming that thunder and heavenly omens proved the gods were rewarding families who endured exile."
           },
           {
             "key": "B",
-            "text": "Only the soldiers who won battles and the senators who passed laws are praised for virtue."
+            "text": "He concedes that the era still produced virtue, citing loyal mothers, wives, relatives, enslaved people faithful under torture, and men facing death with fortitude."
           }
         ],
-        "correct_key": "A",
-        "why_right": "Choice A includes the families, slaves, and noble men that Tacitus explicitly names as virtuous.",
-        "why_wrong": "Choice B invents a focus on soldiers and senators that the passage does not mention as examples of virtue."
+        "correct_key": "B",
+        "why_right": "Choice B pairs Tacitus's qualifying claim about remaining virtue with the specific counter-examples of loyalty and courage he provides.",
+        "why_wrong": "Choice A mixes up details from Part 3; Tacitus says calamities and omens showed the gods cared only for punishment, not reward."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "What claim does Tacitus make about the gods’ attitude toward the Roman people’s suffering?",
-      "watch_for": "Find the sentence that begins with “Never surely did more terrible calamities…”.",
-      "target_clue": "Never surely did more terrible calamities of the Roman People, or evidence more conclusive, prove that the gods take no thought for our happiness, but only for our punishment.",
-      "coaching_guidance": "If a student mentions only the gods’ indifference or only the idea of punishment, prompt them to include both elements of the claim.",
+      "prompt": "In the second paragraph of Part 3, why does Tacitus argue he must survey conditions in Rome, the armies, and the provinces before narrating events - what weakness of simply reporting outcomes does he say this corrects?",
+      "watch_for": "Look at the contrast Tacitus draws between how events appear when listed on their own and what a wide survey reveals.",
+      "target_clue": "I think it proper, however, before I commence my purposed work, to pass under review the condition of the capital, the temper of the armies, the attitude of the provinces, and the elements of weakness and strength which existed throughout the whole empire, that so we may become acquainted, not only with the vicissitudes and the issues of events, which are often matters of chance, but also with their relations and their causes.",
+      "coaching_guidance": "Direct the student to the end of that sentence ('that so we may become acquainted...') and ask how surveying empire-wide conditions changes a reader's understanding compared to just seeing outcomes.",
       "grading": {
-        "core_idea": "Tacitus claims that the gods do not care about Roman happiness and are concerned only with punishing them.",
+        "core_idea": "He explains that merely reporting outcomes makes events look like random chance, whereas reviewing conditions across the empire reveals how events connect and what caused them.",
         "accept_ideas": [
-          "He says the gods take no thought for our happiness, only for our punishment.",
-          "The passage asserts that the gods are indifferent to our well-being and focus solely on punishing us."
+          "Tacitus wants readers to understand the underlying causes and relationships behind historical events rather than seeing outcomes as matters of luck or chance.",
+          "By examining the capital, military, and provinces first, he avoids reducing history to accidental outcomes and instead uncovers structural causes."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "gods’ lack of concern for happiness",
+            "label": "revealing causes rather than mere chance",
             "terms": [
-              "gods",
-              "no thought",
-              "happiness"
-            ]
-          },
-          {
-            "label": "gods’ focus on punishment",
-            "terms": [
-              "punishment",
-              "only"
+              "chance",
+              "luck",
+              "accidental",
+              "random",
+              "cause",
+              "causes",
+              "caused",
+              "connect",
+              "connections",
+              "relationships"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "prodigies in heaven",
-              "thunder",
-              "intimations"
+              "Senators",
+              "Equestrian",
+              "populace"
             ],
-            "note": "These are omens, not statements about the gods’ attitude toward human happiness."
+            "note": "The reactions of Roman classes illustrate the condition of the capital afterward, rather than explaining his methodological reason for the survey."
           }
         ],
         "not_required": [
-          "The earlier mention that the age was not barren in noble qualities.",
-          "The description of the disasters that struck Italy."
+          "Listing the reactions of specific Roman social classes after Nero's death.",
+          "The specific detail that the new emperor was absent from Rome."
         ],
-        "confirm": "You captured both parts of Tacitus’s claim: the gods ignore our happiness and care only about punishing us.",
-        "miss_explanation": "Tacitus states that the gods take no thought for our happiness, but only for our punishment."
+        "confirm": "You explained Tacitus's reasoning: simply listing outcomes makes history seem like chance, while reviewing wider conditions uncovers relations and causes.",
+        "miss_explanation": "Tacitus argues that reviewing the capital, armies, and provinces prevents readers from seeing outcomes merely as matters of chance and reveals the relations and causes behind events."
       },
       "two_choices": {
-        "prompt": "Which sentence correctly reflects Tacitus’s view of the gods in the passage?",
+        "prompt": "Which answer best explains Tacitus's justification for surveying Rome, the armies, and the provinces before starting his narrative?",
         "options": [
           {
             "key": "A",
-            "text": "The gods take no thought for our happiness, but only for our punishment."
+            "text": "Merely narrating outcomes makes history look like random chance, whereas reviewing conditions across Rome, the armies, and the provinces reveals the connections and causes behind events."
           },
           {
             "key": "B",
-            "text": "The gods protect the Roman people and ensure their prosperity during times of war."
+            "text": "Listing events in chronological order would insult the Senators and equestrians, so he reviews the provinces first to celebrate Rome's joy over Nero's death."
           }
         ],
         "correct_key": "A",
-        "why_right": "Choice A repeats the exact claim made by Tacitus about the gods’ indifference to happiness and focus on punishment.",
-        "why_wrong": "Choice B contradicts the passage, which says the gods do not think of our happiness."
+        "why_right": "Choice A accurately states the methodological contrast Tacitus draws between outcomes ('matters of chance') and underlying 'relations and their causes.'",
+        "why_wrong": "Choice B invents a motive about insulting Senators and celebrating Nero's death that does not match Tacitus's analytical purpose."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Summarize Tacitus’s overall argument about how the centralization of power after Actium has led both to corrupted historical truth and to the widespread calamities described later in the passage.",
-      "watch_for": "Combine the passage’s discussion of power being centered in one man and the resulting loss of truthful history with the later catalog of disasters across the empire.",
-      "target_clue": "After the conflict at Actium, and when it became essential to peace, that all power should be centered in one man, these great intellects passed away. Then too the truthfulness of history was impaired in many ways; at first, through men's ignorance of public affairs, which were now wholly strange to them, then, through their passion for flattery, or, on the other hand, their hatred of their masters. ... Four emperors perished by the sword. ... Italy was prostrated by disasters either entirely novel, or that recurred only after a long succession of ages; cities in Campania's richest plains were swallowed up and overwhelmed; Rome was wasted by conflagrations, its oldest temples consumed, and the Capitol itself fired by the hands of citizens.",
-      "coaching_guidance": "If a student mentions only the political claim or only the list of disasters, acknowledge that part and ask them to add the missing component from the other excerpt.",
+      "prompt": "In Part 1, Tacitus concedes that centering power in one ruler after Actium became 'essential to peace.' How does his analysis of Nero's death in Part 3 expose the limits of that arrangement as evidence of true stability?",
+      "watch_for": "Compare why one-man rule was adopted in Part 1 with the 'secret of the empire' revealed across Rome and the legions in Part 3.",
+      "target_clue": "After the conflict at Actium, and when it became essential to peace, that all power should be centered in one man, these great intellects passed away. ... Welcome as the death of Nero had been in the first burst of joy, yet it had not only roused various emotions in Rome, among the Senators, the people, or the soldiery of the capital, it had also excited all the legions and their generals; for now had been divulged that secret of the empire, that emperors could be made elsewhere than at Rome.",
+      "coaching_guidance": "If a student summarizes only Part 1 or only Part 3, ask them to connect Part 1's rationale for monarchy with what Nero's death revealed about how armies outside Rome could now claim power.",
       "grading": {
-        "core_idea": "Tacitus argues that after Actium power was concentrated in a single ruler, which caused the loss of knowledgeable writers and introduced flattery and hatred, leading to a corrupted historical record; this political decay is reflected in the massive disasters that later ravaged Italy and the empire.",
+        "core_idea": "Although Part 1 notes that one-man rule seemed necessary for peace, Part 3 shows Nero's death exposed a fatal weakness: once legions learned emperors could be made outside Rome, armies and factions across the empire became destabilized.",
         "accept_ideas": [
-          "He says that centralizing power after Actium ruined truthful history through ignorance, flattery, and hatred, and the empire subsequently suffered widespread calamities such as the death of four emperors and the burning of Rome.",
-          "Tacitus links the concentration of authority in one man with the impairment of history and then describes the numerous disasters—four emperors killed, cities swallowed, Rome burned—that followed."
+          "While Tacitus admits autocratic rule initially appeared needed for peace, his account of Nero's fall proves it was fragile because provincial armies realized they could choose emperors away from Rome, sparking unrest.",
+          "Part 1 frames monarchy as a solution for peace, yet Part 3 reveals its instability when Nero's death reveals that legions beyond Rome can elevate rulers and stir up rival emotions across the empire."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "centralization and corrupted history",
+            "label": "Part 1 concession about one-man rule for peace",
             "terms": [
-              "power",
-              "centered",
-              "one man",
-              "ignorance",
-              "flattery",
-              "hatred",
-              "history",
-              "impaired"
+              "necessary",
+              "needed",
+              "solution",
+              "autocratic",
+              "monarchy",
+              "admits",
+              "initially"
             ]
           },
           {
-            "label": "evidence of empire-wide calamities",
+            "label": "Part 3 evidence of imperial instability outside Rome",
             "terms": [
-              "four emperors",
-              "perished",
-              "sword",
-              "Italy",
-              "disasters",
-              "swallowed",
-              "Rome",
-              "wasted",
-              "conflagrations",
-              "Capitol",
-              "fired"
+              "legions",
+              "armies",
+              "provincial",
+              "outside",
+              "away",
+              "beyond",
+              "weakness",
+              "fragile",
+              "instability",
+              "destabilized",
+              "unrest"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Mothers accompanied the flight of their sons",
-              "wives followed their husbands into exile"
+              "Campania",
+              "conflagrations",
+              "prodigies"
             ],
-            "note": "These virtuous examples appear later in part_3 but do not serve as evidence for the claim about political centralization."
+            "note": "Natural disasters and omens appear in Parts 2 and 3, but they do not explain the political instability revealed by Nero's death."
           }
         ],
         "not_required": [
-          "The author’s personal statement about reserving a subject for his old age.",
-          "The description of the profligacy in the highest ranks."
+          "The specific reactions of the Equestrian order and the degraded populace.",
+          "Tacitus's personal statement about reserving Nerva and Trajan for his old age."
         ],
-        "confirm": "You identified Tacitus’s claim that concentrating power after Actium corrupted historical truth, and you linked that claim to the extensive disasters he enumerates later in the passage.",
-        "miss_explanation": "Tacitus argues that after Actium power was centralized in one man, leading to ignorance, flattery, and hatred that impaired truthful history, and this decay is evidenced by the widespread calamities—four emperors killed, cities swallowed, Rome burned—that later afflicted Italy and the empire."
+        "confirm": "You synthesized Part 1's peace rationale for one-man rule with Part 3's evidence that Nero's death exposed a destabilizing secret: armies outside Rome could make emperors.",
+        "miss_explanation": "While Part 1 notes that centering power in one man initially seemed necessary for peace, Part 3 shows Nero's death destabilized Rome and excited rival legions once it became clear emperors could be made outside Rome."
       },
       "two_choices": {
-        "prompt": "Which answer best captures Tacitus’s combined argument about political centralization and the empire’s subsequent disasters?",
+        "prompt": "Which statement best synthesizes Part 1's view of one-man rule with Part 3's evidence about Nero's death?",
         "options": [
           {
             "key": "A",
-            "text": "He claims that after Actium power was concentrated in one ruler, which ruined truthful history through ignorance, flattery, and hatred, and then the empire suffered massive disasters such as four emperors dying, cities being swallowed, and Rome being burned."
+            "text": "He argues in Part 1 that one-man rule guaranteed permanent stability, and he uses Nero's death in Part 3 to show that the Senate smoothly restored the old republic."
           },
           {
             "key": "B",
-            "text": "He suggests that the empire’s problems stem solely from natural earthquakes and famine, unrelated to any political changes."
+            "text": "While Part 1 notes that one-man rule seemed necessary for peace after Actium, Part 3 shows Nero's death exposed a fatal instability: rival armies outside Rome could now make emperors."
           }
         ],
-        "correct_key": "A",
-        "why_right": "Choice A accurately combines the centralization claim with the specific calamities listed in the passage.",
-        "why_wrong": "Choice B invents causes (earthquakes, famine) that are not mentioned and ignores the political argument."
+        "correct_key": "B",
+        "why_right": "Choice B connects Part 1's concession about why power was centralized with Part 3's political evidence that succession became unstable once legions could elevate emperors outside Rome.",
+        "why_wrong": "Choice A misreads both parts; Part 1 treats one-man rule as curbing great intellects rather than guaranteeing permanent stability, and Part 3 shows Senators enjoying brief freedom under an absent emperor rather than restoring the republic."
       }
     }
   ]

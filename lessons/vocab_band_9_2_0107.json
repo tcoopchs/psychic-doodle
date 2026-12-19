@@ -23,134 +23,140 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "What does the passage tell us about the purpose of the rover’s stability test in Part 1, and which phrase signals this purpose?",
-      "watch_for": "Notice the clause that explains why the test is needed before the arm moves.",
-      "target_clue": "We passed the rover’s stability test, as all wheels have to be on solid ground before we extend the arm.",
-      "coaching_guidance": "Accept any answer that states the test checks that every wheel is on solid ground before the arm is extended. If a response mentions only the name of the test, point them to the clause “as all wheels have to be on solid ground before we extend the arm.”",
+      "prompt": "In Part 1, what does the word \"inclusions\" mean in context, and which detail in that sentence helps you figure it out?",
+      "watch_for": "Pay attention to the words right before and after \"inclusions\" that describe their shape, location, and what the scientists think they might be.",
+      "target_clue": "As regular readers of this blog will know, we returned to the area where we found disc shaped inclusions in the rocks, which we interpreted as potential crystals.",
+      "coaching_guidance": "Accept any answer that defines \"inclusions\" as distinct pieces, features, or material embedded inside a rock and points to one accurate clue in the sentence, such as being \"in the rocks,\" \"disc shaped,\" or \"interpreted as potential crystals.\" If a student only repeats \"potential crystals\" without explaining what an inclusion is, ask them what the phrase \"in the rocks\" tells them about where those features are located.",
       "grading": {
-        "core_idea": "The stability test confirms that all wheels are on solid ground before the rover extends its arm.",
+        "core_idea": "Inclusions are distinct pieces or mineral features embedded inside a rock, shown by the clues that they are \"in the rocks\" and \"interpreted as potential crystals.\"",
         "accept_ideas": [
-          "It verifies that the rover’s wheels are on firm ground before the arm can be moved.",
-          "The test makes sure the rover is on solid ground prior to arm extension.",
-          "It checks wheel contact with solid ground before the arm is deployed."
+          "They are small objects or mineral formations trapped inside rocks, which you can tell because they are \"in the rocks\" and \"disc shaped.\"",
+          "An inclusion is a separate material enclosed within rock, hinted at by the scientists finding them \"in the rocks\" and thinking they might be crystals.",
+          "It refers to distinct features embedded inside a larger rock, as shown by the detail that they were found \"in the rocks\" as potential crystals."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the condition being verified",
+            "label": "context meaning of inclusions",
             "terms": [
-              "wheels",
-              "ground",
-              "solid"
+              "inside",
+              "within",
+              "embedded",
+              "trapped",
+              "enclosed"
             ]
           },
           {
-            "label": "the action that follows the test",
+            "label": "supporting textual clue",
             "terms": [
-              "extend",
-              "arm"
+              "rocks",
+              "crystals",
+              "disc"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "excitement",
-              "team",
-              "high"
+              "stability",
+              "wheels",
+              "ground"
             ],
-            "note": "These words appear in Part 1 but describe the team’s mood, not the test purpose."
+            "note": "These details come from the rover's pre-drilling safety checks later in Part 1, not the meaning of \"inclusions.\""
           }
         ],
         "not_required": [
-          "the phrase “rover’s stability test” itself",
-          "the word “passed”"
+          "a formal mineralogy dictionary definition",
+          "the blog author's university affiliation"
         ],
-        "confirm": "Correct. The stability test checks that all wheels are on solid ground before the arm is extended.",
-        "miss_explanation": "The sentence says the test is needed because all wheels must be on solid ground before the arm is extended."
+        "confirm": "Correct. From the clues \"in the rocks\" and \"potential crystals,\" inclusions are distinct pieces or mineral features embedded inside a rock.",
+        "miss_explanation": "Look at the surrounding phrases \"in the rocks,\" \"disc shaped,\" and \"interpreted as potential crystals\" to see that inclusions are distinct features embedded inside the rock."
       },
       "two_choices": {
-        "prompt": "Which of the following best captures the meaning of the stability test in Part 1?",
+        "prompt": "Which choice best explains what \"inclusions\" means in Part 1?",
         "options": [
           {
             "key": "A",
-            "text": "A test that confirms all wheels are on solid ground before the arm is extended."
+            "text": "Deep cracks on the surface of a rock caused by the rover's drill bit."
           },
           {
             "key": "B",
-            "text": "A test that checks the chemical composition of rocks before drilling."
+            "text": "Distinct mineral features embedded inside a rock, such as potential crystals."
           }
         ],
-        "correct_key": "A",
-        "why_right": "Option A directly reflects the clause “as all wheels have to be on solid ground before we extend the arm.”",
-        "why_wrong": "Option B introduces a purpose not mentioned in the passage."
+        "correct_key": "B",
+        "why_right": "Option B matches the sentence's clues that the inclusions were found \"in the rocks\" and \"interpreted as potential crystals.\"",
+        "why_wrong": "Option A confuses rock inclusions with damage from drilling described later in Part 1."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "Explain, using the text, what the preload test assesses before drilling.",
-      "watch_for": "Focus on the description of what the test evaluates about the rock and the arm.",
-      "target_clue": "Then we passed the preload test, which tests the stability of the rock and the forces the arm experiences when the drill bit presses into the rock.",
-      "coaching_guidance": "Accept any answer that says the preload test checks rock stability and the forces on the arm during drilling. If a student mentions only “stability” without the force aspect, ask them to include both parts.",
+      "prompt": "In Part 1, what does the author mean by describing the potential crystals as \"indicators of the environmental conditions\"?",
+      "watch_for": "Look at how the team plans to use the crystals, especially by comparing them to Earth, to learn something bigger.",
+      "target_clue": "If they are indeed crystals, and we compare them to Earth, they could be very interesting indicators of the environmental conditions.",
+      "coaching_guidance": "Accept any answer that explains \"indicators\" as signs, clues, or evidence that reveal what the environment was like when the rocks formed. If a student only repeats \"environmental conditions,\" ask how comparing Martian crystals to Earth crystals would help scientists.",
       "grading": {
-        "core_idea": "The preload test evaluates both the stability of the rock and the forces the arm experiences when the drill bit presses into the rock.",
+        "core_idea": "Indicators are signs or clues that show what the past environment was like, which scientists can figure out by comparing the crystals to Earth.",
         "accept_ideas": [
-          "It measures how stable the rock is and the load on the arm during drilling.",
-          "The test checks rock stability and the arm’s force when the drill bit engages the rock.",
-          "It assesses rock steadiness and the mechanical forces on the arm during the drill-press."
+          "It means the crystals act as evidence or clues that reveal the area's environmental conditions.",
+          "They serve as signals that point to what the Martian environment was like when compared with Earth.",
+          "The crystals give scientists clues or signs that tell about the conditions in that environment."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "the rock characteristic examined",
+            "label": "meaning of indicators",
             "terms": [
-              "rock",
-              "stability"
+              "sign",
+              "clue",
+              "evidence",
+              "signal"
             ]
           },
           {
-            "label": "the mechanical aspect on the arm",
+            "label": "how they function",
             "terms": [
-              "forces",
-              "arm",
-              "presses"
+              "reveal",
+              "show",
+              "point",
+              "tell"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "excitement",
-              "team",
-              "high"
+              "preload",
+              "forces",
+              "drill"
             ],
-            "note": "These describe team morale, not the test’s purpose."
+            "note": "These words come from the rover's mechanical preload test later in Part 1, not the role of the crystals."
           }
         ],
         "not_required": [
-          "the word “preload” itself",
-          "the phrase “passed the preload test”"
+          "specific chemical formulas of Martian minerals",
+          "the exact name of the 49th drill hole"
         ],
-        "confirm": "Exactly. The preload test checks rock stability and the forces on the arm when the drill bit presses into the rock.",
-        "miss_explanation": "The passage says the preload test evaluates the stability of the rock and the forces the arm experiences during drilling."
+        "confirm": "Exactly. Calling the crystals \"indicators\" means they serve as signs or clues that reveal what the environment was like.",
+        "miss_explanation": "Because scientists plan to compare the crystals to Earth, \"indicators\" here means clues or signs that show what the environmental conditions were like."
       },
       "two_choices": {
-        "prompt": "What does the preload test examine according to Part 1?",
+        "prompt": "In this sentence, what does \"indicators\" most nearly mean?",
         "options": [
           {
             "key": "A",
-            "text": "It evaluates the rock’s stability and the forces on the arm when the drill bit presses into the rock."
+            "text": "Clues or signs that reveal what the environment was like."
           },
           {
             "key": "B",
-            "text": "It measures the temperature of the rover’s batteries during operation."
+            "text": "Tools mounted on the rover to measure rock stability."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A matches the passage’s description of the preload test, which checks both rock stability and arm forces.",
-        "why_wrong": "Option B introduces an unrelated measurement not mentioned in the text."
+        "why_right": "Option A captures how comparing the crystals to Earth allows scientists to treat them as clues about past conditions.",
+        "why_wrong": "Option B describes rover hardware rather than natural features inside the rock."
       }
     },
     {
@@ -225,144 +231,143 @@
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "In Part 2, what kind of measurement does LIBS represent, and what clues indicate this?",
-      "watch_for": "Pay attention to the adjectives that qualify LIBS and the way it is paired with “spectral.”",
-      "target_clue": "ChemCam obtained both passive spectral and active LIBS of the tailings and a LIBS measurement down the drill hole wall.",
-      "coaching_guidance": "Accept any answer that identifies LIBS as a laser-based spectroscopy measurement used in both passive and active modes. If a student mentions only “measurement” without the laser aspect, ask them to note the “active” qualifier as a hint toward a laser technique.",
+      "prompt": "Based on Part 2, what kind of technique is LIBS, and which clues in the passage reveal how it works?",
+      "watch_for": "Notice the contrast word placed right before LIBS, as well as what ChemCam uses to strike small pebbles.",
+      "target_clue": "ChemCam obtained both passive spectral and active LIBS of the tailings and a LIBS measurement down the drill hole wall. ... If a pebble is too small, it can move when it is being hit by the laser.",
+      "coaching_guidance": "Accept any answer that identifies LIBS as an active, laser-based measurement or investigation used to test rocks, supported by one accurate clue (such as being called \"active LIBS\" in contrast to \"passive spectral,\" or the mention of a target moving when \"hit by the laser\"). Do not require the full scientific name of the acronym.",
       "grading": {
-        "core_idea": "LIBS is a laser-based spectroscopy measurement that ChemCam uses in both passive and active modes to analyze material.",
+        "core_idea": "LIBS is an active laser measurement used to analyze rocks and pebbles, shown by the clues \"active LIBS\" and \"hit by the laser.\"",
         "accept_ideas": [
-          "It is a spectroscopy technique using a laser, employed actively and passively by ChemCam.",
-          "LIBS is a laser-induced breakdown spectroscopy measurement used to study the tailings and drill-hole wall.",
-          "The passage describes LIBS as an active and passive laser spectroscopy method."
+          "It is an active rock-testing method that uses a laser, which we can tell because the text pairs \"active LIBS\" with pebbles being \"hit by the laser.\"",
+          "LIBS is a laser-based investigation technique, not a passive one, because the passage describes it as \"active\" and mentions a laser hitting the target.",
+          "It refers to an active laser measurement that ChemCam uses on rocks, hinted at by the laser clue in the pebble paragraph."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the technique’s physical basis",
+            "label": "what LIBS is",
             "terms": [
               "laser",
-              "spectral",
-              "active",
-              "passive"
+              "measurement",
+              "investigation",
+              "method",
+              "technique"
             ]
           },
           {
-            "label": "the purpose of the measurement",
+            "label": "how the passage signals it",
             "terms": [
-              "measurement",
-              "tailings",
-              "drill",
-              "hole"
+              "active",
+              "hit",
+              "pebble",
+              "target"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "tailings",
-              "drill",
-              "hole"
+              "CheMin",
+              "weekend",
+              "Earth"
             ],
-            "note": "These refer to what is being measured, not to the nature of LIBS itself."
+            "note": "These details refer to waiting for CheMin sample results to arrive on Earth, not what LIBS is."
           }
         ],
         "not_required": [
-          "the word “ChemCam”",
-          "the phrase “obtained both”"
+          "the exact words \"laser-induced breakdown spectroscopy\"",
+          "the names \"Nazca\" or \"Palpala\""
         ],
-        "confirm": "Exactly. LIBS is a laser-based spectroscopy measurement used by ChemCam in active and passive modes.",
-        "miss_explanation": "The passage says ChemCam obtained passive spectral and active LIBS measurements."
+        "confirm": "Correct. The contrast with \"passive spectral\" and the mention of targets being \"hit by the laser\" show that LIBS is an active laser measurement.",
+        "miss_explanation": "Part 2 calls it \"active LIBS\" and explains that small pebbles can move when \"hit by the laser,\" showing LIBS is an active laser-based measurement."
       },
       "two_choices": {
-        "prompt": "What does LIBS refer to in the passage?",
+        "prompt": "Which description of LIBS is best supported by Part 2?",
         "options": [
           {
             "key": "A",
-            "text": "A visual imaging method that captures high-resolution photographs of the rock surface."
+            "text": "A passive camera system that waits for sample results to travel from Mars to Earth."
           },
           {
             "key": "B",
-            "text": "A laser-based spectroscopy technique used in both passive and active modes to analyze material."
+            "text": "An active laser-based measurement technique used by ChemCam to investigate rock targets."
           }
         ],
         "correct_key": "B",
-        "why_right": "Option B aligns with the description of passive spectral and active LIBS measurements.",
-        "why_wrong": "Option A describes a camera function not mentioned in the text."
+        "why_right": "Option B matches the clues \"active LIBS,\" \"LIBS measurement,\" and pebbles being \"hit by the laser.\"",
+        "why_wrong": "Option A confuses LIBS with passive observations and the CheMin sample data being sent back to Earth."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Considering the entire passage, what are buttes, and why does the team focus on them?",
-      "watch_for": "Combine the definition of buttes with the reason given for studying them.",
-      "target_clue": "They are all focused on the two buttes that have drawn a long-standing interest of the team for the various sedimentary structures and textures they reveal: Mishe Mokwa and Cordillera.",
-      "coaching_guidance": "Accept any answer that says buttes are elevated landforms and that the team studies them because they expose sedimentary structures and textures. If a response mentions only one of those ideas, prompt them to include the other.",
+      "prompt": "Using clues in Part 3, what can you infer about what \"buttes\" are?",
+      "watch_for": "Look at the distance from which ChemCam studies them and what geological details they expose.",
+      "target_clue": "In addition to the LIBS measurements, ChemCam has several long distance RMIs in the plan. They are all focused on the two buttes that have drawn a long-standing interest of the team for the various sedimentary structures and textures they reveal: Mishe Mokwa and Cordillera.",
+      "coaching_guidance": "Accept any answer that infers \"buttes\" are large, named rock or geological formations visible from a distance that expose sedimentary structures and textures. Do not require outside geographical details like \"flat-topped\" that are not stated in the passage; if a student confuses them with small rocks or pebbles, point them to \"long distance\" and \"Mishe Mokwa and Cordillera.\"",
       "grading": {
-        "core_idea": "Buttes are elevated landforms, and the team focuses on them because they reveal sedimentary structures and textures.",
+        "core_idea": "Buttes are large, named rock formations visible from far away that expose sedimentary structures and textures.",
         "accept_ideas": [
-          "They are raised geological features that the team examines for the sedimentary structures and textures they display.",
-          "Buttes are high-standing landforms; the team studies them to learn about the sedimentary layers and surface textures they expose.",
-          "The passage describes buttes as prominent landforms of interest because they show various sedimentary structures and textures."
+          "They are prominent geological features, like Mishe Mokwa and Cordillera, big enough to study from a long distance for their sedimentary layers and textures.",
+          "Buttes are large natural rock landforms that the rover examines from afar because they show sedimentary structures and textures.",
+          "They appear to be major rock formations with named landmarks that reveal sedimentary textures when viewed from long distance."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "the nature of the feature",
+            "label": "scale and nature of buttes",
             "terms": [
-              "buttes",
-              "elevated",
-              "landform"
+              "formation",
+              "feature",
+              "landform",
+              "landmark"
             ]
           },
           {
-            "label": "the scientific interest",
+            "label": "contextual evidence of size or composition",
             "terms": [
+              "distance",
+              "afar",
               "sedimentary",
-              "structures",
-              "textures"
+              "large",
+              "big",
+              "major"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "target “Pacaya”",
-              "measurement"
+              "Pacaya",
+              "disc",
+              "shaped"
             ],
-            "note": "These refer to a different measurement target, not to buttes."
-          },
-          {
-            "terms": [
-              "LIBS",
-              "measurements"
-            ],
-            "note": "These describe a technique, not the reason for studying buttes."
+            "note": "These words describe another target focused on disc-shaped crystal forms, not what \"buttes\" means."
           }
         ],
         "not_required": [
-          "the specific names Mishe Mokwa and Cordillera",
-          "the phrase “long-standing interest of the team”"
+          "outside geography terms like \"flat-topped\" or \"steep-sided\"",
+          "expanding the acronym \"RMIs\""
         ],
-        "confirm": "Correct. Buttes are elevated landforms, and the team studies them because they reveal sedimentary structures and textures.",
-        "miss_explanation": "The passage says the team focuses on the two buttes because they show various sedimentary structures and textures."
+        "confirm": "Correct. The clues \"long distance,\" named features like Mishe Mokwa and Cordillera, and \"sedimentary structures and textures\" show that buttes are large rock formations.",
+        "miss_explanation": "Notice that ChemCam studies the two named buttes from a \"long distance\" to see their \"sedimentary structures and textures,\" which tells us they are large rock formations."
       },
       "two_choices": {
-        "prompt": "Which statement best captures the meaning of “buttes” and the team’s reason for studying them?",
+        "prompt": "Based on Part 3, which statement best describes what \"buttes\" are?",
         "options": [
           {
             "key": "A",
-            "text": "Buttes are elevated landforms, and the team examines them because they expose sedimentary structures and textures."
+            "text": "Small dark pebbles that can shift when struck by the rover's laser."
           },
           {
             "key": "B",
-            "text": "Buttes are small pebbles, and the team collects them to test their composition."
+            "text": "Large, named rock formations studied from afar for their sedimentary structures and textures."
           }
         ],
-        "correct_key": "A",
-        "why_right": "Option A directly reflects the passage’s description of buttes and why they are of interest.",
-        "why_wrong": "Option B mischaracterizes buttes as pebbles, which is not supported by the text."
+        "correct_key": "B",
+        "why_right": "Option B directly reflects the clues that Mishe Mokwa and Cordillera are observed from a long distance and reveal sedimentary structures and textures.",
+        "why_wrong": "Option A describes the small pebbles investigated at close range in Part 2 rather than the distant formations in Part 3."
       }
     }
   ]

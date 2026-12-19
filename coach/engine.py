@@ -60,7 +60,27 @@ SCRIPT = {
 }
 
 DECLINE_WORDS = {"no", "nope", "not yet", "cancel"}
-REFUSAL_WORDS = {"", "idk", "i don't know", "i dont know", "dont know", "don't know", "no", "nope", "huh", "?", "pass", "skip"}
+REFUSAL_WORDS = {
+    "",
+    "idk",
+    "idn",
+    "dunno",
+    "i don't know",
+    "i dont know",
+    "dont know",
+    "don't know",
+    "no idea",
+    "i have no idea",
+    "not sure",
+    "i'm not sure",
+    "im not sure",
+    "no",
+    "nope",
+    "huh",
+    "?",
+    "pass",
+    "skip",
+}
 STOP_COMMANDS = {"stop", "quit", "end", "i want to stop", "stop lesson", "end lesson"}
 YES_WORDS = {"yes", "y", "yeah", "yep", "ok", "okay", "sure"}
 

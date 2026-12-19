@@ -86,33 +86,35 @@
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "How does Eisenhower describe the enemy and the difficulty of the task ahead?",
-      "watch_for": "Look for the sentences that talk about the enemy’s training, equipment, and the statement that the task will not be easy.",
+      "prompt": "In the second paragraph, Eisenhower claims, \"Your task will not be an easy one.\" What evidence does he give to back up this claim?",
+      "watch_for": "Notice the specific details Eisenhower gives right after that warning to explain why the fighting will be hard.",
       "target_clue": "Your task will not be an easy one. Your enemy is well trained, well equipped and battle-hardened. He will fight savagely.",
-      "coaching_guidance": "Validate any mention of either the enemy description or the difficulty, then ask the student to retrieve the missing piece from the same paragraph.",
+      "coaching_guidance": "Look for whether the student cites the specific evidence Eisenhower gives about the enemy in the second paragraph - such as being well trained, well equipped, battle-hardened, or fighting savagely - rather than just repeating that the task will be hard. If they only repeat the claim or name details from the first paragraph, guide them back to the sentences right after 'not be an easy one' and ask what makes the enemy so tough.",
       "grading": {
-        "core_idea": "He says the task will not be easy and characterizes the enemy as well-trained, well-equipped, battle-hardened, and fighting savagely.",
+        "core_idea": "Eisenhower supports his claim that the mission will be hard by pointing out that the enemy is well trained, well equipped, battle-hardened, and will fight savagely.",
         "accept_ideas": [
-          "Eisenhower warns that the mission is hard and that the enemy is well trained, equipped, battle-hardened, and will fight savagely.",
-          "The speech states the task is not easy and describes the foe as well-trained, well-equipped, battle-hardened, and savage in combat."
+          "He backs it up by explaining that the enemy soldiers have good training and equipment, experience from past battles, and will fight fiercely.",
+          "He supports the claim with details showing the enemy is experienced in war, well armed, and savage in battle.",
+          "He points to the enemy's training, weapons, battle experience, and fierce fighting."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "description of the enemy",
+            "label": "evidence about the enemy's strength and fighting style",
             "terms": [
-              "well",
               "trained",
+              "training",
               "equipped",
+              "equipment",
+              "weapons",
+              "armed",
               "battle-hardened",
-              "savagely"
-            ]
-          },
-          {
-            "label": "statement about task difficulty",
-            "terms": [
-              "not",
-              "easy"
+              "experienced",
+              "experience",
+              "savagely",
+              "savage",
+              "fierce",
+              "fiercely"
             ]
           }
         ],
@@ -121,64 +123,73 @@
             "terms": [
               "Great Crusade",
               "eyes of the world",
-              "liberty-loving"
+              "liberty-loving people"
             ],
-            "note": "These lines speak to the mission’s framing, not to the enemy or difficulty."
+            "note": "These lines describe the global importance of the mission in the first paragraph, not the evidence for why the task will be difficult."
           }
         ],
         "not_required": [
-          "In company with our brave Allies and brothers-in-arms on other Fronts, you will bring about the destruction of the German war machine."
+          "The hopes and prayers of liberty-loving people everywhere march with you."
         ],
-        "confirm": "You noted both that the task will not be easy and that the enemy is well trained, well equipped, battle-hardened, and will fight savagely.",
-        "miss_explanation": "Eisenhower stresses the difficulty of the mission and paints the enemy as well-trained, well-equipped, battle-hardened, and savage in combat."
+        "confirm": "Yes! You identified the specific evidence about the enemy's training, equipment, battle experience, and fierce fighting that backs up Eisenhower's warning.",
+        "miss_explanation": "To back up his claim that the task will not be easy, Eisenhower describes the enemy as well trained, well equipped, battle-hardened, and ready to fight savagely."
       },
       "two_choices": {
-        "prompt": "Which answer reflects both the enemy’s description and the difficulty of the mission?",
+        "prompt": "Which answer identifies the evidence Eisenhower gives to support his claim that the task will not be easy?",
         "options": [
           {
             "key": "A",
-            "text": "He emphasizes that the world is watching and that the troops are embarking on a Great Crusade."
+            "text": "He explains that the soldiers must work alongside brave Allies on other Fronts to defeat Nazi tyranny in Europe."
           },
           {
             "key": "B",
-            "text": "He says the task will not be easy and that the enemy is well trained, well equipped, battle-hardened, and will fight savagely."
+            "text": "He points out that the enemy is well trained, well equipped, battle-hardened, and ready to fight savagely."
           }
         ],
         "correct_key": "B",
-        "why_right": "Choice B includes both the difficulty statement and the full enemy description, matching the passage.",
-        "why_wrong": "Choice A mentions the global framing but omits any reference to the enemy or task difficulty."
+        "why_right": "Choice B gives the specific evidence about the enemy's readiness and fighting style that explains why the task will be hard.",
+        "why_wrong": "Choice A states the mission's goal and allies from paragraph 1 rather than evidence for the difficulty of the task."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "What contrast does Eisenhower draw between the Nazi triumphs of 1940-41 and the situation in 1944?",
-      "watch_for": "Identify the sentence that references the earlier Nazi victories and the later statement that the tide has turned.",
-      "target_clue": "But this is the year 1944! Much has happened since the Nazi triumphs of 1940–41. ... The tide has turned! The free men of the world are marching together to Victory!",
-      "coaching_guidance": "If a student cites only the past triumphs or only the present turning tide, prompt them to locate the missing contrasting element in the same paragraph.",
+      "prompt": "In Part 2, Eisenhower claims, \"The tide has turned!\" since 1940-41. How does he use evidence about both German losses and Allied supplies to prove this claim?",
+      "watch_for": "Look right before 'The tide has turned!' for specific facts showing how the fighting has changed since 1940-41.",
+      "target_clue": "The United Nations have inflicted upon the Germans great defeats, in open battle, man-to-man. Our air offensive has seriously reduced their strength in the air and their capacity to wage war on the ground. Our Home Fronts have given us an overwhelming superiority in weapons and munitions of war, and placed at our disposal great reserves of trained fighting men.",
+      "coaching_guidance": "Check that the student connects both sides of the evidence in Part 2: first, how Allied battles and air attacks have hurt German forces, and second, how the Home Fronts have supplied superior weapons and extra trained soldiers. If a student mentions only one side (such as weapons or air attacks alone), affirm that evidence and ask what else the paragraph shows about the other side's strength or losses.",
       "grading": {
-        "core_idea": "He contrasts the Nazi triumphs of 1940-41 with the present successes of the United Nations, declaring that the tide has turned and the free world is moving toward victory.",
+        "core_idea": "He proves the tide has turned by pointing to German defeats in open battle and weakened strength from air attacks, along with Allied advantages in weapons, munitions, and trained soldiers supplied by the Home Fronts.",
         "accept_ideas": [
-          "Eisenhower notes that after the Nazi victories of 1940-41, the tide has now turned in favor of the Allies.",
-          "The speech says the earlier Nazi triumphs are behind us and now the tide has turned, with free men marching to Victory."
+          "Eisenhower shows that the Allies have defeated German forces in battle and weakened them with air strikes, while Home Fronts provided far more weapons and trained troops.",
+          "He backs up his claim with evidence that air attacks reduced Germany's strength and that the Home Fronts gave the Allies better weapons and large reserves of fighting men."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "reference to past Nazi triumphs",
+            "label": "evidence of German defeats or weakened strength",
             "terms": [
-              "Nazi",
-              "triumphs",
-              "1940-41"
+              "defeat",
+              "defeats",
+              "defeated",
+              "air",
+              "reduced",
+              "weakened",
+              "hurting"
             ]
           },
           {
-            "label": "statement that the tide has turned",
+            "label": "evidence of Allied weapons, munitions, or trained reserves",
             "terms": [
-              "tide",
-              "turned",
-              "Victory"
+              "weapons",
+              "munitions",
+              "reserves",
+              "Home Front",
+              "Home Fronts",
+              "trained",
+              "troops",
+              "men"
             ]
           }
         ],
@@ -189,173 +200,178 @@
               "blessing of Almighty God",
               "noble undertaking"
             ],
-            "note": "These lines are prayers and well-wishes, not the contrast between past and present."
+            "note": "These closing lines offer encouragement and a prayer for the mission rather than military evidence that the tide has turned."
           }
         ],
         "not_required": [
-          "Our air offensive has seriously reduced their strength in the air and their capacity to wage war on the ground."
+          "The free men of the world are marching together to Victory!"
         ],
-        "confirm": "You identified the mention of the 1940-41 Nazi triumphs and the later claim that the tide has turned, showing the contrast.",
-        "miss_explanation": "Eisenhower contrasts the earlier Nazi victories of 1940-41 with the current situation, stating that the tide has turned and the free world is marching toward Victory."
+        "confirm": "Great job! You connected the evidence of German defeats and weakened air power with the Home Front's supply of weapons and trained soldiers.",
+        "miss_explanation": "To prove the tide has turned, Eisenhower cites German defeats in battle and air attacks that reduced their strength, along with Home Fronts providing superior weapons and trained reserves."
       },
       "two_choices": {
-        "prompt": "Which statement correctly reflects the contrast Eisenhower makes between 1940-41 and 1944?",
+        "prompt": "Which statement best captures the evidence Eisenhower uses to prove that the tide has turned?",
         "options": [
           {
             "key": "A",
-            "text": "He says that after the Nazi triumphs of 1940-41, the tide has turned and the free men of the world are marching together to Victory."
+            "text": "He cites German defeats in battle and air attacks that cut their strength, plus Home Fronts supplying superior weapons and trained troops."
           },
           {
             "key": "B",
-            "text": "He notes that the Nazis remain unbeatable and that the Allies must still wait for a better chance."
+            "text": "He points out that the Nazi triumphs of 1940-41 showed Germany's strength, so the Allies must rely mainly on courage and prayers."
           }
         ],
         "correct_key": "A",
-        "why_right": "Choice A mentions both the past Nazi triumphs and the present turning tide, matching the passage.",
-        "why_wrong": "Choice B contradicts the passage’s claim that the tide has turned and does not mention the earlier triumphs."
+        "why_right": "Choice A accurately pairs the evidence of German battlefield and air setbacks with the Allies' superior weapons and troop reserves.",
+        "why_wrong": "Choice B leaves out all the military and supply evidence Eisenhower cites in Part 2 to show how the Allies gained the upper hand."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "How does Eisenhower express confidence in the troops and state the desired outcome for the operation?",
-      "watch_for": "Find the sentence that declares his confidence and the one that sets the goal of ‘full Victory.’",
-      "target_clue": "I have full confidence in your courage, devotion to duty and skill in battle. We will accept nothing less than full Victory!",
-      "coaching_guidance": "Acknowledge any mention of either confidence or the victory goal, then ask the student to provide the missing piece from the same paragraph.",
+      "prompt": "In Part 2, Eisenhower follows his facts about weapons and battles by telling the troops he has \"full confidence\" in their courage, devotion, and skill. How does this statement add to his argument for \"full Victory\"?",
+      "watch_for": "Think about what weapons and supplies alone cannot do, and how expressing trust affects soldiers heading into a tough fight.",
+      "target_clue": "Our Home Fronts have given us an overwhelming superiority in weapons and munitions of war, and placed at our disposal great reserves of trained fighting men. ... I have full confidence in your courage, devotion to duty and skill in battle. We will accept nothing less than full Victory!",
+      "coaching_guidance": "Look for whether the student explains how praising the soldiers' courage, devotion, and skill strengthens the case for victory - either by motivating the troops (boosting morale) or by showing that winning depends on human skill and bravery as well as weapons and numbers. If a student only repeats the words 'courage' and 'skill,' ask how hearing the commander's trust would affect the troops or why supplies alone aren't enough.",
       "grading": {
-        "core_idea": "He states he has full confidence in the soldiers’ courage, devotion, and skill, and declares that only full Victory will be acceptable.",
+        "core_idea": "By expressing trust in the troops' courage, devotion, and skill, Eisenhower builds their morale and shows that winning full Victory depends on the soldiers' character as well as superior weapons and supplies.",
         "accept_ideas": [
-          "Eisenhower says he has full confidence in the troops’ qualities and that they must achieve full Victory.",
-          "The speech declares full confidence in the soldiers’ courage, devotion, and skill, and insists that nothing less than full Victory will be accepted."
+          "It encourages the soldiers and shows that victory requires brave, skilled fighters in addition to weapons and reserves.",
+          "He wants to boost the troops' confidence and remind them that their bravery and skill matter just as much as equipment.",
+          "It inspires the troops to fight hard by showing he trusts their skill and courage to finish what the supplies started."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "expression of confidence",
+            "label": "building morale or showing human qualities are needed alongside supplies",
             "terms": [
-              "full",
-              "confidence",
-              "courage",
-              "devotion",
-              "skill"
-            ]
-          },
-          {
-            "label": "desired outcome",
-            "terms": [
-              "full",
-              "Victory",
-              "accept",
-              "nothing",
-              "less"
+              "morale",
+              "encourage",
+              "encourages",
+              "boost",
+              "inspire",
+              "inspires",
+              "trust",
+              "motivate",
+              "character",
+              "bravery",
+              "brave",
+              "equipment",
+              "supplies"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Good Luck",
               "blessing of Almighty God",
-              "great and noble undertaking"
+              "Good Luck",
+              "noble undertaking"
             ],
-            "note": "These are prayers and well-wishes, not statements of confidence or the victory goal."
+            "note": "These closing lines offer a blessing and good wishes, rather than explaining how Eisenhower's trust in the troops supports his case for victory."
           }
         ],
         "not_required": [
-          "Our Home Fronts have given us an overwhelming superiority in weapons and munitions of war."
+          "The United Nations have inflicted upon the Germans great defeats, in open battle, man-to-man."
         ],
-        "confirm": "You captured both Eisenhower’s full confidence in the troops and his insistence that only full Victory will be acceptable.",
-        "miss_explanation": "Eisenhower declares full confidence in the soldiers’ courage, devotion, and skill, and says that nothing less than full Victory will be accepted."
+        "confirm": "Nice reasoning! You explained how expressing trust in the soldiers' bravery and skill boosts morale and adds human strength to the military supplies.",
+        "miss_explanation": "Eisenhower includes this appeal to encourage the troops and show that achieving full Victory depends on their bravery, loyalty, and skill alongside superior weapons and supplies."
       },
       "two_choices": {
-        "prompt": "Which option includes both Eisenhower’s confidence statement and his demand for full Victory?",
+        "prompt": "Why does Eisenhower add this statement about the troops' courage, devotion, and skill after listing military supplies?",
         "options": [
           {
             "key": "A",
-            "text": "He warns that the enemy is strong and that the troops should prepare for a long struggle."
+            "text": "It gives new battle facts showing that the Allies will not actually need superior weapons or air attacks to win."
           },
           {
             "key": "B",
-            "text": "He expresses full confidence in the troops’ courage, devotion, and skill, and says they must achieve full Victory."
+            "text": "It boosts the soldiers' morale by showing that their personal bravery and skill, along with strong supplies, will bring victory."
           }
         ],
         "correct_key": "B",
-        "why_right": "Choice B contains both the confidence declaration and the full Victory requirement, matching the passage.",
-        "why_wrong": "Choice A focuses on the enemy’s strength and a long struggle, omitting confidence and the victory goal."
+        "why_right": "Choice B explains how Eisenhower's personal appeal motivates the soldiers and pairs human skill with the Allied supplies already listed.",
+        "why_wrong": "Choice A misreads the speech; Eisenhower treats weapons and air attacks as major advantages, not things the Allies can do without."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Summarize how Eisenhower combines the framing of a ‘Great Crusade,’ worldwide attention, contrast with past Nazi triumphs, and his confidence in the troops to justify the invasion as a necessary, morale-boosting mission.",
-      "watch_for": "Gather evidence from the opening paragraph about the Crusade and world’s eyes, the contrast paragraph about the tide turning, and the confidence paragraph about full Victory.",
-      "target_clue": "You are about to embark upon the Great Crusade, toward which we have striven these many months. ... The eyes of the world are upon you. ... But this is the year 1944! Much has happened since the Nazi triumphs of 1940–41. ... The tide has turned! ... I have full confidence in your courage, devotion to duty and skill in battle. We will accept nothing less than full Victory!",
-      "coaching_guidance": "If a response includes only the framing or only the confidence, validate that part and prompt the student to add the missing rhetorical element from another part of the speech.",
+      "prompt": "In Part 1, Eisenhower admits a serious challenge about the mission ahead. What challenge does he describe in Part 1, and what evidence in Part 2 does he use to argue the Allies can overcome it?",
+      "watch_for": "Compare Eisenhower's warning about the enemy in Part 1 with the Allied strengths and German setbacks he lists later in the speech.",
+      "target_clue": "Your enemy is well trained, well equipped and battle-hardened. He will fight savagely. ... Our air offensive has seriously reduced their strength in the air and their capacity to wage war on the ground. Our Home Fronts have given us an overwhelming superiority in weapons and munitions of war, and placed at our disposal great reserves of trained fighting men.",
+      "coaching_guidance": "Verify that the student includes both parts: (1) the challenge in Part 1 - that the enemy is well trained, well equipped, battle-hardened, and will fight savagely - and (2) evidence from Part 2 showing why the Allies can win, such as German defeats, air attacks weakening Germany, or Home Fronts supplying superior weapons and trained reserves. If one side is missing, affirm what they found and prompt them to check the other part of the speech.",
       "grading": {
-        "core_idea": "Eisenhower frames the invasion as a historic Great Crusade watched by the world, contrasts past Nazi triumphs with a turned tide in 1944, and declares full confidence in the troops while demanding full Victory, thereby presenting the operation as necessary and morale-building.",
+        "core_idea": "Eisenhower admits in Part 1 that the enemy is well trained, well equipped, battle-hardened, and savage, but argues in Part 2 that the Allies can overcome this because air attacks have weakened Germany and the Home Fronts have supplied superior weapons and large reserves of trained soldiers.",
         "accept_ideas": [
-          "He calls the mission a Great Crusade under the eyes of the world, notes that the tide has turned since the 1940-41 Nazi victories, and says he has full confidence in the troops and expects full Victory.",
-          "The speech presents the D-Day assault as a Great Crusade observed globally, contrasts earlier Nazi successes with a now-reversed tide, and stresses full confidence and the need for full Victory to boost morale."
+          "He acknowledges that the enemy has good training, weapons, and battle experience and will fight fiercely, then counters with Part 2 evidence of Allied air strikes weakening Germany, battle victories, and superior weapons and troops from home.",
+          "In Part 1 he admits the foe is experienced and fierce, and in Part 2 he points to German defeats, reduced German air power, and the Allies' superior weapons and reserve soldiers."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "framing and contrast elements",
+            "label": "the Part 1 challenge about the enemy",
             "terms": [
-              "Great",
-              "Crusade",
-              "eyes",
-              "world",
-              "Nazi",
-              "triumphs",
-              "tide",
-              "turned"
+              "trained",
+              "training",
+              "equipped",
+              "battle-hardened",
+              "experienced",
+              "savagely",
+              "savage",
+              "fierce",
+              "fiercely"
             ]
           },
           {
-            "label": "confidence and outcome",
+            "label": "the Part 2 evidence showing Allied advantage",
             "terms": [
-              "full",
-              "confidence",
-              "courage",
-              "full",
-              "Victory"
+              "air",
+              "defeat",
+              "defeats",
+              "weakened",
+              "reduced",
+              "weapons",
+              "munitions",
+              "reserves",
+              "Home Front",
+              "Home Fronts"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Our Home Fronts have given us an overwhelming superiority",
-              "air offensive",
-              "weapons and munitions"
+              "Great Crusade",
+              "eyes of the world",
+              "1940-41"
             ],
-            "note": "These details describe material advantages, not the rhetorical framing and confidence that justify the invasion."
+            "note": "These details name the mission and the earlier years of the war, rather than both the Part 1 enemy challenge and the Part 2 evidence of Allied advantage."
           }
         ],
         "not_required": [
-          "Good Luck! And let us all beseech the blessing of Almighty God upon this great and noble undertaking."
+          "The United Nations have inflicted upon the Germans great defeats, in open battle, man-to-man."
         ],
-        "confirm": "You identified the Great Crusade framing, the worldwide attention, the contrast with past Nazi triumphs, the turned tide, and Eisenhower’s full confidence and demand for full Victory.",
-        "miss_explanation": "Eisenhower combines the Great Crusade framing, the eyes of the world, the contrast with 1940-41 Nazi triumphs, the turned tide, and his full confidence in the troops with a demand for full Victory to justify the invasion as necessary and morale-boosting."
+        "confirm": "Excellent synthesis! You paired Eisenhower's warning about a skilled, savage enemy with the Part 2 evidence of weakened German forces and superior Allied supplies and reserves.",
+        "miss_explanation": "Eisenhower admits in Part 1 that the enemy is well trained, equipped, battle-hardened, and savage, and then points to Part 2 evidence - air attacks weakening Germany plus superior weapons and trained reserves - to show why the Allies can win."
       },
       "two_choices": {
-        "prompt": "Which summary reflects both the rhetorical framing and the confidence/goal elements Eisenhower uses to justify the invasion?",
+        "prompt": "Which response accurately pairs the challenge Eisenhower admits in Part 1 with the evidence he uses in Part 2?",
         "options": [
           {
             "key": "A",
-            "text": "He calls the operation a Great Crusade watched by the world, notes that the tide has turned since the Nazi triumphs of 1940-41, and declares full confidence in the troops while demanding full Victory."
+            "text": "He admits the enemy is well equipped, battle-hardened, and savage, then points to air attacks weakening Germany and superior Allied weapons and troops."
           },
           {
             "key": "B",
-            "text": "He emphasizes the difficulty of the task, describes the enemy as well-trained, and urges the troops to pray for divine assistance."
+            "text": "He admits the mission will be difficult because the Allies are still outnumbered, and urges the soldiers to rely mostly on prayers and luck."
           }
         ],
         "correct_key": "A",
-        "why_right": "Choice A includes the Crusade framing, worldwide attention, contrast with past triumphs, the turned tide, and the confidence plus full Victory demand, matching the passage.",
-        "why_wrong": "Choice B focuses on difficulty and prayer, omitting the framing, contrast, and confidence elements required."
+        "why_right": "Choice A includes both the realistic challenge about the enemy in Part 1 and the specific military and supply evidence in Part 2.",
+        "why_wrong": "Choice B misstates the Allied troop situation and leaves out the military evidence Eisenhower presents in Part 2."
       }
     }
   ]

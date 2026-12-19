@@ -23,309 +23,170 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "Why might you struggle to recall whether the joke came before or after science class?",
-      "watch_for": "Notice the sentence that explains what the brain does with the flood of classroom details.",
-      "target_clue": "This is because we extract only the important moments or events from what we experience and store them in memory",
-      "coaching_guidance": "Encourage the student to point to the reason given for forgetting order, not to list the examples of things remembered.",
+      "prompt": "Why would keeping only \"important moments\" make it hard to tell whether a classmate's joke happened before or after science class?",
+      "watch_for": "Think about what gets left out when the brain saves only highlights, and what that missing material would normally tell you about timing.",
+      "target_clue": "In fact, you might have a hard time remembering whether the new joke happened before science class or after. This is because we extract only the important moments or events from what we experience and store them in memory.",
+      "coaching_guidance": "The passage links forgetting the order to extracting only important moments, without explaining how that causes confusion. Guide the student to infer what gets lost when the brain skips ordinary in-between details: the timeline clues or connecting context that show which highlight came first.",
       "grading": {
-        "core_idea": "We forget exact order because we keep only the important moments and discard less-important details.",
+        "core_idea": "Because memory drops the routine details and transitions between highlights, you lose the timeline clues showing how those stored moments lined up in order.",
         "accept_ideas": [
-          "The brain stores only key events, so the precise sequence gets lost.",
-          "We extract important moments and discard the rest, which makes the order fuzzy.",
-          "Memory keeps the gist, not the exact timing of each detail."
+          "Without the everyday details connecting one standout moment to the next, there are fewer clues left to show which event came first.",
+          "Saving only isolated highlights leaves gaps in between, so the exact sequence of those moments is missing from memory.",
+          "The brain edits out the ordinary parts of the day that would otherwise link the joke to what happened right before or after it."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "the brain’s selective storage of important moments",
+            "label": "losing connecting details and timeline clues between highlights",
             "terms": [
-              "important moments",
-              "key events",
-              "extract",
-              "store",
-              "memory",
-              "selective",
-              "gist",
-              "discard"
+              "timeline",
+              "sequence",
+              "gap",
+              "gaps",
+              "in between",
+              "between",
+              "link",
+              "links",
+              "connecting",
+              "isolated",
+              "ordinary",
+              "routine details"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "joke",
-              "math",
-              "science",
+              "mathematical equation",
+              "scientific observation",
               "grammar rule"
             ],
-            "note": "These are examples of things remembered, but they do not explain why order is lost."
+            "note": "These are real examples of things remembered from Part 1, but they do not explain why the order of events gets lost."
           }
         ],
         "not_required": [
           "the specific joke",
-          "the math equation"
+          "mom or dad asking"
         ],
-        "confirm": "Exactly. The passage says we keep only the important moments, so the precise order can slip away.",
-        "miss_explanation": "The difficulty isn’t about the joke itself; it’s because the brain extracts only the important events and stores those."
+        "confirm": "Exactly. When the brain saves only standout highlights and skips the ordinary details in between, you lose the timeline clues connecting which moment came first.",
+        "miss_explanation": "Go one step beyond repeating that we store only important moments: think about how dropping the ordinary details in between removes the clues that show the order of events."
       },
       "two_choices": {
-        "prompt": "Which reading matches what the passage says about why the order of events is hard to remember?",
+        "prompt": "Which inference best explains why storing only important moments makes the order of events fuzzy?",
         "options": [
           {
             "key": "A",
-            "text": "We keep only the important moments, so the exact sequence can be lost."
+            "text": "The brain automatically deletes fun events like jokes whenever more serious school subjects like math and science are stored."
           },
           {
             "key": "B",
-            "text": "We forget because the teachers never repeat the information."
+            "text": "Dropping the ordinary details between standout moments leaves memory gaps without timeline clues linking which event came first."
           }
         ],
-        "correct_key": "A",
-        "why_right": "The passage explicitly links forgetting order to extracting only important moments.",
-        "why_wrong": "The passage never mentions teachers repeating information as a cause."
+        "correct_key": "B",
+        "why_right": "Option B explains the unstated cause: without the routine details in between, isolated highlights lack sequence clues.",
+        "why_wrong": "The passage says you will likely remember the joke, not that fun events get deleted by serious subjects."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "Explain what the “doorway” effect is and how the passage labels the underlying process.",
-      "watch_for": "Find the definition of the doorway effect and the term the author uses for the shift between rooms.",
-      "target_clue": "This is related to the well-known “doorway” effect, in which a person’s memory of what happened in one room declines when they pass through a doorway into another room. This transition from one situation or context to another is called a context shift.",
-      "coaching_guidance": "Accept any answer that mentions memory decline when moving through a doorway and names the transition as a context shift.",
+      "prompt": "Why does the passage connect forgetting across school subjects (like math vs. science class) to the \"doorway\" effect?",
+      "watch_for": "Look at what switching classrooms and walking through a doorway have in common, and how the brain treats that kind of change.",
+      "target_clue": "It is harder to retrieve memory events across different situations or contexts, such as things that happened in math class vs. things that occurred in science class. This is related to the well-known “doorway” effect, in which a person’s memory of what happened in one room declines when they pass through a doorway into another room. ... So, context shifts mark the beginning and the end of an event, or in other words, the event boundaries.",
+      "coaching_guidance": "Help the student look past the physical doorway itself. Ask what switching school subjects and switching rooms share, and what calling that shift an 'event boundary' implies about how the brain separates memories from before and after the change.",
       "grading": {
-        "core_idea": "The doorway effect describes memory decline when moving through a doorway, and the transition is called a context shift.",
+        "core_idea": "It shows that memory drops aren't caused by doors themselves; any change in situation acts as an event boundary that separates earlier memories from the new setting.",
         "accept_ideas": [
-          "Memory gets weaker after passing through a doorway, which the author calls a context shift.",
-          "When you go from one room to another, you forget what you intended, and that change is a context shift.",
-          "The passage says the doorway effect is a drop in memory that occurs during a context shift."
+          "Both switching classes and walking into another room involve a context shift, which makes the brain close off the earlier event and makes those memories harder to pull up.",
+          "Memory gets harder to retrieve whenever your situation changes, because the brain uses that shift as a boundary dividing one event from the next.",
+          "The doorway is just one example of a bigger pattern: changing contexts signals a new event, separating what you were thinking before from where you are now."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "memory decline when passing through a doorway",
+            "label": "any context shift creates an event boundary that separates memories",
             "terms": [
-              "doorway effect",
-              "memory declines",
-              "forget",
-              "drops",
-              "passes through a doorway"
-            ]
-          },
-          {
-            "label": "the term for the transition",
-            "terms": [
+              "event boundary",
+              "boundary",
               "context shift",
-              "transition",
-              "situation change",
-              "context"
+              "separates",
+              "separate",
+              "separating",
+              "dividing",
+              "close off",
+              "new event",
+              "aren't caused by doors"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "joke",
-              "science class",
-              "math class"
+              "purpose in mind",
+              "forget what that reason was",
+              "got there"
             ],
-            "note": "These are examples of everyday memories, not the definition of the doorway effect."
+            "note": "This describes a real example of the doorway effect from Part 2, but it does not explain what the school-subject comparison implies."
           }
         ],
         "not_required": [
-          "the brackets",
-          "the citation"
+          "math class",
+          "science class"
         ],
-        "confirm": "Correct. The doorway effect is a memory drop when you cross a doorway, and the passage calls that transition a context shift.",
-        "miss_explanation": "The answer must mention both the memory decline and the label “context shift.”"
+        "confirm": "Right. Both examples show that memory drops happen whenever a context shift creates an event boundary separating the old situation from the new one.",
+        "miss_explanation": "Don't stop at defining the doorway effect; explain what switching classes and crossing a doorway have in common as event boundaries that separate memories."
       },
       "two_choices": {
-        "prompt": "Which statement best captures the passage’s explanation of the doorway effect?",
+        "prompt": "What does linking math-versus-science memories to the doorway effect imply about how memory works?",
         "options": [
           {
             "key": "A",
-            "text": "It is a feeling of fatigue that occurs when you walk through a doorway, and the shift is called a time lapse."
+            "text": "Any major change in situation acts as a boundary that separates earlier memories from the new setting, not just physical doorways."
           },
           {
             "key": "B",
-            "text": "It is a memory drop that happens when you move between rooms, and the shift is called a context shift."
+            "text": "Walking between school classrooms usually requires passing through doors, so the physical motion of crossing a threshold causes forgetting in both cases."
           }
         ],
-        "correct_key": "B",
-        "why_right": "The passage defines the doorway effect as a memory decline and names the transition a context shift.",
-        "why_wrong": "The passage does not describe fatigue or time passing; it links the effect to memory decline."
+        "correct_key": "A",
+        "why_right": "Option A captures the inferential takeaway: changing situations (a context shift) creates an event boundary, even without a physical doorway.",
+        "why_wrong": "The passage emphasizes switching between different situations or contexts, not the physical motion of walking through doors."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "How do the researchers know when neurons near an electrode are active?",
-      "watch_for": "Locate the description of what the recorded brain signals look like when nearby neurons fire.",
-      "target_clue": "When neurons near the electrode are active, we see small upticks in the signals we record from the brain’s neurons.",
-      "coaching_guidance": "Accept any answer that mentions the visual “small upticks” or “triangles” as the indicator of neuronal activity.",
+      "prompt": "Why did the researchers conduct their study with patients who had drug-resistant epilepsy rather than with people without epilepsy?",
+      "watch_for": "Pay attention to why the electrodes were put inside the patients' brains in the first place, and what that made possible for the memory researchers.",
+      "target_clue": "These patients had measuring devices called electrodes implanted inside various brain regions, to diagnose which parts of the brain their seizures were coming from. For our study, we could also use these electrodes to “listen in” on the brain to understand how our brains detect event boundaries.",
+      "coaching_guidance": "Guide the student to connect the medical purpose of the electrodes with the research use: because these patients already had electrodes inside their brains to diagnose seizures, scientists could record neuron signals without implanting devices into healthy people solely for an experiment.",
       "grading": {
-        "core_idea": "Active neurons produce small upticks (shown as triangles) in the recorded brain signals.",
+        "core_idea": "Those patients already had electrodes implanted inside their brains for medical diagnosis, giving researchers a rare way to record neuron activity without doing brain surgery just for the study.",
         "accept_ideas": [
-          "The recordings show tiny spikes, illustrated as triangles, when nearby neurons fire.",
-          "Small upticks in the signal, drawn as triangles, indicate neuronal activation.",
-          "Upticks (triangles) in the signal reveal that neurons near the electrode are active."
+          "The epilepsy patients already had electrodes in their brains to find where seizures started, so scientists could piggyback on those devices instead of implanting electrodes in healthy people.",
+          "Studying people who already needed brain electrodes for epilepsy diagnosis let researchers listen directly to neurons without performing an invasive procedure solely for research.",
+          "Because the electrodes were already placed inside the patients' brains to diagnose seizures, the researchers could safely reuse them to measure event boundaries."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "visual indicator of neuronal firing",
+            "label": "reusing electrodes already implanted for medical diagnosis",
             "terms": [
-              "small upticks",
-              "triangles",
-              "spikes",
-              "signal increase",
-              "recorded signals"
-            ]
-          }
-        ],
-        "true_off_target_examples": [
-          {
-            "terms": [
-              "epilepsy",
-              "seizures",
-              "diagnose"
-            ],
-            "note": "These describe why the patients have electrodes, not how activity is detected."
-          }
-        ],
-        "not_required": [
-          "the number of patients",
-          "the purpose of the study"
-        ],
-        "confirm": "Right. The passage says active neurons cause small upticks (triangles) in the recorded signals.",
-        "miss_explanation": "The answer must point to the upticks/triangles as the sign of activity."
-      },
-      "two_choices": {
-        "prompt": "Which reading matches the passage’s description of how neuronal activity is identified?",
-        "options": [
-          {
-            "key": "A",
-            "text": "Active neurons produce small upticks, shown as triangles, in the recorded brain signals."
-          },
-          {
-            "key": "B",
-            "text": "Researchers rely on patients reporting a feeling of change rather than looking at signal patterns."
-          }
-        ],
-        "correct_key": "A",
-        "why_right": "The passage explicitly mentions small upticks (triangles) as the signal of activity.",
-        "why_wrong": "The passage specifies that activity is identified by signal upticks, not by patient reports."
-      }
-    },
-    {
-      "id": "q4",
-      "type": "short_answer",
-      "show_part": "part_3",
-      "prompt": "Differentiate a soft boundary from a hard boundary as used in the video clips.",
-      "watch_for": "Find the sentence that contrasts the two kinds of scene transitions.",
-      "target_clue": "Soft boundaries cut to a related scene, but hard boundaries cut to a completely unrelated scene.",
-      "coaching_guidance": "Accept answers that note the relatedness of the next scene for soft boundaries and the lack of relation for hard boundaries.",
-      "grading": {
-        "core_idea": "A soft boundary leads to a related next scene, while a hard boundary jumps to an unrelated scene.",
-        "accept_ideas": [
-          "Soft boundaries transition to a scene that is still connected, whereas hard boundaries jump to something unrelated.",
-          "When the cut is to a related scene it’s soft; when it’s to an unrelated scene it’s hard.",
-          "Related-scene cuts are soft; unrelated-scene cuts are hard."
-        ],
-        "require_both_parts": false,
-        "key_concepts": [
-          {
-            "label": "soft boundary = related scene transition",
-            "terms": [
-              "soft",
-              "related scene",
-              "cut to a related scene",
-              "soft boundary"
-            ]
-          },
-          {
-            "label": "hard boundary = unrelated scene transition",
-            "terms": [
-              "hard",
-              "unrelated scene",
-              "cut to a completely unrelated scene",
-              "hard boundary"
-            ]
-          }
-        ],
-        "true_off_target_examples": [
-          {
-            "terms": [
-              "barbecuing",
-              "coffee",
-              "umbrella"
-            ],
-            "note": "These are examples of specific scenes, not the definition of soft vs. hard."
-          }
-        ],
-        "not_required": [
-          "the length of the video clips",
-          "the silence of the clips"
-        ],
-        "confirm": "Correct. Soft boundaries stay on a related scene; hard boundaries jump to an unrelated one.",
-        "miss_explanation": "The answer must mention both the relatedness for soft and the lack of relatedness for hard."
-      },
-      "two_choices": {
-        "prompt": "Which option correctly describes the difference between soft and hard boundaries?",
-        "options": [
-          {
-            "key": "A",
-            "text": "Soft boundaries cut to a related scene; hard boundaries cut to a completely unrelated scene."
-          },
-          {
-            "key": "B",
-            "text": "The cuts sometimes move to a scene with similar lighting, while other cuts jump to a scene with very different lighting."
-          }
-        ],
-        "correct_key": "A",
-        "why_right": "The passage defines soft vs. hard in terms of relatedness, not lighting differences.",
-        "why_wrong": "The passage never mentions lighting as a criterion for boundary type."
-      }
-    },
-    {
-      "id": "q5",
-      "type": "short_answer",
-      "show_part": "all",
-      "prompt": "How does the passage connect everyday memory lapses like the doorway effect to the neural measurements taken during the video-clip experiment?",
-      "watch_for": "Trace the chain from the description of the doorway effect to the explanation of how electrodes record activity when participants view soft and hard boundaries.",
-      "target_clue": "This is related to the well-known “doorway” effect, in which a person’s memory of what happened in one room declines when they pass through a doorway into another room. ... When neurons near the electrode are active, we see small upticks in the signals we record from the brain’s neurons. ... Soft boundaries cut to a related scene, but hard boundaries cut to a completely unrelated scene.",
-      "coaching_guidance": "Require the student to mention both (1) the memory decline during context shifts and (2) the neural upticks recorded while participants watch clips with soft/hard boundaries.",
-      "grading": {
-        "core_idea": "The passage links the doorway-effect memory drop during context shifts to neural upticks recorded when participants view videos that contain soft and hard boundaries, showing how the brain detects event boundaries.",
-        "accept_ideas": [
-          "Memory gets weaker during a context shift (doorway effect), and researchers see neural upticks while subjects watch clips with soft/hard boundaries, indicating the brain marks those event boundaries.",
-          "The doorway effect shows forgetting across rooms; the study measures small signal spikes as participants view scenes that either smoothly continue (soft) or abruptly change (hard), revealing how the brain signals an event boundary.",
-          "By describing the doorway effect and then recording neuronal upticks during soft and hard video cuts, the text shows how context shifts are reflected in brain activity."
-        ],
-        "require_both_parts": true,
-        "key_concepts": [
-          {
-            "label": "memory decline during a context shift (doorway effect)",
-            "terms": [
-              "doorway effect",
-              "memory declines",
-              "context shift",
-              "forget",
-              "memory drop",
-              "room"
-            ]
-          },
-          {
-            "label": "neural upticks recorded while viewing soft/hard boundaries",
-            "terms": [
-              "neurons near the electrode",
-              "small upticks",
-              "triangles",
-              "soft boundary",
-              "hard boundary",
-              "video clips",
-              "event boundaries"
+              "already had",
+              "already needed",
+              "already placed",
+              "piggyback",
+              "reuse",
+              "without doing",
+              "without performing",
+              "without implanting",
+              "solely for",
+              "just for the study",
+              "for medical diagnosis",
+              "rare way"
             ]
           }
         ],
@@ -333,34 +194,192 @@
           {
             "terms": [
               "twenty patients",
-              "epilepsy",
-              "electrodes implanted"
+              "active",
+              "inactive",
+              "upticks"
             ],
-            "note": "These details describe the participants but do not explain the conceptual link between everyday memory lapses and the neural data."
+            "note": "These are true details from Part 3 about the participants and signals, but they do not explain why epilepsy patients were chosen."
           }
         ],
         "not_required": [
-          "the exact number of video clips",
-          "the silence of the clips"
+          "twenty patients",
+          "small upticks"
         ],
-        "confirm": "Exactly. The passage ties the everyday doorway-effect forgetting to the neural upticks seen when people watch clips with soft and hard boundaries, showing how the brain detects event boundaries.",
-        "miss_explanation": "An answer must include both the memory-decline idea and the neural-measurement idea; mentioning only one part is incomplete."
+        "confirm": "Exactly. Because these patients already had electrodes implanted to diagnose seizures, researchers could listen in on neurons without implanting devices just for a study.",
+        "miss_explanation": "Notice why the electrodes were there first: they were implanted for seizure diagnosis, which meant researchers did not have to put electrodes into people solely for the memory experiment."
       },
       "two_choices": {
-        "prompt": "Which synthesis best reflects the passage’s overall argument?",
+        "prompt": "Which inference best explains why the study relied on volunteers with drug-resistant epilepsy?",
         "options": [
           {
             "key": "A",
-            "text": "The doorway effect shows memory loss during context shifts, and the study records neural upticks while participants view soft and hard boundaries, linking everyday forgetting to brain activity that marks event boundaries."
+            "text": "Only people with drug-resistant epilepsy have neurons that switch between active and inactive states during video clips."
           },
           {
             "key": "B",
-            "text": "The doorway effect is a curiosity about doors, and the study simply measures brain waves during any video without relating them to memory."
+            "text": "Those patients already had electrodes implanted for medical diagnosis, letting scientists record neuron signals without implanting devices solely for research."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B correctly infers that the medical electrodes already in place gave researchers an ethical, practical way to record brain signals directly.",
+        "why_wrong": "The passage describes active and inactive states as how neurons work in the brain generally, not something unique to epilepsy."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "short_answer",
+      "show_part": "part_3",
+      "prompt": "Why was it useful for the experiment to test both soft boundaries (like a camera-angle switch during a barbecue) and hard boundaries (like jumping from making coffee to folding an umbrella)?",
+      "watch_for": "Compare what actually changes in the barbecue example versus the coffee-and-umbrella example, even though both clips contain a video cut.",
+      "target_clue": "Soft boundaries cut to a related scene, but hard boundaries cut to a completely unrelated scene. For example, a scene of a person barbecuing that switches from a side view to a back view is a soft boundary, while a scene that changes from making coffee to folding an umbrella is a hard boundary.",
+      "coaching_guidance": "Encourage the student to contrast the two examples: both have a scene cut, but only the hard boundary changes the underlying activity. Guide them to infer that testing both lets researchers separate a reaction to any visual edit from a reaction to a true change in the event.",
+      "grading": {
+        "core_idea": "Both types have a video cut, but only a hard boundary changes the actual activity, so testing both lets researchers tell whether neurons react to any visual edit or to a real shift in the event.",
+        "accept_ideas": [
+          "In the barbecue clip, the view changes while the same event continues, whereas coffee to umbrella starts a totally new event; comparing them shows whether the brain responds to camera cuts or true event shifts.",
+          "Testing both lets scientists see if neurons fire just because the picture changed on screen, or specifically because the situation itself completely changed.",
+          "It helps separate how the brain handles a small camera-angle shift within one activity versus a sudden jump to a brand-new activity."
+        ],
+        "require_both_parts": false,
+        "key_concepts": [
+          {
+            "label": "distinguishing any visual cut from a real shift in the event/activity",
+            "terms": [
+              "visual edit",
+              "visual cut",
+              "camera cut",
+              "camera cuts",
+              "camera-angle",
+              "picture changed",
+              "actual activity",
+              "true event",
+              "real shift",
+              "same event",
+              "new event",
+              "new activity",
+              "brand-new activity",
+              "situation itself",
+              "tell whether",
+              "separate"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "ninety silent video clips",
+              "continuous footage",
+              "movies"
+            ],
+            "note": "These are true details about the video clips from Part 3, but they do not explain why testing both soft and hard boundaries matters."
+          }
+        ],
+        "not_required": [
+          "ninety clips",
+          "silent video"
+        ],
+        "confirm": "Nice inference. Comparing a camera-angle cut within one activity against a jump to a completely new activity lets researchers tell whether neurons respond to any visual cut or to a real event shift.",
+        "miss_explanation": "Go beyond defining soft and hard boundaries: think about what testing both tells scientists when they compare a view change in the same scene against a jump to a totally different activity."
+      },
+      "two_choices": {
+        "prompt": "Which inference best explains why researchers included both soft and hard boundaries in the video experiment?",
+        "options": [
+          {
+            "key": "A",
+            "text": "Comparing them reveals whether neurons react to any visual cut on screen or specifically to a jump into a new activity."
+          },
+          {
+            "key": "B",
+            "text": "Viewers get bored watching ninety silent clips in a row, so mixing related and unrelated cuts keeps participants paying attention."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A captures both the memory-decline description and the neural-measurement evidence, matching the passage.",
-        "why_wrong": "Option B misrepresents the purpose of the study and ignores the connection to the doorway effect."
+        "why_right": "Option A identifies the experimental logic: contrasting a cut within one scene against a cut to an unrelated scene isolates how the brain detects true event shifts.",
+        "why_wrong": "The passage gives no hint that the boundary types were added to prevent boredom."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "short_answer",
+      "show_part": "all",
+      "prompt": "Connecting Parts 2 and 3, explain how the video scene cuts simulate real-life \"doorway\" moments, and what the electrode recordings let researchers observe right at those cuts.",
+      "watch_for": "Look at how Part 2 defines what a doorway does to an event, and how Part 3 uses video cuts alongside brain-signal upticks to study that same kind of moment.",
+      "target_clue": "So, context shifts mark the beginning and the end of an event, or in other words, the event boundaries. How do our brains detect event boundaries? ... For our study, we could also use these electrodes to “listen in” on the brain to understand how our brains detect event boundaries. When neurons near the electrode are active, we see small upticks in the signals we record from the brain’s neurons. ... Soft boundaries cut to a related scene, but hard boundaries cut to a completely unrelated scene.",
+      "coaching_guidance": "Make sure the student connects both halves: (1) video cuts, especially hard boundaries, mimic the context shifts and event boundaries described in the doorway effect, and (2) watching for small signal upticks from the electrodes lets researchers see how neurons respond right at those boundary moments.",
+      "grading": {
+        "core_idea": "The video scene cuts, especially unrelated hard boundaries, simulate real-life context shifts, while the electrodes let researchers track whether neuron signal upticks occur right at those boundaries to mark a new event.",
+        "accept_ideas": [
+          "Switching between scenes in the clips acts like a doorway context shift, and the electrodes show researchers whether nearby neurons fire (producing signal upticks) at the exact moment a boundary happens.",
+          "Hard and soft video cuts model event boundaries in a lab, so scientists can watch the recorded neuron upticks to see how the brain signals the shift from one event to the next.",
+          "By creating context shifts on screen with scene transitions, researchers can use the electrode upticks to observe how brain cells react when one situation ends and another begins."
+        ],
+        "require_both_parts": true,
+        "key_concepts": [
+          {
+            "label": "video scene cuts simulate context shifts / event boundaries",
+            "terms": [
+              "context shift",
+              "context shifts",
+              "event boundary",
+              "event boundaries",
+              "simulate",
+              "mimic",
+              "model",
+              "acts like",
+              "new event",
+              "one situation ends"
+            ]
+          },
+          {
+            "label": "electrodes detect neuron activity upticks at the cuts",
+            "terms": [
+              "uptick",
+              "upticks",
+              "neuron",
+              "neurons",
+              "brain cells",
+              "fire",
+              "react",
+              "active",
+              "activity",
+              "signal",
+              "signals"
+            ]
+          }
+        ],
+        "true_off_target_examples": [
+          {
+            "terms": [
+              "drug-resistant epilepsy",
+              "seizures",
+              "barbecuing",
+              "umbrella"
+            ],
+            "note": "These are real details from Part 3, but they do not explain how video cuts and neuron signals connect to the doorway effect."
+          }
+        ],
+        "not_required": [
+          "barbecuing example",
+          "coffee and umbrella"
+        ],
+        "confirm": "Exactly. The scene cuts create controlled context shifts like the doorway effect, allowing researchers to check for neuron signal upticks right when the brain marks an event boundary.",
+        "miss_explanation": "Make sure your answer includes both parts: how the scene cuts act like doorway context shifts, and what the neuron signal upticks let researchers observe at those moments."
+      },
+      "two_choices": {
+        "prompt": "Which synthesis best connects the doorway effect in Part 2 to the experiment in Part 3?",
+        "options": [
+          {
+            "key": "A",
+            "text": "The doorway effect happens only when people walk through physical doors, so watching ninety silent clips while sitting still prevents context-based forgetting."
+          },
+          {
+            "key": "B",
+            "text": "Scene cuts simulate real-life context shifts on screen, letting researchers track neuron signal upticks to see how the brain marks event boundaries."
+          }
+        ],
+        "correct_key": "B",
+        "why_right": "Option B connects both parts accurately: scene transitions model context shifts while neuron signal upticks reveal how the brain detects event boundaries.",
+        "why_wrong": "The passage uses scene cuts specifically to study event boundaries in a lab, not to claim that sitting still prevents forgetting."
       }
     }
   ]

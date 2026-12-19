@@ -92,284 +92,291 @@
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "What reason does Roosevelt give for asking listeners to spread a map, and how does he describe the distance at which the United States must now fight?",
-      "watch_for": "Look for the sentence that explains the map request and the clause that defines the global distance of the fight.",
-      "target_clue": "That is the reason why I have asked you to take out and spread before you a map of the whole earth, and to follow with me the references which I shall make to the world-encircling battle lines of this war. ... We must all understand and face the hard fact that our job now is to fight at distances which extend all the way around the globe.",
-      "coaching_guidance": "If a student cites only the map request, prompt them to locate the sentence about fighting at distances; if they give only the distance description, ask for the reason the map is needed.",
+      "prompt": "In Part 2, how does Roosevelt use the changing role of the oceans to support his claim that the United States must fight around the globe?",
+      "watch_for": "Notice the contrast between how the oceans were viewed in the past and what is happening on them now.",
+      "target_clue": "The broad oceans which have been heralded in the past as our protection from attack have become endless battlefields on which we are constantly being challenged by our enemies. ... We must all understand and face the hard fact that our job now is to fight at distances which extend all the way around the globe.",
+      "coaching_guidance": "Guide the student to connect the past view of the oceans with the present reality. If they only say the oceans are battlefields, ask what that means for America's old belief that water keeps the country safe from attack.",
       "grading": {
-        "core_idea": "Roosevelt asks the audience to spread a world map so they can see the “world-encircling battle lines,” and he says the United States now has to fight at distances that go all the way around the globe.",
+        "core_idea": "Roosevelt explains that the oceans, once seen as a barrier protecting America from attack, are now active battlefields where enemies constantly challenge the U.S., proving Americans can no longer rely on distance for safety and must fight globally.",
         "accept_ideas": [
-          "He wants everyone to look at a map of the whole earth to follow the global battle lines, and notes that the U.S. must fight at distances that extend around the world.",
-          "The president asks listeners to spread a map to trace the worldwide battle lines, and stresses that the job now is to fight at distances that wrap around the globe."
+          "He shows that oceans no longer shield the United States from attack because enemies are challenging American forces across them, which backs up his claim that the U.S. must fight all over the world.",
+          "By contrasting the old idea of oceans as protection with the reality that they are endless battlefields, Roosevelt argues that Americans cannot stay safe behind water and have to fight at global distances."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "the claim that a map is needed to follow world-encircling battle lines",
+            "label": "oceans no longer protect and are now battlefields",
             "terms": [
-              "map",
-              "world-encircling",
-              "battle lines"
-            ]
-          },
-          {
-            "label": "the evidence that the fight extends around the globe",
-            "terms": [
-              "around",
-              "globe",
-              "distances"
+              "protection",
+              "barrier",
+              "shield",
+              "battlefields",
+              "attack"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "broad oceans",
-              "endless battlefields",
-              "challenged by our enemies"
+              "map",
+              "unanswered",
+              "short report"
             ],
-            "note": "These describe the oceans as battlefields but do not answer the map-request or distance claim."
+            "note": "These details from Part 2 explain why Roosevelt asked listeners to use a map and why his speech is brief, not how the oceans support his claim."
+          },
+          {
+            "terms": [
+              "heavy toll",
+              "yield ground",
+              "flow of supplies"
+            ],
+            "note": "These details describe short-term military progress and supply limits later in Part 2 rather than how the oceans justify fighting globally."
           }
         ],
         "not_required": [
-          "The statement that many questions will remain unanswered tonight",
-          "The comment that the United States must keep striking enemies even if we have to yield ground"
+          "The specific remark that many questions will remain unanswered tonight",
+          "The later detail that the U.S. is taking a heavy toll of the enemy every day"
         ],
-        "confirm": "You noted both the request for a world map to trace the battle lines and the description that the United States must fight at distances that go all the way around the globe.",
-        "miss_explanation": "Roosevelt asks the audience to spread a map of the whole earth to follow the world-encircling battle lines, and says the U.S. must now fight at distances that extend all the way around the globe."
+        "confirm": "You explained how Roosevelt contrasts the old belief in ocean protection with the reality of endless battlefields to justify fighting globally.",
+        "miss_explanation": "Roosevelt points out that the broad oceans, once trusted as protection from attack, have become battlefields where enemies challenge the U.S., proving distance no longer keeps America safe."
       },
       "two_choices": {
-        "prompt": "Which option correctly reflects both why a map is requested and the extent of the distances the U.S. must fight?",
+        "prompt": "Which explanation best shows how Roosevelt's point about the oceans supports his claim?",
         "options": [
           {
             "key": "A",
-            "text": "He asks for a map so listeners can see the Pacific theater, and says the United States will fight only in the Atlantic and Pacific oceans."
+            "text": "He contrasts the past belief that oceans shielded America from attack with the current reality that they are active battlefields, showing distance no longer keeps the country safe."
           },
           {
             "key": "B",
-            "text": "He wants a map of the whole earth to follow the world-encircling battle lines, and notes that the U.S. must fight at distances that extend all the way around the globe."
+            "text": "He points out that the broad oceans are hard for listeners to picture without a map, showing why Americans need visual aids to follow distant military reports."
           }
         ],
-        "correct_key": "B",
-        "why_right": "Choice B mentions both the whole-earth map for the global battle lines and the “around the globe” distance, matching the passage.",
-        "why_wrong": "Choice A limits the fight to two oceans and does not mention the map’s purpose of showing worldwide battle lines."
+        "correct_key": "A",
+        "why_right": "Choice A explains the argument move: because the oceans are now battlefields rather than barriers, the U.S. must fight globally.",
+        "why_wrong": "Choice B confuses the ocean argument with Roosevelt's separate request for listeners to follow along on a map."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "According to Roosevelt, what is the primary objective of the Nazis and the Japanese, and how does he label this strategy?",
-      "watch_for": "Find the sentence that states the enemy’s goal and the phrase that names the policy.",
-      "target_clue": "The object of the Nazis and the Japanese is to separate the United States, Britain, China, and Russia, and to isolate them one from another, so that each will be surrounded and cut off from sources of supplies and reinforcements. It is the old familiar Axis policy of \"divide and conquer.\"",
-      "coaching_guidance": "If a student mentions only the goal of separating the Allies, ask them to locate the label “divide and conquer”; if they give only the label, ask for the specific countries the enemy wants to isolate.",
+      "prompt": "How does Roosevelt's explanation of the Axis 'divide and conquer' policy support his argument that the United States must fight at vast distances?",
+      "watch_for": "Pay attention to what the Axis powers are trying to cut off and what would happen to each Allied nation if they succeeded.",
+      "target_clue": "We must fight at these vast distances to protect our supply lines and our lines of communication with our allies- protect these lines from the enemies who are bending very ounce of their strength, striving against time, to cut them. The object of the Nazis and the Japanese is to separate the United States, Britain, China, and Russia, and to isolate them one from another, so that each will be surrounded and cut off from sources of supplies and reinforcements.",
+      "coaching_guidance": "Guide students to connect the need to fight far away to what the enemy is targeting. If they only name the 'divide and conquer' goal of separating the Allies, prompt them to explain what each country would lose (supplies, communication, and reinforcements) if those distant lines were not protected.",
       "grading": {
-        "core_idea": "Roosevelt says the Nazis and Japanese aim to separate the United States, Britain, China, and Russia and isolate each, and he calls this the Axis “divide and conquer” policy.",
+        "core_idea": "Roosevelt argues that U.S. forces must operate far from home to defend supply and communication lines, because the Axis powers are trying to isolate the four major Allies so each nation is surrounded and cut off from supplies and reinforcements.",
         "accept_ideas": [
-          "He states the enemy’s objective is to split the U.S., Britain, China and Russia and isolate them, labeling it the familiar “divide and conquer” strategy.",
-          "The president explains that the Nazis and Japanese want to separate and cut off the United States, Britain, China, and Russia, which he describes as the Axis policy of divide and conquer."
+          "He shows that fighting far away is necessary to keep supply and communication lines open, preventing the Nazis and Japanese from isolating each Allied country and cutting off its supplies and reinforcements.",
+          "By explaining that the Axis wants to separate the Allies and surround each one without supplies or reinforcements, Roosevelt proves why the U.S. has to protect distant routes."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the claim about the enemy’s objective",
+            "label": "protecting supply and communication lines",
             "terms": [
-              "separate",
-              "isolate",
+              "supply",
               "supplies",
-              "reinforcements"
+              "communication",
+              "lines",
+              "routes"
             ]
           },
           {
-            "label": "the label of the strategy",
+            "label": "preventing Allies from being isolated and cut off",
             "terms": [
-              "divide",
-              "conquer",
-              "Axis"
+              "isolate",
+              "isolating",
+              "separate",
+              "surrounded",
+              "reinforcements"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "broad oceans",
-              "endless battlefields",
-              "challenged by our enemies"
+              "sailing ships",
+              "home waters",
+              "last-ditch defense"
             ],
-            "note": "These describe the oceans as battlefields but do not address the enemy’s objective or the policy name."
+            "note": "These phrases describe the isolationist advice Roosevelt criticizes later in Part 3 rather than how the 'divide and conquer' strategy justifies fighting far away."
+          },
+          {
+            "terms": [
+              "China",
+              "Russia",
+              "Britain"
+            ],
+            "note": "Naming the Allied countries alone is accurate to Part 3, but it does not explain how protecting their supply lines supports Roosevelt's claim."
           }
         ],
         "not_required": [
-          "The earlier statement that the war is a new kind of war",
-          "The description of fighting at global distances"
+          "Listing all four Allied nations by name (United States, Britain, China, and Russia)",
+          "The specific wording 'bending very ounce of their strength, striving against time'"
         ],
-        "confirm": "You identified both the enemy’s goal of separating and isolating the four nations and the label “divide and conquer” for that Axis policy.",
-        "miss_explanation": "Roosevelt says the Nazis and Japanese aim to separate the United States, Britain, China, and Russia and isolate them, calling it the Axis policy of “divide and conquer.”"
+        "confirm": "You connected the Axis goal of isolating the Allies and cutting off reinforcements to Roosevelt's claim that the U.S. must fight far away to protect supply and communication lines.",
+        "miss_explanation": "Roosevelt explains that the Axis wants to separate the Allies and cut each off from supplies and reinforcements, which shows why U.S. forces must fight far away to keep supply and communication lines open."
       },
       "two_choices": {
-        "prompt": "Which sentence accurately captures both the enemy’s aim and the term Roosevelt uses for their plan?",
+        "prompt": "Which statement best explains how the Axis strategy supports Roosevelt's argument?",
         "options": [
           {
             "key": "A",
-            "text": "The Nazis and Japanese want to dominate the world’s oceans, and Roosevelt calls this the “global sea-control” strategy."
+            "text": "Because the Axis powers want to focus all their attacks on American home waters, Roosevelt argues that U.S. forces must stay nearby to guard domestic ports and coastlines."
           },
           {
             "key": "B",
-            "text": "Their objective is to separate the United States, Britain, China, and Russia and isolate them, which he describes as the Axis “divide and conquer” policy."
+            "text": "Because the Axis powers are trying to separate the Allies and cut off their supplies and reinforcements, Roosevelt argues that U.S. forces must protect distant supply and communication lines."
           }
         ],
         "correct_key": "B",
-        "why_right": "Choice B repeats the exact goal of separating the four nations and the phrase “divide and conquer,” matching the passage.",
-        "why_wrong": "Choice A invents a “global sea-control” strategy that is not mentioned in the text."
+        "why_right": "Choice B accurately links the Axis goal of isolating the Allies from supplies and reinforcements to Roosevelt's claim about defending distant lines.",
+        "why_wrong": "Choice A reverses Roosevelt's point, describing the home-waters strategy that he actually criticizes in the next paragraph."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "What does Roosevelt say would happen if the United States followed the “foolish advice” of pulling its forces into home waters, and which geographic examples does he use to illustrate his point?",
-      "watch_for": "Locate the paragraph that calls the advice foolish and then the list of regions he asks listeners to look at on the map.",
-      "target_clue": "There are those who still think in terms of the days of sailing ships. They advise us to pull our warships and our planes and our merchant ships into our own home waters and concentrate solely on last-ditch defense. But let me illustrate what would happen if we followed such foolish advice.\n\nLook at your map. Look at the vast area of China, with its millions of fighting men. Look at the vast area of Russia, with its powerful armies and proven military might. Look at the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, and the continent of Africa, with their resources of raw materials, and of peoples determined ... Look too at North America, Central America, and South America.",
-      "coaching_guidance": "If a student mentions only the warning about pulling forces home, ask them to add the list of regions; if they give only the list, ask them to state why Roosevelt calls the advice foolish.",
+      "prompt": "How do the specific details Roosevelt highlights across regions like China, Russia, and Africa help him refute the advice to pull U.S. forces into home waters?",
+      "watch_for": "Look beyond the names of the countries to the particular strengths and resources Roosevelt points out in each place.",
+      "target_clue": "They advise us to pull our warships and our planes and our merchant ships into our own home waters and concentrate solely on last-ditch defense. ... Look at the vast area of China, with its millions of fighting men. Look at the vast area of Russia, with its powerful armies and proven military might. Look at the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, and the continent of Africa, with their resources of raw materials, and of peoples determined to resist Axis domination.",
+      "coaching_guidance": "If a student only lists the countries Roosevelt mentions, ask them what Roosevelt emphasizes about those regions - such as large armies, fighting men, raw materials, and determination to resist - and why abandoning those assets would weaken the defense against the Axis.",
       "grading": {
-        "core_idea": "Roosevelt warns that pulling warships, planes, and merchant ships into home waters would be foolish, and he illustrates the danger by pointing to the vast areas of China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and the Americas.",
+        "core_idea": "Roosevelt shows that those regions hold millions of fighting men, powerful armies, raw materials, and people determined to resist the Axis, demonstrating that retreating to home waters would abandon massive allied strength and resources needed to win.",
         "accept_ideas": [
-          "He says the advice to retreat to home waters is foolish and backs it up by naming the huge regions—China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and the Americas—that would be left exposed.",
-          "Roosevelt calls the suggestion to pull forces into home waters “foolish,” then points to the massive territories of China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and both North and South America as evidence."
+          "He points out that these areas supply huge armies, millions of soldiers, raw materials, and determined resistance against the Axis, which proves pulling back to home waters would give up vital partners and resources.",
+          "Instead of merely naming places, Roosevelt highlights their military power, raw materials, and will to resist, showing how much Allied strength would be left unsupported if the U.S. only defended home waters."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "the claim that pulling forces home is foolish",
+            "label": "allied military strength, resources, and resistance",
             "terms": [
-              "foolish",
-              "home waters",
-              "last-ditch defense"
-            ]
-          },
-          {
-            "label": "the geographic examples used to refute the advice",
-            "terms": [
-              "China",
-              "Russia",
-              "British Isles",
-              "Australia",
-              "America"
+              "armies",
+              "soldiers",
+              "fighting men",
+              "raw materials",
+              "resources",
+              "resist",
+              "resistance"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "world-encircling battle lines",
-              "map of the whole earth",
-              "global distances"
+              "sailing ships",
+              "merchant ships",
+              "warships"
             ],
-            "note": "These appear earlier in part_3 but do not directly answer the question about the foolish advice and the specific regions listed."
+            "note": "These details describe the outdated thinking and equipment Roosevelt mentions before listing the regions, not the evidence from China, Russia, and Africa."
           }
         ],
         "not_required": [
-          "The phrase “days of sailing ships” that introduces the isolationist viewpoint",
-          "The mention that the enemies are “bending very ounce of their strength”"
+          "Naming every single territory listed in the paragraph, such as New Zealand or the Dutch Indies",
+          "Mentioning Roosevelt's comparison to the 'days of sailing ships'"
         ],
-        "confirm": "You identified the warning that pulling forces into home waters is foolish and the extensive list of regions—China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and the Americas—that Roosevelt cites as why that advice would fail.",
-        "miss_explanation": "Roosevelt calls the advice to pull warships, planes, and merchant ships into home waters foolish, and he illustrates the danger by pointing to the vast areas of China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and the Americas."
+        "confirm": "You identified how Roosevelt uses the armies, fighting men, raw materials, and determination to resist in those regions to show why retreating to home waters would fail.",
+        "miss_explanation": "Roosevelt emphasizes the millions of fighting men, powerful armies, raw materials, and determined peoples across those regions to show how much Allied strength would be abandoned if U.S. forces retreated to home waters."
       },
       "two_choices": {
-        "prompt": "Which statement correctly combines Roosevelt’s criticism of the isolationist suggestion with the regions he cites as evidence?",
+        "prompt": "Which explanation best captures why Roosevelt lists these specific regions and details?",
         "options": [
           {
             "key": "A",
-            "text": "He says it would be unwise to keep all forces at home, and points to Europe and the Pacific as the only places where fighting is needed."
+            "text": "He emphasizes their millions of fighting men, armies, raw materials, and determination to resist, showing that retreating home would abandon crucial Allied strength."
           },
           {
             "key": "B",
-            "text": "He calls the idea of pulling warships, planes, and merchant ships into home waters foolish, and lists China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and the Americas as the vast areas that would be left vulnerable."
+            "text": "He emphasizes how far apart these regions sit on a world map, showing that American warships and planes would run out of fuel trying to reach them."
           }
         ],
-        "correct_key": "B",
-        "why_right": "Choice B repeats both the criticism of the “foolish” home-water advice and the full set of geographic examples Roosevelt provides.",
-        "why_wrong": "Choice A understates the criticism and mentions only Europe and the Pacific, omitting the extensive list Roosevelt uses."
+        "correct_key": "A",
+        "why_right": "Choice A captures the persuasive force of Roosevelt's evidence: those regions possess vital soldiers, materials, and resistance that a home-waters defense would leave behind.",
+        "why_wrong": "Choice B invents a fuel-shortage problem that is not in the passage and misses what Roosevelt emphasizes about each region."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Summarize the three principal claims Roosevelt makes in this address—about fighting at global distances, the Axis “divide-and-conquer” plan, and the danger of isolationist strategy—and cite the specific evidence he provides for each.",
-      "watch_for": "Gather the claim from part 2 about worldwide distances, the claim from part 3 about the Axis goal, and the warning from part 3 about pulling forces home, then match each with its supporting quotation.",
-      "target_clue": "We must all understand ... our job now is to fight at distances which extend all the way around the globe. ... The object of the Nazis and the Japanese is to separate the United States, Britain, China, and Russia, and to isolate them ... It is the old familiar Axis policy of \"divide and conquer.\" ... They advise us to pull our warships and our planes and our merchant ships into our own home waters ... But let me illustrate what would happen if we followed such foolish advice.\n\nLook at your map. Look at the vast area of China ... Look at the vast area of Russia ... Look at the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, and the continent of Africa ... Look too at North America, Central America, and South America.",
-      "coaching_guidance": "If a student gives only two of the three claims, acknowledge what they have and prompt them to add the missing claim and its evidence from the same passage.",
+      "prompt": "Across Parts 2 and 3, how does Roosevelt connect his warning about the Axis 'divide and conquer' plan to his argument against a home-waters defense, and what short-term setback does he admit the United States still faces?",
+      "watch_for": "Connect the Axis goal in Part 3 to the isolationist advice he rejects, and look in Part 2 for the limitation he acknowledges while U.S. supplies are still building up.",
+      "target_clue": "Until our flow of supplies gives us clear superiority we must keep on striking our enemies wherever and whenever we can meet them, even if, for a while, we have to yield ground. ... The object of the Nazis and the Japanese is to separate the United States, Britain, China, and Russia, and to isolate them one from another, so that each will be surrounded and cut off from sources of supplies and reinforcements. ... They advise us to pull our warships and our planes and our merchant ships into our own home waters and concentrate solely on last-ditch defense.",
+      "coaching_guidance": "If a student explains only the danger of pulling back to home waters under the 'divide and conquer' plan, ask them to look back at Part 2 for what Roosevelt admits may happen before U.S. supplies create clear superiority. If they mention only yielding ground, prompt them to explain how a home-waters defense would play into the Axis strategy.",
       "grading": {
-        "core_idea": "Roosevelt claims that (1) the United States must fight at distances that go all the way around the globe; (2) the Nazis and Japanese aim to separate and isolate the United States, Britain, China, and Russia as part of a “divide and conquer” Axis policy; and (3) pulling warships, planes, and merchant ships into home waters would be foolish, as illustrated by the vast regions of China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and the Americas that would be left exposed.",
+        "core_idea": "Roosevelt shows that retreating into home waters would help the Axis 'divide and conquer' strategy by leaving Allies isolated and cut off from supplies and reinforcements; at the same time, he admits the U.S. may temporarily have to yield ground until its supply production creates clear superiority.",
         "accept_ideas": [
-          "He says the U.S. must fight at global distances, that the Axis seeks to divide and isolate the four major Allies, and that retreating to home waters would be foolish—backed by the worldwide battle-line map, the “divide and conquer” description, and the list of far-flung regions such as China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and the Americas.",
-          "Roosevelt argues the war requires fighting around the globe, warns that the Nazis and Japanese want to split the United States, Britain, China, and Russia under a divide-and-conquer plan, and cautions against a home-water defense, supporting each point with the global-distance statement, the explicit “divide and conquer” label, and the extensive geographic examples he asks listeners to view on a map."
+          "Pulling forces back to home waters would hand the Axis its goal of separating the Allies and cutting off their supplies and reinforcements, though Roosevelt acknowledges the U.S. might have to give up some ground for a while until supply levels give it superiority.",
+          "He links the 'divide and conquer' plan to the home-waters mistake by showing that staying near home would isolate the Allies, while honestly admitting that Allied forces may have to yield ground temporarily before U.S. supplies give them an advantage."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "global-distance fighting claim",
+            "label": "home-waters defense helps Axis isolate Allies",
             "terms": [
-              "global",
-              "distances",
-              "around",
-              "globe"
-            ]
-          },
-          {
-            "label": "Axis divide-and-conquer objective",
-            "terms": [
-              "divide",
-              "conquer",
+              "isolate",
               "separate",
-              "isolate"
+              "separating",
+              "cut off",
+              "supplies",
+              "reinforcements"
             ]
           },
           {
-            "label": "refutation of isolationist advice with geographic examples",
+            "label": "acknowledges temporarily yielding ground until supplies catch up",
             "terms": [
-              "China",
-              "Russia",
-              "British Isles",
-              "Australia",
-              "America"
+              "yield",
+              "ground",
+              "give up",
+              "superiority",
+              "advantage"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
+              "Washington",
               "moral stamina",
-              "Declaration of Independence",
-              "freedom",
-              "justice"
+              "Declaration of Independence"
             ],
-            "note": "These appear in part 1 but are unrelated to the three claims asked for."
+            "note": "These ideas from Part 1 introduce American resilience, not the strategic link between Axis isolation tactics and short-term supply limits."
+          },
+          {
+            "terms": [
+              "every continent",
+              "every island",
+              "air lane"
+            ],
+            "note": "These details describe the war's global geography in Part 1 rather than the Axis plan or the supply setback."
           }
         ],
         "not_required": [
-          "The opening remark that Washington’s conduct provides a model for all Americans",
-          "The comment that many questions will remain unanswered tonight"
+          "Mentioning Roosevelt's added note that the U.S. is taking a heavy toll of the enemy every day",
+          "Listing all of the geographic regions named at the end of Part 3"
         ],
-        "confirm": "You identified all three of Roosevelt’s main claims—global-distance fighting, the Axis divide-and-conquer goal, and the folly of pulling forces into home waters—and you linked each to the specific evidence he supplies.",
-        "miss_explanation": "Roosevelt asserts that the United States must fight at distances that extend around the globe, that the Nazis and Japanese aim to separate and isolate the United States, Britain, China, and Russia under a “divide and conquer” policy, and that pulling warships, planes, and merchant ships into home waters would be foolish, as shown by the extensive list of regions such as China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and the Americas."
+        "confirm": "You connected how a home-waters defense would aid the Axis 'divide and conquer' strategy with Roosevelt's realistic admission that the U.S. may have to yield ground until supplies create superiority.",
+        "miss_explanation": "Roosevelt argues that pulling into home waters would help the Axis isolate the Allies from supplies and reinforcements, while admitting that U.S. forces may still have to yield ground for a while until supply production gives them superiority."
       },
       "two_choices": {
-        "prompt": "Which answer best combines all three of Roosevelt’s central claims with the supporting evidence he provides?",
+        "prompt": "Which synthesis best combines Roosevelt's warning against a home-waters defense with the short-term limit he acknowledges?",
         "options": [
           {
             "key": "A",
-            "text": "He says the war requires fighting at global distances, that the Axis seeks to divide and isolate the United States, Britain, China, and Russia, and that retreating to home waters would be foolish; he backs these points with the statement about fighting around the globe, the “divide and conquer” label, and a list of far-flung regions such as China, Russia, the British Isles, Australia, New Zealand, the Dutch Indies, India, the Near East, Africa, and the Americas."
+            "text": "He argues that staying in home waters is the safest way to avoid Axis naval traps, and he admits the United States lacks enough allies around the world to fight overseas right now."
           },
           {
             "key": "B",
-            "text": "He argues that the United States should focus on defending its own coastlines, that the Axis plan is mainly about naval battles in the Atlantic, and that pulling forces home would conserve resources; he supports this with references to the broad oceans and the need for home-water protection."
+            "text": "He argues that retreating to home waters would play into the Axis goal of isolating Allies from supplies and reinforcements, while admitting the U.S. may have to yield ground until supplies provide clear superiority."
           }
         ],
-        "correct_key": "A",
-        "why_right": "Choice A accurately restates all three claims and includes the exact supporting details from the passage.",
-        "why_wrong": "Choice B misrepresents the claims, inventing a focus on coastal defense and an Atlantic-only Axis plan that are not in the text."
+        "correct_key": "B",
+        "why_right": "Choice B accurately connects the Axis isolation threat to the folly of retreating home and includes Roosevelt's candid caveat about temporarily yielding ground.",
+        "why_wrong": "Choice A reverses Roosevelt's stance on home-waters defense and misstates the supply limitation as a lack of global allies."
       }
     }
   ]

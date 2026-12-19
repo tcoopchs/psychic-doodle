@@ -23,343 +23,353 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "Based on Odysseus’s own words in Part 1, what can you infer about what matters most to him?",
-      "watch_for": "Notice how Odysseus compares a foreign home with his own country and parents.",
-      "target_clue": "there is nothing dearer to a man than his own country and his parents, and however splendid a home he may have in a foreign country, if it be far from father or mother, he does not care about it.",
-      "coaching_guidance": "Point the student to the sentence that directly states Odysseus’s value hierarchy. If they mention the islands or the goddesses, bring them back to the phrase about “nothing dearer”.",
+      "prompt": "In Part 1, Odysseus calls Ithaca 'a rugged island' that 'breeds brave men' right before noting that neither Calypso nor Circe could persuade him to stay. What does this contrast imply about the kind of life and values Odysseus respects?",
+      "watch_for": "Compare how Odysseus describes Ithaca's harsh terrain with what the two goddesses offered him.",
+      "target_clue": "It is a rugged island, but it breeds brave men, and my eyes know none that they better love to look upon. The goddess Calypso kept me with her in her cave, and wanted me to marry her, as did also the cunning Ææan goddess Circe; but they could neither of them persuade me, for there is nothing dearer to a man than his own country and his parents, and however splendid a home he may have in a foreign country, if it be far from father or mother, he does not care about it.",
+      "coaching_guidance": "Point the student to the shift from Ithaca's ruggedness and brave men to Odysseus's refusal of Calypso and Circe. If they only repeat that he misses his parents, ask what choosing a harsh homeland over splendid foreign comfort reveals about what he respects.",
       "grading": {
-        "core_idea": "Odysseus values his native land and his parents above any foreign comforts.",
+        "core_idea": "Odysseus respects a demanding life rooted in courage, loyalty, and family over easy comfort, luxury, or divine status.",
         "accept_ideas": [
-          "He cares most about Ithaca and his family.",
-          "His greatest desire is to return home to his country and parents.",
-          "He prefers his own country and family to any splendid foreign home."
+          "He values bravery, hardship, and loyalty to his home more than an easy, luxurious life.",
+          "He believes a tough homeland that shapes strong people is worth more than comfort or marrying a goddess.",
+          "He prioritizes endurance and roots with his family over pleasure and wealth abroad."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "Odysseus’s priority of home and family",
+            "label": "respect for demanding, rooted values over comfort",
             "terms": [
-              "parents",
-              "Ithaca",
-              "country",
-              "dearer"
+              "courage",
+              "bravery",
+              "loyalty",
+              "endurance",
+              "hardship",
+              "family",
+              "roots",
+              "rooted",
+              "demanding",
+              "tough"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Calypso",
-              "cunning Ææan goddess Circe",
-              "high mountain called Neritum",
-              "islands Dulichium",
+              "Neritum",
+              "Dulichium",
               "Same",
               "Zacynthus"
             ],
-            "note": "These details appear in Part 1 but do not answer the question about what matters most to Odysseus."
+            "note": "These geographic details name Ithaca's mountain and neighboring islands but do not explain what kind of life Odysseus respects."
           }
         ],
         "not_required": [
-          "the description of the rugged island",
-          "the mention of the map"
+          "the names of the neighboring islands",
+          "Odysseus's father Laertes"
         ],
-        "confirm": "Exactly, his greatest desire is to return to Ithaca and be with his family.",
-        "miss_explanation": "He isn’t interested in staying with the goddesses; the passage says nothing dearer than his own country and parents."
+        "confirm": "Exactly - rejecting divine luxury for a rugged homeland shows he respects courage, endurance, and loyal family ties over easy comfort.",
+        "miss_explanation": "Odysseus isn't pursuing divine status or fame here; contrasting Ithaca's harshness with the goddesses' offers shows he values bravery, endurance, and rooted loyalty over luxury."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — which one matches what the passage actually says about Odysseus’s priorities?",
+        "prompt": "Weigh these two readings - which one best captures what Odysseus's contrast reveals about his values?",
         "options": [
           {
             "key": "A",
-            "text": "He cares most about his homeland and family."
+            "text": "He respects courage, endurance, and rooted loyalty to his family over comfort or divine privilege."
           },
           {
             "key": "B",
-            "text": "He wants to stay with the goddesses because they offer a splendid home."
+            "text": "He respects divine power and fame most, hoping his time with goddesses will raise his reputation abroad."
           }
         ],
         "correct_key": "A",
-        "why_right": "The quoted sentence states that nothing is dearer than his own country and parents, showing his priority.",
-        "why_wrong": "The passage explicitly says the goddesses could not persuade him; his desire for home outweighs any foreign comfort."
+        "why_right": "Refusing two goddesses and splendid foreign homes for a rugged island that breeds brave men shows he prizes endurance and loyal ties over comfort.",
+        "why_wrong": "Although Odysseus mentions his fame earlier, he rejects staying with Calypso and Circe rather than using them to gain foreign status."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "When the crew reaches Ismarus, what inference can you draw about why the men ignore Odysseus’s order to leave?",
-      "watch_for": "Look at the description of the men’s actions after the raid.",
-      "target_clue": "my men very foolishly would not obey me, so they staid there drinking much wine and killing great numbers of sheep and oxen on the sea shore.",
-      "coaching_guidance": "Guide the student to the phrase that shows the men’s indulgence and disobedience. If they focus on the battle, ask why they stayed before the battle began.",
+      "prompt": "Right after sacking Ismarus, Odysseus orders his crew to leave at once, yet the men stay on the shore drinking and slaughtering livestock. What can you infer about why the crew misjudges the situation?",
+      "watch_for": "Notice the contrast between Odysseus's urgency and how his men act immediately after dividing the spoils.",
+      "target_clue": "I then said that we had better make off at once, but my men very foolishly would not obey me, so they staid there drinking much wine and killing great numbers of sheep and oxen on the sea shore. Meanwhile the Cicons cried out for help to other Cicons who lived inland.",
+      "coaching_guidance": "Have the student compare Odysseus's warning to leave immediately with the crew's feasting and the Cicons' call for help. Ask what the men failed to anticipate after their easy victory.",
       "grading": {
-        "core_idea": "The men stay because they are drunk, greedy, and overconfident, ignoring the danger.",
+        "core_idea": "An easy victory and abundant plunder make the crew overconfident and careless, blinding them to the danger of a counterattack by inland allies.",
         "accept_ideas": [
-          "They are indulging in wine and plunder, refusing to obey Odysseus.",
-          "Their drunkenness and greed keep them from leaving.",
-          "They think they are safe and therefore ignore the command to depart."
+          "They feel overly safe after winning and get distracted by feasting instead of expecting nearby enemies to strike back.",
+          "Greed and overconfidence after taking the city keep them from realizing that surviving Cicons will summon reinforcements.",
+          "Success makes the sailors complacent, so they indulge in wine and food rather than preparing for retaliation."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "men’s indulgent, disobedient behavior",
+            "label": "overconfidence and blindness to retaliation",
             "terms": [
-              "drunk",
-              "drinking",
-              "wine",
-              "greedy",
-              "plunder",
-              "killing",
-              "sheep",
-              "oxen",
-              "foolish",
-              "disobey"
+              "overconfident",
+              "overconfidence",
+              "careless",
+              "complacent",
+              "counterattack",
+              "retaliation",
+              "reinforcements",
+              "safe",
+              "danger",
+              "blinded"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Cicons cried out for help",
-              "battle in array",
-              "bronze-shod spears"
+              "divided equitably",
+              "put the people to the sword"
             ],
-            "note": "These details describe the enemy’s response, not why the Greeks stayed."
+            "note": "These details describe the raid and division of spoils, not why the crew misjudged the risk of staying."
           }
         ],
         "not_required": [
-          "the exact number of ships",
-          "the name Ismarus"
+          "the exact animals killed on the shore",
+          "the way the spoils were divided"
         ],
-        "confirm": "Right. Their drunken, greedy indulgence makes them ignore Odysseus’s command.",
-        "miss_explanation": "The passage does not say they stayed because of fear; it says they stayed drinking and killing livestock."
+        "confirm": "Right - taking the town so easily made them overconfident and careless, so they indulged instead of anticipating a counterattack.",
+        "miss_explanation": "They had already divided the plunder before Odysseus ordered them to leave; staying to drink and feast shows overconfidence and blindness to inland reinforcements."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — which one best explains why the men ignored the order to depart?",
+        "prompt": "Weigh these two readings - which one best explains why the crew ignored Odysseus's warning?",
         "options": [
           {
             "key": "A",
-            "text": "They stay because they fear the Cicons are stronger."
+            "text": "They stay on the shore to make sure the plunder is divided fairly so no crewman complains."
           },
           {
             "key": "B",
-            "text": "They stay because they are drunk and greedy, ignoring the danger."
+            "text": "Easy success and plunder make them overconfident, so they feast instead of anticipating a counterattack."
           }
         ],
         "correct_key": "B",
-        "why_right": "The quoted sentence directly mentions drinking wine and killing livestock while refusing to obey.",
-        "why_wrong": "Fear of the Cicons is not given as the reason for staying; the text emphasizes indulgence."
+        "why_right": "Their reckless drinking and feasting right after winning shows they underestimated the threat of inland Cicons rallying to strike back.",
+        "why_wrong": "The passage says they had already divided the booty equitably before Odysseus told them to make off at once."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "Considering the battle description, what can you infer about how the Cicons’ numbers and the time of day affected the Greeks’ fate?",
-      "watch_for": "Observe the contrast between the morning fighting and the evening outcome.",
-      "target_clue": "we held our own against them, though they were more in number than we; but as the sun went down, towards the time when men loose their oxen, the Cicons got the better of us, and we lost half a dozen men from every ship we had;",
-      "coaching_guidance": "Ask the student to compare the “held our own” clause with the “as the sun went down” clause. If they only mention numbers, prompt them to note the shift at night.",
+      "prompt": "Although the Greeks 'held our own' through the morning, the Cicons overpowered them as the sun went down. What can you infer about why the Greeks' defense finally broke by evening?",
+      "watch_for": "Look at what the text reveals earlier about the inland Cicons and notice how long the fighting lasted.",
+      "target_clue": "These were more in number, and stronger, and they were more skilled in the art of war ... So long as the day waxed and it was still morning, we held our own against them, though they were more in number than we; but as the sun went down, towards the time when men loose their oxen, the Cicons got the better of us, and we lost half a dozen men from every ship we had;",
+      "coaching_guidance": "Point the student to the Cicons' advantages in numbers, strength, and skill alongside the shift from morning to sunset. Guide them to infer what hours of continuous combat against a superior force did to the Greeks.",
       "grading": {
-        "core_idea": "Daylight allowed the Greeks to resist, but darkness gave the larger Cicon force the advantage, leading to Greek losses.",
+        "core_idea": "Fighting continuously from morning until sunset against a larger, stronger, and more skilled enemy exhausted the Greeks until their line gave way.",
         "accept_ideas": [
-          "The Greeks could fight while it was day, but at night the Cicons’ greater numbers overwhelmed them.",
-          "The shift from day to night turned the tide because the Cicons outnumbered the Greeks.",
-          "Nightfall let the Cicons get the better of the Greeks despite the Greeks’ earlier resistance."
+          "Hours of non-stop battle wore down the outnumbered Greeks, so the stronger and better-trained Cicons finally overwhelmed them.",
+          "The Greeks could resist early in the day, but fatigue and the Cicons' superior numbers and combat skill eventually broke their defense.",
+          "Sustained fighting all day drained the smaller Greek force against a stronger, more numerous foe."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "effect of daylight versus night on the battle",
+            "label": "exhaustion from sustained battle against superior foes",
             "terms": [
-              "daylight",
-              "morning",
-              "sun went down",
-              "night",
-              "darkness",
-              "evening"
-            ]
-          },
-          {
-            "label": "impact of Cicons’ superior numbers",
-            "terms": [
-              "more in number",
+              "exhausted",
+              "fatigue",
+              "drained",
+              "wore",
+              "hours",
+              "continuously",
+              "non-stop",
+              "sustained",
               "outnumbered",
-              "overwhelmed",
-              "lost men",
-              "Cicons got the better"
+              "larger",
+              "skilled",
+              "skill"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "chariots",
               "bronze-shod spears",
-              "array near the ships"
+              "chariots",
+              "loose their oxen"
             ],
-            "note": "These describe equipment and formation, not the timing effect."
+            "note": "These details describe weapons, fighting style, and the time of evening, not why the Greeks' defense collapsed."
           }
         ],
         "not_required": [
-          "the phrase \"thick as leaves and bloom in summer\"",
-          "the exact count of men lost"
+          "the simile comparing Cicons to leaves and bloom",
+          "the exact loss of six men per ship"
         ],
-        "confirm": "Exactly. Daylight helped them hold their own, but night gave the numerically superior Cicons the edge.",
-        "miss_explanation": "The passage links the Greeks’ loss to the time of day and the Cicons’ larger numbers, not to weapon quality."
+        "confirm": "Exactly - hours of continuous fighting against a larger, stronger, and more skilled force eventually exhausted the Greeks.",
+        "miss_explanation": "The Greeks didn't simply decide to rest; losing six men per ship shows they were worn down by fighting a larger, stronger enemy all day."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — which one accurately reflects the passage’s implication about the battle’s outcome?",
+        "prompt": "Weigh these two readings - which one best explains why the battle shifted against the Greeks by evening?",
         "options": [
           {
             "key": "A",
-            "text": "Their advantage shifted at night because the Cicons outnumbered them, leading to Greek losses."
+            "text": "Hours of combat against a larger, stronger, and more skilled enemy eventually wore down the Greeks."
           },
           {
             "key": "B",
-            "text": "The Greeks won because they had better weapons."
+            "text": "The Greeks voluntarily pulled back at dusk to rest their crew rather than being overpowered by a stronger enemy."
           }
         ],
         "correct_key": "A",
-        "why_right": "The excerpt contrasts daytime resistance with nighttime defeat due to the Cicons’ greater numbers.",
-        "why_wrong": "Weapon quality is never mentioned as the decisive factor in the passage."
+        "why_right": "Pairing the inland Cicons' superior numbers, strength, and war skill with fighting from morning to sunset shows endurance ran out.",
+        "why_wrong": "The passage states the Cicons 'got the better of us' and killed six men per ship, showing defeat rather than a voluntary pause."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "What inference can you make about the role of the gods in the sailors’ struggle after leaving Ismarus?",
-      "watch_for": "Pay attention to the description of the wind and its source.",
-      "target_clue": "Jove raised the North wind against us till it blew a hurricane, so that land and sky were hidden in thick clouds, and night sprang forth out of the heavens.",
-      "coaching_guidance": "Encourage the student to link the name Jove with the violent storm. If they speak only of bad weather, ask what the passage says about who caused it.",
+      "prompt": "After surviving Jove's hurricane, Odysseus says he 'should have got home at that time unharmed' if the wind and currents had not pushed him off course at Cape Malea. What can you infer from this about the limits of the sailors' control over their journey?",
+      "watch_for": "Notice how close the crew comes to succeeding through their own seamanship before forces outside the ship intervene again.",
+      "target_clue": "Then Jove raised the North wind against us till it blew a hurricane, so that land and sky were hidden in thick clouds, and night sprang forth out of the heavens. ... I should have got home at that time unharmed had not the North wind and the currents been against me as I was doubling Cape Malea, and set me off my course hard by the island of Cythera.",
+      "coaching_guidance": "Have the student compare how close Odysseus came to getting home unharmed with what stopped him at Cape Malea. Guide them to see what this reveals about human skill versus divine and natural forces.",
       "grading": {
-        "core_idea": "The storm is sent by the god Jove, showing divine opposition to the Greeks.",
+        "core_idea": "Even with strong seamanship and endurance, the sailors have limited control because divine opposition and powerful sea forces can still block their return.",
         "accept_ideas": [
-          "Jove actively creates a hurricane that hinders the ships.",
-          "The gods intervene by raising a destructive wind against them.",
-          "Divine will, expressed through Jove’s wind, blocks their progress."
+          "Skill and survival are not enough to guarantee a safe trip home when Jove's winds and ocean currents work against them.",
+          "The crew can endure storms through hard effort, yet forces beyond human control ultimately decide whether they reach Ithaca.",
+          "Human navigation has strict limits against divine interference and hostile sea currents."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "Jove’s hostile wind",
+            "label": "human skill outweighed by divine and sea forces",
             "terms": [
-              "Jove",
-              "North wind",
-              "hurricane",
-              "storm",
+              "seamanship",
+              "skill",
+              "navigation",
+              "endurance",
+              "endure",
               "divine",
-              "against us",
-              "raised"
+              "gods",
+              "beyond",
+              "guarantee",
+              "limited",
+              "block",
+              "ultimately"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "we took them down for fear of shipwreck",
-              "we rowed our hardest towards the land"
+              "thrice invoked",
+              "tore our sails to tatters",
+              "island of Cythera"
             ],
-            "note": "These describe the crew’s reaction, not the cause of the storm."
+            "note": "These details describe funeral rites, storm damage, and geography rather than the limits of the sailors' control."
           }
         ],
         "not_required": [
-          "the mention of Cape Malea",
-          "the island of Cythera"
+          "the exact number of days spent ashore",
+          "the name of the island Cythera"
         ],
-        "confirm": "Right. The passage attributes the violent gale to Jove, indicating divine interference.",
-        "miss_explanation": "It isn’t just a natural weather shift; the text explicitly says Jove raised the wind."
+        "confirm": "Right - seamanship and endurance keep them alive, yet divine winds and sea currents ultimately dictate whether they get home.",
+        "miss_explanation": "Nothing suggests the steersmen made a careless mistake; Odysseus says they would have reached home unharmed if the wind and currents hadn't worked against them."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — which one best matches the passage’s explanation of the gale?",
+        "prompt": "Weigh these two readings - which one best matches what Part 3 implies about the sailors' control over their voyage?",
         "options": [
           {
             "key": "A",
-            "text": "The gale is a natural weather event that the sailors simply encounter."
+            "text": "Their journey fails mainly because the steersmen lose focus after two exhausting days of rowing toward land."
           },
           {
             "key": "B",
-            "text": "The gale is sent by Jove, indicating divine interference."
+            "text": "Human skill can help them survive storms, yet divine winds and sea currents ultimately limit their control."
           }
         ],
         "correct_key": "B",
-        "why_right": "The excerpt names Jove as the source of the North wind that becomes a hurricane.",
-        "why_wrong": "The passage does not present the storm as merely natural; it attributes it to a god."
+        "why_right": "Even after surviving Jove's hurricane and setting sail properly, the North wind and currents at Cape Malea override their efforts.",
+        "why_wrong": "The text blames the North wind and currents at Cape Malea, not any error or lack of focus by the steersmen."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Taking the whole passage into account, how would you infer the interaction between Odysseus’s leadership decisions and the divine forces shaping his voyage?",
-      "watch_for": "Connect Odysseus’s choices in Part 1 and Part 2 with the storm described in Part 3.",
-      "target_clue": "there is nothing dearer to a man than his own country and his parents, and however splendid a home he may have in a foreign country, if it be far from father or mother, he does not care about it ... Jove raised the North wind against us till it blew a hurricane, so that land and sky were hidden in thick clouds, and night sprang forth out of the heavens.",
-      "coaching_guidance": "Ask the student to explain how Odysseus’s steadfast focus on returning home meets the opposition created by Jove’s storm. If they mention only one side, prompt them to address the other.",
+      "prompt": "Looking across the entire passage, Odysseus blames his hardships on divine will, yet his crew also defies his orders at Ismarus. What can you infer about how both human choices and divine forces work together to cause the Greeks' misfortunes?",
+      "watch_for": "Connect the crew's avoidable mistake in Part 2 with the storm that strikes them in Part 3.",
+      "target_clue": "I then said that we had better make off at once, but my men very foolishly would not obey me, so they staid there drinking much wine and killing great numbers of sheep and oxen on the sea shore. ... Then Jove raised the North wind against us till it blew a hurricane, so that land and sky were hidden in thick clouds, and night sprang forth out of the heavens.",
+      "coaching_guidance": "Ask the student to trace both causes of trouble: the sailors' foolish disobedience at Ismarus and Jove's hurricane afterward. If they mention only one side, prompt them to explain how the other also shapes the voyage.",
       "grading": {
-        "core_idea": "Odysseus’s determination to return home drives his leadership, but the gods—especially Jove—continually impede his progress, creating a tension between human resolve and divine will.",
+        "core_idea": "The Greeks' setbacks stem from a combination of their own reckless disobedience and hostile divine intervention that compounds their dangers.",
         "accept_ideas": [
-          "His leadership is guided by a longing for Ithaca, yet Jove’s storm repeatedly blocks his journey.",
-          "Odysseus’s focus on home clashes with divine opposition that sends destructive winds.",
-          "The passage shows his noble purpose contrasted with the gods’ hostile actions."
+          "Human folly and disobedience create avoidable trouble on land, while Jove's wrath and storms multiply their suffering at sea.",
+          "Both the crew's poor judgment and the gods' opposition trap the Greeks in ongoing hardship.",
+          "The sailors bring losses on themselves by ignoring orders, and divine hostility keeps them from recovering and getting home."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "Odysseus’s priority of returning home",
+            "label": "human recklessness or disobedience",
             "terms": [
-              "home",
-              "country",
-              "parents",
-              "Ithaca",
-              "return",
-              "longing",
-              "priority"
+              "disobedience",
+              "reckless",
+              "folly",
+              "foolishly",
+              "judgment",
+              "ignoring",
+              "avoidable",
+              "mistakes",
+              "themselves"
             ]
           },
           {
-            "label": "Jove’s hostile wind",
+            "label": "divine hostility or intervention",
             "terms": [
-              "Jove",
-              "North wind",
+              "jove",
               "hurricane",
               "storm",
-              "divine",
-              "against us",
-              "raised"
+              "storms",
+              "gods",
+              "hostile",
+              "hostility",
+              "wrath",
+              "intervention",
+              "opposition"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "men’s drunkenness",
-              "Cicons’ numbers",
-              "the description of the islands"
+              "Calypso kept me with her",
+              "rugged island",
+              "bronze-shod spears"
             ],
-            "note": "These details are relevant to earlier parts but do not address the combined theme of leadership versus divine intervention."
+            "note": "These details describe earlier temptations, Ithaca's terrain, and battle gear rather than the combined causes of the Greeks' misfortunes."
           }
         ],
         "not_required": [
           "the mention of Cape Malea",
-          "the island of Cythera"
+          "the division of booty at Ismarus"
         ],
-        "confirm": "Exactly. His resolve to get home is constantly challenged by Jove’s storm, showing a clash between human leadership and divine will.",
-        "miss_explanation": "The passage links his desire for home with a god-sent hurricane, indicating that his journey is shaped by both his own choices and divine forces."
+        "confirm": "Exactly - the crew's reckless disobedience brings avoidable trouble on land, while Jove's hostility compounds their danger at sea.",
+        "miss_explanation": "Divine wrath isn't the only force at work; the crew's own foolish refusal to obey Odysseus at Ismarus also triggers serious losses."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — which one accurately captures the passage’s overall implication about Odysseus’s journey?",
+        "prompt": "Weigh these two readings - which one accurately captures what the whole passage implies about the Greeks' setbacks?",
         "options": [
           {
             "key": "A",
-            "text": "Odysseus’s determination to return home is constantly challenged by Jove’s storm, showing a clash between human leadership and divine will."
+            "text": "Both the crew's reckless disobedience and Jove's hostility drive their setbacks, combining human error with divine opposition."
           },
           {
             "key": "B",
-            "text": "Odysseus’s journey proceeds smoothly because the gods support his decisions."
+            "text": "Only Jove's anger harms the expedition, since Odysseus's men follow his leadership faithfully whenever danger appears."
           }
         ],
         "correct_key": "A",
-        "why_right": "The combined excerpts highlight his love of home and Jove’s hostile wind, indicating tension.",
-        "why_wrong": "The passage does not describe divine support; it describes a storm sent by Jove that hinders the voyage."
+        "why_right": "The combined clues show both the crew's foolish refusal to leave Ismarus and Jove's destructive hurricane working against their return.",
+        "why_wrong": "The men do not follow Odysseus faithfully; their refusal to obey his order to leave Ismarus directly leads to deadly fighting."
       }
     }
   ]

@@ -22,320 +22,341 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "How does the author define “lithosphere” in Part 1, and which phrase tells you this?",
-      "watch_for": "Find the sentence that tells what the lithosphere actually consists of, not just the analogy that follows.",
-      "target_clue": "The solid crust and top, stiff layer of the mantle make up a region called the lithosphere.",
-      "coaching_guidance": "Accept any answer that states the lithosphere is the combination of the solid crust and the uppermost part of the mantle. If a response only mentions “region” or “layer” without naming the two parts, point them to the clause that lists crust and mantle.",
+      "prompt": "What does “continuous” mean in Part 1 when the author says the lithosphere “isn’t a continuous piece,” and which detail in that paragraph confirms this meaning?",
+      "watch_for": "Pay attention to the comparison with an eggshell and the contrast in the very next sentence.",
+      "target_clue": "The lithosphere isn’t a continuous piece that wraps around the whole Earth like an eggshell. It’s actually made up of giant puzzle pieces called tectonic plates.",
+      "coaching_guidance": "Accept answers explaining that “continuous” means one whole, unbroken piece without separate parts, supported by either the comparison to an eggshell wrapping around the whole Earth or the contrast with giant puzzle pieces. If a student only names a clue without defining “continuous,” prompt them to state what the word itself means.",
       "grading": {
-        "core_idea": "The lithosphere is the solid crust together with the top stiff layer of the mantle.",
+        "core_idea": "“Continuous” means forming one whole, unbroken piece without separate sections, shown by the contrast with giant puzzle pieces (or the comparison to a whole eggshell).",
         "accept_ideas": [
-          "It is the outer solid region made of the crust and the upper mantle.",
-          "The lithosphere consists of the Earth's crust plus the top part of the mantle.",
-          "It is the rigid outer shell formed by the crust and the upper mantle."
+          "It means one connected, unbroken shell with no gaps, which we can tell because the text contrasts it with being made of giant puzzle pieces.",
+          "Continuous means one whole, seamless piece, shown by how the author compares it to an eggshell wrapping around the whole Earth.",
+          "It means seamless and not divided into parts, and the clue is that the lithosphere is actually made of separate puzzle pieces instead."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "components of the lithosphere",
+            "label": "meaning of continuous",
             "terms": [
-              "crust",
-              "mantle"
+              "unbroken",
+              "whole",
+              "connected",
+              "seamless",
+              "one piece",
+              "not divided"
             ]
           },
           {
-            "label": "physical character",
+            "label": "supporting context clue",
             "terms": [
-              "solid",
-              "stiff"
+              "puzzle",
+              "eggshell",
+              "wraps"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "egg",
-              "shell",
-              "wraps"
+              "crust",
+              "mantle",
+              "stiff"
             ],
-            "note": "The eggshell analogy appears later in Part 1 but does not define lithosphere."
+            "note": "These tell which layers make up the lithosphere, not what “continuous” means."
           }
         ],
         "not_required": [
-          "the Earth looks like a pretty solid place from the surface"
+          "the exact name tectonic plates",
+          "constantly shifting on the mantle below"
         ],
-        "confirm": "Correct. The lithosphere is the solid crust together with the top stiff layer of the mantle.",
-        "miss_explanation": "The passage says the lithosphere is made up of the solid crust and the top, stiff layer of the mantle."
+        "confirm": "Correct. “Continuous” means one unbroken whole, which the author shows by contrasting an eggshell wrapping the whole Earth with separate puzzle pieces.",
+        "miss_explanation": "Here, “continuous” means forming one unbroken piece, shown by the contrast between an eggshell wrapping the whole Earth and separate puzzle pieces."
       },
       "two_choices": {
-        "prompt": "What does the word “lithosphere” refer to in Part 1?",
+        "prompt": "In Part 1, what does “continuous” mean in the phrase “a continuous piece”?",
         "options": [
           {
             "key": "A",
-            "text": "The combined solid crust and the uppermost stiff part of the mantle."
+            "text": "Staying completely still and rigid over time without ever shifting."
           },
           {
             "key": "B",
-            "text": "A thin, liquid layer beneath the Earth's outer shell."
+            "text": "Forming one whole, unbroken sheet without separate sections."
           }
         ],
-        "correct_key": "A",
-        "why_right": "Option A matches the passage’s definition that the lithosphere is the crust plus the top of the mantle.",
-        "why_wrong": "Option B describes a liquid layer, which the passage does not associate with the lithosphere."
+        "correct_key": "B",
+        "why_right": "Option B matches the eggshell comparison and the contrast with being broken into giant puzzle pieces.",
+        "why_wrong": "Option A confuses “continuous” with staying still, even though the paragraph uses it to describe how the shell is shaped rather than whether it moves."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "What meaning does the passage give to “tectonic plates,” and what wording signals that meaning?",
-      "watch_for": "Look for the description that tells how these pieces behave, not the metaphor that follows.",
-      "target_clue": "It’s actually made up of giant puzzle pieces called tectonic plates.",
-      "coaching_guidance": "Accept any answer that says tectonic plates are large, puzzle-like pieces of the lithosphere that move. If a student mentions only “pieces” without the idea of movement, remind them of the later sentence about shifting on the mantle.",
+      "prompt": "In everyday life, “stress” often means feeling worried. Based on the surrounding sentences in Part 1, what does “stress” mean when applied to Earth’s crust?",
+      "watch_for": "Look at what causes the stress and what physically happens to the crust when there is too much of it.",
+      "target_clue": "This non-stop movement causes stress on Earth’s crust. When the stresses get too large, it leads to cracks called faults.",
+      "coaching_guidance": "Accept answers explaining that “stress” means physical force, pressure, or strain pushing on the rock of Earth’s crust. If a student only repeats that it causes faults, ask them what kind of physical force is building up on the rock to create those cracks.",
       "grading": {
-        "core_idea": "Tectonic plates are giant puzzle-like pieces of the lithosphere that constantly shift.",
+        "core_idea": "Here, “stress” means physical pressure or force building up on the rock of Earth’s crust.",
         "accept_ideas": [
-          "They are large sections of the outer solid layer that drift around.",
-          "Tectonic plates are big puzzle pieces of the lithosphere that move.",
-          "The term refers to massive, shifting pieces of the Earth’s outer shell."
+          "It means strong physical force or strain pushing against the crust until it can break.",
+          "In this context, stress is pressure on Earth’s rock caused by moving plates.",
+          "It refers to physical tension or force pressing on the crust."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "size/shape",
+            "label": "physical force or pressure",
             "terms": [
-              "puzzle"
-            ]
-          },
-          {
-            "label": "behavior",
-            "terms": [
-              "drift"
+              "pressure",
+              "force",
+              "strain",
+              "tension"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "viscous",
-              "slowly flowing",
-              "mantle"
+              "cracks",
+              "faults",
+              "fault line"
             ],
-            "note": "These describe the layer beneath the plates, not the plates themselves."
+            "note": "Faults are the cracks caused when stress gets too large, not the meaning of stress itself."
           }
         ],
         "not_required": [
-          "the Earth is made of four basic layers"
+          "the definition of a fault line",
+          "how fast tectonic plates drift"
         ],
-        "confirm": "Exactly. Tectonic plates are giant puzzle pieces of the lithosphere that constantly shift.",
-        "miss_explanation": "The passage calls them giant puzzle pieces and notes they are constantly shifting."
+        "confirm": "Exactly. In Earth science, “stress” means physical force or pressure building up on the crust until it cracks.",
+        "miss_explanation": "Because non-stop plate movement causes it and too much of it creates cracks, “stress” here means physical pressure or force on the crust."
       },
       "two_choices": {
-        "prompt": "In Part 1, “tectonic plates” are best described as:",
+        "prompt": "What does “stress” mean in Part 1 when the passage says plate movement “causes stress on Earth’s crust”?",
         "options": [
           {
             "key": "A",
-            "text": "Thin, static cracks that never move."
+            "text": "Physical pressure or force building up on the rock."
           },
           {
             "key": "B",
-            "text": "Large, puzzle-like sections of the lithosphere that drift on the mantle."
+            "text": "Intense heat rising from the mantle to melt the rock."
           }
         ],
-        "correct_key": "B",
-        "why_right": "Option B correctly captures the passage’s description of tectonic plates as large, puzzle-like pieces that drift.",
-        "why_wrong": "Option A suggests plates are static cracks, which contradicts the text’s statement that they constantly shift."
+        "correct_key": "A",
+        "why_right": "Option A fits the clues that constant plate movement creates it and too much of it cracks the crust.",
+        "why_wrong": "Option B brings in heat from the mantle, which is mentioned earlier in Part 1 but is not what causes cracks here."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "According to Part 2, what is meant by the term “epicenter,” and which sentence provides that definition?",
-      "watch_for": "Identify the clause that names the epicenter, not the description of shaking intensity.",
-      "target_clue": "The location where an earthquake begins is called the epicenter.",
-      "coaching_guidance": "Accept any response that identifies the epicenter as the place where the earthquake starts. If a student only mentions “near the epicenter” without defining it, point them to the opening sentence of the paragraph.",
+      "prompt": "In Part 2, the passage says vibrations can be “detected” far away and that a seismometer “detects” seismic waves. What does “detect” mean in these sentences?",
+      "watch_for": "Look at what people and instruments are both able to do when earthquake vibrations reach them.",
+      "target_clue": "However, the vibrations from an earthquake can still be felt and detected hundreds, or even thousands of miles away from the epicenter. ... A seismometer detects seismic waves below the instrument and records them as a series of zig-zags.",
+      "coaching_guidance": "Accept answers explaining that “detect” means to sense, notice, or pick up the presence of something (here, earthquake vibrations or waves). If a student only says “record zig-zags,” remind them that detecting happens before recording—the instrument has to sense the waves first.",
       "grading": {
-        "core_idea": "The epicenter is the location where an earthquake begins.",
+        "core_idea": "“Detect” means to sense, notice, or pick up the presence of vibrations or waves.",
         "accept_ideas": [
-          "It is the point where the quake originates.",
-          "The epicenter is the starting location of an earthquake.",
-          "It refers to the place where the earthquake first occurs."
+          "It means to spot or pick up signals like earthquake vibrations, even from far away.",
+          "Detecting means noticing or sensing something that is happening, such as seismic waves under an instrument.",
+          "It means to discover or catch the presence of vibrations."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "definition element",
+            "label": "sensing or picking up",
             "terms": [
-              "epicenter",
-              "begins"
+              "sense",
+              "sensing",
+              "notice",
+              "noticing",
+              "pick up",
+              "spot",
+              "discover",
+              "catch"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "most intense shaking",
-              "felt near the epicenter"
+              "zig-zags",
+              "series of zig-zags"
             ],
-            "note": "These describe the effects near the epicenter, not its definition."
+            "note": "Recording zig-zags is what the seismometer does after it detects the waves, not the meaning of detect."
           }
         ],
         "not_required": [
-          "vibrations can be felt hundreds, or even thousands of miles away"
+          "the name of the instrument seismometer",
+          "thousands of miles away from the epicenter"
         ],
-        "confirm": "Correct. The epicenter is the location where an earthquake begins.",
-        "miss_explanation": "The passage explicitly says the location where an earthquake begins is called the epicenter."
+        "confirm": "Correct. “Detect” means to sense or pick up the presence of vibrations, whether by feeling them or using an instrument.",
+        "miss_explanation": "Pairing “felt and detected” with how a seismometer picks up waves beneath it shows that “detect” means to sense or notice the presence of vibrations."
       },
       "two_choices": {
-        "prompt": "What does “epicenter” refer to in Part 2?",
+        "prompt": "What does “detect” mean as it is used in Part 2?",
         "options": [
           {
             "key": "A",
-            "text": "The spot where an earthquake first starts."
+            "text": "To figure out what kind of rocks are buried deep underground."
           },
           {
             "key": "B",
-            "text": "The area where the strongest shaking is always felt."
+            "text": "To sense or pick up the presence of vibrations or signals."
           }
         ],
-        "correct_key": "A",
-        "why_right": "Option A matches the passage’s definition of epicenter as the location where the quake begins.",
-        "why_wrong": "Option B confuses the epicenter with the region of strongest shaking, which the text says is often near but not defined as the epicenter."
+        "correct_key": "B",
+        "why_right": "Option B matches both “felt and detected” and how a seismometer picks up seismic waves before recording them.",
+        "why_wrong": "Option A describes information scientists learn later from the seismometer’s record, not what it means to detect waves."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "How does the passage explain what “seismic waves” are, and which wording signals that explanation?",
-      "watch_for": "Find the clause that describes the nature of seismic waves, not the instrument that detects them.",
-      "target_clue": "The energy from an earthquake travels through Earth in vibrations called seismic waves.",
-      "coaching_guidance": "Accept any answer that says seismic waves are vibrations that travel through the Earth carrying earthquake energy. If a student mentions only the seismometer, redirect them to the sentence that names the waves.",
+      "prompt": "What does “intensity” mean when scientists determine the “time, location and intensity of an earthquake,” and what earlier clue in Part 2 points to that meaning?",
+      "watch_for": "Look for a related word in the first paragraph of Part 2 that describes how shaking feels near the epicenter.",
+      "target_clue": "An earthquake’s most intense shaking is often felt near the epicenter. ... Scientists can determine the time, location and intensity of an earthquake from the information recorded by a seismometer.",
+      "coaching_guidance": "Accept answers stating that “intensity” means the strength, power, or severity of the earthquake’s shaking, supported by the earlier phrase “most intense shaking” near the epicenter. If a student gives the meaning without citing a clue, ask which earlier phrase in Part 2 uses a related word.",
       "grading": {
-        "core_idea": "Seismic waves are vibrations that travel through the Earth, carrying the energy of an earthquake.",
+        "core_idea": "“Intensity” means how strong or powerful the earthquake’s shaking is, shown by the earlier clue “most intense shaking.”",
         "accept_ideas": [
-          "They are the shaking vibrations that move through the planet after a quake.",
-          "Seismic waves are energy-carrying vibrations traveling through Earth.",
-          "The term refers to the vibrations that spread through the Earth during an earthquake."
+          "It means the strength or severity of a quake, which connects to the text saying the most intense shaking is near the epicenter.",
+          "Intensity is how forceful or violent the shaking is, and the clue is the earlier mention of most intense shaking.",
+          "It refers to the power or strength of an earthquake, shown by how the passage earlier describes intense shaking."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "form",
+            "label": "strength or severity",
             "terms": [
-              "vibrations"
+              "strong",
+              "strength",
+              "power",
+              "powerful",
+              "severity",
+              "forceful",
+              "violent"
             ]
           },
           {
-            "label": "movement",
+            "label": "textual clue",
             "terms": [
-              "travels"
+              "intense shaking",
+              "epicenter"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Scientists can measure these seismic waves on instruments called seismometer"
+              "time",
+              "location",
+              "where"
             ],
-            "note": "This sentence talks about detection, not the definition of the waves themselves."
+            "note": "Time and location tell when and where an earthquake happened, not its intensity."
           }
         ],
         "not_required": [
-          "recorded as a series of zig-zags"
+          "the rocks the seismic waves traveled through",
+          "hundreds or thousands of miles away"
         ],
-        "confirm": "Exactly. Seismic waves are vibrations that travel through Earth, carrying the earthquake’s energy.",
-        "miss_explanation": "The passage says the energy from an earthquake travels through Earth in vibrations called seismic waves."
+        "confirm": "Correct. “Intensity” means the strength or power of the shaking, matching the earlier phrase “most intense shaking.”",
+        "miss_explanation": "The earlier phrase “most intense shaking” shows that “intensity” means how strong or powerful an earthquake’s shaking is."
       },
       "two_choices": {
-        "prompt": "In Part 2, “seismic waves” are best described as:",
+        "prompt": "In Part 2, what does the “intensity” of an earthquake mean?",
         "options": [
           {
             "key": "A",
-            "text": "Static cracks in the crust that remain after an earthquake."
+            "text": "How strong or powerful the shaking of the earthquake is."
           },
           {
             "key": "B",
-            "text": "Vibrations that move through the Earth, carrying the energy released by an earthquake."
+            "text": "How far underground the earthquake’s waves travel before fading away."
           }
         ],
-        "correct_key": "B",
-        "why_right": "Option B correctly identifies seismic waves as moving vibrations that carry earthquake energy, as stated in the passage.",
-        "why_wrong": "Option A describes static cracks, which the text does not associate with seismic waves."
+        "correct_key": "A",
+        "why_right": "Option A matches the earlier clue about the “most intense shaking” felt near the epicenter.",
+        "why_wrong": "Option B describes distance traveled, which relates to how far vibrations spread rather than their strength."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Summarize the chain of events the passage outlines—from plate movement to how scientists record an earthquake—citing the key terms involved.",
-      "watch_for": "Combine the cause (plate stress and faults) with the effect (seismic waves and seismometer) without adding information beyond the excerpt.",
-      "target_clue": "When the stresses get too large, it leads to cracks called faults. ... An earthquake is the sudden movement of Earth’s crust at a fault line. ... The energy from an earthquake travels through Earth in vibrations called seismic waves. ... Scientists can measure these seismic waves on instruments called seismometer.",
-      "coaching_guidance": "Accept any answer that mentions (1) stress from shifting plates creates faults, whose sudden movement causes an earthquake, and (2) the resulting seismic waves are recorded by a seismometer. If a response omits either the cause or the detection part, prompt them to include the missing piece.",
+      "prompt": "In Part 2, the word “record” can mean a music album or a sports best, yet here the author writes “This record also provides information.” Based on the surrounding sentences, what does “record” mean here?",
+      "watch_for": "Look back at the sentences right before “This record” to see what the seismometer actually produces.",
+      "target_clue": "A seismometer detects seismic waves below the instrument and records them as a series of zig-zags. ... Scientists can determine the time, location and intensity of an earthquake from the information recorded by a seismometer. This record also provides information about the rocks the seismic waves traveled through.",
+      "coaching_guidance": "Accept answers explaining that “record” means the saved data, measurement, or zig-zag printout made by the seismometer to preserve information about the seismic waves. If a student only says “information,” ask them what physical form or captured trace the seismometer creates.",
       "grading": {
-        "core_idea": "Plate-induced stress creates faults; a sudden slip along a fault produces an earthquake, whose seismic waves are captured by a seismometer.",
+        "core_idea": "Here, “record” means the saved zig-zag tracing or captured data created by the seismometer.",
         "accept_ideas": [
-          "Moving plates build stress, forming faults; when a fault slips the crust moves suddenly, generating seismic waves that a seismometer records.",
-          "Stress from drifting plates cracks the crust into faults; the abrupt fault movement releases energy as seismic waves, which scientists detect with seismometers.",
-          "Plate motion creates stress that produces faults; a rapid fault movement causes an earthquake, and the resulting seismic vibrations are measured by a seismometer."
+          "It refers to the written zig-zag pattern and data saved by the seismometer about the waves.",
+          "In this context, a record is the captured measurement or readout showing the seismic waves.",
+          "It means the preserved zig-zag chart or logged information produced by the instrument."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "cause-effect chain from plates to earthquake",
+            "label": "captured data or tracing",
             "terms": [
-              "stress",
-              "fault",
-              "slip",
-              "earthquake"
+              "zig-zag",
+              "data",
+              "measurement",
+              "tracing",
+              "readout",
+              "chart",
+              "logged"
             ]
           },
           {
-            "label": "detection of the resulting waves",
+            "label": "created by instrument",
             "terms": [
-              "seismic",
-              "waves",
+              "saved",
+              "captured",
+              "preserved",
               "seismometer",
-              "measure"
+              "instrument"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "InSight is collecting tons of information about what Mars is like under the surface"
+              "Mars",
+              "InSight",
+              "planets"
             ],
-            "note": "This sentence is about Mars and does not relate to the Earthquake cause-effect chain."
-          },
-          {
-            "terms": [
-              "Scientists can determine the time, location and intensity of an earthquake"
-            ],
-            "note": "While true, this detail describes what can be learned, not the chain of cause and detection."
+            "note": "InSight collecting information on Mars is a different mission mentioned in the last paragraph, not the seismometer’s record."
           }
         ],
         "not_required": [
-          "the Earth is made of four basic layers",
-          "the shaking is caused by movements in Earth’s outermost layer"
+          "how Mars and Earth came to be",
+          "the exact number of zig-zags recorded"
         ],
-        "confirm": "Correct. Plate stress creates faults; a sudden slip along a fault causes an earthquake, and the seismic waves are recorded by a seismometer.",
-        "miss_explanation": "The passage links plate-induced stress to faults, then to sudden crust movement (earthquake), and finally to seismic waves measured by a seismometer."
+        "confirm": "Correct. “This record” refers to the captured zig-zag data saved by the seismometer.",
+        "miss_explanation": "Because the seismometer “records them as a series of zig-zags,” “This record” means the saved zig-zag tracing or data captured by the instrument."
       },
       "two_choices": {
-        "prompt": "Which of the following best captures the overall process described in the passage?",
+        "prompt": "What does “This record” mean in Part 2?",
         "options": [
           {
             "key": "A",
-            "text": "Shifting plates build stress that forms faults; a sudden slip along a fault creates an earthquake, and the resulting seismic waves are detected by a seismometer."
+            "text": "A collection of rock samples that scientists dig up from a fault."
           },
           {
             "key": "B",
-            "text": "Earth’s core erupts, sending magma to the surface, which then cools into rocks that later crack and produce shaking."
+            "text": "The saved zig-zag tracing and data captured by a seismometer."
           }
         ],
-        "correct_key": "A",
-        "why_right": "Option A follows the passage’s sequence from plate stress to fault slip to seismic-wave detection.",
-        "why_wrong": "Option B introduces volcanic activity and core eruptions that are not mentioned in the excerpt."
+        "correct_key": "B",
+        "why_right": "Option B connects “This record” back to how the seismometer records seismic waves as zig-zags.",
+        "why_wrong": "Option A confuses learning about rocks from seismic waves with physically digging up rock samples."
       }
     }
   ]

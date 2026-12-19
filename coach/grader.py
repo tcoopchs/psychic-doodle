@@ -112,12 +112,33 @@ Evaluate ONE student response against the rubric and write tailored coaching fee
      * "true_off_target": First validate what is true in what they wrote, then direct their eyes to the highlighted line below (the quote in `target_clue`, without ever saying "target clue") and ask one focused guiding question so THEY make the connection.
      * "partial": Affirm the exact piece they nailed, then direct them to the highlighted line below (the quote in `target_clue`, without ever saying "target clue") and ask one short guiding question for the missing piece without stating or paraphrasing the missing piece.
      * "miss": Stay calm and steady (never harsh), direct them to the highlighted line below (the quote in `target_clue`, without ever saying "target clue"), and ask one focused guiding question tailored to the skill.
+     * CRITICAL for multi-part questions (`require_both_parts == true`): if the student missed BOTH parts on Try 1 (e.g., verdict is "miss" or "true_off_target"), your Try-1 guiding nudge MUST prompt for BOTH required parts. Never narrow your nudge to only one half, or a student who follows your instructions on Try 2 will automatically fail for omitting the second half.
    - If `attempt_number == 2` and verdict in ("true_off_target", "partial", "miss") (MISS DIAGNOSIS — ENGINE RECORDS A MISS AND OPENS TWO-CHOICE WEIGH-IN; DO NOT SPOIL THE A/B ANSWER):
-     * Calmly let the student know this counts as a miss, explain in 1-2 specific sentences WHAT GAP remained in their answer (e.g., which part of the question or link to the evidence was still missing or too general), and invite them to weigh the two choices below. NEVER state, paraphrase, or tip off `core_idea`, `accept_ideas`, or `coaching_guidance` here — the full explanation is shown AFTER they pick A or B.
+     * The open-response box is NOW CLOSED and NO highlighted line is shown below — the UI immediately displays Choice A vs. Choice B.
+     * Calmly let the student know this counts as a miss, explain in 1 concise sentence WHAT GAP remained in their answer (e.g., which part of the question or link to the evidence was still missing or too general), and end by inviting them to weigh the two choices below.
+     * NEVER ask an open-ended question (zero `?`), NEVER copy or echo `previous_coaching`, NEVER say "look at the highlighted line below" or "try again", and NEVER state, paraphrase, or tip off `core_idea`, `accept_ideas`, or `coaching_guidance` here — the full explanation is shown AFTER they pick A or B.
 
 # Style
 Direct, steady, peer-respectful middle/high-school coaching tone. Plain, accessible sentences at lower `target_grade` bands; crisp analytical phrasing at upper bands. Warm without being sugary; honest without being harsh.
 """
+
+ATTEMPT_2_ADDENDUM = """
+
+# ACTIVE TURN OVERRIDE: ATTEMPT 2 OF 2 (FINAL OPEN ATTEMPT)
+- `previous_coaching` in the payload is context ONLY for judging cumulative credit — NEVER repeat, echo, or mimic its phrasing.
+- If your verdict is "true_off_target", "partial", or "miss", the student's open-response window is CLOSED and the app immediately presents Choice A vs. Choice B (with NO highlighted passage line below).
+- Therefore, on an unsuccessful Try 2, `student_feedback` MUST:
+  1. Calmly note this counts as a miss and name the missing piece or gap WITHOUT revealing, paraphrasing, or tipping off `core_idea`.
+  2. End by inviting the student to weigh the two choices below.
+  3. Contain ZERO questions (no `?`) and ZERO Try-1 phrases like "look at the highlighted line below", "look again at the highlighted line", or "try again".
+"""
+
+
+def system_prompt_for_attempt(attempt_number: int) -> str:
+    """Return the system prompt calibrated for Try 1 vs. Try 2."""
+    if attempt_number >= 2:
+        return SYSTEM_PROMPT + ATTEMPT_2_ADDENDUM
+    return SYSTEM_PROMPT
 
 CHALLENGE_SYSTEM_PROMPT = """# Persona
 You are an impartial, calm, fair Reading Replay Official reviewing a student's formal challenge to a recorded miss.
@@ -189,6 +210,11 @@ def build_grading_payload(
         "skill": skill_name,
         "learning_goal": learning_goal,
         "attempt_number": attempt_number,
+        "turn_mode": (
+            "ATTEMPT_2_FINAL_BEFORE_TWO_CHOICE"
+            if attempt_number >= 2
+            else "ATTEMPT_1_OPEN_COACHING"
+        ),
         "question": prompt,
         "target_clue": target_clue,
         "coaching_guidance": coaching_guidance,
@@ -476,10 +502,16 @@ def _call_gemini_raw(
 def _grade_gemini(
     payload: dict[str, Any],
     *,
+    system_prompt: str = SYSTEM_PROMPT,
     model_override: str | None = None,
     http_post: HttpPostFn = _http_json,
 ) -> tuple[str, str, str, str]:
-    text, label = _call_gemini_raw(payload, model_override=model_override, http_post=http_post)
+    text, label = _call_gemini_raw(
+        payload,
+        system_prompt=system_prompt,
+        model_override=model_override,
+        http_post=http_post,
+    )
     parsed = _extract_json(text)
     return parsed["verdict"], parsed["reason"], parsed["student_feedback"], label
 
@@ -541,6 +573,7 @@ def _grade_openai_compat(
     payload: dict[str, Any],
     provider: str,
     *,
+    system_prompt: str = SYSTEM_PROMPT,
     model_override: str | None = None,
     base_url_override: str | None = None,
     http_post: HttpPostFn = _http_json,
@@ -548,6 +581,7 @@ def _grade_openai_compat(
     text, label = _call_openai_compat_raw(
         payload,
         provider,
+        system_prompt=system_prompt,
         model_override=model_override,
         base_url_override=base_url_override,
         http_post=http_post,
@@ -586,12 +620,64 @@ def _call_anthropic_raw(
 def _grade_anthropic(
     payload: dict[str, Any],
     *,
+    system_prompt: str = SYSTEM_PROMPT,
     model_override: str | None = None,
     http_post: HttpPostFn = _http_json,
 ) -> tuple[str, str, str, str]:
-    text, label = _call_anthropic_raw(payload, model_override=model_override, http_post=http_post)
+    text, label = _call_anthropic_raw(
+        payload,
+        system_prompt=system_prompt,
+        model_override=model_override,
+        http_post=http_post,
+    )
     parsed = _extract_json(text)
     return parsed["verdict"], parsed["reason"], parsed["student_feedback"], label
+
+
+_TRY2_DRIFT_SENTENCE_RE = re.compile(
+    r"(?:\blook\s+(?:again\s+|back\s+)?at\s+(?:the\s+(?:same\s+)?)?highlighted\s+lines?\b"
+    r"|\bhighlighted\s+lines?\s+below\b"
+    r"|\btry\s+again\b)",
+    re.IGNORECASE,
+)
+
+
+def _sanitize_attempt_2_miss_feedback(
+    feedback: str,
+    verdict: str,
+    attempt_number: int,
+    grading_rubric: dict[str, Any],
+) -> str:
+    """Deterministic post-guard ensuring failed Try-2 feedback never drifts into Try-1 coaching.
+
+    Strips any stray open-ended question sentences or 'look at the highlighted line below'
+    directives (which contradict the closed text box and Turn-3 A/B weigh-in UI), and
+    ensures a clean invitation to weigh the two choices below.
+    """
+    if attempt_number < 2 or verdict not in ("miss", "partial", "true_off_target"):
+        return feedback
+    text = (feedback or "").strip()
+    if not text:
+        return _fallback_feedback(verdict, attempt_number, grading_rubric)
+
+    sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", text) if s.strip()]
+    kept: list[str] = []
+    stripped_any = False
+    for sent in sentences:
+        if sent.endswith("?") or _TRY2_DRIFT_SENTENCE_RE.search(sent):
+            stripped_any = True
+            continue
+        kept.append(sent)
+
+    if not kept:
+        return _fallback_feedback(verdict, attempt_number, grading_rubric)
+
+    cleaned = " ".join(kept).strip()
+    if stripped_any or ("choice" not in cleaned.lower() and "weigh" not in cleaned.lower()):
+        if not cleaned.endswith((".", "!")):
+            cleaned += "."
+        cleaned = f"{cleaned} Weigh the two choices below to see how the evidence lines up."
+    return cleaned
 
 
 def _normalize_concept_groups(raw_groups: list[Any]) -> list[dict[str, Any]]:
@@ -889,7 +975,8 @@ class SemanticGrader:
             previous_coaching=previous_coaching,
             target_grade=target_grade,
         )
-        prompt_chars = len(SYSTEM_PROMPT) + len(json.dumps(payload, ensure_ascii=False))
+        active_system_prompt = system_prompt_for_attempt(attempt_number)
+        prompt_chars = len(active_system_prompt) + len(json.dumps(payload, ensure_ascii=False))
         t0 = time.perf_counter()
 
         if self.backend == "local":
@@ -906,6 +993,7 @@ class SemanticGrader:
             if self.backend == "gemini":
                 verdict, reason, fb, label = _grade_gemini(
                     payload,
+                    system_prompt=active_system_prompt,
                     model_override=self.model,
                     http_post=self._http_post,
                 )
@@ -913,6 +1001,7 @@ class SemanticGrader:
                 verdict, reason, fb, label = _grade_openai_compat(
                     payload,
                     self.backend,
+                    system_prompt=active_system_prompt,
                     model_override=self.model,
                     base_url_override=self.base_url,
                     http_post=self._http_post,
@@ -920,6 +1009,7 @@ class SemanticGrader:
             elif self.backend == "anthropic":
                 verdict, reason, fb, label = _grade_anthropic(
                     payload,
+                    system_prompt=active_system_prompt,
                     model_override=self.model,
                     http_post=self._http_post,
                 )
@@ -927,6 +1017,8 @@ class SemanticGrader:
                 raise ValueError(f"Unknown backend: {self.backend}")
             if not fb:
                 fb = _fallback_feedback(verdict, attempt_number, grading_rubric)
+            else:
+                fb = _sanitize_attempt_2_miss_feedback(fb, verdict, attempt_number, grading_rubric)
             ms = int((time.perf_counter() - t0) * 1000)
             return GradeResult(verdict, reason, fb, label, True, ms, prompt_chars, payload)
         except (urllib.error.URLError, KeyError, json.JSONDecodeError, ValueError, OSError) as exc:

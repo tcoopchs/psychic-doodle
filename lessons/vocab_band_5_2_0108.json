@@ -22,307 +22,324 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "What does the verb “sidling” suggest about One Ear’s movement, and which phrase in the text tells you this?",
-      "watch_for": "Notice the word that describes how One Ear moves away and the adverb that modifies it.",
-      "target_clue": "One Ear sidling away.",
-      "coaching_guidance": "Accept any answer that identifies the movement as quiet, sideways, or hesitant, citing the phrase “sidling away.” If a response only repeats the word without describing the type of motion, point them back to the adverb “away.”",
+      "prompt": "In Part 1, what does \"sidling\" suggest about how One Ear leaves the men, and what detail in the scene shows this?",
+      "watch_for": "Notice what the men are busy doing when Henry spots One Ear, and how One Ear's pace changes right after Henry calls out.",
+      "target_clue": "The two men were bent over the sled and trying to right it, when Henry observed One Ear sidling away. ... But One Ear broke into a run across the snow, his traces trailing behind him.",
+      "coaching_guidance": "Accept answers explaining that \"sidling\" means moving quietly, sideways, or sneakily away, supported by one clear context clue (such as the men being bent over the sled so he tries to slip off unnoticed, or his only breaking into a run after Henry calls to him). If a student just says \"walking away,\" ask how his movement while the men are bent over the sled differs from when he later breaks into a run.",
       "grading": {
-        "core_idea": "Sidling means moving quietly and sideways, away from the group.",
+        "core_idea": "Sidling means slipping away quietly or sideways without drawing attention, which is shown because One Ear creeps off while the men are bent over the sled and only breaks into a run after Henry spots him.",
         "accept_ideas": [
-          "Sidling describes a quiet, sideways retreat.",
-          "It shows One Ear moving away in a cautious, low-key way.",
-          "The term indicates a hesitant, sideward motion."
+          "It means sneaking off quietly to the side; you can tell because he slips away while the men are distracted by the sled, then starts running when Henry yells.",
+          "Sidling suggests moving away cautiously and sideways, shown by how he waits until the men are bent over the sled before breaking into a run.",
+          "It describes easing away quietly instead of running right away, which fits the men being busy with the sled until Henry calls out."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "type of movement",
+            "label": "meaning of sidling",
             "terms": [
               "quiet",
+              "sneak",
               "sideways",
-              "hesitant"
+              "cautious",
+              "slip"
             ]
           },
           {
-            "label": "direction away",
+            "label": "scene clue",
             "terms": [
-              "away",
-              "retreat",
-              "off"
+              "bent",
+              "sled",
+              "distract",
+              "run",
+              "busy"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "sled",
               "upside down",
+              "tree-trunk",
               "rock"
             ],
-            "note": "These details describe the setting, not the meaning of sidling."
+            "note": "These details describe why the sled was stuck, not how One Ear moves."
           }
         ],
         "not_required": [
-          "the fact that the sled was jammed between a tree-trunk and a huge rock",
-          "the men bending over the sled"
+          "Henry shouting One Ear's exact words",
+          "the fact that his traces were trailing behind him"
         ],
-        "confirm": "Correct. “Sidling” conveys a quiet, sideways retreat.",
-        "miss_explanation": "The passage says One Ear is “sidling away,” which signals a quiet, sideward movement away from the group."
+        "confirm": "Correct. \"Sidling\" describes One Ear slipping away quietly to the side while the men are bent over the sled, before he breaks into a run.",
+        "miss_explanation": "Because the men are bent over the sled and One Ear only breaks into a run once Henry yells, \"sidling\" means slipping away quietly and cautiously."
       },
       "two_choices": {
-        "prompt": "Which reading best captures the meaning of “sidling” in Part 1?",
+        "prompt": "Which meaning best fits \"sidling\" in Part 1?",
         "options": [
           {
             "key": "A",
-            "text": "Moving quickly and directly toward something."
+            "text": "Running at full speed across the snow to get away from the sled."
           },
           {
             "key": "B",
-            "text": "Moving quietly and sideways, away from the group."
+            "text": "Slipping off quietly and sideways while the men are busy with the sled."
           }
         ],
         "correct_key": "B",
-        "why_right": "The text describes One Ear “sidling away,” indicating a quiet, sideward retreat.",
-        "why_wrong": "The passage never suggests speed or a direct approach."
+        "why_right": "One Ear creeps away while the men are bent over the sled and only breaks into a run after Henry catches sight of him.",
+        "why_wrong": "He does not break into a run until after Henry straightens up and yells at him."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "How does the author convey the wolf’s attitude with the word “ingratiating,” and what part of the sentence supports that reading?",
-      "watch_for": "Look at the comparison between the wolf’s smile and the alternative description that follows.",
+      "prompt": "In Part 1, what does the contrast in the sentence about the she-wolf's teeth reveal about the meaning of \"ingratiating\"?",
+      "watch_for": "Pay attention to the words \"rather than\" right after \"ingratiating\" to see what kind of smile it is set against.",
       "target_clue": "She seemed to smile at him, showing her teeth in an ingratiating rather than a menacing way.",
-      "coaching_guidance": "Accept any answer that notes the wolf’s smile is friendly or pleasing rather than threatening, referencing the phrase “rather than a menacing way.” If a student mentions only “smile,” ask them to connect it to the contrast word “menacing.”",
+      "coaching_guidance": "Accept answers recognizing that \"ingratiating\" means friendly, welcoming, or eager to please, shown by the contrast \"rather than a menacing way.\" If a student focuses only on \"showing her teeth\" as scary, point them to the phrase \"rather than\" and ask what opposite meaning that signals.",
       "grading": {
-        "core_idea": "Ingratiating means showing a friendly, pleasing attitude instead of a threatening one.",
+        "core_idea": "Because \"ingratiating\" is contrasted with \"menacing,\" it means friendly, welcoming, and pleasing rather than threatening.",
         "accept_ideas": [
-          "It describes a smile that tries to win favor rather than intimidate.",
-          "The wolf’s grin is meant to be pleasant, not scary.",
-          "The term signals a friendly, appeasing expression."
+          "It shows the wolf is acting friendly and trying to win One Ear over instead of trying to scare him.",
+          "Set against \"menacing,\" the word means pleasant and pleasing rather than dangerous or threatening.",
+          "The contrast proves her toothy smile is meant to look welcoming and harmless, not fierce."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "friendly intent",
+            "label": "friendly meaning",
             "terms": [
               "friendly",
+              "pleasant",
               "pleasing",
-              "appeasing"
-            ]
-          },
-          {
-            "label": "contrast with threat",
-            "terms": [
-              "menacing",
-              "threatening"
+              "please",
+              "welcoming",
+              "harmless",
+              "win"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "teeth",
-              "smile",
-              "showing"
+              "tail",
+              "ears",
+              "head held high"
             ],
-            "note": "These describe the physical act but do not explain the word’s meaning."
+            "note": "These describe One Ear's posture as he approaches, not the she-wolf's expression."
           }
         ],
         "not_required": [
-          "the fact that the wolf’s teeth are shown",
-          "the phrase “rather than a menacing way”"
+          "a dictionary definition of 'ingratiating' beyond friendly or pleasing",
+          "the detail that the wolf moved forward a few steps playfully"
         ],
-        "confirm": "Exactly. “Ingratiating” signals a friendly, pleasing demeanor rather than a threatening one.",
-        "miss_explanation": "The passage contrasts “ingratiating” with “menacing,” indicating a friendly attitude."
+        "confirm": "Exactly. Contrasting \"ingratiating\" with \"menacing\" shows her smile is meant to look friendly and welcoming rather than threatening.",
+        "miss_explanation": "The phrase \"rather than a menacing way\" sets up an opposite, showing that \"ingratiating\" means friendly and eager to please."
       },
       "two_choices": {
-        "prompt": "What does “ingratiating” describe about the she-wolf in Part 1?",
+        "prompt": "What does \"ingratiating\" mean in the description of the she-wolf's smile?",
         "options": [
           {
             "key": "A",
-            "text": "A friendly, pleasing smile meant to win favor."
+            "text": "Friendly and eager to please, the opposite of threatening."
           },
           {
             "key": "B",
-            "text": "A hostile, aggressive grin meant to scare One Ear."
+            "text": "Fierce and threatening, as shown by her bared teeth."
           }
         ],
         "correct_key": "A",
-        "why_right": "The text contrasts “ingratiating” with “menacing,” indicating a friendly expression.",
-        "why_wrong": "The passage explicitly says the smile is not menacing."
+        "why_right": "The sentence contrasts \"ingratiating\" with \"menacing,\" showing the wolf's smile is meant to look friendly.",
+        "why_wrong": "Although she shows her teeth, the text explicitly says she does so in an ingratiating \"rather than a menacing\" way."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "Explain the nuance of the word “mincing” as used to describe One Ear’s walk, and point to the exact wording that gives you that clue.",
-      "watch_for": "Find the adjective that modifies the walk and consider what it suggests about his manner.",
-      "target_clue": "He slowed down to an alert and mincing walk and then stopped.",
-      "coaching_guidance": "Accept any answer that interprets “mincing” as a delicate, careful, or dainty walk, citing the phrase “mincing walk.” If a response only repeats the word, ask them to explain what kind of walk it implies.",
+      "prompt": "What kind of movement does \"mincing\" describe in Part 1, and which nearby clues about One Ear's behavior help you figure that out?",
+      "watch_for": "Look at the sentences right before and after \"mincing walk\" to see how One Ear's mood and speed change.",
+      "target_clue": "As he neared her, he became suddenly cautious. He slowed down to an alert and mincing walk and then stopped. He regarded her carefully and dubiously, yet desirefully.",
+      "coaching_guidance": "Accept answers describing \"mincing\" as small, delicate, light, or hesitant steps, paired with one clear surrounding clue (such as becoming \"suddenly cautious,\" slowing down, stopping, or looking \"carefully and dubiously\"). Do not require citing all clues; if a student only repeats \"alert,\" ask what kind of steps a cautious dog takes when slowing down before stopping.",
       "grading": {
-        "core_idea": "Mincing describes a delicate, careful, and slightly hesitant walk.",
+        "core_idea": "Mincing describes a small, careful, hesitant walk, which is shown by clues that One Ear slowed down, became suddenly cautious, stopped, and looked at her carefully.",
         "accept_ideas": [
-          "It shows a dainty, careful stride.",
-          "The walk is light and hesitant, not firm.",
-          "Mincing indicates a cautious, almost tentative gait."
+          "It means taking delicate, cautious steps rather than marching boldly, shown because he suddenly became cautious and slowed down.",
+          "A mincing walk is light, dainty, and hesitant, which fits how he stopped and watched her carefully and dubiously.",
+          "It describes careful, tiny steps, backed up by him slowing down and acting alert and cautious."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "delicate quality",
+            "label": "quality of walk",
             "terms": [
+              "small",
+              "tiny",
               "delicate",
               "dainty",
-              "light"
+              "light",
+              "hesitant",
+              "careful"
             ]
           },
           {
-            "label": "cautious manner",
+            "label": "surrounding behavior clues",
             "terms": [
+              "slowed",
+              "slowing",
+              "stopped",
               "cautious",
-              "hesitant",
-              "careful"
+              "dubiously",
+              "alert"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "slowed down",
-              "alert",
-              "stopped"
+              "traces trailing",
+              "back track"
             ],
-            "note": "These describe the speed and alertness, not the specific nuance of “mincing.”"
+            "note": "These details come from his earlier run across the snow, not his cautious approach."
           }
         ],
         "not_required": [
-          "the fact that he slowed down before stopping",
-          "the word “alert\""
+          "the word 'desirefully' at the end of the next sentence",
+          "citing more than one surrounding behavior clue"
         ],
-        "confirm": "Correct. “Mincing” conveys a delicate, cautious walk.",
-        "miss_explanation": "The passage says One Ear’s walk is “alert and mincing,” indicating a careful, dainty movement."
+        "confirm": "Correct. Seeing that One Ear slowed down and acted cautious and doubtful shows that \"mincing\" means small, careful, hesitant steps.",
+        "miss_explanation": "Because One Ear \"became suddenly cautious,\" \"slowed down,\" and \"stopped,\" a \"mincing walk\" is one made of small, delicate, hesitant steps."
       },
       "two_choices": {
-        "prompt": "What nuance does “mincing” add to One Ear’s walk in Part 1?",
+        "prompt": "Which reading best captures what \"mincing\" adds to the description of One Ear's walk?",
         "options": [
           {
             "key": "A",
-            "text": "It makes the walk sound delicate and cautious."
+            "text": "Heavy, confident strides as he marches straight up to the wolf."
           },
           {
             "key": "B",
-            "text": "It suggests a fast, aggressive sprint."
+            "text": "Small, delicate, hesitant steps as he slows down to watch her."
           }
         ],
-        "correct_key": "A",
-        "why_right": "The passage pairs “mincing” with an alert, careful stance, not a sprint.",
-        "why_wrong": "The text never describes the walk as fast or aggressive."
+        "correct_key": "B",
+        "why_right": "The surrounding clues—becoming suddenly cautious, slowing down, and stopping—show his steps are small and hesitant.",
+        "why_wrong": "One Ear is cautious and dubious as he slows down, not marching confidently."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "What impression does the adverb “coyly” give about the she-wolf’s retreat, and which clause signals that meaning?",
-      "watch_for": "Identify the verb describing the retreat and the adverb that modifies it.",
-      "target_clue": "she retreated playfully and coyly.",
-      "coaching_guidance": "Accept any answer that explains “coyly” as a shy, teasing, or slightly flirtatious manner, referencing the phrase “playfully and coyly.” If a student only notes the retreat, ask them to describe the tone conveyed by “coyly.”",
+      "prompt": "In Part 2, how do the she-wolf's actions around One Ear help clarify what \"coyly\" means?",
+      "watch_for": "Notice what she does each time One Ear moves closer to sniff noses with her.",
+      "target_clue": "He tried to sniff noses with her, but she retreated playfully and coyly. Every advance on his part was accompanied by a corresponding retreat on her part.",
+      "coaching_guidance": "Accept answers explaining that \"coyly\" means shyly, teasingly, or playfully holding back, supported by how she pulls back whenever One Ear tries to sniff noses or advances. If a student only says \"she runs away,\" ask why she retreats only a step at a time while he advances.",
       "grading": {
-        "core_idea": "Coyly means in a shy, teasing, or slightly flirtatious way.",
+        "core_idea": "Her actions show that \"coyly\" means acting shy and teasingly hard to get, because she backs away playfully each time he steps forward to sniff noses.",
         "accept_ideas": [
-          "It shows the wolf pulls back in a shy, teasing manner.",
-          "The retreat is playful yet slightly reserved.",
-          "Coyly indicates a modest, flirtatious pullback."
+          "By pulling back playfully whenever he tries to get close, she shows \"coyly\" means shy and teasing.",
+          "It means teasingly holding back, which is shown because she retreats every time he advances.",
+          "Her pattern of letting him approach and then stepping back shows a shy, playful, teasing attitude."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "shy-playful tone",
+            "label": "shy-teasing meaning",
             "terms": [
               "shy",
               "teasing",
-              "playful"
+              "hard to get",
+              "holding back"
             ]
           },
           {
-            "label": "nature of retreat",
+            "label": "step-back pattern",
             "terms": [
+              "backs",
+              "pulling",
               "retreat",
-              "pullback",
-              "withdraw"
+              "stepping",
+              "advance"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "playfully",
-              "retreated"
+              "warning",
+              "flitted",
+              "intelligence"
             ],
-            "note": "These describe the action but not the specific nuance of “coyly.”"
+            "note": "This describes One Ear's brief thought of danger, not the meaning of 'coyly'."
           }
         ],
         "not_required": [
-          "the fact that the wolf also retreats",
-          "the word “playfully\""
+          "the detail that she later sniffed noses for a fleeting instant",
+          "using the exact phrase 'corresponding retreat'"
         ],
-        "confirm": "Exactly. “Coyly” conveys a shy, teasing quality to the wolf’s retreat.",
-        "miss_explanation": "The passage says the wolf “retreated playfully and coyly,” indicating a shy, teasing manner."
+        "confirm": "Exactly. Stepping back playfully each time he tries to get close shows \"coyly\" means shyly and teasingly holding back.",
+        "miss_explanation": "Because she matches every advance of his with a playful step back after he tries to sniff noses, \"coyly\" describes a shy, teasing way of holding back."
       },
       "two_choices": {
-        "prompt": "How does “coyly” characterize the she-wolf’s behavior in Part 2?",
+        "prompt": "Which description best fits how the she-wolf behaves when she retreats \"coyly\"?",
         "options": [
           {
             "key": "A",
-            "text": "She pulls back in a shy, teasing way."
+            "text": "She pulls back in a shy, teasing way each time he steps closer."
           },
           {
             "key": "B",
-            "text": "She retreats aggressively and angrily."
+            "text": "She flees in fear because she does not want him near her."
           }
         ],
         "correct_key": "A",
-        "why_right": "The adverb “coyly” signals a shy, teasing retreat.",
-        "why_wrong": "The passage does not describe the retreat as aggressive."
+        "why_right": "Matching each of One Ear's advances with a playful step back shows she is teasingly drawing him on, not fleeing.",
+        "why_wrong": "She retreats step by step and stays playfully engaged rather than running away in fear."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Based on the whole excerpt, how does the she-wolf manipulate One Ear, and how does One Ear’s behavior reveal his internal conflict?",
-      "watch_for": "Combine evidence of the wolf’s alternating approach-retreat pattern with One Ear’s shifting alertness and desire.",
-      "target_clue": "Step by step she was luring him away from the security of his human companionship. ... He slowed down to an alert and mincing walk and then stopped.",
-      "coaching_guidance": "Accept any answer that notes the wolf’s deliberate lure—approaching then retreating—to draw One Ear away from safety, and that One Ear alternates between cautious alertness and a desireful, tentative approach, showing his conflict between fear and attraction.",
+      "prompt": "In Part 2, what does \"dissipated\" mean when the author writes that One Ear's forming idea \"was dissipated by the she-wolf,\" and how do her actions cause that?",
+      "watch_for": "Compare the warning thought One Ear has when he looks back at the men with what happens right after the she-wolf approaches and retreats again.",
+      "target_clue": "Once, as though a warning had in vague ways flitted through his intelligence, he turned his head and looked back at the overturned sled, at his team-mates, and at the two men who were calling to him. ... But whatever idea was forming in his mind, was dissipated by the she-wolf, who advanced upon him, sniffed noses with him for a fleeting instant, and then resumed her coy retreat before his renewed advances.",
+      "coaching_guidance": "Accept answers explaining that \"dissipated\" means scattered, faded, or driven away, paired with how the she-wolf interrupts One Ear's warning thought (by advancing, touching noses briefly, or resuming her retreat to draw him forward). If a student says the wolf \"made the idea stronger,\" have them re-read \"But whatever idea was forming\" and notice why he stops looking back at the men.",
       "grading": {
-        "core_idea": "The she-wolf deliberately lures One Ear away from safety by alternating approach and retreat, while One Ear vacillates between cautious alertness and a desireful, tentative approach, revealing his internal conflict between fear and attraction.",
+        "core_idea": "Dissipated means broken up, scattered, or driven away, because the she-wolf distracts One Ear by stepping up to touch noses briefly and pulling back again so he forgets his warning thought.",
         "accept_ideas": [
-          "The wolf’s step-by-step lure pulls him from the sled, and One Ear’s alert, mincing walk shows he is both wary and drawn in.",
-          "By repeatedly advancing then retreating, the wolf tempts One Ear, whose shifting from cautious to desireful posture shows his mixed feelings.",
-          "The wolf’s alternating behavior draws One Ear away, and his alternating alertness and tentative steps reveal his struggle between safety and curiosity."
+          "It means the thought vanished or faded away; the wolf makes him lose the warning idea by rushing up, touching noses quickly, and retreating to tempt him.",
+          "Dissipated means wiped away or scattered, shown because the wolf breaks his concentration when she briefly sniffs noses and pulls back.",
+          "His idea disappeared or fell apart because the wolf distracted him by approaching for a quick sniff and backing away again."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "wolf’s luring strategy",
+            "label": "meaning of dissipated",
             "terms": [
-              "luring",
-              "away",
-              "security",
-              "human",
-              "companionship"
+              "broken",
+              "scattered",
+              "vanish",
+              "fade",
+              "wiped",
+              "disappear",
+              "lose",
+              "driven"
             ]
           },
           {
-            "label": "One Ear’s cautious response",
+            "label": "wolf's distracting action",
             "terms": [
-              "alert",
-              "mincing",
-              "cautious",
-              "desireful",
-              "dubious"
+              "distract",
+              "sniff",
+              "noses",
+              "retreat",
+              "pulls",
+              "pulling",
+              "backing",
+              "approaching"
             ]
           }
         ],
@@ -333,39 +350,31 @@
               "rifle",
               "jammed"
             ],
-            "note": "These details describe the men’s situation, not the manipulation dynamic."
-          },
-          {
-            "terms": [
-              "Henry",
-              "observed",
-              "sidling"
-            ],
-            "note": "These describe earlier actions unrelated to the wolf’s lure and One Ear’s internal conflict."
+            "note": "These details describe Bill trying to get the rifle, not how One Ear's thought was dissipated."
           }
         ],
         "not_required": [
-          "the exact distance that made a shot too risky",
-          "the fact that the sled was upside down"
+          "the fact that the sled was overturned",
+          "using the word 'fleeting' to explain the nose sniff"
         ],
-        "confirm": "Exactly. The wolf’s alternating approach-retreat lures One Ear away, while his alternating alert and tentative walk shows his inner conflict.",
-        "miss_explanation": "The passage shows the wolf “luring him away” and One Ear’s “alert and mincing walk,” indicating a deliberate lure and his mixed cautious-desireful response."
+        "confirm": "Correct. \"Dissipated\" means driven away or scattered, as the she-wolf's quick approach and retreat break One Ear's warning thought.",
+        "miss_explanation": "Looking back at the sled almost gives One Ear a warning, but the she-wolf advances, briefly sniffs noses, and retreats again—scattering (\"dissipating\") that thought."
       },
       "two_choices": {
-        "prompt": "Which interpretation best captures the interaction between the she-wolf and One Ear across the whole passage?",
+        "prompt": "What does it mean that One Ear's forming idea \"was dissipated by the she-wolf\"?",
         "options": [
           {
             "key": "A",
-            "text": "The wolf draws One Ear away from safety by alternating approach and retreat, while One Ear shifts between cautious alertness and a desireful, tentative stance."
+            "text": "She made his warning thought clearer and stronger so he stayed near the men."
           },
           {
             "key": "B",
-            "text": "The wolf simply follows One Ear’s lead, and One Ear remains consistently confident and untroubled."
+            "text": "She scattered and drove away his warning thought by distracting him with a quick sniff."
           }
         ],
-        "correct_key": "A",
-        "why_right": "Option A matches the evidence of the wolf’s lure and One Ear’s vacillating behavior; the passage never shows One Ear as consistently confident.",
-        "why_wrong": "Option B contradicts the text, which describes both the wolf’s manipulative pattern and One Ear’s shifting caution."
+        "correct_key": "B",
+        "why_right": "By advancing for a fleeting sniff and retreating again, the wolf breaks One Ear's focus so his warning thought fades away.",
+        "why_wrong": "He does not stay near the men; the wolf's actions interrupt his warning thought and draw him further away."
       }
     }
   ]

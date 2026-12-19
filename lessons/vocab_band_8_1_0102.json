@@ -99,108 +99,111 @@
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "What picture does the author paint by calling the fishing-boat lights a “constellation of stars”?",
-      "watch_for": "Look at the comparison to stars and the Zodiac and consider what a constellation is.",
-      "target_clue": "Intense, colorful lights cast by clusters of fishing boats across darkened oceans reminded him of “a constellation of stars” forming “unfamiliar members of the Zodiac.”",
-      "coaching_guidance": "Accept any answer that explains “constellation” as a grouping of bright points that together form a recognizable pattern, like a group of stars in the sky. If a response only mentions “stars” without the idea of a group, guide the student back to the phrase “clusters of fishing boats” and “constellation of stars.”",
+      "prompt": "In Part 1, Sally Ride writes that bolts of lightning are “diffused by the clouds into bursting balls of light.” What does “diffused” mean in this context, and what clue in the sentence supports that meaning?",
+      "watch_for": "Compare how lightning starts in the sentence with what it looks like after passing through the clouds.",
+      "target_clue": "Bolts of lightning are diffused by the clouds into bursting balls of light.",
+      "coaching_guidance": "Accept answers explaining that “diffused” means spread out or scattered in many directions, supported by the shift from sharp “bolts of lightning” into “bursting balls of light” (or the clouds spreading the light). If a student only says lightning looks bright or like fireworks, redirect them to how a narrow bolt changes into a bursting ball.",
       "grading": {
-        "core_idea": "In this passage, “constellation” means a grouping of bright points that together form a recognizable pattern, like a group of stars in the sky.",
+        "core_idea": "Here “diffused” means spread out or scattered rather than focused in one line, as shown by narrow bolts of lightning turning into bursting balls of light.",
         "accept_ideas": [
-          "A cluster of lights that resembles a pattern of stars.",
-          "A collection of bright points forming a star-like arrangement.",
-          "It describes many lights together looking like a star pattern."
+          "It means scattered or spread outward, which is shown because thin bolts become wide bursting balls of light.",
+          "Diffused means spread out in different directions; the clue is that bolts of lightning turn into balls of light through the clouds.",
+          "It means dispersed across a wider area, shown by the change from bolts into bursting balls."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the collection of bright points",
+            "label": "meaning of diffused as spread out or scattered",
             "terms": [
-              "cluster",
-              "group",
-              "array",
-              "multiple",
-              "points"
+              "spread",
+              "scatter",
+              "disperse",
+              "wider"
             ]
           },
           {
-            "label": "the pattern resembling stars",
+            "label": "textual clue showing the change in shape",
             "terms": [
-              "zodiac",
-              "celestial",
-              "pattern"
+              "bolt",
+              "ball",
+              "cloud"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "astronaut",
-              "captured",
-              "Nikon",
-              "Z9",
-              "camera"
+              "hundreds",
+              "miles",
+              "transcontinental",
+              "brigade",
+              "fireworks"
             ],
-            "note": "The camera detail is factual but does not define “constellation.”"
+            "note": "The comparison to a transcontinental brigade tossing fireworks describes a wide storm's appearance, not what the word “diffused” means."
           }
         ],
         "not_required": [
-          "the exact number of boats",
+          "seeing lightning from below the clouds",
           "the name of the magazine"
         ],
-        "confirm": "Right. Here “constellation” refers to a grouping of bright lights that together look like a pattern of stars.",
-        "miss_explanation": "The passage says the lights reminded him of “a constellation of stars,” which tells you they form a star-like cluster."
+        "confirm": "Exactly. “Diffused” means spread out or scattered, which you can see as sharp bolts become bursting balls of light.",
+        "miss_explanation": "Notice the shift in shape: thin bolts of lightning pass through the clouds and turn into wide, bursting balls of light, showing that “diffused” means scattered or spread out."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — what does “constellation” refer to in Part 1?",
+        "prompt": "Weigh these two readings — what does “diffused” mean in Part 1?",
         "options": [
           {
             "key": "A",
-            "text": "A single bright light that looks like a star."
+            "text": "Concentrated into a sharper beam, as clouds squeeze lightning bolts into narrow streaks."
           },
           {
             "key": "B",
-            "text": "A grouping of bright lights that together form a pattern similar to a group of stars in the sky."
+            "text": "Spread out or scattered, as clouds turn sharp lightning bolts into bursting balls of light."
           }
         ],
         "correct_key": "B",
-        "why_right": "The sentence explicitly compares the boat lights to a “constellation of stars,” indicating a group.",
-        "why_wrong": "A single star does not capture the idea of many lights forming a pattern."
+        "why_right": "Turning narrow bolts into bursting balls of light shows that the clouds scatter the light outward.",
+        "why_wrong": "The clouds do the opposite of concentrating the bolts into narrow streaks-they expand them into balls of light."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "When the astronaut says lightning looks “like fireflies in the night,” what does the word “fireflies” suggest about the lightning’s appearance?",
-      "watch_for": "Consider the usual image of fireflies—small, flickering lights that appear briefly.",
-      "target_clue": "“Like fireflies in the night, lightning is my favorite sight from space,” said NASA astronaut Anil Menon in a video of Earth’s darkened limb that he posted on X, where pinpoints of lightning flicker almost constantly.",
-      "coaching_guidance": "Accept any answer that links “fireflies” to small, intermittent, glowing points. If a student mentions only “night” or “space,” point them to the phrase “pinpoints of lightning flicker almost constantly.”",
+      "prompt": "Based on the details about Anil Menon’s video in Part 2, what does he mean when he calls it the best “representation” of lightning from space?",
+      "watch_for": "Look at the traits Menon praises in the next sentence-especially speed, accuracy, and what the video is able to show.",
+      "target_clue": "Lightning is hard to capture and share, he added, but the video offers the best representation he’s seen. “It’s unchanged, at real speed, and shows the vast reach of storms and lightning across earth, plus the rapid flashes that dance across the horizon.”",
+      "coaching_guidance": "Accept any clear response explaining that “representation” here means a true-to-life depiction, portrayal, or visual record of what lightning actually looks like, backed by a clue such as the video being unchanged, at real speed, or showing the full reach and rapid flashes. Avoid requiring multiple clues when one clear detail supports the meaning.",
       "grading": {
-        "core_idea": "Here “fireflies” refers to small, intermittent, glowing points that appear briefly, indicating lightning flashes look like many tiny, flickering lights.",
+        "core_idea": "In this context, a “representation” is a realistic depiction or portrayal of something, shown by Menon noting the video is unchanged, plays at real speed, and captures the vast reach and rapid flashes of storms.",
         "accept_ideas": [
-          "It suggests lightning appears as tiny, flickering lights.",
-          "The word conveys small, brief glows that pop up like fireflies.",
-          "It means lightning looks like many brief, glowing points."
+          "It means an accurate portrayal or visual version of lightning, since the video is unchanged and at real speed.",
+          "A representation is a faithful picture or depiction of what really happens, shown by how it captures the real speed and wide reach of the flashes.",
+          "It refers to a realistic image or likeness of the storms rather than an altered one."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "size and brightness characteristic",
+            "label": "meaning of representation as a depiction or portrayal",
             "terms": [
-              "small",
-              "tiny",
-              "bright",
-              "glowing"
+              "depict",
+              "portray",
+              "record",
+              "picture",
+              "version",
+              "likeness",
+              "image"
             ]
           },
           {
-            "label": "behavior of appearing briefly",
+            "label": "accuracy or true-to-life quality",
             "terms": [
-              "flicker",
-              "blink",
-              "flash",
-              "intermittent",
-              "momentary"
+              "accurate",
+              "realistic",
+              "real",
+              "faithful",
+              "unchanged",
+              "true"
             ]
           }
         ],
@@ -211,183 +214,187 @@
               "thunderstorms",
               "60",
               "flashes",
-              "per",
-              "second"
+              "5",
+              "million"
             ],
-            "note": "Statistics about thunderstorms are true but do not define “fireflies.”"
+            "note": "The global thunderstorm statistics in the final paragraph are accurate, but they do not explain what Menon means by “representation.”"
           }
         ],
         "not_required": [
-          "the exact number of flashes per second",
-          "the platform X where the video was posted"
+          "the social media platform X",
+          "the blue lights west of Singapore"
         ],
-        "confirm": "Right. “Fireflies” here means small, flickering points of light that appear briefly, like lightning flashes.",
-        "miss_explanation": "The sentence compares lightning to fireflies, which are known for being tiny, brief glows that flicker."
+        "confirm": "Right. Here “representation” means an accurate, true-to-life portrayal of lightning, which is why Menon highlights that the video is unchanged and at real speed.",
+        "miss_explanation": "Menon explains his word choice right away: the video is “unchanged, at real speed,” showing the storms' vast reach and rapid flashes-clues that “representation” means a realistic portrayal."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — what does “fireflies” convey about lightning in Part 2?",
+        "prompt": "Weigh these two readings — what does “representation” mean in Part 2?",
         "options": [
           {
             "key": "A",
-            "text": "Small, flickering points of light that appear briefly, like the brief glows of fireflies."
+            "text": "A realistic portrayal that captures what lightning actually looks like, unchanged and at real speed."
           },
           {
             "key": "B",
-            "text": "Large, steady bolts that illuminate the whole sky like a streetlamp."
+            "text": "An artistic edit that slows down lightning flashes so viewers can study a single storm closely."
           }
         ],
         "correct_key": "A",
-        "why_right": "Fireflies are known for being tiny, intermittent lights, matching the description of lightning pinpoints.",
-        "why_wrong": "Lightning is described as flickering pinpoints, not as a steady, large illumination."
+        "why_right": "Menon emphasizes that the video is unchanged and at real speed, showing it accurately portrays the real event.",
+        "why_wrong": "Menon explicitly states the video is unchanged and at real speed, not slowed down or edited for effect."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "What does the phrase “lens artifacts have been removed” tell you about the image, and what does the word “artifacts” mean here?",
-      "watch_for": "Think about the idea of unwanted visual features that a camera lens can introduce.",
+      "prompt": "People often think of “artifacts” as ancient historical objects. How do the clues in Part 3 show that “artifacts” has a different meaning in the phrase “lens artifacts have been removed”?",
+      "watch_for": "Notice what caused the artifacts and why the editors acted on them alongside improving contrast.",
       "target_clue": "The image has been cropped and enhanced to improve contrast, and lens artifacts have been removed.",
-      "coaching_guidance": "Accept any answer that explains “artifacts” as unwanted visual distortions caused by the lens that were eliminated. If a student says the image was simply decorated, steer them back to the word “lens” and “removed.”",
+      "coaching_guidance": "Accept any clear explanation that “artifacts” here refers to unwanted visual flaws, glitches, or distortions caused by the camera lens, shown by the clues “lens,” “removed,” and the goal to “improve contrast.” If a student still defines it as old objects, ask why a camera lens would create them or why NASA would remove them to improve the photo.",
       "grading": {
-        "core_idea": "In this context, “artifacts” are unwanted visual distortions or anomalies introduced by the camera lens that have been eliminated.",
+        "core_idea": "In photography, “artifacts” means unwanted visual flaws or distortions caused by the camera lens, which you can tell because they came from the lens and were removed while improving the image.",
         "accept_ideas": [
-          "Unwanted visual glitches caused by the lens that were taken out.",
-          "Lens-induced distortions that were removed from the picture.",
-          "Imperfections from the camera optics that have been cleaned up."
+          "Here it means unwanted blemishes or distortions from the camera lens, since NASA removed them to improve the picture.",
+          "The words “lens” and “removed” show that artifacts are camera-caused visual glitches rather than historical objects.",
+          "It refers to optical imperfections introduced by the camera lens that editors took out to make the photo clearer."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "unwanted visual distortions",
+            "label": "meaning as unwanted visual flaws or glitches",
             "terms": [
-              "distortion",
               "flaw",
-              "anomaly",
+              "distortion",
+              "glitch",
               "imperfection",
-              "glitch"
+              "blemish",
+              "error",
+              "defect"
             ]
           },
           {
-            "label": "origin from the lens",
+            "label": "camera-lens origin or removal clue",
             "terms": [
               "lens",
               "camera",
               "optical",
-              "equipment"
+              "removed",
+              "improve"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Expedition",
-              "75",
-              "crew",
-              "member",
-              "took",
-              "image"
+              "14",
+              "millimeters",
+              "focal",
+              "length",
+              "Nikon",
+              "Z9"
             ],
-            "note": "The crew information is factual but does not define “artifacts.”"
+            "note": "The camera model and 14-millimeter focal length are true facts in Part 3, but they do not explain what “artifacts” means."
           }
         ],
         "not_required": [
-          "the focal length of 14 millimeters",
-          "the name of the ISS program"
+          "the Expedition 75 crew",
+          "the Johnson Space Center facility"
         ],
-        "confirm": "Right. “Artifacts” here means unwanted visual distortions from the lens that were removed.",
-        "miss_explanation": "The sentence says “lens artifacts have been removed,” indicating the removal of lens-related visual flaws."
+        "confirm": "Nice job. Paired with “lens” and “removed,” “artifacts” means unwanted visual distortions from the camera rather than historical objects.",
+        "miss_explanation": "The clues “lens,” “improve contrast,” and “removed” show that “artifacts” are unwanted optical flaws caused by the camera, not ancient objects."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — what does “artifacts” refer to in Part 3?",
+        "prompt": "Weigh these two readings — what does “artifacts” mean in Part 3?",
         "options": [
           {
             "key": "A",
-            "text": "Decorative borders added to make the picture look artistic."
+            "text": "Historical objects on Earth’s surface that happened to be visible from the space station’s orbit."
           },
           {
             "key": "B",
-            "text": "Unwanted visual distortions caused by the camera lens that were eliminated."
+            "text": "Unwanted visual flaws caused by the camera lens that editors cleaned out of the photo."
           }
         ],
         "correct_key": "B",
-        "why_right": "The phrase explicitly mentions “lens artifacts,” which are known to be visual imperfections from optics.",
-        "why_wrong": "Artifacts are not decorative elements; they are flaws that the editors removed."
+        "why_right": "Calling them “lens” artifacts that were “removed” to improve the image shows they are optical flaws.",
+        "why_wrong": "A camera lens does not create historical objects on Earth, and NASA would not remove real surface features while enhancing contrast."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Explain how the astronauts use the words “tendrils” and “fireflies” to convey what they see, and cite the clues in the passage that support each meaning.",
-      "watch_for": "Combine the descriptions from Part 1 about city lights and from Part 2 about lightning.",
-      "target_clue": "Cities and civilization, he wrote, looked “like tendrils outlined with the glimmer of a Broadway marquee.” ... “Like fireflies in the night, lightning is my favorite sight from space,” said NASA astronaut Anil Menon in a video of Earth’s darkened limb that he posted on X, where pinpoints of lightning flicker almost constantly.",
-      "coaching_guidance": "Guide the student to state two separate meanings: one for “tendrils” (thin, outward-spreading extensions) and one for “fireflies” (small, flickering points). Remind them to point to the two quoted comparisons as evidence.",
+      "prompt": "In the note about the U.S. Midwest near the end of Part 3, what does “sweeping” mean in the phrase “a sweeping view,” and which detail in the sentence points to that meaning?",
+      "watch_for": "Look at the weather condition at the start of the sentence and the size of the area the astronauts could see.",
+      "target_clue": "With hardly a cloud in sight, astronauts had a sweeping view of nighttime lights in the U.S. Midwest.",
+      "coaching_guidance": "Accept any clear explanation that “sweeping” means wide, broad, or unobstructed, supported by either “hardly a cloud in sight” (nothing blocking the view) or seeing lights across the U.S. Midwest (a huge region). Do not require both clues if one clearly proves the meaning.",
       "grading": {
-        "core_idea": "The word “tendrils” describes thin, rope-like extensions that spread outward, while “fireflies” describes small, flickering points of light; both metaphors help the reader picture the appearance of city lights and lightning from orbit.",
+        "core_idea": "Here “sweeping” means wide, expansive, or unobstructed, which is shown by the detail that there was “hardly a cloud in sight” (or that they could see lights across the U.S. Midwest).",
         "accept_ideas": [
-          "“Tendrils” means thin, outward-spreading lines of city light; “fireflies” means tiny, flickering lightning points.",
-          "The astronauts liken city lights to slender extensions and lightning to brief glowing specks."
+          "It means broad and wide-ranging, because having hardly a cloud in sight let astronauts see a huge area.",
+          "Sweeping means expansive or unobstructed, shown by the clear skies with almost no clouds blocking the U.S. Midwest.",
+          "It describes a wide, open view across a large region, supported by the clue that hardly any clouds were present."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "meaning of “tendrils”",
+            "label": "meaning of sweeping as wide or unobstructed",
             "terms": [
-              "thin",
-              "rope",
-              "extension",
-              "branch",
-              "spread",
-              "outward"
+              "wide",
+              "broad",
+              "expansive",
+              "open",
+              "vast",
+              "unobstructed",
+              "large"
             ]
           },
           {
-            "label": "meaning of “fireflies”",
+            "label": "supporting clue from the sentence",
             "terms": [
-              "small",
-              "flicker",
-              "glow",
-              "brief",
-              "point",
-              "light"
+              "cloud",
+              "midwest",
+              "clear",
+              "region",
+              "area"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Nikon",
-              "Z9",
-              "camera",
-              "captured",
-              "scene"
+              "anorthosite",
+              "lunar",
+              "surface",
+              "sheared",
+              "rocks"
             ],
-            "note": "Camera details are factual but not part of the word-meaning explanation."
+            "note": "The final sentence about anorthosite on the lunar surface is in Part 3, but it is about the Moon rather than the sweeping view of the Midwest."
           }
         ],
         "not_required": [
-          "the exact time of the observation",
-          "the number of thunderstorms estimated in Part 2"
+          "the exact date of the Midwest photo",
+          "the author Adam Voiland"
         ],
-        "confirm": "Right. “Tendrils” conveys thin, outward-spreading extensions of city lights, and “fireflies” conveys tiny, flickering lightning points.",
-        "miss_explanation": "The passage’s quoted comparisons—“like tendrils outlined…” and “like fireflies in the night”—provide the clues for each metaphor."
+        "confirm": "Right. With “hardly a cloud in sight” over the Midwest, “sweeping” means a wide, unobstructed view.",
+        "miss_explanation": "The clue “hardly a cloud in sight” tells you nothing blocked the astronauts' sight over the U.S. Midwest, so “sweeping” means wide and unobstructed."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — which interpretation of the two metaphors matches the passage?",
+        "prompt": "Weigh these two readings — what does “sweeping” mean in Part 3?",
         "options": [
           {
             "key": "A",
-            "text": "“Tendrils” means the fishing boats’ trails, and “fireflies” means the bright gas flares."
+            "text": "A wide, unobstructed view across a large area, made possible because almost no clouds blocked it."
           },
           {
             "key": "B",
-            "text": "“Tendrils” refers to thin, outward-spreading extensions of city lights, and “fireflies” refers to small, flickering lightning points."
+            "text": "A quick, passing glance at city lights before thick clouds drifted over the U.S. Midwest."
           }
         ],
-        "correct_key": "B",
-        "why_right": "Both quoted sentences describe city lights as “tendrils” and lightning as “fireflies,” matching the thin-extension and flickering-point meanings.",
-        "why_wrong": "The first option misattributes the metaphors to unrelated features not mentioned in the quoted comparisons."
+        "correct_key": "A",
+        "why_right": "Seeing the U.S. Midwest with “hardly a cloud in sight” supports the meaning of a broad, clear view.",
+        "why_wrong": "The sentence says there was “hardly a cloud in sight,” so thick clouds were not blocking or cutting short the view."
       }
     }
   ]

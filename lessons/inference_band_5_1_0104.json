@@ -23,127 +23,139 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "What impression does the passage give of the policeman’s demeanor as he walks the avenue?",
-      "watch_for": "Notice the words that describe how the officer moves and how the narrator views his presence.",
-      "target_clue": "THE policeman on the beat moved up the avenue impressively. The impressiveness was habitual and not for show, for spectators were few. ... the officer, with his stalwart form and slight swagger, made a fine picture of a guardian of the peace.",
-      "coaching_guidance": "Guide the student to point to the adjectives and verbs that describe the officer’s movement and bearing. If they mention only that he is a policeman, ask which adjectives tell you how he carries himself.",
+      "prompt": "What can you infer about the policeman's attitude toward his job from the way he patrols the nearly empty street?",
+      "watch_for": "Notice why the narrator mentions how few people are out while describing the officer's careful actions.",
+      "target_clue": "The impressiveness was habitual and not for show, for spectators were few. ... Trying doors as he went, twirling his club with many intricate and artful movements, turning now and then to cast his watchful eye adown the pacific thoroughfare, the officer, with his stalwart form and slight swagger, made a fine picture of a guardian of the peace.",
+      "coaching_guidance": "Help the student connect the phrase 'not for show, for spectators were few' with his steady checking of doors and watchful eyes. If they just say he looks impressive, ask what it tells us that he acts that way even on an empty street.",
       "grading": {
-        "core_idea": "The policeman is portrayed as confident, routine, and protective, suggesting he sees himself as a guardian of the peace.",
+        "core_idea": "The policeman takes genuine pride in his duty and stays alert and disciplined even when almost no one is watching.",
         "accept_ideas": [
-          "He moves with a confident, habitual authority that makes him look like a guardian.",
-          "His stalwart form, slight swagger, and impressive stride show he is self-assured and duty-focused.",
-          "The description paints him as a steady, authoritative figure rather than nervous or uncertain."
+          "He truly cares about doing his job well because he keeps checking doors and watching the street even with few people around.",
+          "His confident, careful patrol is a real habit driven by dedication to protecting the neighborhood, not an act to impress others.",
+          "He is a serious, dependable officer who stays watchful and proud of his role even on a quiet, empty night."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "evidence of confident, routine authority",
+            "label": "genuine dedication to duty without an audience",
             "terms": [
-              "impressive",
-              "habitual",
-              "stalwart",
-              "swagger",
-              "guardian",
-              "protective"
+              "pride",
+              "proud",
+              "duty",
+              "dedicat",
+              "alert",
+              "care",
+              "protect",
+              "dependab",
+              "serious",
+              "habit"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
+              "10 o'clock",
               "chilly gusts",
               "rain",
-              "depeopled",
               "cigar store",
-              "all-night lunch counter"
+              "lunch counter"
             ],
-            "note": "These details describe the setting, not the policeman’s demeanor."
+            "note": "These are true details about the weather and neighborhood, but they do not explain the officer's attitude toward his work."
           }
         ],
         "not_required": [
-          "the time was barely 10 o’clock at night",
-          "the avenue was empty"
+          "the exact time of night",
+          "the lights of the cigar store"
         ],
-        "confirm": "Right. The passage shows the policeman as confident and routine, like a guardian of the peace.",
-        "miss_explanation": "The text does not say he is nervous or shy; it emphasizes his impressive, habitual stride and guardian-like bearing."
+        "confirm": "Yes. Because he stays watchful and checks doors even with few spectators around, we can infer he takes genuine pride in his duty.",
+        "miss_explanation": "The passage specifically notes his manner was 'not for show' and that almost no one was outside, pointing to genuine dedication rather than trying to impress onlookers."
       },
       "two_choices": {
-        "prompt": "Which reading matches what the passage actually says about the policeman’s demeanor?",
+        "prompt": "Which reading best explains what the policeman's patrol reveals about him?",
         "options": [
           {
             "key": "A",
-            "text": "He moves with a confident, routine authority that suggests he sees himself as a guardian."
+            "text": "He takes real pride in protecting the neighborhood and stays alert even without an audience."
           },
           {
             "key": "B",
-            "text": "He appears nervous and uncertain, trying to hide his presence."
+            "text": "He puts on a showy walk mainly to look important to the people inside the open shops."
           }
         ],
         "correct_key": "A",
-        "why_right": "The adjectives “impressively,” “habitual,” “stalwart,” and “guardian” directly describe a confident, routine presence.",
-        "why_wrong": "The passage never mentions nervousness or attempts to hide; it emphasizes confidence."
+        "why_right": "The narrator states his manner was 'habitual and not for show' even with few spectators, showing sincere pride in his duty.",
+        "why_wrong": "Although a cigar store and lunch counter are open, the passage directly says his impressiveness was not for show."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "What does the man’s physical description suggest about his background or personality?",
-      "watch_for": "Look at the details of his face, scar, and the unusual scarf-pin.",
+      "prompt": "What can you infer about the man's life and personality from the matchlight description of his face and scarfpin?",
+      "watch_for": "Pay attention to what the scar, keen eyes, and unusual jewelry might hint at when put together.",
       "target_clue": "The light showed a pale, square-jawed face with keen eyes, and a little white scar near his right eyebrow. His scarfpin was a large diamond, oddly set.",
-      "coaching_guidance": "Encourage the student to connect the scar and the conspicuous diamond to possible toughness or a noteworthy past. If they only note the color of his face, ask what the scar or diamond might imply.",
+      "coaching_guidance": "Encourage the student to put together the clues - his sharp gaze, square jaw, scar, and large diamond - rather than just listing them. If they only repeat what he looks like, ask what kind of experiences or wealth those details hint at.",
       "grading": {
-        "core_idea": "The scar and the conspicuous diamond hint that the man is hardened and possibly has a notable, perhaps dangerous, past.",
+        "core_idea": "He seems tough, sharp-eyed, and experienced from a rough past, while also having gained enough wealth to wear flashy jewelry.",
         "accept_ideas": [
-          "The scar and diamond suggest he’s a seasoned, maybe rough individual.",
-          "His square-jawed, scarred face and flashy pin imply a tough or important background.",
-          "The description points to a hardened character rather than a timid one."
+          "The scar and keen eyes suggest he is street-smart and hardened by past trouble, while the big diamond shows he has money.",
+          "He comes across as a tough, alert person who has seen rough times and now likes showing off his success.",
+          "The combination of a scar and an expensive, unusual diamond hints at a risky or gritty past that still brought him wealth."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "evidence of a hardened or notable past",
+            "label": "toughness and acquired wealth",
             "terms": [
-              "scar",
-              "diamond",
-              "hard",
-              "tough"
+              "tough",
+              "rough",
+              "hardened",
+              "wealth",
+              "money",
+              "rich",
+              "success",
+              "sharp",
+              "alert",
+              "street-smart",
+              "risky",
+              "gritty"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "pale",
+              "darkened hardware store",
               "unlighted cigar",
-              "match",
-              "cigar"
+              "struck a match",
+              "twenty years ago"
             ],
-            "note": "These describe his immediate appearance but do not indicate background or personality."
+            "note": "These details describe where he is standing and what he does, rather than what his features and jewelry reveal about him."
           }
         ],
         "not_required": [
-          "the color of his face",
-          "the fact that he lit a cigar"
+          "the exact side of his face with the scar",
+          "the name of the old restaurant"
         ],
-        "confirm": "Exactly. The scar and flashy diamond give the impression of a hardened, possibly dangerous man.",
-        "miss_explanation": "The passage does not say he is gentle or harmless; the scar and diamond suggest a tougher background."
+        "confirm": "Right. Together, the scar, keen eyes, and large diamond suggest someone tough and sharp who has acquired wealth.",
+        "miss_explanation": "The passage pairs 'keen eyes,' a square jaw, and a scar with a 'large diamond,' pointing to toughness and wealth rather than weakness or poverty."
       },
       "two_choices": {
         "prompt": "Which interpretation best fits the description of the man in the doorway?",
         "options": [
           {
             "key": "A",
-            "text": "The description shows he is a timid, harmless clerk."
+            "text": "His pale face and waiting in a dark doorway show he is sickly and struggling to get by."
           },
           {
             "key": "B",
-            "text": "The scar and diamond suggest he’s a seasoned, possibly dangerous man."
+            "text": "His scar, sharp eyes, and large diamond suggest a tough, experienced man who has come into money."
           }
         ],
         "correct_key": "B",
-        "why_right": "A scar and an oddly set large diamond are details that commonly signal a rough or noteworthy past.",
-        "why_wrong": "The passage never describes him as timid or harmless; the physical clues point elsewhere."
+        "why_right": "A square jaw, keen eyes, a scar, and a large diamond point to both toughness from experience and financial success.",
+        "why_wrong": "Being pale in matchlight does not mean he is sickly or poor, especially when he wears a large diamond scarfpin."
       }
     },
     {
@@ -212,138 +224,152 @@
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "How does the policeman answer the man’s story, and what does that reveal about his attitude?",
-      "watch_for": "Notice the policeman’s brief factual reply about the building’s demolition.",
-      "target_clue": "“Until five years ago,” said the policeman. “It was torn down then.”",
-      "coaching_guidance": "Ask the student to describe the length and content of the officer’s reply. If they focus on the man’s story, redirect to the policeman’s concise correction.",
+      "prompt": "Based on the man's story, what can you infer about how his values differed from Jimmy's when they were young?",
+      "watch_for": "Compare what each young man was willing or unwilling to leave behind twenty years ago.",
+      "target_clue": "The next morning I was to start for the West to make my fortune. You couldn’t have dragged Jimmy out of New York; he thought it was the only place on earth.",
+      "coaching_guidance": "Guide the student to look at the opposite choices the two friends made - leaving for the West versus refusing to leave New York - and ask what that shows about what mattered most to each one.",
       "grading": {
-        "core_idea": "The policeman gives a short, factual correction, showing he is pragmatic and uninterested in the man’s nostalgic tale.",
+        "core_idea": "The speaker valued chasing wealth and new opportunities elsewhere, whereas Jimmy valued comfort, stability, and staying loyal to his hometown.",
         "accept_ideas": [
-          "He offers a brief factual answer, indicating a practical, no-nonsense attitude.",
-          "His reply is concise and focuses on present facts, not the man’s memories.",
-          "The officer’s short correction shows he’s more concerned with reality than sentiment."
+          "The narrator cared most about adventure and getting rich out West, while Jimmy loved New York and preferred staying where he belonged.",
+          "One friend was ambitious enough to leave everything behind for fortune, while the other was deeply attached to home and routine.",
+          "The speaker put making money and moving ahead first, whereas Jimmy felt happiest staying rooted in the city he loved."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "concise factual correction",
+            "label": "contrast between ambition and attachment to home",
             "terms": [
-              "brief",
-              "factual",
-              "pragmatic"
+              "wealth",
+              "fortune",
+              "opportunit",
+              "adventure",
+              "ambiti",
+              "money",
+              "stability",
+              "home",
+              "hometown",
+              "rooted",
+              "comfort",
+              "belonged",
+              "attached"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "the man’s scar",
-              "the diamond scarfpin",
-              "the cigar"
+              "eighteen",
+              "twenty",
+              "Big Joe' Brady's",
+              "two brothers"
             ],
-            "note": "These are details about the man, not about the policeman’s response."
+            "note": "These are true background details about their ages and friendship, but they do not show how the two friends' values differed."
           }
         ],
         "not_required": [
-          "the exact time of night",
-          "the description of the avenue"
+          "their exact ages when they parted",
+          "the date they agreed to meet again"
         ],
-        "confirm": "Exactly. The officer’s short factual reply shows a practical, detached attitude.",
-        "miss_explanation": "The passage does not indicate the policeman is nostalgic or emotionally engaged; his answer is purely factual."
+        "confirm": "Exactly. Leaving for the West shows the speaker chased wealth and opportunity, while refusing to leave shows Jimmy prized his hometown.",
+        "miss_explanation": "The text says you 'couldn't have dragged Jimmy out of New York,' showing he had no desire to leave home the way his friend did."
       },
       "two_choices": {
-        "prompt": "Which interpretation best fits the policeman’s response?",
+        "prompt": "Which reading best captures how the two friends' priorities differed?",
         "options": [
           {
             "key": "A",
-            "text": "He eagerly joins the man in recalling the past."
+            "text": "The speaker prioritized chasing wealth and opportunity, while Jimmy cared more about staying rooted in the home he loved."
           },
           {
             "key": "B",
-            "text": "He offers a brief factual correction, indicating he’s uninterested in the man’s reminiscence."
+            "text": "Both friends shared the same dream of getting rich out West, though Jimmy waited longer to leave New York."
           }
         ],
-        "correct_key": "B",
-        "why_right": "The policeman’s reply is limited to “It was torn down then,” a factual statement, not an invitation to reminisce.",
-        "why_wrong": "The text shows no enthusiasm or shared nostalgia from the officer."
+        "correct_key": "A",
+        "why_right": "The speaker set off for the West to make his fortune, whereas Jimmy thought New York was the only place on earth and would not leave.",
+        "why_wrong": "The passage says you could not have dragged Jimmy out of New York, showing he did not want to leave for the West."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Considering the whole excerpt, what do the differing attitudes of the man and the policeman reveal about their characters?",
-      "watch_for": "Compare the man’s nostalgic, promise-driven waiting with the officer’s practical, duty-focused description and reply.",
-      "target_clue": "the officer, with his stalwart form and slight swagger, made a fine picture of a guardian of the peace. ... “Until five years ago,” said the policeman. “It was torn down then.” ... “Twenty years ago to-night,” said the man. ... we agreed that night that we would meet here again exactly twenty years from that date and time, no matter what our conditions might be or from what distance we might have to come. ... We figured that in twenty years each of us ought to have our destiny worked out and our fortunes made, whatever they were going to be.",
-      "coaching_guidance": "Guide the student to articulate the contrast: the man is driven by memory and loyalty, while the policeman is grounded in present reality and duty. If they mention only one character, ask how the other behaves differently.",
+      "prompt": "Considering the whole excerpt, how do the policeman and the man respond differently to the past?",
+      "watch_for": "Compare the policeman's brief comment about the building with the man's devotion to the twenty-year meeting.",
+      "target_clue": "“Until five years ago,” said the policeman. “It was torn down then.” ... Well, we agreed that night that we would meet here again exactly twenty years from that date and time, no matter what our conditions might be or from what distance we might have to come.",
+      "coaching_guidance": "Help the student contrast the officer's short statement about the torn-down restaurant with the man's insistence on keeping a twenty-year promise. If they only describe one character, prompt them to explain how the other views the same place or past.",
       "grading": {
-        "core_idea": "The man’s nostalgic loyalty to a long-ago promise contrasts with the policeman’s pragmatic, duty-bound demeanor, highlighting a clash between sentiment and practicality.",
+        "core_idea": "The man stays deeply loyal to a promise from twenty years ago, while the policeman treats the past as over and sticks to plain present facts.",
         "accept_ideas": [
-          "The man clings to a hopeful, sentimental pact, while the officer stays practical and focused on his role as a guardian.",
-          "His waiting shows loyalty and nostalgia; the policeman’s brief factual reply shows a realistic, detached approach.",
-          "The contrast reveals the man’s emotional devotion versus the officer’s matter-of-fact professionalism."
+          "The man clings faithfully to his old friendship and appointment, whereas the officer focuses matter-of-factly on what happened to the building.",
+          "While the waiting man values keeping his long-ago word no matter what, the policeman stays practical and unemotional about things changing.",
+          "The man is guided by loyalty to the past, but the officer is realistic and grounded in the present."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "man's nostalgic, promise-driven motivation",
+            "label": "man's loyalty to the old promise",
             "terms": [
+              "loyal",
+              "devot",
+              "faithful",
               "promise",
-              "twenty",
-              "Jimmy",
-              "nostalgic"
+              "word",
+              "clings",
+              "appoint",
+              "friendship"
             ]
           },
           {
-            "label": "policeman's practical, duty-focused demeanor",
+            "label": "policeman's practical, present-focused attitude",
             "terms": [
-              "guardian",
-              "stalwart",
-              "pragmatic",
-              "duty"
+              "fact",
+              "present",
+              "plain",
+              "practical",
+              "realist",
+              "matter-of-fact",
+              "unemotional",
+              "over",
+              "chang"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "the scar",
-              "the diamond",
-              "the cigar"
-            ],
-            "note": "These describe the man’s appearance but do not address the overall attitude contrast."
-          },
-          {
-            "terms": [
-              "the chilly gusts",
+              "scar",
+              "diamond",
+              "cigar",
               "rain",
-              "empty streets"
+              "chilly gusts"
             ],
-            "note": "Setting details are true but irrelevant to the character contrast."
+            "note": "These are real details from the passage, but they describe the man's appearance or the weather rather than how the two characters view the past."
           }
         ],
         "not_required": [
-          "the exact location of the hardware store",
+          "the exact number of years since the building was torn down",
           "the name of the former restaurant"
         ],
-        "confirm": "Right. The passage sets up a clear contrast between the man’s sentimental loyalty and the officer’s practical, duty-bound stance.",
-        "miss_explanation": "Focusing only on one character misses the intended comparison; the answer must mention both the man’s nostalgic promise and the policeman’s pragmatic attitude."
+        "confirm": "Yes. The man remains deeply loyal to his twenty-year-old promise, while the policeman simply notes the present fact that the building is gone.",
+        "miss_explanation": "Focusing on only one character misses the contrast: the policeman treats the old restaurant as gone in fact, while the man honors the twenty-year promise as still alive."
       },
       "two_choices": {
-        "prompt": "Which reading best captures the overall character contrast presented in the excerpt?",
+        "prompt": "Which reading best captures the contrast between the policeman and the man?",
         "options": [
           {
             "key": "A",
-            "text": "Both characters share the same hopeful outlook about their futures."
+            "text": "The man stays devoted to an old promise, while the policeman focuses plainly on present facts."
           },
           {
             "key": "B",
-            "text": "The man’s nostalgic loyalty contrasts with the policeman’s pragmatic, duty-focused demeanor."
+            "text": "The policeman doubts the man's story is true, while the man cannot remember what happened to the restaurant."
           }
         ],
-        "correct_key": "B",
-        "why_right": "The man is driven by a sentimental pact, while the officer provides a brief factual correction and is described as a guardian of the peace, showing practicality.",
-        "why_wrong": "The passage does not indicate that the policeman shares the man’s hopeful outlook; his attitude is pragmatic."
+        "correct_key": "A",
+        "why_right": "The man travels to keep an exact twenty-year appointment no matter what, while the officer only states the plain fact that the restaurant was torn down.",
+        "why_wrong": "The officer never accuses the man of lying, and the man knows the restaurant is gone since he explains where it used to stand."
       }
     }
   ]

@@ -86,265 +86,282 @@
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "Why does the captain keep his arms folded and remain silent while the condemned man stands on the bridge?",
-      "watch_for": "Look for the passage’s statement about death being a dignitary and the military code that equates silence with deference.",
-      "target_clue": "Death is a dignitary who when he comes announced is to be received with formal manifestations of respect, even by those most familiar with him. In the code of military etiquette silence and fixity are forms of deference.",
-      "coaching_guidance": "Encourage the student to connect the captain’s stillness with the idea of “silence as deference.” If they mention the captain is simply waiting, ask how the quoted code explains that behavior.",
+      "prompt": "What does the narrator's comparison of death to a \"dignitary\" and description of the captain's stillness as \"military etiquette\" imply about how the soldiers emotionally approach this execution?",
+      "watch_for": "Pay attention to how the narrator frames the captain's quiet observation alongside the phrase \"even by those most familiar with him\" and the language of polite protocol.",
+      "target_clue": "The captain stood with folded arms, silent, observing the work of his subordinates, but making no sign. Death is a dignitary who when he comes announced is to be received with formal manifestations of respect, even by those most familiar with him. In the code of military etiquette silence and fixity are forms of deference.",
+      "coaching_guidance": "Guide the student past simply restating that silence shows respect. Ask why soldiers already \"most familiar\" with death would treat an execution like receiving an honored guest, and what that formality allows them to avoid feeling or showing.",
       "grading": {
-        "core_idea": "The captain’s silence and stillness are expressions of military deference to the dignified arrival of death.",
+        "core_idea": "The formal comparison implies that military protocol lets soldiers treat killing with emotional detachment, turning an execution into an impersonal, orderly routine.",
         "accept_ideas": [
-          "He is showing respect for death as a dignitary.",
-          "Silence is a formal military sign of deference in this moment.",
-          "His folded arms and quiet posture reflect the code that treats death with ceremony."
+          "Treating death like an honored guest shows how military ceremony distances the soldiers emotionally from the violence of the hanging.",
+          "The etiquette language suggests the soldiers suppress personal feeling and view the execution as a routine, impersonal duty.",
+          "By framing death as a dignitary, the passage implies that rigid formality masks the brutality of taking a life."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "silence as a form of military deference",
+            "label": "emotional detachment or distance from the killing",
             "terms": [
-              "silence",
-              "deference",
-              "dignitary",
-              "military etiquette"
+              "detachment",
+              "detached",
+              "impersonal",
+              "distance",
+              "distances",
+              "suppress",
+              "masks",
+              "brutality",
+              "routine"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "the company faced the bridge",
-              "the lieutenant stood at the right of the line",
-              "the sentinels might have been statues"
+              "brass cannon commanding the bridge",
+              "company faced the bridge",
+              "point of his sword upon the ground"
             ],
-            "note": "These are true observations in Part 2 but do not explain the captain’s behavior."
+            "note": "These are accurate details from Part 2, but they describe the military setup rather than what the etiquette metaphor implies about the soldiers' emotional stance."
           }
         ],
         "not_required": [
-          "the lieutenant’s sword",
-          "the stockade’s embrasure"
+          "the stockade of tree trunks",
+          "the lieutenant's sword"
         ],
-        "confirm": "Correct. The captain’s stillness is a formal, military way of honoring death as a dignitary.",
-        "miss_explanation": "The passage links silence and fixity to deference, not to impatience or indecision."
+        "confirm": "Exactly. Framing the execution as polite etiquette for a \"dignitary\" highlights the soldiers' emotional detachment and how protocol turns killing into an impersonal routine.",
+        "miss_explanation": "The passage is not suggesting sympathy for the prisoner; the language of \"etiquette\" and \"formal manifestations\" shows how military protocol keeps the soldiers emotionally distanced from the execution."
       },
       "two_choices": {
-        "prompt": "Which interpretation best fits the captain’s silent, folded-arms posture?",
+        "prompt": "Which interpretation best captures what the \"dignitary\" comparison implies about the soldiers' approach to the execution?",
         "options": [
           {
             "key": "A",
-            "text": "He is waiting for orders from the sergeant before acting."
+            "text": "The protocol language suggests the soldiers remain emotionally detached, treating a violent execution as an impersonal, orderly formality."
           },
           {
             "key": "B",
-            "text": "He is showing formal military deference to death as a dignitary."
+            "text": "The captain's stillness suggests the soldiers feel personal sympathy for the condemned man and privately disapprove of the hanging."
           }
         ],
-        "correct_key": "B",
-        "why_right": "The passage explicitly ties silence to deference, not to awaiting orders.",
-        "why_wrong": "The text does not mention the captain waiting for orders; it emphasizes ceremonial silence."
+        "correct_key": "A",
+        "why_right": "Comparing death to a \"dignitary\" and calling stillness \"military etiquette\" shows that rigid protocol turns killing into a detached, impersonal duty.",
+        "why_wrong": "The deference is directed toward \"Death\" as a matter of military code, not toward the condemned man out of personal sympathy."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "What does the condemned man’s \"kindly expression\" reveal about his character in contrast to his situation?",
-      "watch_for": "Focus on the description of his eyes and the unexpected nature of that expression given the hanging.",
-      "target_clue": "his eyes were large and dark gray, and had a kindly expression which one would hardly have expected in one whose neck was in the hemp.",
-      "coaching_guidance": "Prompt the student to compare the adjective \"kindly\" with the grim circumstance of hanging. If they only note his appearance, ask what the word \"kindly\" suggests about his inner state.",
+      "prompt": "After noting that the condemned man looks like a \"planter\" with a \"kindly expression,\" what does the narrator imply by calling the military code \"liberal\" because \"gentlemen are not excluded\"?",
+      "watch_for": "Compare the narrator's description of the man's appearance with the tone of calling a death sentence \"liberal\" and inclusive of \"gentlemen.\"",
+      "target_clue": "He was a civilian, if one might judge from his habit, which was that of a planter. ... his eyes were large and dark gray, and had a kindly expression which one would hardly have expected in one whose neck was in the hemp. Evidently this was no vulgar assassin. The liberal military code makes provision for hanging many kinds of persons, and gentlemen are not excluded.",
+      "coaching_guidance": "Prompt the student to notice the clash between the positive word \"liberal\" (generous or open-minded) and the grim reality of hanging. Ask whether the narrator is genuinely praising the military code or using sarcasm to highlight its harshness.",
       "grading": {
-        "core_idea": "The kindly expression suggests the man retains humanity and dignity despite being condemned.",
+        "core_idea": "The narrator uses bitter irony to show that wartime military justice is merciless, executing respectable civilians just like common criminals.",
         "accept_ideas": [
-          "His gentle look shows humanity in the face of death.",
-          "The expression hints at inner dignity or innocence.",
-          "Even while hanging, he appears compassionate rather than hostile."
+          "Calling the code \"liberal\" is sarcastic; it implies that military law harshly condemns even upper-class civilians to a criminal's death.",
+          "The narrator mocks the idea that military justice is generous, pointing out that wartime law hangs peaceful gentlemen alongside murderers.",
+          "It suggests the man is being executed for a wartime or political act rather than ordinary murder, under an unforgiving military code."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "humanity or dignity shown by the kind expression",
+            "label": "irony or sarcasm about the harshness of wartime military justice",
             "terms": [
-              "kindly",
-              "humanity",
-              "dignity",
-              "gentle",
-              "compassionate",
-              "innocent"
+              "irony",
+              "ironic",
+              "sarcastic",
+              "sarcasm",
+              "mocks",
+              "merciless",
+              "harsh",
+              "harshly",
+              "unforgiving",
+              "wartime"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "straight nose",
-              "firm mouth",
-              "broad forehead",
-              "mustache",
-              "pointed beard"
+              "well-fitting frock-coat",
+              "mustache and pointed beard",
+              "straight nose, firm mouth"
             ],
-            "note": "Physical details are accurate but do not address the inference about his character."
+            "note": "These physical details are true in Part 3, but they do not explain the narrator's ironic point about the military code."
           }
         ],
         "not_required": [
-          "the rope around his neck",
-          "the cord on his wrists"
+          "the color of his hair",
+          "his approximate age"
         ],
-        "confirm": "Right. The passage uses \"kindly\" to signal the man’s lingering humanity amid the execution.",
-        "miss_explanation": "The text does not say he is angry or resigned; it highlights a surprisingly gentle look."
+        "confirm": "Right. Calling a hanging code \"liberal\" because it includes \"gentlemen\" is sharp sarcasm that underscores how unforgiving wartime military justice is.",
+        "miss_explanation": "Notice the contrast between \"liberal\" and \"hanging\": the narrator is not praising fairness, but ironically pointing out how mercilessly wartime law treats even respectable civilians."
       },
       "two_choices": {
-        "prompt": "Which reading best captures the inference about the man's expression?",
+        "prompt": "Which reading best explains what the narrator implies by calling the military code \"liberal\"?",
         "options": [
           {
             "key": "A",
-            "text": "The kind look shows that he still possesses humanity and dignity despite his fate."
+            "text": "The narrator genuinely praises the military court for being fair and treating wealthy planters no differently from ordinary citizens."
           },
           {
             "key": "B",
-            "text": "The expression indicates he is mocking the soldiers with a sneer."
+            "text": "The narrator is being sarcastic, criticizing an unforgiving military code that hangs respectable civilians just like common murderers."
           }
         ],
-        "correct_key": "A",
-        "why_right": "The passage explicitly calls the expression \"kindly,\" which implies humanity, not mockery.",
-        "why_wrong": "A \"kindly\" expression is the opposite of a mocking sneer."
+        "correct_key": "B",
+        "why_right": "Pairing \"liberal\" with hanging \"gentlemen\" who are \"no vulgar assassin\" creates dark verbal irony about the harsh reach of wartime military law.",
+        "why_wrong": "Taken literally, \"liberal\" sounds like praise for equality, which misses the narrator's grim sarcasm about hanging a peaceful civilian."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "How does the man’s brief focus on the drifting wood and the \"sluggish stream\" contribute to the mood at this moment?",
-      "watch_for": "Notice his gaze shifting from his unstable footing to the driftwood and the description of the stream’s slow movement.",
+      "prompt": "Why does the stream - first described as \"racing madly\" - suddenly seem like a \"sluggish stream\" to the condemned man right before the plank drops?",
+      "watch_for": "Contrast the narrator's objective description of the current with the man's exclamation in the final two sentences.",
       "target_clue": "He looked a moment at his \"unsteadfast footing,\" then let his gaze wander to the swirling water of the stream racing madly beneath his feet. A piece of dancing driftwood caught his attention and his eyes followed it down the current. How slowly it appeared to move! What a sluggish stream!",
-      "coaching_guidance": "Ask the student what the contrast between \"racing madly\" and \"slowly\" might imply. If they only note the driftwood, prompt them to consider the emotional tone created by the slowed perception of time.",
+      "coaching_guidance": "Ask the student to compare \"racing madly\" with \"How slowly it appeared to move!\" If they say the water physically slowed down, guide them to consider how facing imminent death affects the man's own perception of time and focus.",
       "grading": {
-        "core_idea": "The focus on the slow-moving driftwood creates a moment of quiet contemplation that tempers the surrounding tension.",
+        "core_idea": "As he faces imminent death, extreme stress and heightened awareness warp his perception so that time seems to slow down.",
         "accept_ideas": [
-          "It introduces a brief, reflective pause amid the execution.",
-          "The sluggish stream slows the reader’s sense of time, adding a contemplative mood.",
-          "His gaze on the driftwood signals a fleeting escape into thought."
+          "His intense focus in the final seconds before hanging makes time appear to crawl even though the current is fast.",
+          "Shock and anticipation of death distort his sense of time, creating an eerie, stretched-out pause.",
+          "Facing execution heightens his senses so sharply that a fast-moving piece of wood looks strangely slow."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "the contemplative pause created by the driftwood and slow stream",
+            "label": "distorted or slowed perception of time under imminent death",
             "terms": [
-              "quiet",
-              "reflective",
+              "perception",
+              "time",
+              "sense",
+              "senses",
+              "distort",
+              "distorts",
+              "warp",
+              "heightened",
+              "crawl",
               "pause",
-              "softens",
-              "contemplation",
-              "slow"
+              "stretched"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "unsteadfast footing",
-              "rope around his neck",
-              "hands bound"
+              "three of the cross-ties",
+              "saluted and placed himself",
+              "eyes bandaged"
             ],
-            "note": "These are factual details but do not address the mood created by his gaze."
+            "note": "These are factual details from Part 3, but they do not explain why the fast water seems slow to the man."
           }
         ],
         "not_required": [
-          "the rope’s slack",
-          "the cross-timber"
+          "the weight of the sergeant",
+          "the unsteadfast footing"
         ],
-        "confirm": "Correct. The driftwood and the description of the sluggish stream give the scene a brief, reflective quality.",
-        "miss_explanation": "The passage does not describe panic here; it highlights a moment where time seems to slow."
+        "confirm": "Exactly. The river is still \"racing madly,\" so the change is inside the man's mind - facing death distorts his perception of time.",
+        "miss_explanation": "The passage makes clear the water is physically \"racing madly\"; the shift to \"sluggish\" reflects how the man's intense stress stretches out his sense of time."
       },
       "two_choices": {
-        "prompt": "Which interpretation best reflects the effect of the man's gaze on the driftwood and stream?",
+        "prompt": "Which explanation best accounts for why the water shifts from \"racing madly\" to \"sluggish\"?",
         "options": [
           {
             "key": "A",
-            "text": "It signals that the man is planning to jump into the water to escape."
+            "text": "The river's current actually weakens past the bridge piers, convincing him that the water below is calm enough to survive a fall."
           },
           {
             "key": "B",
-            "text": "It creates a quiet, reflective pause that softens the tension of the execution."
+            "text": "His heightened awareness in the seconds before death distorts his perception of time, making a fast current seem strangely slow."
           }
         ],
         "correct_key": "B",
-        "why_right": "The passage emphasizes the slow, contemplative observation, not an escape plan.",
-        "why_wrong": "The text never suggests he intends to jump; it merely notes his fleeting attention."
+        "why_right": "The word \"appeared\" signals a shift to the man's subjective point of view, showing time seeming to slow in the moment before execution.",
+        "why_wrong": "The narrator explicitly states the stream is \"racing madly\" beneath him; nothing in the text indicates the current physically weakens."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Considering the formal military ritual described in Parts 1-2 and the condemned man’s dignified appearance in Part 3, what overall irony does the passage create about death?",
-      "watch_for": "Connect the ceremonial posture and silence of the soldiers with the man’s unexpected kindness and the slow, almost poetic observation of the water.",
-      "target_clue": "A sentinel at each end of the bridge stood with his rifle in the position known as \"support,\" ... a formal and unnatural position, enforcing an erect carriage of the body. ... Death is a dignitary who when he comes announced is to be received with formal manifestations of respect, even by those most familiar with him. ... his eyes were large and dark gray, and had a kindly expression which one would hardly have expected in one whose neck was in the hemp. ... He looked a moment at his \"unsteadfast footing,\" then let his gaze wander to the swirling water ... A piece of dancing driftwood caught his attention ... How slowly it appeared to move! What a sluggish stream!",
-      "coaching_guidance": "Guide the student to articulate how the military’s rigid ceremony clashes with the man's gentle humanity and the tranquil observation of nature, producing an ironic contrast between the solemnity of death and the ordinary, almost peaceful details.",
+      "prompt": "Across Parts 1-3, how does the contrast between the soldiers' solemn \"military etiquette\" and the condemned man's quiet humanity create irony around the execution?",
+      "watch_for": "Compare the grand ceremony and language of \"respect\" in Parts 1-2 with the blunt practicality of the execution setup and the prisoner's gentle demeanor in Part 3.",
+      "target_clue": "a formal and unnatural position, enforcing an erect carriage of the body. ... Death is a dignitary who when he comes announced is to be received with formal manifestations of respect, even by those most familiar with him. ... his eyes were large and dark gray, and had a kindly expression which one would hardly have expected in one whose neck was in the hemp. ... The arrangement commended itself to his judgment as simple and effective.",
+      "coaching_guidance": "Help the student connect both halves of the contrast: first, the army's elaborate, respectful ceremony for \"Death,\" and second, the cold efficiency (\"simple and effective\") used to kill a gentle, kindly man. Ask what that gap reveals about the ceremony.",
       "grading": {
-        "core_idea": "The passage ironically juxtaposes the stiff, formal military reverence for death with the condemned man’s unexpected kindness and the calm, almost poetic focus on the slow-moving water.",
+        "core_idea": "The military treats death with solemn, reverent ceremony, yet ironically uses cold, mechanical efficiency to hang a gentle, humane man.",
         "accept_ideas": [
-          "The ceremony treats death as dignified while the man shows gentle humanity, creating a contrast.",
-          "Formal military respect clashes with the man’s kindly look and the tranquil observation of the stream, making death seem both solemn and ordinary.",
-          "The stiff ritual and the man’s gentle demeanor together highlight the irony that death is both honored and quietly ordinary."
+          "While the soldiers perform stiff rituals of respect for death, they calmly execute a kindly gentleman as if it were just an efficient chore.",
+          "The passage contrasts the army's grand show of honor for death with the cold practicality of dropping a decent man through a plank.",
+          "The irony is that formal military reverence masks the harsh reality of mechanically killing a humane civilian."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "formal military ritual and deference to death",
+            "label": "the military's solemn, formal ritual of respect",
             "terms": [
-              "formal",
+              "ceremony",
               "ritual",
-              "deference",
-              "silence",
+              "rituals",
+              "reverent",
+              "reverence",
               "respect",
-              "dignitary",
-              "military etiquette"
+              "solemn",
+              "formal",
+              "honor"
             ]
           },
           {
-            "label": "the condemned man’s gentle humanity and tranquil observation",
+            "label": "the cold, mechanical killing of a gentle, humane man",
             "terms": [
-              "kindly",
-              "humanity",
+              "mechanical",
+              "mechanically",
+              "efficiency",
+              "efficient",
+              "practicality",
+              "cruelty",
               "gentle",
-              "driftwood",
-              "slow",
-              "sluggish",
-              "contemplation"
+              "humane",
+              "kindly",
+              "harsh"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "the rope closely encircled his neck",
-              "the private soldiers stepped aside",
-              "the sergeant turned to the captain"
+              "wrists bound with a cord",
+              "loop-holed for rifles",
+              "dancing driftwood"
             ],
-            "note": "These are accurate details but do not address the overall ironic tone."
+            "note": "These are accurate details from across the passage, but they do not explain the ironic contrast between the ceremony and the killing."
           }
         ],
         "not_required": [
-          "the cross-timber",
-          "the slack rope"
+          "the cross-timber above his head",
+          "the hundred yards of forest"
         ],
-        "confirm": "Exactly. The passage sets up a formal, almost reverent military scene and then undercuts it with the man's unexpected kindness and the slow, peaceful drift of the water, creating an ironic view of death.",
-        "miss_explanation": "The irony comes from the clash between the stiff ceremony and the man's gentle, almost ordinary humanity, not from any single action alone."
+        "confirm": "Well reasoned. The irony lies in the clash between the soldiers' elaborate reverence for death and their cold, mechanical execution of a gentle human being.",
+        "miss_explanation": "To explain the irony, connect both sides: the army's grand, formal show of respect for death versus the cold efficiency of hanging a kindly man."
       },
       "two_choices": {
-        "prompt": "Which statement captures the overall irony the passage builds about death?",
+        "prompt": "Which statement best captures the irony built across Parts 1-3?",
         "options": [
           {
             "key": "A",
-            "text": "The rigid military ceremony that honors death is contrasted with the condemned man’s unexpected kindness and the tranquil, slow movement of the water."
+            "text": "The soldiers stage a solemn ceremony of respect for death, which ironically contrasts with their cold, mechanical execution of a gentle man."
           },
           {
             "key": "B",
-            "text": "The soldiers’ formal posture shows they are preparing to fire, while the man plans to escape by jumping into the river."
+            "text": "The soldiers perform strict military rituals because they secretly admire the prisoner's courage and want to grant him a hero's farewell."
           }
         ],
         "correct_key": "A",
-        "why_right": "The passage pairs formal reverence with gentle humanity and a calm observation of the stream, producing irony.",
-        "why_wrong": "The text never mentions the soldiers preparing to fire or the man planning an escape; it focuses on ceremony and quiet observation."
+        "why_right": "The passage pairs grand, unnatural ceremony for \"Death\" with the \"simple and effective\" hanging of a kindly civilian, exposing the hollowness of the ritual.",
+        "why_wrong": "The soldiers' stiff posture is required by \"military etiquette\" toward death in general, not out of secret admiration for the prisoner."
       }
     }
   ]

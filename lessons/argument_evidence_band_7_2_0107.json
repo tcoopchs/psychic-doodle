@@ -23,219 +23,227 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "How does the passage metaphorically describe the glaciers, and which other tropical ice locations are mentioned as comparable examples?",
-      "watch_for": "Identify the figurative phrase used for the glaciers and the list of other tropical ice sites that appear in the same paragraph.",
-      "target_clue": "Scientists have described these glaciers as high-altitude “canaries in the coal mine,” alongside other tropical ice such as the remnants of Humboldt Glacier in Venezuela, Quelccaya Ice Cap in Peru, and the ice fields of Kilimanjaro in Tanzania.",
-      "coaching_guidance": "If a student mentions only the metaphor or only the other ice sites, acknowledge what they captured and prompt them to locate the missing piece in the same paragraph.",
+      "prompt": "Why do scientists describe Puncak Jaya's glaciers as \"canaries in the coal mine,\" and what evidence in Part 1 shows that ice loss is already underway there?",
+      "watch_for": "Look for what the glaciers' location beside warm ocean water tells scientists, along with a detail in Part 1 showing how the ice has already changed.",
+      "target_clue": "But near the summit of Puncak Jaya, the ice has dwindled to patches too small to flow like glaciers. ... Positioned in the tropics beside the largest expanse of warm ocean water on Earth, the range’s glaciers lie near the warmest conditions in which ice can survive year-round. Scientists have described these glaciers as high-altitude “canaries in the coal mine,” alongside other tropical ice such as the remnants of Humboldt Glacier in Venezuela, Quelccaya Ice Cap in Peru, and the ice fields of Kilimanjaro in Tanzania.",
+      "coaching_guidance": "If a student explains only why the glaciers serve as an early warning or only points to the current state of the ice, acknowledge that piece and prompt them to connect it to the other part from Part 1-either how their tropical location makes them sensitive or what detail shows the ice has already dwindled.",
       "grading": {
-        "core_idea": "The glaciers are called high-altitude “canaries in the coal mine,” and comparable tropical ice includes Humboldt Glacier in Venezuela, the Quelccaya Ice Cap in Peru, and Kilimanjaro’s ice fields in Tanzania.",
+        "core_idea": "Scientists call them \"canaries in the coal mine\" because they lie beside warm tropical ocean water near the warmest conditions where ice can survive year-round, making them early warning signs; Part 1 shows loss is already underway because the ice has dwindled to patches too small to flow like glaciers.",
         "accept_ideas": [
-          "The passage likens the glaciers to “canaries in the coal mine” and cites Humboldt Glacier, Quelccaya Ice Cap, and Kilimanjaro ice fields as other tropical ice.",
-          "Glaciers are described as high-altitude “canaries in the coal mine,” and the text also mentions Humboldt Glacier (Venezuela), Quelccaya (Peru), and Kilimanjaro (Tanzania)."
+          "They act like early warnings because they sit near the warmest temperatures where ice can survive all year, and Part 1 notes the summit ice has already shrunk into small patches that cannot flow.",
+          "Because these tropical glaciers sit next to warm ocean water at the edge of where ice can survive year-round, they warn of warming early, and Puncak Jaya's ice has already dwindled into tiny, non-flowing patches.",
+          "They are compared to canaries in the coal mine since they survive right near the warmest limit for year-round ice, and the passage shows the ice has already shrunk to patches too small to flow."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "metaphorical description",
+            "label": "early-warning reason",
             "terms": [
-              "canary",
-              "canaries",
-              "coal",
-              "mine"
+              "warmest",
+              "survive",
+              "year-round",
+              "warning",
+              "sensitive"
             ]
           },
           {
-            "label": "other tropical ice sites",
+            "label": "evidence of loss in Part 1",
             "terms": [
-              "Humboldt",
-              "Glacier",
-              "Venezuela",
-              "Quelccaya",
-              "Ice",
-              "Cap",
-              "Peru",
-              "Kilimanjaro",
-              "Tanzania"
+              "dwindled",
+              "shrunk",
+              "patches",
+              "flow"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "New Guinea",
-              "Sudirman Range",
-              "warm ocean water"
+              "Landsat 5",
+              "false-color",
+              "light blue"
             ],
-            "note": "These details appear in part_1 but do not answer the metaphor or the list of other ice locations."
+            "note": "These details accurately describe the satellite images in Part 1, but they do not explain why the glaciers are called 'canaries in the coal mine' or state what happened to the ice."
           }
         ],
         "not_required": [
-          "The false-color images help distinguish areas of ice from exposed bedrock.",
-          "Clouds appear white and vegetation green."
+          "Naming all three other tropical ice sites (Humboldt Glacier, Quelccaya Ice Cap, and Kilimanjaro).",
+          "Explaining that clouds appear white and vegetation appears green in the false-color images."
         ],
-        "confirm": "You identified the “canaries in the coal mine” metaphor and correctly listed Humboldt Glacier, Quelccaya Ice Cap, and Kilimanjaro’s ice fields as the other tropical ice examples.",
-        "miss_explanation": "The passage describes the glaciers as high-altitude “canaries in the coal mine,” and mentions Humboldt Glacier (Venezuela), Quelccaya Ice Cap (Peru), and Kilimanjaro ice fields (Tanzania) as comparable tropical ice."
+        "confirm": "You connected the glaciers' location near the warmest conditions for year-round ice to the 'canaries in the coal mine' warning and noted the evidence that the ice has already dwindled to patches too small to flow.",
+        "miss_explanation": "Scientists call them 'canaries in the coal mine' because they sit near the warmest conditions where ice can survive year-round, and Part 1 shows ice loss is already happening because Puncak Jaya's ice has dwindled to patches too small to flow like glaciers."
       },
       "two_choices": {
-        "prompt": "Which statement includes both the metaphor for the glaciers and the other tropical ice locations cited?",
+        "prompt": "Which statement best explains both why scientists call these glaciers \"canaries in the coal mine\" and what evidence in Part 1 shows loss is already occurring?",
         "options": [
           {
             "key": "A",
-            "text": "The glaciers are likened to high-altitude “canaries in the coal mine,” and the passage also cites Humboldt Glacier in Venezuela, Quelccaya Ice Cap in Peru, and Kilimanjaro’s ice fields as other tropical ice."
+            "text": "They sit near the warmest conditions where ice can survive year-round, making them early warning signs, and the summit ice has already dwindled to patches too small to flow like glaciers."
           },
           {
             "key": "B",
-            "text": "The passage calls the glaciers “canaries in the coal mine” and says they are the only tropical ice left, without naming any other locations."
+            "text": "Scientists compare them to coal-mine canaries because they are studied using false-color Landsat 5 and Landsat 9 images, which show light-blue ice alongside exposed brown bedrock near the summit."
           }
         ],
         "correct_key": "A",
-        "why_right": "Choice A names the exact metaphor and lists the three other tropical ice sites, matching the passage.",
-        "why_wrong": "Choice B omits the other ice locations and incorrectly claims they are the only tropical ice."
+        "why_right": "Choice A explains why the glaciers' warm-limit location makes them early indicators and cites Part 1 evidence that the ice has dwindled too much to flow.",
+        "why_wrong": "Choice B describes the satellite imagery used to view the mountain without explaining the early-warning reasoning or the loss of flowing ice."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "What quantitative change in ice-covered area does the passage report between 1988 and 2025, and what proportion of the original extent does the 2025 ice represent?",
-      "watch_for": "Look for the two area figures and the percentage comparison that follow them.",
-      "target_clue": "In 1988, the glaciers covered about 4.31 square kilometers (1.66 square miles) ... By September 2025, satellite and aerial data showed that only about 0.09 square kilometers (0.03 square miles) remained—an area equivalent to about a dozen soccer fields. That’s roughly 2 percent of the 1988 extent.",
-      "coaching_guidance": "If a response includes only the numbers or only the percentage, confirm the part given and ask the student to retrieve the missing detail from the same paragraph.",
+      "prompt": "How do the 1988 and 2025 area measurements, along with the soccer-field comparison, support the claim that Puncak Jaya's glaciers have almost completely disappeared?",
+      "watch_for": "Notice how much area was left by 2025 compared with 1988, and pay attention to what percentage of the original ice that remaining area represents.",
+      "target_clue": "In 1988, the glaciers covered about 4.31 square kilometers (1.66 square miles), according to Donaldi Permana, a climate scientist at the Indonesian Agency for Meteorology, Climatology, and Geophysics (BMKG). By September 2025, satellite and aerial data showed that only about 0.09 square kilometers (0.03 square miles) remained—an area equivalent to about a dozen soccer fields. That’s roughly 2 percent of the 1988 extent.",
+      "coaching_guidance": "Guide the student to explain what the drop from 1988 to 2025 shows about how little ice is left, using the area numbers, the 2 percent figure, or the soccer-field comparison to show why the loss is nearly total.",
       "grading": {
-        "core_idea": "The ice area shrank from roughly 4.31 km² in 1988 to about 0.09 km² in 2025, which is only about 2 % of the 1988 extent.",
+        "core_idea": "The measurements show the glaciers shrank from about 4.31 square kilometers in 1988 to just 0.09 square kilometers in 2025 - roughly 2 percent of the original size, or about a dozen soccer fields - proving that almost all of the ice cover is gone.",
         "accept_ideas": [
-          "The glaciers went from 4.31 square kilometres to 0.09 square kilometres, leaving about 2 % of the original area.",
-          "Area dropped from 4.31 km² to 0.09 km², roughly 2 % of what was present in 1988."
+          "Comparing 4.31 square kilometers in 1988 to only 0.09 square kilometers in 2025 shows that roughly 2 percent of the glacier area remains, which is just a dozen soccer fields and proves nearly all the ice disappeared.",
+          "By 2025, only about a dozen soccer fields of ice (0.09 square kilometers, or 2 percent of the 1988 total) were left, which is strong evidence that almost 98 percent of the ice cover is gone."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "original and remaining area",
+            "label": "tiny remaining fraction",
             "terms": [
-              "4.31",
-              "0.09"
+              "remained",
+              "remaining",
+              "remains",
+              "left",
+              "shrank",
+              "dropped"
             ]
           },
           {
-            "label": "percentage remaining",
+            "label": "almost total loss",
             "terms": [
-              "2",
-              "percent"
+              "almost",
+              "nearly",
+              "gone",
+              "disappeared"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "dozen soccer fields",
-              "light blue ice",
-              "brown bedrock"
+              "December",
+              "aerial survey",
+              "2026"
             ],
-            "note": "These details are in the paragraph but do not give the exact area numbers or the percentage."
+            "note": "The planned December aerial survey is mentioned in Part 2, but it describes future data collection rather than how the 1988-2025 measurements prove near-total ice loss."
           }
         ],
         "not_required": [
-          "An aerial survey planned for December should yield an estimate of how much ice remains in 2026.",
-          "The false-color images help distinguish areas of ice from exposed bedrock."
+          "Converting square kilometers into square miles (1.66 square miles to 0.03 square miles).",
+          "Giving Donaldi Permana's full agency name (BMKG)."
         ],
-        "confirm": "You reported the drop from 4.31 km² to 0.09 km² and correctly noted that the 2025 ice represents roughly 2 % of the 1988 extent.",
-        "miss_explanation": "The passage states that the glaciers covered about 4.31 km² in 1988 and only about 0.09 km² by September 2025, which is roughly 2 % of the original area."
+        "confirm": "You showed how the drop from 4.31 square kilometers to just 0.09 square kilometers - about a dozen soccer fields, or roughly 2 percent of the 1988 extent - proves that almost all of the ice area has disappeared.",
+        "miss_explanation": "The data compare 4.31 square kilometers of ice in 1988 to just 0.09 square kilometers in 2025 - roughly 2 percent of the original extent, or about a dozen soccer fields - showing that almost all of the ice cover is gone."
       },
       "two_choices": {
-        "prompt": "Which option accurately reflects both the area reduction and the percentage of the original ice that remained in 2025?",
+        "prompt": "Which explanation accurately describes how the 1988-2025 measurements support the claim that the glaciers have almost disappeared?",
         "options": [
           {
             "key": "A",
-            "text": "The ice area fell from 4.31 km² to 0.09 km², representing roughly 5 percent of the original size."
+            "text": "The data show that the glaciers lost only about 0.09 square kilometers - roughly 2 percent of their 1988 area - meaning a dozen soccer fields melted while most of the original ice stayed intact."
           },
           {
             "key": "B",
-            "text": "The glaciers shrank from about 4.31 km² to 0.09 km², which is roughly 2 percent of the 1988 extent."
+            "text": "Comparing 4.31 square kilometers in 1988 to 0.09 square kilometers in 2025 shows that only about 2 percent - roughly a dozen soccer fields - is left, proving that nearly all the original ice is gone."
           }
         ],
         "correct_key": "B",
-        "why_right": "Choice B gives the correct numbers and the correct 2 % figure.",
-        "why_wrong": "Choice A misstates the percentage, claiming 5 % instead of the 2 % reported."
+        "why_right": "Choice B correctly interprets 0.09 square kilometers (2 percent, or a dozen soccer fields) as the tiny fraction of ice still remaining, supporting near-total loss.",
+        "why_wrong": "Choice A reverses the figures by treating the tiny amount remaining as the amount lost."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "Detail the change in glacier thickness reported for the East Northwall Firn site from 2010 to 2023, and cite the glaciologist’s metaphor describing the overall situation.",
-      "watch_for": "Find the two thickness measurements and the quoted phrase that likens the process to a fragile structure.",
-      "target_clue": "Measurements at the primary monitoring site on the East Northwall Firn showed a drop from 32 meters (105 feet) thick in 2010 to 4 meters (13 feet) in 2023, Permana said. ... “It’s a house of cards problem,” said Chris Shuman, a retired University of Maryland glaciologist who has tracked Puncak Jaya’s glaciers in satellite imagery.",
-      "coaching_guidance": "If a student mentions only the thickness numbers or only the metaphor, acknowledge that part and prompt them to locate the other piece in the same passage.",
+      "prompt": "Glaciologist Chris Shuman calls Puncak Jaya's ice loss a \"house of cards problem\" and claims, \"Once this process gets going, there's really no turning back.\" What physical process in Part 2 supports his claim?",
+      "watch_for": "Trace the chain reaction in Part 2: notice what happens to the ice as it thins and why falling snow cannot rebuild it.",
+      "target_clue": "As the glaciers thin, they also break apart, and each new fragment adds exposed edges where ice can melt, compounding the losses. ... Snow still falls in the area, but it doesn’t last long enough on the bare rock to build up into new ice. ... “It’s a house of cards problem,” said Chris Shuman, a retired University of Maryland glaciologist who has tracked Puncak Jaya’s glaciers in satellite imagery. “Once this process gets going, there’s really no turning back.”",
+      "coaching_guidance": "Help the student trace both why melting speeds up once the ice breaks apart (more exposed edges) and why the glaciers cannot recover (snow melts too quickly on bare rock to form new ice).",
       "grading": {
-        "core_idea": "Thickness at the East Northwall Firn fell from 32 m in 2010 to 4 m in 2023, and Chris Shuman describes the overall condition as a “house of cards problem.”",
+        "core_idea": "As the glaciers thin, they break into fragments with more exposed edges that melt even faster, and new snow cannot last on the uncovered bare rock long enough to build back into ice.",
         "accept_ideas": [
-          "The site went from 32 meters thick in 2010 down to 4 meters by 2023, and Shuman calls the situation a house of cards problem.",
-          "Thickness dropped from 32 m to 4 m, and the glaciologist likens the process to a house of cards."
+          "Thinning makes the ice break apart into pieces with extra edges where it melts faster, and snow doesn't stay on the bare rock long enough to form new ice.",
+          "Each time the thinning ice breaks into fragments, more edges are exposed to melting, compounding the loss, while falling snow melts off the bare rock instead of rebuilding the glacier."
         ],
-        "require_both_parts": true,
+        "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "thickness reduction",
+            "label": "compounding melt from fragments and edges",
             "terms": [
-              "32",
-              "4",
-              "meters"
+              "break",
+              "fragment",
+              "fragments",
+              "edges",
+              "compounding"
             ]
           },
           {
-            "label": "metaphor",
+            "label": "cannot rebuild on bare rock",
             "terms": [
-              "house",
-              "cards"
+              "bare",
+              "rebuild",
+              "rebuilding",
+              "last"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "By November 2024, the ice at this site was gone",
-              "freshly uncovered bedrock appears"
+              "East Northwall Firn",
+              "32 meters",
+              "4 meters"
             ],
-            "note": "These statements are in the same part but do not give the specific 2010-2023 numbers or the metaphor."
+            "note": "Those measurements from the monitoring site show that the ice thinned and vanished by 2024, but they do not explain the physical chain reaction that makes recovery impossible."
           }
         ],
         "not_required": [
-          "Snow still falls in the area, but it doesn’t last long enough on the bare rock to build up into new ice.",
-          "The image pair was acquired by Landsat 5 and Landsat 9."
+          "Stating that Chris Shuman is a retired University of Maryland glaciologist.",
+          "Mentioning the exact 2010 and 2023 thickness numbers at East Northwall Firn."
         ],
-        "confirm": "You correctly noted the drop from 32 m to 4 m and identified the “house of cards problem” metaphor.",
-        "miss_explanation": "The passage reports a thickness decline from 32 meters in 2010 to 4 meters in 2023, and Chris Shuman describes the overall situation as a “house of cards problem.”"
+        "confirm": "You explained the feedback chain well: breaking apart creates more exposed edges that speed up melting, and snow cannot stay on the bare rock long enough to build new ice.",
+        "miss_explanation": "Part 2 supports Shuman's claim by showing that thinning glaciers break into fragments with more exposed edges that compound melting, while snow falls on bare rock and melts before it can form new ice."
       },
       "two_choices": {
-        "prompt": "Which statement captures both the measured thickness change and the glaciologist’s metaphor?",
+        "prompt": "Which explanation best shows how the evidence in Part 2 supports Shuman's claim that \"there's really no turning back\"?",
         "options": [
           {
             "key": "A",
-            "text": "The East Northwall Firn thinned from 32 meters in 2010 to 4 meters in 2023, and the situation is described as a house of cards problem."
+            "text": "Although the East Northwall Firn ice disappeared by November 2024, snow still falls near the summit and slowly packs down on the freshly uncovered bedrock to form new glacier patches."
           },
           {
             "key": "B",
-            "text": "The site’s thickness decreased from 32 meters to 4 meters, but the passage does not use any metaphor to describe the overall condition."
+            "text": "Thinning causes the glaciers to break apart, adding exposed edges that speed up melting, and snow cannot last long enough on the bare rock to build back into new ice."
           }
         ],
-        "correct_key": "A",
-        "why_right": "Choice A includes both the exact thickness numbers and the “house of cards problem” metaphor.",
-        "why_wrong": "Choice B omits the metaphor, which the passage explicitly provides."
+        "correct_key": "B",
+        "why_right": "Choice B explains both the compounding melt from extra exposed edges and why snowfall on bare rock can no longer rebuild the ice.",
+        "why_wrong": "Choice A misreads the snowfall detail by claiming snow packs down to form new ice, when the passage says it does not last long enough on bare rock."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "According to the passage, what two physical criteria define an active glacier, and why do the remaining ice patches on Puncak Jaya no longer satisfy these criteria?",
-      "watch_for": "Locate the sentence that lists the glacier-defining requirements and the clause that explains how the current ice fails them.",
-      "target_clue": "To qualify as a glacier, a body of ice generally has to be thick enough to flow downhill under its own weight, and it needs an area where snow builds up faster than it melts. ... Puncak Jaya’s remaining ice has thinned so much and broken into such small, stagnant patches that it no longer flows.",
-      "coaching_guidance": "If a response mentions only the criteria or only the failure, validate that part and ask the student to find the missing detail within the same paragraph.",
+      "prompt": "Donaldi Permana claims that Puncak Jaya's ice remnants have reached the point where \"their functional life as active glaciers is effectively over.\" How do the passage's criteria for a glacier and the condition of the remaining ice support his claim?",
+      "watch_for": "Compare the requirements for what makes ice an active glacier against how the passage describes the remaining patches on Puncak Jaya.",
+      "target_clue": "To qualify as a glacier, a body of ice generally has to be thick enough to flow downhill under its own weight, and it needs an area where snow builds up faster than it melts. Puncak Jaya’s remaining ice has thinned so much and broken into such small, stagnant patches that it no longer flows. ... “While small ice remnants persist in high-altitude crevices around Puncak Jaya, their functional life as active glaciers is effectively over,” Permana said.",
+      "coaching_guidance": "If a student lists only the definition of a glacier or only describes the remaining patches, prompt them to explain how the condition of the current ice fails to meet the glacier requirement.",
       "grading": {
-        "core_idea": "An active glacier must be thick enough to flow under its own weight and must have an accumulation zone where snow gain exceeds melt; Puncak Jaya’s remaining ice is too thin and broken into stagnant patches, so it no longer flows.",
+        "core_idea": "To count as an active glacier, ice must be thick enough to flow downhill under its own weight and have a zone where snow builds up faster than it melts; because Puncak Jaya's remaining ice has thinned and broken into small, stagnant patches that no longer flow, it no longer meets that definition.",
         "accept_ideas": [
-          "A glacier needs sufficient thickness to flow downhill and a zone where snowfall outpaces melting; the remaining ice is too thin and stagnant, so it fails both conditions.",
-          "The definition requires thickness for flow and an area of net snow accumulation; the current patches are too thin and fragmented, preventing flow."
+          "A glacier has to be thick enough to flow downhill and gain snow faster than it melts, and the remaining ice on Puncak Jaya is too thin and broken into stagnant patches to flow anymore.",
+          "Since active glaciers must be thick enough to flow under their own weight and build up snow, Puncak Jaya's thin, stagnant patches that cannot flow prove Permana's claim that they are no longer functioning glaciers."
         ],
         "require_both_parts": true,
         "key_concepts": [
@@ -243,117 +251,124 @@
             "label": "glacier criteria",
             "terms": [
               "thick",
-              "flow",
+              "weight",
               "snow",
-              "accumulate"
+              "melts"
             ]
           },
           {
-            "label": "current ice fails",
+            "label": "condition of remaining ice",
             "terms": [
               "thin",
+              "thinned",
               "stagnant",
-              "no flow"
+              "patches"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "time will tell how long they last",
-              "recent satellite studies suggest disappearance around 2030"
+              "2030",
+              "satellite studies",
+              "complete disappearance"
             ],
-            "note": "These sentences discuss future outlook but do not address the definition or the failure of the ice."
+            "note": "The 2030 estimate predicts when the main ice areas might vanish completely, rather than explaining why the remaining ice no longer qualifies as an active glacier."
           }
         ],
         "not_required": [
-          "The passage notes that BMKG estimates the ice could disappear much sooner, hastened by the current El Niño.",
-          "“While small ice remnants persist… their functional life as active glaciers is effectively over,” Permana said."
+          "Estimating the exact year when the remaining ice patches will completely disappear.",
+          "Explaining how El Nino changes snowfall into rain."
         ],
-        "confirm": "You identified the need for sufficient thickness and a net-snow accumulation zone, and explained that the remaining ice is too thin and stagnant to meet either requirement.",
-        "miss_explanation": "The passage states that a glacier must be thick enough to flow and have an area where snow accumulates faster than it melts; Puncak Jaya’s remaining ice is too thin and broken into stagnant patches, so it no longer flows."
+        "confirm": "You matched the glacier criteria - especially enough thickness to flow downhill and net snow buildup - with the evidence that Puncak Jaya's ice has thinned into small, stagnant patches that no longer flow.",
+        "miss_explanation": "A glacier must be thick enough to flow downhill under its own weight and have an area where snow builds up faster than it melts; because Puncak Jaya's remaining ice has thinned into small, stagnant patches that no longer flow, Permana's claim is supported."
       },
       "two_choices": {
-        "prompt": "Which answer correctly states both the definition of a glacier and why the remaining ice on Puncak Jaya no longer qualifies?",
+        "prompt": "Which choice best shows how the definition and evidence in Part 3 support Permana's claim?",
         "options": [
           {
             "key": "A",
-            "text": "A glacier needs enough thickness to flow downhill and a zone where snowfall exceeds melt; the remaining ice is still thick enough but lacks sufficient snowfall."
+            "text": "An active glacier must be thick enough to flow downhill and gain snow faster than it melts, but Puncak Jaya's remaining ice is too thin and broken into stagnant patches to flow anymore."
           },
           {
             "key": "B",
-            "text": "A glacier must be thick enough to flow and have an area where snow builds up faster than it melts; the remaining ice is too thin and broken into stagnant patches, so it no longer flows."
+            "text": "Because small ice remnants still persist in high-altitude crevices around Puncak Jaya, the ice continues to qualify as an active glacier even though its downhill flow has slowed down in recent years."
           }
         ],
-        "correct_key": "B",
-        "why_right": "Choice B includes both the correct criteria and the accurate reason the current ice fails them.",
-        "why_wrong": "Choice A incorrectly claims the ice still has sufficient thickness and misstates the snowfall condition."
+        "correct_key": "A",
+        "why_right": "Choice A pairs the passage's criteria for an active glacier with the evidence that the remaining patches are too thin and stagnant to flow.",
+        "why_wrong": "Choice B assumes that having ice left in crevices keeps the glacier active, ignoring the thickness and flow criteria."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Explain how El Niño events influence the melting of Puncak Jaya’s ice, describing both the physical process involved and the specific thinning rates observed during the 2015-2016 and 2023-2024 El Niño periods.",
-      "watch_for": "Find the passage that links warmer air, rain-instead-of-snow, reduced albedo, and then note the two separate thinning-rate figures.",
-      "target_clue": "Past El Niño years have hit these glaciers especially hard. As the air warms, the freezing level rises above the summit, so precipitation falls as rain instead of snow. That means less fresh white snow that normally reflects sunlight and shields the ice, leaving darker surfaces that absorb more heat and melt faster. ... During the 2015-2016 El Niño, the ice thinned about five times faster than usual, losing roughly 5.3 meters (17 feet) of thickness in a single year. The 2023-2024 El Niño brought another bout of rapid thinning, about 2 to 4 meters (7 to 13 feet) per year.",
-      "coaching_guidance": "If a student mentions only the mechanism or only the thinning rates, confirm the part they have and ask them to retrieve the missing detail from the passage.",
+      "prompt": "While recent satellite studies estimate the main ice could disappear around 2030, Permana warns it could be gone \"much sooner\" because of El Nino. How do the El Nino process and past thinning evidence in Part 3 support his warning?",
+      "watch_for": "Connect how warmer El Nino air changes precipitation and sunlight reflection on the ice to the rapid thinning rates recorded in 2015-2016 and 2023-2024.",
+      "target_clue": "Permana noted that BMKG estimates suggest they could be gone much sooner, hastened by the current El Niño. ... As the air warms, the freezing level rises above the summit, so precipitation falls as rain instead of snow. That means less fresh white snow that normally reflects sunlight and shields the ice, leaving darker surfaces that absorb more heat and melt faster. During the 2015-2016 El Niño, the ice thinned about five times faster than usual, losing roughly 5.3 meters (17 feet) of thickness in a single year. The 2023-2024 El Niño brought another bout of rapid thinning, about 2 to 4 meters (7 to 13 feet) per year.",
+      "coaching_guidance": "If a student describes only how El Nino speeds up melting (rain replacing snow, less sunlight reflected, darker surfaces absorbing heat) or only cites the past thinning rates (2015-2016 and 2023-2024), affirm what they included and prompt them to add the other piece to show why Permana expects an earlier disappearance.",
       "grading": {
-        "core_idea": "El Niño warms the air, raising the freezing level so precipitation falls as rain rather than snow, which reduces the reflective snow cover and increases heat absorption; the ice thinned about 5.3 m in 2015-2016 and 2-4 m per year in 2023-2024.",
+        "core_idea": "El Nino warms the air so rain falls instead of snow, leaving darker surfaces with less reflective white snow to absorb more heat and melt faster; past El Ninos proved how severe this is by thinning the ice about 5.3 meters in 2015-2016 (five times faster than usual) and 2 to 4 meters per year in 2023-2024, supporting Permana's warning that the remaining ice could vanish before 2030.",
         "accept_ideas": [
-          "During El Niño, rain replaces snow, lowering albedo and speeding melt; the glacier lost roughly 5.3 m in 2015-16 and 2-4 m each year in 2023-24.",
-          "El Niño causes warmer air and rain instead of snow, darkening the surface and accelerating melt, with thinning of about 5.3 m in 2015-16 and 2-4 m per year in 2023-24."
+          "During El Nino, warmer air turns snow into rain, so there is less white snow to reflect sunlight and darker surfaces absorb more heat; past El Nino years caused rapid losses of about 5.3 meters in 2015-2016 and 2-4 meters a year in 2023-2024, showing why the remaining ice could disappear before 2030.",
+          "El Nino speeds melting because rain replaces protective, sunlight-reflecting snow and exposes darker ice that absorbs heat, and the 2015-2016 (5.3 m) and 2023-2024 (2 to 4 m per year) thinning bursts prove it can wipe out the remaining ice sooner than 2030."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "El Niño physical mechanism",
+            "label": "El Nino heating mechanism",
             "terms": [
               "rain",
-              "albedo",
+              "reflect",
+              "reflects",
+              "reflecting",
+              "darker",
               "heat"
             ]
           },
           {
-            "label": "observed thinning rates",
+            "label": "past El Nino thinning evidence",
             "terms": [
               "5.3",
               "2-4",
-              "meters"
+              "2 to 4",
+              "five"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "BMKG estimates suggest they could be gone much sooner",
-              "time will tell how long they last"
+              "East Northwall Firn",
+              "32 meters",
+              "2010"
             ],
-            "note": "These statements discuss future outlook but do not describe the El Niño mechanism or the specific thinning numbers."
+            "note": "The 2010-2023 thinning at East Northwall Firn shows long-term loss, but it does not explain how El Nino specifically accelerates melting or give the El Nino thinning rates."
           }
         ],
         "not_required": [
-          "The passage notes that recent satellite studies suggest complete disappearance could occur around 2030.",
-          "“While small ice remnants persist… their functional life as active glaciers is effectively over,” Permana said."
+          "Stating the exact freezing-level altitude above the summit in meters.",
+          "Converting 5.3 meters and 2 to 4 meters into feet (17 feet and 7 to 13 feet)."
         ],
-        "confirm": "You explained that El Niño brings rain instead of snow, lowering albedo and increasing melt, and you gave the thinning rates of about 5.3 m in 2015-16 and 2-4 m per year in 2023-24.",
-        "miss_explanation": "The passage states that El Niño warms the air, causing rain rather than snow, which reduces reflective snow cover and speeds melt; during the 2015-2016 El Niño the ice thinned about 5.3 m in a year, and during the 2023-2024 El Niño it thinned about 2-4 m per year."
+        "confirm": "You explained both the El Nino mechanism - rain replacing reflective snow so darker surfaces absorb more heat - and the rapid thinning rates of about 5.3 meters in 2015-2016 and 2 to 4 meters per year in 2023-2024 that support Permana's earlier timeline.",
+        "miss_explanation": "Permana's warning is supported by how El Nino turns snow into rain - leaving darker surfaces without reflective white snow so they absorb more heat - and by past El Ninos that thinned the ice about 5.3 meters in 2015-2016 and 2 to 4 meters per year in 2023-2024."
       },
       "two_choices": {
-        "prompt": "Which option accurately reflects both the El Niño-driven melting mechanism and the specific thinning rates reported for the two recent El Niño events?",
+        "prompt": "Which choice best explains how Part 3 supports Permana's warning that the ice could disappear sooner than 2030?",
         "options": [
           {
             "key": "A",
-            "text": "El Niño warms the air, raising the freezing level so rain replaces snow, which lowers albedo and speeds melt; the ice thinned about 5.3 meters in 2015-16 and 2-4 meters per year in 2023-24."
+            "text": "El Nino raises the freezing level so extra precipitation shields the summit from sunlight, and past El Ninos in 2015-2016 and 2023-2024 thinned the ice at roughly one-fifth its usual pace, making 2030 seem too early."
           },
           {
             "key": "B",
-            "text": "El Niño causes cooler temperatures that preserve snow, and the passage notes a steady loss of 1 meter per year throughout the decade."
+            "text": "El Nino warms the air so rain replaces reflective white snow, leaving darker surfaces that absorb more heat, and past El Ninos caused rapid losses of roughly 5.3 meters in 2015-2016 and 2 to 4 meters per year in 2023-2024."
           }
         ],
-        "correct_key": "A",
-        "why_right": "Choice A correctly describes the rain-instead-of-snow mechanism, the reduced albedo effect, and the two thinning-rate figures.",
-        "why_wrong": "Choice B misstates the temperature effect and provides an incorrect thinning rate not mentioned in the passage."
+        "correct_key": "B",
+        "why_right": "Choice B accurately explains how rain and darker surfaces accelerate melting during El Nino and cites the 5.3-meter and 2-to-4-meter thinning evidence supporting a faster disappearance.",
+        "why_wrong": "Choice A reverses both the protective-snow effect and the 2015-2016 thinning speed (five times faster, not one-fifth)."
       }
     }
   ]

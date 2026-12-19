@@ -23,176 +23,176 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "How does the passage explain what “vibrations” are, and which sentence gives you that clue?",
-      "watch_for": "Look at the first two sentences where the word appears and notice the description of motion.",
-      "target_clue": "These vibrations travel through the air as sound waves.",
-      "coaching_guidance": "Accept any answer that says vibrations are rapid back-and-forth movements of objects that create sound, and point to the sentence that links vibrations to sound waves. If a student mentions only “sound waves” without the motion idea, ask them to locate the word “vibrate” earlier in the paragraph.",
+      "prompt": "In Part 1, the passage states that sensory hair cells “translate” sound vibrations into electrical signals. What does “translate” mean here, and what phrase in the same sentence points to this meaning?",
+      "watch_for": "Think about how this word is normally used with languages, then look at what happens to the sound vibrations as they move toward the nerves.",
+      "target_clue": "In the cochlea, thousands of sensory hair cells translate sound vibrations into electrical signals that then travel along nerves to the brain.",
+      "coaching_guidance": "Accept answers that explain “translate” here means convert or change from one form to another, paired with the clue “into electrical signals” (or “sound vibrations into electrical signals”). If a student gives only the language definition, ask what the hair cells are changing sound vibrations into.",
       "grading": {
-        "core_idea": "Vibrations are rapid back-and-forth movements of objects that create sound.",
+        "core_idea": "Here, “translate” means convert or transform something from one form to another, shown by the phrase “into electrical signals” (changing sound vibrations into signals nerves can carry).",
         "accept_ideas": [
-          "Vibrations are the quick movements that produce sound.",
-          "A vibration is a fast motion that generates sound waves.",
-          "The passage defines vibrations as rapid motions that travel as sound."
+          "It means to change or convert vibrations from one form to another, shown by “into electrical signals.”",
+          "In this sentence, “translate” means transform, because the hair cells turn sound vibrations into electrical signals.",
+          "It means to convert sound vibrations into a different form, which we see from the phrase “into electrical signals.”"
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "type of motion described",
+            "label": "meaning of translate in context",
             "terms": [
-              "vibrate",
-              "vibrations",
-              "back-and-forth",
-              "motion"
+              "convert",
+              "transform",
+              "change",
+              "turn"
             ]
           },
           {
-            "label": "result of that motion",
+            "label": "textual clue showing conversion",
             "terms": [
-              "sound",
-              "sound waves",
-              "creates",
-              "produces"
+              "electrical signals",
+              "different form",
+              "one form",
+              "nerve"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "brain",
-              "receives",
-              "perceives",
-              "speech"
+              "eardrum",
+              "tiny bones",
+              "middle ear"
             ],
-            "note": "This detail is in Part 1 but talks about perception, not the definition of vibrations."
+            "note": "These structures from Part 1 carry vibrations to the cochlea, but they do not explain what “translate” means."
           }
         ],
         "not_required": [
-          "how the brain interprets the signals",
-          "the statistics about hearing loss"
+          "the exact number of sensory hair cells",
+          "how the brain later perceives the signals"
         ],
-        "confirm": "Correct. The passage defines vibrations as rapid back-and-forth movements that create sound.",
-        "miss_explanation": "Sentence 2 says “These vibrations travel through the air as sound waves,” which tells you that vibrations are the quick motions that generate sound."
+        "confirm": "Correct. In this context, “translate” means convert or transform, as shown by the hair cells turning sound vibrations “into electrical signals.”",
+        "miss_explanation": "Look at the phrase “sound vibrations into electrical signals”—the hair cells are converting one form of energy into another, not translating a spoken language."
       },
       "two_choices": {
-        "prompt": "Which reading of “vibrations” fits the passage?",
+        "prompt": "Which reading of “translate” best fits its use in Part 1?",
         "options": [
           {
             "key": "A",
-            "text": "Rapid back-and-forth movements of objects that create sound."
+            "text": "To convert physical sound vibrations into electrical signals that nerves can carry to the brain."
           },
           {
             "key": "B",
-            "text": "The steady hum of a machine that runs continuously."
+            "text": "To decode spoken words into another language before the ear canal passes them along."
           }
         ],
         "correct_key": "A",
-        "why_right": "The passage links vibrations directly to the creation of sound waves.",
-        "why_wrong": "The passage never mentions a steady hum; it describes quick motions that generate sound."
+        "why_right": "The sentence shows hair cells changing sound vibrations into electrical signals, so “translate” means converting energy from one form to another.",
+        "why_wrong": "The hair cells are not interpreting languages; they are turning physical vibrations into electrical impulses, and the ear canal comes before the cochlea."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "What part of the ear does the term “cochlea” refer to, and what function does the passage assign to it?",
-      "watch_for": "Find the sentence that names the cochlea and see what cells inside it do.",
-      "target_clue": "In the cochlea, thousands of sensory hair cells translate sound vibrations into electrical signals",
-      "coaching_guidance": "Accept any answer that identifies the cochlea as the spiral organ of the inner ear that houses hair cells which convert vibrations to electrical signals. If a student only mentions “inner ear” without the conversion role, ask them to point to the phrase “translate sound vibrations into electrical signals.”",
+      "prompt": "After electrical signals travel along nerves to the brain, the passage says the brain “perceives” them as speech, music, or other sounds. Based on this process, what does “perceives” mean here?",
+      "watch_for": "Compare what enters the brain—raw electrical signals—with what the brain makes of them.",
+      "target_clue": "In the cochlea, thousands of sensory hair cells translate sound vibrations into electrical signals that then travel along nerves to the brain. The brain receives these signals and perceives them as speech, music, or other sounds.",
+      "coaching_guidance": "Accept answers that explain “perceives” means interprets, recognizes, or experiences the incoming electrical signals as meaningful sounds. If a student simply repeats “receives,” ask what the brain does beyond just getting the signals when it turns them into speech or music.",
       "grading": {
-        "core_idea": "The cochlea is the spiral part of the inner ear that contains sensory hair cells which turn sound vibrations into electrical signals.",
+        "core_idea": "Here, “perceives” means interprets, recognizes, or makes sense of the incoming electrical signals as meaningful sounds.",
         "accept_ideas": [
-          "The cochlea is the inner-ear organ where hair cells change vibrations into nerve signals.",
-          "It is the spiral inner-ear structure whose hair cells convert sound into electrical impulses.",
-          "A part of the inner ear that houses hair cells that translate vibrations into signals."
+          "It means the brain interprets or understands the electrical signals as recognizable sounds.",
+          "To perceive here means to recognize or experience the signals as actual sounds like music or speech.",
+          "It means the brain processes and makes sense of the signals so we hear them as sounds."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "anatomical description",
+            "label": "meaning of perceives in context",
             "terms": [
-              "spiral",
-              "organ",
-              "hair cells"
-            ]
-          },
-          {
-            "label": "conversion function",
-            "terms": [
-              "translate",
-              "electrical",
-              "signals",
-              "convert"
+              "interprets",
+              "interpret",
+              "recognizes",
+              "recognize",
+              "understands",
+              "understand",
+              "experiences",
+              "experience",
+              "makes sense",
+              "make sense",
+              "identifies",
+              "identify"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
+              "1.5 billion",
               "one in five",
-              "people",
-              "hearing loss",
-              "statistics"
+              "World Health Organization"
             ],
-            "note": "These numbers appear in Part 1 but do not define the cochlea."
+            "note": "These statistics appear in Part 1, but they describe hearing-loss prevalence rather than what “perceives” means."
           }
         ],
         "not_required": [
-          "the exact number of hair cells",
-          "the global prevalence of hearing loss"
+          "the specific causes of hearing loss",
+          "which nerves carry the signals"
         ],
-        "confirm": "Right. The cochlea is the inner-ear spiral that contains hair cells which convert vibrations into electrical signals.",
-        "miss_explanation": "The sentence beginning with “In the cochlea…” tells you that it houses sensory hair cells that translate sound vibrations into electrical signals."
+        "confirm": "Right. In this process, “perceives” means the brain interprets or recognizes raw electrical signals as meaningful sounds.",
+        "miss_explanation": "Notice the shift from “electrical signals” to “speech, music, or other sounds”—the brain is not just receiving data, it is interpreting it as recognizable sound."
       },
       "two_choices": {
-        "prompt": "Which description matches the passage’s use of “cochlea”?",
+        "prompt": "Which definition best matches “perceives” in Part 1?",
         "options": [
           {
             "key": "A",
-            "text": "A spiral part of the inner ear where hair cells turn vibrations into electrical signals."
+            "text": "Receives the electrical signals from the nerves and stores them without changing them."
           },
           {
             "key": "B",
-            "text": "A small muscle in the middle ear that amplifies sound."
+            "text": "Interprets and recognizes the incoming electrical signals as meaningful sounds like speech or music."
           }
         ],
-        "correct_key": "A",
-        "why_right": "The passage describes the cochlea as a spiral organ with hair cells that translate vibrations into electrical signals.",
-        "why_wrong": "The passage does not describe the cochlea as a muscle; it is an inner-ear structure."
+        "correct_key": "B",
+        "why_right": "The brain turns raw electrical impulses into recognizable experiences like speech and music, which shows “perceives” means interpreting or recognizing.",
+        "why_wrong": "Simply receiving or storing signals does not explain how they become speech, music, or other sounds."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "According to the text, what does the verb “amplify” mean in the context of hearing devices?",
-      "watch_for": "Locate the parenthetical explanation that follows the word.",
-      "target_clue": "modify sounds and amplify them (make them louder)",
-      "coaching_guidance": "Accept any answer that says amplify means to make a sound louder. If a student mentions only “modify,” prompt them to include the parenthetical “make them louder.”",
+      "prompt": "What does “optimized” mean in Part 2’s description of acoustic hearing aids, and which phrase in the same sentence gives you that clue?",
+      "watch_for": "Look immediately after the word “optimized” to see the goal of adjusting the modified sound for the listener.",
+      "target_clue": "The louder, modified sound is carefully optimized to suit the specific needs of the person before it is played into the person’s ear using a small loudspeaker positioned by the ear canal.",
+      "coaching_guidance": "Accept answers that define “optimized” as fine-tuned, customized, or adjusted to work as well as possible, supported by the clue “to suit the specific needs of the person.” If a student only says “made louder,” point out that the sentence already describes the sound as “louder” before saying it is “optimized.”",
       "grading": {
-        "core_idea": "To amplify means to increase the volume of a sound, making it louder.",
+        "core_idea": "“Optimized” means carefully fine-tuned or customized to work best, shown by the phrase “to suit the specific needs of the person.”",
         "accept_ideas": [
-          "Amplify is to make a sound louder.",
-          "It means increasing the volume of a sound.",
-          "The device boosts sound so it can be heard more easily."
+          "It means tailored or adjusted as well as possible for an individual, which we see from “to suit the specific needs of the person.”",
+          "To optimize the sound means to customize it for the best fit, clued by “suit the specific needs of the person.”",
+          "It means fine-tuned to work most effectively for someone, shown by “carefully... to suit the specific needs of the person.”"
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "action of increasing loudness",
+            "label": "meaning of optimized",
             "terms": [
-              "amplify",
-              "louder",
-              "increase",
-              "boost"
+              "fine-tuned",
+              "customized",
+              "customize",
+              "tailored",
+              "adjusted",
+              "best"
             ]
           },
           {
-            "label": "purpose for the listener",
+            "label": "context clue in the sentence",
             "terms": [
-              "hear",
-              "easier",
-              "person",
-              "user"
+              "specific needs",
+              "suit",
+              "individual",
+              "person"
             ]
           }
         ],
@@ -200,182 +200,182 @@
           {
             "terms": [
               "tiny microphone",
-              "electrical signal",
-              "sent to",
-              "device"
+              "digital signal processor",
+              "computer chip"
             ],
-            "note": "Describes the signal path but does not define amplify."
+            "note": "These are real parts of the device mentioned in Part 2, but they do not define what “optimized” means."
           }
         ],
         "not_required": [
-          "the speed at which the device processes signals",
-          "the type of chip used"
+          "where the small loudspeaker is positioned",
+          "how the microphone creates an electrical signal"
         ],
-        "confirm": "Exactly. In the passage, amplify means to make a sound louder.",
-        "miss_explanation": "The phrase “amplify them (make them louder)” directly defines the word."
+        "confirm": "Exactly. “Optimized” means tailored or fine-tuned for the best performance, as shown by “to suit the specific needs of the person.”",
+        "miss_explanation": "Look right after “optimized”: the phrase “to suit the specific needs of the person” shows it means customized for the listener, not merely made louder."
       },
       "two_choices": {
-        "prompt": "What reading of “amplify” fits the passage?",
+        "prompt": "Which reading of “optimized” fits Part 2?",
         "options": [
           {
             "key": "A",
-            "text": "To change the pitch of a sound without affecting its volume."
+            "text": "Customized and fine-tuned as effectively as possible to match an individual listener’s hearing needs."
           },
           {
             "key": "B",
-            "text": "To increase the loudness of a sound so it can be heard more easily."
+            "text": "Amplified to maximum volume across all frequencies before reaching the small loudspeaker."
           }
         ],
-        "correct_key": "B",
-        "why_right": "The passage explicitly says “amplify them (make them louder).”",
-        "why_wrong": "Changing pitch is not mentioned as the meaning of amplify."
+        "correct_key": "A",
+        "why_right": "The clue “to suit the specific needs of the person” shows the sound is tailored for the individual, not just turned up.",
+        "why_wrong": "Maximizing volume for everyone ignores the clue about suiting a specific person’s needs, and Part 2 does not mention frequencies."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "What are “electrodes” as described in the cochlear-implant section, and why are they important?",
-      "watch_for": "Find the clause that introduces the internal part of the implant.",
-      "target_clue": "tiny electrodes, that is implanted inside a person’s cochlea",
-      "coaching_guidance": "Accept any answer that says electrodes are small conductive contacts placed inside the cochlea to deliver electrical signals that stimulate the auditory nerve. If a student mentions only “tiny” or only “inside the cochlea,” ask them to add the function of stimulating the nerve.",
+      "prompt": "In Part 3, how do the consequences described in the first two sentences help you determine what “severe” means when describing hearing loss?",
+      "watch_for": "Notice what fails to work in this situation and what kind of device must be used instead.",
+      "target_clue": "If hearing loss is severe, acoustic hearing aids may not provide enough amplification. In these cases, cochlear implants can be used.",
+      "coaching_guidance": "Accept answers that define “severe” as extreme, intense, or very serious, explained by the fact that regular acoustic hearing aids cannot amplify sound enough and a cochlear implant is needed instead. If a student just says “bad,” ask them to use the comparison between acoustic hearing aids and cochlear implants to explain how serious it is.",
       "grading": {
-        "core_idea": "Electrodes are tiny conductive contacts implanted in the cochlea that deliver electrical signals to stimulate the auditory nerve.",
+        "core_idea": "“Severe” means extreme or very serious, because standard acoustic hearing aids cannot amplify sound enough and a cochlear implant is needed instead.",
         "accept_ideas": [
-          "They are small contacts placed inside the cochlea to send electrical signals to the nerve.",
-          "Tiny electrodes inside the cochlea provide stimulation to the auditory nerve.",
-          "The implant’s electrodes are miniature conductors that activate the nerve."
+          "It means very intense or serious—so much so that regular hearing aids aren’t strong enough and cochlear implants must be used.",
+          "Severe hearing loss is extreme, which we can tell because acoustic hearing aids don’t provide enough amplification.",
+          "It means very bad or profound, shown by the need for surgical cochlear implants rather than ordinary hearing aids."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "physical description",
+            "label": "meaning of severe",
             "terms": [
-              "conductive",
-              "electrodes",
-              "tiny"
+              "extreme",
+              "serious",
+              "intense",
+              "profound",
+              "major",
+              "critical"
             ]
           },
           {
-            "label": "functional role",
+            "label": "contextual evidence of degree",
             "terms": [
-              "stimulate",
-              "auditory",
-              "nerve",
-              "electrical"
+              "not enough",
+              "aren't strong",
+              "don't provide",
+              "cannot amplify",
+              "cochlear implant",
+              "cochlear implants"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "higher tones",
-              "lower tones",
-              "stimulate electrodes",
-              "beginning of the cochlea"
+              "surgeon",
+              "external microphone",
+              "digital signal processor"
             ],
-            "note": "These describe how tones map to electrodes but do not define what electrodes are."
+            "note": "These are details about cochlear implants in Part 3, not an explanation of what “severe” means."
           }
         ],
         "not_required": [
-          "the exact number of electrodes used",
-          "the surgical procedure details"
+          "how a surgeon implants the internal part",
+          "the global number of people who need hearing aids"
         ],
-        "confirm": "Correct. Electrodes are tiny conductive contacts implanted in the cochlea that stimulate the auditory nerve.",
-        "miss_explanation": "The phrase “tiny electrodes, that is implanted inside a person’s cochlea” tells you both what they are and where they go."
+        "confirm": "Correct. “Severe” means extreme or very serious—so much so that acoustic hearing aids cannot provide enough amplification and cochlear implants are needed.",
+        "miss_explanation": "Look at the result: acoustic hearing aids may not amplify enough, so cochlear implants are used. That tells you “severe” means very serious or extreme."
       },
       "two_choices": {
-        "prompt": "Which explanation matches the passage’s use of “electrodes”?",
+        "prompt": "Which explanation best captures the meaning of “severe” in Part 3?",
         "options": [
           {
             "key": "A",
-            "text": "Small conductive contacts placed inside the cochlea to send electrical signals to the auditory nerve."
+            "text": "Temporary hearing trouble caused by loud music that acoustic hearing aids can easily fix."
           },
           {
             "key": "B",
-            "text": "Microphones that pick up sound and send it to a speaker."
+            "text": "Extreme or very serious hearing loss that goes beyond what standard amplification can fix."
           }
         ],
-        "correct_key": "A",
-        "why_right": "Option A correctly reflects the passage’s definition of electrodes.",
-        "why_wrong": "Option B describes microphones, not electrodes."
+        "correct_key": "B",
+        "why_right": "Because acoustic hearing aids do not provide enough amplification and cochlear implants are required, “severe” clearly means extreme or very serious.",
+        "why_wrong": "Loud music is mentioned in Part 1 as one cause of hearing loss, but Part 3 shows “severe” loss cannot be fixed by acoustic hearing aids."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Summarize how the passage connects frequency (or pitch) with the placement of electrodes in a cochlear implant.",
-      "watch_for": "Combine the definition of frequency with the description of which electrodes receive which tones.",
-      "target_clue": "The rate at which a sound wave vibrates. Lower frequencies (slower vibrations) are heard as lower tones (like a man’s voice); higher frequencies are heard as higher tones (like a child’s voice) ... Higher tones stimulate electrodes at the beginning of the cochlea and lower tones stimulate electrodes further into the cochlea.",
-      "coaching_guidance": "Accept any answer that states: frequency is the vibration rate of a sound wave, higher frequencies produce higher-pitch tones, and in a cochlear implant those higher-pitch tones stimulate electrodes near the base of the cochlea while lower-pitch sounds go to electrodes farther inside. If a student mentions only one part, prompt them to include both the definition of frequency and the electrode mapping.",
+      "prompt": "In Part 3, the passage says higher and lower tones “stimulate” electrodes in different parts of the cochlea. What does “stimulate” mean in this process, and how does the next sentence clarify its effect?",
+      "watch_for": "Connect the electrical signals produced by the implant to what the nerves along the cochlea must do for the listener to hear tones.",
+      "target_clue": "Higher tones stimulate electrodes at the beginning of the cochlea and lower tones stimulate electrodes further into the cochlea. It is important to match the electrical signal to the location of the nerves along the cochlea so that the person can hear different tones and hear them in the correct order, from low to high.",
+      "coaching_guidance": "Accept answers that explain “stimulate” means activate or trigger with an electrical signal, and explain that matching this activation to the right nerve locations lets the person hear different tones in order from low to high. If a student only mentions electricity, prompt them to explain the effect on the nerves and hearing tones.",
       "grading": {
-        "core_idea": "Frequency is the rate of vibration of a sound wave; higher frequencies produce higher-pitch tones, and in a cochlear implant those higher-pitch tones stimulate electrodes near the beginning of the cochlea, while lower-pitch tones stimulate electrodes farther inside.",
+        "core_idea": "“Stimulate” means to activate or trigger with an electrical signal; the next sentence shows that matching this activation to the nerves’ locations lets the person hear different tones in the right low-to-high order.",
         "accept_ideas": [
-          "Frequency measures how fast a sound wave vibrates; high-frequency (high-pitch) sounds are sent to electrodes at the base of the cochlea, low-frequency sounds to electrodes deeper inside.",
-          "The passage says that faster vibrations equal higher tones, which are routed to the front electrodes, and slower vibrations equal lower tones, routed to the back electrodes.",
-          "Higher pitch (higher frequency) activates electrodes at the start of the cochlea; lower pitch (lower frequency) activates electrodes further along."
+          "It means to trigger or excite the electrodes with electrical signals so the nearby nerves respond and the listener hears low-to-high tones accurately.",
+          "To stimulate here means to activate with an electrical impulse, which allows the matched nerves to help the person hear distinct pitches in order.",
+          "It means electrically turning on or triggering specific electrodes, and the next sentence explains this helps the listener hear tones from low to high correctly."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "definition of frequency/pitch",
+            "label": "meaning of stimulate",
             "terms": [
-              "frequency",
-              "rate",
-              "vibrates",
-              "vibration",
-              "pitch",
-              "high",
-              "low"
+              "activate",
+              "trigger",
+              "triggering",
+              "excite",
+              "turning on",
+              "activation"
             ]
           },
           {
-            "label": "mapping of tones to electrode locations",
+            "label": "clarified effect on hearing",
             "terms": [
-              "electrodes",
-              "beginning",
-              "base",
-              "farther",
-              "inside",
-              "cochlea",
-              "higher",
-              "lower"
+              "hear",
+              "tones",
+              "pitches",
+              "order",
+              "low to high",
+              "low-to-high"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "digital signal processor",
-              "microphone",
-              "modify sounds"
+              "man’s voice",
+              "child’s voice",
+              "slower vibrations"
             ],
-            "note": "These components are mentioned elsewhere but do not address the frequency-to-electrode relationship."
+            "note": "These examples appear in Part 3’s definition of frequency, not as an explanation of what “stimulate” does at the electrodes."
           }
         ],
         "not_required": [
-          "the role of the external microphone",
-          "how the device is surgically implanted"
+          "what the external microphone does",
+          "the definition of frequency in terms of voices"
         ],
-        "confirm": "Exactly. Frequency is the vibration rate; higher frequencies (higher pitch) stimulate electrodes at the start of the cochlea, lower frequencies stimulate electrodes farther inside.",
-        "miss_explanation": "The passage first defines frequency as the vibration rate and then explains that higher tones (high frequency) stimulate electrodes at the beginning of the cochlea, while lower tones stimulate electrodes further in."
+        "confirm": "Right. “Stimulate” means to activate or trigger with electrical signals, and matching that stimulation to nerve locations lets the listener hear tones in order.",
+        "miss_explanation": "Read the two sentences together: the implant matches electrical signals to nerve locations along the cochlea, showing that “stimulate” means activating those spots so the listener hears tones in order."
       },
       "two_choices": {
-        "prompt": "Which statement best captures the passage’s explanation of frequency and electrode placement?",
+        "prompt": "Which reading best explains “stimulate” and its effect in Part 3?",
         "options": [
           {
             "key": "A",
-            "text": "Higher-frequency (higher-pitch) sounds are routed to electrodes near the base of the cochlea, while lower-frequency sounds go to electrodes farther inside."
+            "text": "Activate specific electrodes with electrical signals so matched nerves let the listener hear tones in order."
           },
           {
             "key": "B",
-            "text": "All frequencies are sent to the same set of electrodes, which then adjust volume based on pitch."
+            "text": "Vibrate the eardrum and middle-ear bones so acoustic hearing aids can amplify incoming sound waves."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A matches the passage’s description of frequency and electrode mapping.",
-        "why_wrong": "Option B contradicts the passage, which specifies different electrode locations for different frequencies."
+        "why_right": "The implant sends electrical signals to electrodes matched to nerve locations so the person can hear different tones in order from low to high.",
+        "why_wrong": "Cochlear implants bypass the middle-ear vibration path to deliver electrical signals directly inside the cochlea, rather than helping acoustic hearing aids."
       }
     }
   ]

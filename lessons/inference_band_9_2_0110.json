@@ -23,320 +23,337 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "What can you infer about why many coloured people chose to change their surnames after emancipation?",
-      "watch_for": "Notice the feelings described about bearing former owners’ names and the examples of new surnames.",
-      "target_clue": "a feeling got among the coloured people that it was far from proper for them to bear the surname of their former owners, and a great many of them took other surnames ... \"John Hatcher\" was changed to \"John S. Lincoln\" or \"John S. Sherman,\" the initial \"S\" standing for no name, it being simply a part of what the coloured man proudly called his \"entitles.\"",
-      "coaching_guidance": "Guide the student to the passage where the community feels the old surname is improper and adopts new ones, emphasizing the symbolic break from slavery.",
+      "prompt": "What does adding a meaningless middle initial \"S\" (which men proudly called their \"entitles\") and choosing surnames like \"Lincoln\" or \"Sherman\" suggest about what freed people wanted their new names to convey?",
+      "watch_for": "Compare the possessive name used during slavery with the specific surnames and extra initial men proudly chose afterward.",
+      "target_clue": "there was a feeling that \"John Hatcher\" or \" Hatcher's John\" was not the proper title by which to denote a freeman; and so in many cases \"John Hatcher\" was changed to \"John S. Lincoln\" or \"John S. Sherman,\" the initial \"S\" standing for no name, it being simply a part of what the coloured man proudly called his \"entitles.\"",
+      "coaching_guidance": "Direct the student to the contrast between \"Hatcher's John\" and \"John S. Lincoln\" or \"John S. Sherman,\" asking what adopting Union leaders' names and an extra formal initial signals about pride, social standing, and citizenship.",
       "grading": {
-        "core_idea": "Changing surnames was a way for freed people to assert a new, independent identity and reject the ownership implied by their former masters’ names.",
+        "core_idea": "By adopting Union leaders' surnames and adding formal-sounding middle initials, freed people were claiming the public dignity, respectability, and civic status of full citizens rather than just dropping a former owner's name.",
         "accept_ideas": [
-          "They wanted a name that reflected their freedom rather than a former owner.",
-          "Adopting new surnames symbolized personal autonomy after slavery.",
-          "Renaming was a first public sign that they were no longer property."
+          "They wanted names that sounded distinguished and respectable, showing pride in their status as free citizens.",
+          "Choosing names tied to emancipation heroes and adding formal initials gave them a sense of honor and equality.",
+          "The new names were meant to command the social respect and standing denied to them under slavery."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "Surname change as freedom",
+            "label": "Claiming dignity and status",
             "terms": [
-              "surname",
-              "freedom",
-              "identity",
-              "owner"
+              "dignity",
+              "respect",
+              "status",
+              "citizen",
+              "honor",
+              "standing",
+              "equality"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "\"John\"",
-              "\"Susan\"",
-              "\"Hatcher's John\"",
-              "\"entitles\""
+              "one name",
+              "John or Susan",
+              "Hatcher"
             ],
-            "note": "These details appear in the passage but do not directly answer why the name change was significant."
+            "note": "These details accurately describe naming practices under slavery, but they do not explain what the newly chosen surnames and extra initial conveyed."
           }
         ],
         "not_required": [
-          "the fact that the initial \"S\" stood for no name",
-          "the example of \"John S. Lincoln\""
+          "the exact explanation that \"S\" stood for no particular name",
+          "naming both Lincoln and Sherman separately"
         ],
-        "confirm": "Exactly, the name change was a deliberate act to mark their new status as free individuals.",
-        "miss_explanation": "The passage does not say they changed names for fashion; it links the change to rejecting the former owners’ identity."
+        "confirm": "Yes, choosing celebrated surnames and adding formal initials showed they were claiming the dignity and public standing of free citizens.",
+        "miss_explanation": "Notice that they did not pick random labels just to drop an owner's name; they proudly added \"entitles\" and Union names to claim respect and full standing."
       },
       "two_choices": {
-        "prompt": "Which reading best matches the passage’s implication about the surname changes?",
+        "prompt": "Which inference best explains the choices behind names like \"John S. Lincoln\" and the invented initial \"S\"?",
         "options": [
           {
             "key": "A",
-            "text": "Changing surnames was a way to claim personal freedom and reject the owners' identity."
+            "text": "They chose distinguished-sounding names and formal initials to claim the public dignity and status of free citizens."
           },
           {
             "key": "B",
-            "text": "They changed names mainly to avoid confusion with other slaves."
+            "text": "They picked famous surnames and extra initials mainly to make their names harder for former owners to trace."
           }
         ],
         "correct_key": "A",
-        "why_right": "The quoted passage stresses that bearing a former owner’s surname felt improper, prompting many to adopt new names.",
-        "why_wrong": "Confusion with other slaves is not mentioned; the focus is on rejecting the former owners’ names."
+        "why_right": "Calling the invented initial their \"entitles\" with pride and taking names like Lincoln and Sherman shows a desire for honor and respectable civic standing.",
+        "why_wrong": "The passage emphasizes pride in a title proper for a freeman, not an attempt to hide or avoid being traced."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "Why did many freed people decide to leave the plantation for only a short time, according to Part 2?",
-      "watch_for": "Pay attention to the purpose they give for the brief departure.",
-      "target_clue": "most of the coloured people left the old plantation for a short while at least, so as to be sure, it seemed, that they could leave and try their freedom on to see how it felt.",
-      "coaching_guidance": "Ask the student to explain how the phrase “try their freedom on to see how it felt” reveals the motivation behind the temporary leave.",
+      "prompt": "Why would many older freed people still leave the plantation for a short time if they planned to return and contract to stay on the same estate?",
+      "watch_for": "Notice the contrast between what most freed people did right after emancipation and what many older ones chose to do later.",
+      "target_clue": "most of the coloured people left the old plantation for a short while at least, so as to be sure, it seemed, that they could leave and try their freedom on to see how it felt. After they had remained away for a time, many of the older slaves, especially, returned to their old homes and made some kind of contract with their former owners by which they remained on the estate.",
+      "coaching_guidance": "Ask the student to connect leaving \"to be sure... that they could leave\" with returning to make a \"contract,\" guiding them to see how leaving first turned staying into a free, negotiated decision.",
       "grading": {
-        "core_idea": "They left temporarily to experience and confirm what freedom actually felt like before making longer-term decisions.",
+        "core_idea": "Even if they wanted the security of their old homes, leaving first proved they were no longer trapped and made their return a voluntary, negotiated choice rather than forced bondage.",
         "accept_ideas": [
-          "The short departure was a test of their newly won liberty.",
-          "Leaving allowed them to see whether they truly were free.",
-          "They wanted to feel the reality of freedom before settling."
+          "They needed to experience the power to walk away so that coming back felt like their own free decision.",
+          "Testing freedom first turned staying on the estate from forced labor into a voluntary agreement.",
+          "Leaving briefly proved they truly had the right to move freely before choosing to return."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "Testing freedom",
+            "label": "Proving voluntary choice",
             "terms": [
-              "test",
-              "freedom",
-              "feel",
-              "short"
+              "choice",
+              "voluntary",
+              "decision",
+              "choosing",
+              "trapped",
+              "forced",
+              "prove"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "contract",
               "older slaves",
-              "estate"
+              "old homes",
+              "former owners"
             ],
-            "note": "These later details describe what some did after the short stay, but they do not answer why the initial departure occurred."
+            "note": "These details appear in Part 2, but simply naming who returned does not explain why they needed to leave first."
           }
         ],
         "not_required": [
-          "the fact that older slaves sometimes returned",
-          "the mention of contracts with former owners"
+          "the specific terms of the contracts made with former owners",
+          "whether younger freed people returned later"
         ],
-        "confirm": "Exactly, the passage says they left to try out their freedom and see how it felt.",
-        "miss_explanation": "The text does not suggest they left because work was lacking; it emphasizes a desire to test freedom."
+        "confirm": "Exactly, walking away first proved they had the power to leave, turning their return under a contract into a voluntary choice.",
+        "miss_explanation": "Look at both sentences together: leaving tested whether they could go at will, which meant coming back on a contract was an active choice rather than captivity."
       },
       "two_choices": {
-        "prompt": "Which interpretation aligns with the passage’s explanation for the brief departure?",
+        "prompt": "What does the sequence of leaving briefly and then returning under contract reveal about the older freed people?",
         "options": [
           {
             "key": "A",
-            "text": "They left because the plantation no longer had enough work for them."
+            "text": "They left only because their former owners initially refused to offer them paid contracts."
           },
           {
             "key": "B",
-            "text": "They left to experience and confirm their freedom before deciding to stay."
+            "text": "They needed to prove they had the power to leave so that returning became a voluntary choice."
           }
         ],
         "correct_key": "B",
-        "why_right": "The passage explicitly says they left “to try their freedom on to see how it felt.”",
-        "why_wrong": "There is no mention of labor shortages; the motive is about testing freedom."
+        "why_right": "Leaving \"so as to be sure... that they could leave\" before signing contracts shows they wanted proof of autonomy before choosing to stay.",
+        "why_wrong": "Part 2 gives no hint of owners refusing contracts; it explains the brief departure as a way to test freedom."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "Based on Part 3, what can you infer about the difficulties the family faced during their move to West Virginia?",
-      "watch_for": "Look for descriptions of the terrain, distance, and what they carried.",
-      "target_clue": "At that time a journey from Virginia over the mountains to West Virginia was rather a tedious and in some cases a painful undertaking. What little clothing and few household goods we had were placed in a cart, but the children walked the greater portion of the distance, which was several hundred miles.",
-      "coaching_guidance": "Prompt the student to mention both the physical terrain (mountains) and the limited supplies that made the trek hard.",
+      "prompt": "What does the contrast between the stepfather's rare visits before the war and his action immediately after freedom was declared suggest about how slavery affected their family?",
+      "watch_for": "Compare how often the stepfather could visit before the war with how quickly he acted once emancipation was announced.",
+      "target_clue": "My mother's husband, who was the stepfather of my brother John and myself, did not belong to the same owners as did my mother. ... I remember seeing him there perhaps once a year, that being about Christmas time. ... As soon as freedom was declared, he sent for my mother to come to the Kanawha Valley, in West Virginia.",
+      "coaching_guidance": "Point the student to why the stepfather only came \"perhaps once a year\" (belonging to different owners) alongside how quickly he sent for Washington's mother once free, showing forced separation rather than indifference.",
       "grading": {
-        "core_idea": "The journey was long, physically demanding, and required the children to walk most of several hundred miles with very few possessions.",
+        "core_idea": "Their earlier separation was forced by belonging to different owners rather than lack of devotion, because he moved quickly to reunite the family once emancipation removed that barrier.",
         "accept_ideas": [
-          "Crossing the mountains made travel arduous and painful.",
-          "They had only a cart of scant belongings while the children walked far.",
-          "The trek was tedious, covering several hundred miles with limited supplies."
+          "Slavery kept the family apart through separate ownership, not lack of love, since he immediately sent for them when freed.",
+          "The couple remained committed despite being restricted to rare visits until emancipation allowed them to live together.",
+          "Separate masters prevented normal family life, so the stepfather wasted no time reuniting them once legal bondage ended."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "Hardship of travel",
+            "label": "Forced separation vs. family commitment",
             "terms": [
-              "tedious",
-              "painful",
-              "mountains",
-              "children",
-              "cart",
-              "miles"
+              "owner",
+              "separate",
+              "reunit",
+              "commit",
+              "devotion",
+              "love",
+              "together",
+              "apart"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "stepfather",
               "Christmas time",
-              "Federal soldiers"
+              "Federal soldiers",
+              "Kanawha Valley"
             ],
-            "note": "These details provide background but do not explain the travel hardships."
+            "note": "These details are true facts from Part 3, but they do not explain what the contrast reveals about slavery's impact on the family."
           }
         ],
         "not_required": [
-          "the mention of the Kanawha Valley",
-          "the fact that the stepfather seldom came to the plantation"
+          "how the stepfather followed Federal soldiers into West Virginia",
+          "the names of Washington's mother and brother John"
         ],
-        "confirm": "Exactly, the passage describes a long, painful trek over mountains with very few supplies.",
-        "miss_explanation": "The text does not say the journey was comfortable; it stresses the tedious and painful nature of the travel."
+        "confirm": "Exactly, belonging to separate owners kept them apart until freedom finally allowed him to reunite the family.",
+        "miss_explanation": "Notice that he belonged to different owners when visits were limited to once a year, yet sent for them \"as soon as freedom was declared,\" showing slavery caused the separation."
       },
       "two_choices": {
-        "prompt": "Which reading best reflects the passage’s description of the family’s move?",
+        "prompt": "Which inference best explains the contrast between the stepfather's rare visits and his urgent message after emancipation?",
         "options": [
           {
             "key": "A",
-            "text": "The family’s move involved a long, difficult trek over mountains with limited supplies."
+            "text": "The stepfather stayed away before the war mainly because the mountain route to West Virginia was too dangerous to travel."
           },
           {
             "key": "B",
-            "text": "They traveled comfortably by carriage with ample provisions."
+            "text": "Their separation was forced by belonging to different owners, not lack of devotion, since he immediately sent for them once free."
           }
         ],
-        "correct_key": "A",
-        "why_right": "The quoted sentences note a tedious, painful undertaking, few goods, and children walking most of the distance.",
-        "why_wrong": "The passage never mentions a comfortable carriage or ample provisions."
+        "correct_key": "B",
+        "why_right": "The passage links his rare visits to having different owners and shows his immediate effort to bring the family together once freedom arrived.",
+        "why_wrong": "He did not live in West Virginia before the war; he went there during the war, and the mountain journey came only after emancipation."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "What does the family’s decision to undertake such a journey suggest about the broader desire for autonomy among freed people?",
-      "watch_for": "Connect the earlier idea of leaving the plantation with the later description of the arduous trek.",
-      "target_clue": "they must change their names, and that they must leave the old plantation for at least a few days or weeks in order that they might really feel sure that they were free ... At that time a journey from Virginia over the mountains to West Virginia was rather a tedious and in some cases a painful undertaking.",
-      "coaching_guidance": "Encourage the student to link the willingness to rename and depart with the willingness to endure a hard journey, showing a drive for self-determination.",
+      "prompt": "What does the detail that the family put all their belongings in a cart while the children walked most of the several hundred miles imply about their circumstances?",
+      "watch_for": "Pay attention to what was placed inside the cart versus who had to travel on foot.",
+      "target_clue": "At that time a journey from Virginia over the mountains to West Virginia was rather a tedious and in some cases a painful undertaking. What little clothing and few household goods we had were placed in a cart, but the children walked the greater portion of the distance, which was several hundred miles.",
+      "coaching_guidance": "Ask why children would walk hundreds of miles over mountains even when the family had a cart, guiding the student to infer limited belongings, no passenger transport, and willingness to endure hardship.",
       "grading": {
-        "core_idea": "The family’s willingness to endure a difficult, months-long trek reflects a larger determination among freed people to secure personal autonomy despite hardship.",
+        "core_idea": "They were starting free life with very few material resources and no passenger transport, needing the single cart just for their scant possessions while sacrificing physical comfort to reach West Virginia.",
         "accept_ideas": [
-          "Their move shows a readiness to face hardship to achieve freedom.",
-          "It indicates that freed people valued independence enough to risk painful travel.",
-          "The journey exemplifies the broader drive for self-determination after emancipation."
+          "The family owned almost nothing and had no carriages or extra horses, so the children had to travel on foot.",
+          "Their poverty meant the lone cart could only hold their few goods, forcing extreme physical hardship on everyone.",
+          "They began freedom with minimal wealth or supplies, yet accepted a grueling trek to reunite."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "Autonomy through hardship",
+            "label": "Scant resources and hardship",
             "terms": [
-              "autonomy",
-              "freedom",
-              "hardship",
-              "journey",
-              "leave"
+              "resource",
+              "poverty",
+              "wealth",
+              "nothing",
+              "transport",
+              "carriage",
+              "horse",
+              "hardship"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "\"John S. Lincoln\"",
-              "stepfather",
-              "Christmas time"
+              "West Virginia",
+              "Virginia",
+              "tedious"
             ],
-            "note": "These details are present in the passage but do not address the inference about autonomy."
+            "note": "These words appear in the excerpt, but they state the route and difficulty without explaining what the cart-and-walking arrangement implies about the family's means."
           }
         ],
         "not_required": [
-          "the specific names of the new surnames",
-          "the exact distance in miles"
+          "an exact count of the miles walked",
+          "specific items of clothing inside the cart"
         ],
-        "confirm": "Exactly, the passage shows they were prepared to endure a painful trek to secure their newly claimed freedom.",
-        "miss_explanation": "The text does not suggest they moved because the plantation was destroyed; it ties the move to a desire for freedom."
+        "confirm": "Yes, having only one cart for their few goods and making children walk hundreds of miles shows how few resources they had and how much hardship they accepted.",
+        "miss_explanation": "Look at why the children could not ride: the family had \"little clothing and few household goods\" and only one cart to haul them, leaving no room or money for passenger travel."
       },
       "two_choices": {
-        "prompt": "Which interpretation best captures what the family’s journey reveals about freed people’s aspirations?",
+        "prompt": "What does the arrangement of the cart and the children walking most cleanly imply about the family?",
         "options": [
           {
             "key": "A",
-            "text": "They moved simply because the plantation was destroyed."
+            "text": "They had no extra horses or passenger transport, leaving them with minimal resources as they began free life."
           },
           {
             "key": "B",
-            "text": "Their move shows a willingness to endure hardship to achieve personal autonomy."
+            "text": "They walked mainly because the mountain roads were too narrow for any carts to carry heavy goods."
           }
         ],
-        "correct_key": "B",
-        "why_right": "The combined excerpts link name change, leaving the plantation, and a painful journey, all pointing to a drive for autonomy.",
-        "why_wrong": "The passage never mentions a destroyed plantation; the motivation is about freedom."
+        "correct_key": "A",
+        "why_right": "Their few possessions filled the only cart they had, showing they lacked extra transportation or wealth and had to travel on foot.",
+        "why_wrong": "The passage states their household goods were placed in a cart, so carts could travel the route; the children walked because they had no passenger transport."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Considering the entire passage, infer how the actions described (name changes, temporary departure, and the long journey) together illustrate the freed people’s approach to securing their freedom.",
-      "watch_for": "Tie together the reasons for renaming, the short-term leave, and the arduous trek.",
-      "target_clue": "they must change their names, and that they must leave the old plantation for at least a few days or weeks in order that they might really feel sure that they were free ... most of the coloured people left the old plantation for a short while at least, so as to be sure, it seemed, that they could leave and try their freedom on to see how it felt ... At that time a journey from Virginia over the mountains to West Virginia was rather a tedious and in some cases a painful undertaking.",
-      "coaching_guidance": "Ask the student to explain how each step—renaming, brief departure, and the difficult migration—represents an active, concrete effort to experience and cement freedom, even when it required sacrifice.",
+      "prompt": "Looking across all three parts, why wasn't the legal declaration of freedom enough by itself for newly freed people, and what different trade-offs did claiming it involve?",
+      "watch_for": "Trace how freed people in all three parts moved from symbolic or temporary steps to lasting life arrangements.",
+      "target_clue": "that they must change their names, and that they must leave the old plantation for at least a few days or weeks in order that they might really feel sure that they were free. ... After they had remained away for a time, many of the older slaves, especially, returned to their old homes and made some kind of contract with their former owners by which they remained on the estate. ... At that time a journey from Virginia over the mountains to West Virginia was rather a tedious and in some cases a painful undertaking.",
+      "coaching_guidance": "Guide the student to address both parts: first, why people needed personal actions like renaming and leaving to feel sure they were free; second, the contrasting paths afterward between returning under contracts and enduring painful migration.",
       "grading": {
-        "core_idea": "Freed people deliberately reshaped their identities, tested their liberty by leaving the plantation, and endured a hard journey, showing a determined, proactive pursuit of true freedom despite obstacles.",
+        "core_idea": "Legal emancipation had to be actively proven through personal choices like renaming and leaving the plantation, and living out that freedom meant weighing hard trade-offs between returning under work contracts or enduring exhausting migration.",
         "accept_ideas": [
-          "They took concrete actions—changing names, temporarily leaving, traveling far—to confirm and live their freedom, even though it meant hardship.",
-          "The passage shows a pattern of active steps toward autonomy, with each step requiring sacrifice.",
-          "Their approach combined symbolic gestures and physical endurance to secure genuine freedom."
+          "Being declared free only became real through deliberate steps to assert identity and independence, which required either negotiating work back on old estates or braving painful travel to start anew.",
+          "People needed concrete actions to feel and confirm their liberty, though claiming it forced difficult choices between familiar security under contracts and grueling journeys away.",
+          "Freedom required personal proof beyond a law, and securing it meant balancing stability on former plantations against the hardship of relocating."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "Active steps toward freedom",
+            "label": "Proving freedom actively",
             "terms": [
-              "change",
-              "names",
-              "leave",
-              "plantation",
-              "freedom"
+              "assert",
+              "confirm",
+              "proof",
+              "proven",
+              "identity",
+              "real",
+              "deliberate",
+              "action"
             ]
           },
           {
-            "label": "Hardship and sacrifice",
+            "label": "Weighing practical trade-offs",
             "terms": [
-              "tedious",
-              "painful",
+              "contract",
+              "migrat",
               "journey",
-              "mountains",
-              "sacrifice"
+              "travel",
+              "hardship",
+              "painful",
+              "stability",
+              "security",
+              "relocat"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "\"John S. Lincoln\"",
+              "John S. Lincoln",
               "stepfather",
-              "Kanawha Valley"
+              "Virginia"
             ],
-            "note": "These specifics appear in the passage but do not directly answer the overall inference about the pattern of actions."
+            "note": "These specific names and places appear in the passage, but listing them without explaining why actions were needed and what trade-offs followed misses the synthesis."
           }
         ],
         "not_required": [
-          "the exact number of miles traveled",
-          "the specific season when the stepfather was seen"
+          "the exact length of the temporary departure in days or weeks",
+          "every detail of the stepfather's wartime escape"
         ],
-        "confirm": "Exactly, the passage shows a series of deliberate, often difficult actions taken to affirm and maintain freedom.",
-        "miss_explanation": "The text does not suggest they were passive; it details active, sometimes painful steps toward autonomy."
+        "confirm": "Well synthesized: freedom had to be actively proven through personal choices, and living it out meant weighing contracts on old estates against painful migration.",
+        "miss_explanation": "Make sure to cover both halves: why people took concrete steps to feel sure of their freedom, and the different hard paths—returning under contract or migrating—that followed."
       },
       "two_choices": {
-        "prompt": "Which reading accurately reflects the passage’s overall implication about how freed people secured their freedom?",
+        "prompt": "Which reading best captures what the whole passage suggests about the transition from legal emancipation to lived freedom?",
         "options": [
           {
             "key": "A",
-            "text": "The passage suggests they were content to stay on plantations and avoid any challenges."
+            "text": "Once freedom was declared, former owners immediately restructured estates so that every freed person gained equal independence without leaving."
           },
           {
             "key": "B",
-            "text": "The passage shows freed people deliberately reshaping their identities and enduring hardships to secure true freedom."
+            "text": "Newly freed people had to actively claim freedom through personal choices, whether that meant returning under contracts or enduring hard travel."
           }
         ],
         "correct_key": "B",
-        "why_right": "The combined excerpts highlight name changes, a test of freedom, and a painful journey, all indicating proactive effort toward liberty.",
-        "why_wrong": "The passage does not describe contentment with staying; it emphasizes active steps toward freedom."
+        "why_right": "All three parts show freed people taking deliberate steps to make freedom real—from renaming and temporary departure to negotiating contracts or trekking across mountains.",
+        "why_wrong": "While some older people later made contracts with former owners, the passage shows freed people first had to leave and assert themselves, and others migrated far away."
       }
     }
   ]

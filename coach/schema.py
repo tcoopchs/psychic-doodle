@@ -90,6 +90,33 @@ AI_SLOP_PATTERNS: tuple[str, ...] = (
     r"\bweight of the world\b",
 )
 
+# Visual/diagram references in item copy or rubrics that indicate a missing source figure
+# when the referenced visual artifact does not actually appear in the text passage.
+UNGROUNDED_VISUAL_PATTERNS: tuple[str, ...] = (
+    r"\bfigure\s*\d+[a-z]?\b",
+    r"\bfig\.\s*\d+[a-z]?\b",
+    r"\bpanel\s+[a-d]\b",
+    r"\b(?:the|this|that)\s+(?:diagram|bar\s+chart|bar\s+graph|line\s+graph|pie\s+chart|scatter\s*plot|infographic|caption)\b",
+    r"\b(?:shown|drawn|depicted|illustrated|marked|plotted)\s+as\s+(?:a\s+|an\s+|the\s+)?(?:triangles?|circles?|dots?|squares?|bars?|arrows?|lines?|boxes?)\b",
+    r"\b(?:pictured|depicted|plotted)\s+in\s+the\s+(?:figure|diagram|chart|graph|image|picture|photo)\b",
+)
+
+
+def find_ungrounded_visual_refs(item_text: str, passage_text: str) -> list[str]:
+    """Return visual/diagram phrases in item copy/rubric that are absent from the passage."""
+    passage_low = passage_text.lower()
+    found: list[str] = []
+    seen: set[str] = set()
+    for pat in UNGROUNDED_VISUAL_PATTERNS:
+        for m in re.finditer(pat, item_text, re.IGNORECASE):
+            phrase = m.group(0).strip()
+            # Strip leading determiner ("the bar chart" -> "bar chart") before checking passage
+            core = re.sub(r"^(?:the|this|that)\s+", "", phrase, flags=re.IGNORECASE).strip().lower()
+            if core and core not in passage_low and phrase.lower() not in seen:
+                seen.add(phrase.lower())
+                found.append(phrase)
+    return found
+
 
 @dataclass(frozen=True)
 class BandLengthSpec:
@@ -419,6 +446,7 @@ def validate_v5_lesson(
 
     correct_keys_seen: list[str] = []
     last_part_idx = -1
+    shown_parts_so_far: set[str] = set()
 
     for idx, item in enumerate(items):
         iid = item.get("id", f"item_{idx + 1}")
@@ -433,11 +461,18 @@ def validate_v5_lesson(
         show_part = item.get("show_part")
         if show_part != "all" and show_part not in passage:
             errors.append(f"Item {iid}: invalid show_part {show_part!r}")
+        elif show_part == "all":
+            shown_parts_so_far.update(part_keys)
         elif show_part in part_keys:
             p_idx = part_keys.index(show_part)
+            if idx == 0 and part_keys and show_part != part_keys[0]:
+                _quality_issue(
+                    f"Item {iid}: first item show_part={show_part!r} skips {part_keys[0]!r}"
+                )
             if p_idx < last_part_idx:
                 _quality_issue(f"Item {iid}: show_part {show_part!r} moves backward after {part_keys[last_part_idx]!r}")
             last_part_idx = max(last_part_idx, p_idx)
+            shown_parts_so_far.add(show_part)
 
         for req_field in ("prompt", "watch_for", "target_clue", "coaching_guidance"):
             if not item.get(req_field):
@@ -447,16 +482,23 @@ def validate_v5_lesson(
         clue = str(item.get("target_clue", ""))
         if show_part == "all":
             haystack = full_passage
+            revealed_haystack = full_passage
         elif show_part in part_keys:
             cutoff = part_keys.index(show_part) + 1
             haystack = "\n\n".join(passage[k] for k in part_keys[:cutoff])
+            revealed_haystack = "\n\n".join(passage[k] for k in part_keys if k in shown_parts_so_far)
         else:
             haystack = ""
+            revealed_haystack = ""
         if clue and haystack:
             segments = [seg.strip() for seg in clue.split("...") if seg.strip()]
             for seg in segments:
                 if seg not in haystack:
                     errors.append(f"Item {iid}: target_clue segment not verbatim in {show_part}: {seg[:60]!r}")
+                elif revealed_haystack and seg not in revealed_haystack:
+                    _quality_issue(
+                        f"Item {iid}: target_clue segment belongs to an unshown earlier part (shown so far: {sorted(shown_parts_so_far)}): {seg[:60]!r}"
+                    )
 
         grading = item.get("grading", {})
         for dead in ("help", "if_they_say", "tell", "say_back"):
@@ -547,6 +589,28 @@ def validate_v5_lesson(
                             f"Item {iid}: wrong two_choices distractor passed local heuristic as 'correct' (key_concepts.terms too broad)"
                         )
 
+        # Ungrounded visual/diagram reference check (catches missing-figure hallucinations)
+        item_copy_for_visual = "\n".join(
+            [
+                str(item.get("prompt", "")),
+                watch_for,
+                str(item.get("coaching_guidance", "")),
+                core_idea,
+                str(grading.get("confirm", "")),
+                str(grading.get("miss_explanation", "")),
+                *(str(a) for a in accept_ideas),
+                str(tc.get("prompt", "")),
+                str(tc.get("why_right", "")),
+                str(tc.get("why_wrong", "")),
+                *(str(o.get("text", "")) for o in opts if isinstance(o, dict)),
+            ]
+        )
+        visual_hits = find_ungrounded_visual_refs(item_copy_for_visual, full_passage)
+        if visual_hits:
+            _quality_issue(
+                f"Item {iid}: references visual/figure detail absent from passage: {visual_hits}"
+            )
+
         student_copy_chunks.extend(
             [
                 str(item.get("prompt", "")),
@@ -594,6 +658,8 @@ def main() -> None:
     failed = 0
     for path in paths:
         data = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(data, dict) or "schema_version" not in data:
+            continue
         rep = validate_v5_lesson(
             data,
             strict_length=not args.no_strict_length,

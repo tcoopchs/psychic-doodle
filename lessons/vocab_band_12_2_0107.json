@@ -23,349 +23,351 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "What does the word “fecundity” refer to in the passage, and which phrase tells you its meaning?",
-      "watch_for": "Notice the description of the goddess linked to the term.",
-      "target_clue": "a temple was decreed to the goddess of fecundity, as well as games and contests after the type of the ceremonies commemorative of Actium",
-      "coaching_guidance": "Accept any answer that identifies fecundity as a quality of producing offspring or abundance, supported by the reference to a goddess of that quality. If a response mentions only that a temple was built, prompt them to connect the goddess to the idea of fertility.",
+      "prompt": "Based on the opening sentences of Part 1, what does the formal term \"confinement\" mean here?",
+      "watch_for": "Notice the major family event announced in the first sentence and the detail about Antium in the second.",
+      "target_clue": "Nero welcomed with something more than mortal joy the birth of a daughter by Poppaea, whom he called Augusta, the same title having also been given to Poppaea. The place of her confinement was the colony of Antium, where the emperor himself was born.",
+      "coaching_guidance": "Accept any answer that identifies \"confinement\" as childbirth or the period of giving birth, pointing to the newborn daughter or Nero's birthplace as context if explained. If a student interprets it as imprisonment or house arrest, prompt them to reread the first sentence to see what event Poppaea just experienced.",
       "grading": {
-        "core_idea": "Fecundity means fertility or the ability to produce offspring, as shown by the reference to a goddess of fecundity.",
+        "core_idea": "In this passage, \"confinement\" means childbirth or giving birth, as shown by the preceding mention of Poppaea's newborn daughter and Antium as Nero's birthplace.",
         "accept_ideas": [
-          "It is the quality of being fertile or productive, indicated by the goddess of fecundity.",
-          "Fecundity refers to abundance in reproduction, suggested by the goddess’s title.",
-          "The term denotes fertility, the capacity to generate new life, as implied by the goddess."
+          "It refers to childbirth or the delivery of a baby, matching the announcement of Poppaea's daughter being born.",
+          "Confinement here means lying-in or giving birth, which fits why the sentence mentions where Nero himself was born.",
+          "The term denotes the process of giving birth, indicated by Nero welcoming his daughter's birth."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "the concept expressed by the word",
+            "label": "meaning of confinement",
             "terms": [
-              "fertility",
-              "productivity",
-              "abundance"
-            ]
-          },
-          {
-            "label": "the textual clue that defines it",
-            "terms": [
-              "goddess",
-              "temple",
-              "fecundity"
+              "childbirth",
+              "birth",
+              "delivery",
+              "giving birth",
+              "lying-in"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "games",
-              "contests",
-              "Actium"
+              "Antium",
+              "colony",
+              "Augusta"
             ],
-            "note": "These details describe the celebrations, not the meaning of fecundity."
+            "note": "These name the city or Poppaea's title rather than defining confinement."
           }
         ],
         "not_required": [
-          "the fact that the temple was decreed",
-          "the mention of golden images of the two Fortunes"
+          "the names of the consuls Memmius Regulus and Verginius Rufus",
+          "the fact that Poppaea also held the title Augusta"
         ],
-        "confirm": "Correct. Fecundity denotes fertility, as shown by the reference to a goddess of fecundity.",
-        "miss_explanation": "The passage links fecundity to a goddess, indicating it means fertility or abundance."
+        "confirm": "Correct. In older formal usage, \"confinement\" means childbirth, which aligns with the birth of Poppaea's daughter.",
+        "miss_explanation": "The opening sentence announces the birth of Poppaea's daughter, showing that \"confinement\" here refers to childbirth rather than imprisonment."
       },
       "two_choices": {
-        "prompt": "Which reading best captures the meaning of “fecundity” in Part 1?",
+        "prompt": "Which meaning of \"confinement\" fits the opening of Part 1?",
         "options": [
           {
             "key": "A",
-            "text": "A quality of fertility or abundant productivity, as suggested by the goddess of fecundity."
+            "text": "Imprisonment or house arrest away from Rome's political center."
           },
           {
             "key": "B",
-            "text": "A type of military victory celebrated with games and contests."
+            "text": "Childbirth, or the period of delivering a newborn child."
           }
         ],
-        "correct_key": "A",
-        "why_right": "The passage explicitly calls her a goddess of fecundity, which points to fertility or abundance.",
-        "why_wrong": "The passage never connects fecundity with military victory; the games are unrelated to the word’s meaning."
+        "correct_key": "B",
+        "why_right": "The first sentence announces the birth of Poppaea's daughter, and the second notes that Nero was born in the same colony.",
+        "why_wrong": "Although \"confinement\" often means imprisonment today, nothing in these sentences suggests Poppaea was under arrest."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "Explain the significance of the title “Augusta” as used for Poppaea’s daughter, and cite the clause that reveals it.",
-      "watch_for": "Look for how the narrator describes the naming.",
-      "target_clue": "Nero welcomed with something more than mortal joy the birth of a daughter by Poppaea, whom he called Augusta, the same title having also been given to Poppaea.",
-      "coaching_guidance": "Accept any answer that identifies Augusta as an honorific title for an imperial woman, comparable to “empress” or “venerable lady.” If a student only notes that Nero named her Augusta, ask them what the title implies about status.",
+      "prompt": "What does \"Transient\" mean in the phrase \"Transient distinctions all of them,\" and what event in the sentence explains why Tacitus uses that word?",
+      "watch_for": "Read past the comma to see what happens shortly after these honors are decreed.",
+      "target_clue": "Shows too of the circus were to be exhibited in honour of the Claudian and Domitian families at Antium, like those at Bovillae in commemoration of the Julii. Transient distinctions all of them, as within four months the infant died.",
+      "coaching_guidance": "Accept any answer that defines \"transient\" as temporary, brief, or short-lived and points to the infant's death within four months. If a student only explains what the distinctions were (games and shows), ask them what the second half of the sentence reveals about how long those honors lasted.",
       "grading": {
-        "core_idea": "Augusta is an honorific title indicating imperial dignity, applied to both the daughter and Poppaea.",
+        "core_idea": "\"Transient\" means temporary or short-lived, because the honors did not last after the infant died within four months.",
         "accept_ideas": [
-          "The title marks her as an imperial woman of high status, similar to empress.",
-          "Augusta functions as a prestigious honorific, showing her elevated rank.",
-          "It denotes a dignified, imperial title given to women of the ruling family."
+          "It means brief or fleeting, explained by the baby dying four months later.",
+          "Transient means passing or not permanent, since the child's death within four months ended the celebration.",
+          "The word means short-lived, which Tacitus shows by adding that the infant died after four months."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the type of designation",
+            "label": "meaning of transient",
             "terms": [
-              "title",
-              "honorific"
+              "temporary",
+              "short-lived",
+              "brief",
+              "fleeting",
+              "passing",
+              "short"
             ]
           },
           {
-            "label": "the implication of status",
+            "label": "supporting event",
             "terms": [
-              "imperial",
-              "rank",
-              "dignity"
+              "died",
+              "dying",
+              "death",
+              "months"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "mortal joy",
-              "birth",
-              "daughter"
+              "circus",
+              "Bovillae",
+              "Claudian"
             ],
-            "note": "These describe Nero’s reaction, not the meaning of Augusta."
+            "note": "These describe the specific honors and historical parallels, not why Tacitus calls them transient."
           }
         ],
         "not_required": [
-          "the fact that the same title had been given to Poppaea",
-          "the phrase “something more than mortal joy”"
+          "the names of the Claudian, Domitian, and Julii families",
+          "the earlier decree of a temple and golden images"
         ],
-        "confirm": "Exactly. Augusta is an imperial honorific indicating high status, as shown by the naming of both the daughter and Poppaea.",
-        "miss_explanation": "The sentence says Nero called the newborn Augusta, a title previously given to Poppaea, indicating an imperial honor."
+        "confirm": "Exactly. \"Transient\" means short-lived or temporary, underscored by the infant's death just four months later.",
+        "miss_explanation": "The clause \"as within four months the infant died\" reveals that \"transient\" means brief or temporary."
       },
       "two_choices": {
-        "prompt": "What does the title “Augusta” convey in Part 1?",
+        "prompt": "Which reading best explains \"Transient distinctions\" in Part 1?",
         "options": [
           {
             "key": "A",
-            "text": "It is an imperial honorific denoting high status for a woman of the ruling family."
+            "text": "Short-lived honors, because the infant died within four months."
           },
           {
             "key": "B",
-            "text": "It is the name of a temple dedicated to fertility."
+            "text": "Traditional honors, because the circus shows copied older ceremonies at Bovillae."
           }
         ],
         "correct_key": "A",
-        "why_right": "The passage uses Augusta as a title for both the daughter and Poppaea, indicating an honorific.",
-        "why_wrong": "Option B misreads the passage; Augusta is not a temple name."
+        "why_right": "Tacitus immediately explains \"Transient\" by noting that the infant died within four months, cutting the celebration short.",
+        "why_wrong": "While the games imitated older ceremonies at Bovillae, \"transient\" describes how briefly the honors lasted, not their tradition."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "In the context of the dispatches, what does the term “tributaries” refer to, and which part of the sentence signals this meaning?",
-      "watch_for": "Pay attention to the list of recipients of the written orders.",
-      "target_clue": "Written orders were sent to the tetrarchs, the tributaries, kings, prefects and procurators, and all the praetors who governed the neighbouring provinces, to obey Corbulo's commands",
-      "coaching_guidance": "Accept any answer that identifies tributaries as subordinate rulers or allied states that owe tribute, as implied by their inclusion with tetrarchs, kings, and officials. If a student mentions rivers, ask them to consider the political context of the list.",
+      "prompt": "How do Vologeses's actions toward Paetus and his legions clarify the meaning of \"clemency\" in Part 2?",
+      "watch_for": "Contrast the two approaches Vologeses says he tested in those two sentences.",
+      "target_clue": "Only lately, he had besieged Tigranes; afterwards, he let Paetus and his legions depart in safety when he could have destroyed them. He had tried force with a satisfactory result; he had also given clemency a trial.",
+      "coaching_guidance": "Accept any answer explaining that \"clemency\" means mercy or leniency toward a defeated enemy, shown by letting Paetus and his legions leave safely instead of destroying them. If a student only repeats that Vologeses tried another method besides force, ask what concrete choice he made regarding Paetus's troops.",
       "grading": {
-        "core_idea": "Tributaries are subordinate rulers or allied states that pay tribute, indicated by their placement among other political officials.",
+        "core_idea": "Clemency means mercy or leniency toward an opponent, shown when Vologeses spared Paetus and his legions and let them leave safely instead of destroying them.",
         "accept_ideas": [
-          "It denotes allied princes who owe tribute to Rome.",
-          "The term refers to subordinate rulers who are part of the imperial hierarchy.",
-          "Tributaries are dependent leaders who provide tribute, as suggested by the list of officials."
+          "It means showing mercy, because Vologeses chose not to wipe out the Roman troops when he had the chance.",
+          "Clemency refers to sparing defeated enemies rather than using force, seen in how he let Paetus depart unharmed.",
+          "The term means merciful restraint or leniency, demonstrated by allowing the legions to escape safely."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "the political category",
+            "label": "meaning of clemency",
             "terms": [
-              "ruler",
-              "leader",
-              "tributary"
-            ]
-          },
-          {
-            "label": "the relationship implied",
-            "terms": [
-              "subordinate",
-              "allied",
-              "tribute"
+              "mercy",
+              "merciful",
+              "leniency",
+              "lenient",
+              "sparing",
+              "spared",
+              "restraint"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "tetrarchs",
-              "kings",
-              "prefects"
+              "Tigranes",
+              "besieged",
+              "satisfactory"
             ],
-            "note": "These are other officials, not the definition of tributaries."
+            "note": "These refer to Vologeses's earlier military force, not his clemency."
           }
         ],
         "not_required": [
-          "the fact that praetors governed neighbouring provinces",
-          "the purpose of the written orders"
+          "the mention of Tiridates receiving the crown",
+          "the exact wording of Paetus's later despatch"
         ],
-        "confirm": "Correct. Tributaries are subordinate or allied rulers who owe tribute, as shown by their inclusion with other officials.",
-        "miss_explanation": "The passage lists tributaries alongside tetrarchs and kings, indicating they are political figures who pay tribute."
+        "confirm": "Correct. Letting Paetus's legions depart safely when he could have destroyed them shows that \"clemency\" means mercy.",
+        "miss_explanation": "Because Vologeses contrasts \"force\" with sparing Paetus's troops from destruction, \"clemency\" means mercy or leniency."
       },
       "two_choices": {
-        "prompt": "What meaning of “tributaries” fits the passage in Part 2?",
+        "prompt": "What does \"clemency\" mean in Vologeses's message?",
         "options": [
           {
             "key": "A",
-            "text": "Small rivers that flow into larger bodies of water."
+            "text": "A formal diplomatic truce negotiated through envoys in Rome."
           },
           {
             "key": "B",
-            "text": "Allied or subordinate rulers who owe tribute to Rome."
+            "text": "Mercy or leniency shown by sparing defeated troops from destruction."
           }
         ],
         "correct_key": "B",
-        "why_right": "The context is a list of political officials, so tributaries refer to subordinate rulers, not waterways.",
-        "why_wrong": "Option A misreads the political context and treats the word in its geographic sense."
+        "why_right": "Vologeses pairs \"clemency\" with letting Paetus's army depart safely when he could have destroyed them, directly contrasting it with \"force.\"",
+        "why_wrong": "Although envoys delivered the message, \"clemency\" specifically refers to sparing the trapped Roman legions, not the diplomatic mission itself."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "How does the passage convey the meaning of “lustration” when describing Corbulo’s preparations, and which clause supplies the clue?",
-      "watch_for": "Identify the verb that precedes the word and the activity it modifies.",
-      "target_clue": "Then, after the due lustration of his army, he called them together for an harangue",
-      "coaching_guidance": "Accept any answer that explains lustration as a ritual purification or cleansing of the troops, based on the phrase “due lustration of his army.” If a student suggests inspection, ask them to consider the usual Roman meaning of lustration.",
+      "prompt": "In Part 3, what does \"harangue\" mean, and which details about Corbulo's delivery reveal its meaning?",
+      "watch_for": "Notice what Corbulo gathers the soldiers to hear and how Tacitus describes his manner of speaking.",
+      "target_clue": "Then, after the due lustration of his army, he called them together for an harangue, and began with grand allusions to the imperial auspices, and to his own achievements, while he attributed their disasters to the incapacity of Paetus. He spoke with much impressiveness, which in him, as a military man, was as good as eloquence.",
+      "coaching_guidance": "Accept any answer that defines \"harangue\" as a forceful speech or rallying address and cites one clear detail from Corbulo's delivery (such as calling the troops together, speaking with impressiveness, or making grand references to achievements and Paetus's failures). If a student confuses it with the purification ritual, point out that the harangue happens after the lustration.",
       "grading": {
-        "core_idea": "Lustration refers to a ritual purification of the army before battle.",
+        "core_idea": "A \"harangue\" is a forceful public speech or rallying address, shown by Corbulo summoning the army and speaking with impressiveness about achievements and Paetus's failures.",
         "accept_ideas": [
-          "It is a ceremonial cleansing performed on the troops.",
-          "Lustration means a ritual purification of the soldiers before they march.",
-          "The term denotes a formal rite of purification applied to the army."
+          "It means a commanding speech to a crowd, revealed because he calls the troops together and speaks impressively.",
+          "Harangue refers to an intense rallying address, indicated by his grand references to imperial auspices and his impressive speaking style.",
+          "It is a formal military speech, shown when he assembles the soldiers and addresses their past disasters."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the type of action",
+            "label": "meaning of harangue",
             "terms": [
-              "ritual",
-              "purification",
-              "cleansing"
+              "speech",
+              "address",
+              "oration"
             ]
           },
           {
-            "label": "the object of the action",
+            "label": "supporting detail",
             "terms": [
               "army",
               "troops",
-              "soldiers"
+              "soldiers",
+              "impressiveness",
+              "impressively",
+              "grand",
+              "speak",
+              "spoke",
+              "speaking"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "harangue",
-              "speech",
-              "address"
+              "lustration",
+              "Melitene",
+              "Euphrates"
             ],
-            "note": "These describe what follows the lustration, not the meaning of the word itself."
+            "note": "These refer to the preceding ritual or the staging location rather than the harangue itself."
           }
         ],
         "not_required": [
-          "the fact that a harangue follows the lustration",
-          "the mention of Corbulo’s name"
+          "the comparison between impressiveness and eloquence",
+          "the specific legion numbers transferred to Syria"
         ],
-        "confirm": "Exactly. Lustration is a ritual purification of the army, as indicated by “the due lustration of his army.”",
-        "miss_explanation": "The passage says “after the due lustration of his army,” which signals a cleansing rite before the speech."
+        "confirm": "Correct. A \"harangue\" is a forceful address to an assembled group, reflected in Corbulo summoning his army and speaking impressively.",
+        "miss_explanation": "The passage shows Corbulo calling his troops together, making grand references, and speaking \"with much impressiveness,\" which defines a harangue as a forceful speech."
       },
       "two_choices": {
-        "prompt": "What does “lustration” mean in the context of Part 3?",
+        "prompt": "Which meaning of \"harangue\" fits Corbulo's actions in Part 3?",
         "options": [
           {
             "key": "A",
-            "text": "A ceremonial purification of the soldiers before they are addressed."
+            "text": "A forceful speech delivered to rally an assembled army."
           },
           {
             "key": "B",
-            "text": "A detailed inspection of the legion’s equipment and supplies."
+            "text": "A religious purification ceremony performed before crossing the Euphrates."
           }
         ],
         "correct_key": "A",
-        "why_right": "The passage links lustration with a ritual act, indicating a cleansing rite rather than an inventory check.",
-        "why_wrong": "Option B misinterprets the term; lustration is not an inspection but a purification ritual."
+        "why_right": "Corbulo calls the soldiers together and speaks with impressiveness about achievements and past disasters, showing that a harangue is a commanding speech.",
+        "why_wrong": "Option B describes the \"due lustration\" that happens beforehand; the harangue is the speech that follows."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "Compare how the words “fecundity” in Part 1 and “harangue” in Part 3 each reflect the passage’s themes of celebration and military command. What textual clues support each meaning?",
-      "watch_for": "Identify the clause that defines each term and note the surrounding activity (a temple dedication vs. a pre-battle speech).",
-      "target_clue": "a temple was decreed to the goddess of fecundity, as well as games and contests after the type of the ceremonies commemorative of Actium ... Then, after the due lustration of his army, he called them together for an harangue, and began with grand allusions to the imperial auspices",
-      "coaching_guidance": "Accept any answer that states fecundity denotes fertility or abundance, shown by the dedication of a temple to a goddess of that quality, and that harangue denotes a forceful public speech, indicated by Corbulo’s rallying address after purifying his troops. If a student mentions only one term, prompt them to address the other as well.",
+      "prompt": "Compare what \"flattery\" in Part 1 and \"mockery\" in Part 2 reveal about political insincerity, and cite the action that supports each word's meaning.",
+      "watch_for": "Contrast how Roman senators react to an infant's death with how the Parthians make a diplomatic request.",
+      "target_clue": "Transient distinctions all of them, as within four months the infant died. Again there was an outburst of flattery, men voting the honours of deification, of a shrine, a temple, and a priest. ... He replied that all the Romans had quitted it. Then was perceived the mockery of the barbarians in petitioning for what they had wrested from us",
+      "coaching_guidance": "Accept any answer that defines \"flattery\" as excessive, insincere praise (shown by voting divine honors like a temple and priest for a dead infant) and \"mockery\" as derisive pretense or insult (shown by the Parthians asking permission for territory they had already seized). If a student addresses only one word, prompt them to explain the second word and its supporting action.",
       "grading": {
-        "core_idea": "Fecundity signals a celebratory theme of fertility through the dedication of a temple, while harangue signals a military theme of a forceful rallying speech after ritual purification.",
+        "core_idea": "\"Flattery\" is excessive, insincere praise, shown by men voting divine honors for a dead infant, whereas \"mockery\" is insulting pretense, shown by the Parthians asking for land they had already seized.",
         "accept_ideas": [
-          "The goddess of fecundity ties the word to fertility and celebration, whereas harangue refers to a powerful speech given to soldiers before battle.",
-          "Fecundity is linked to a temple and festive rites, showing abundance; harangue is the commanding address Corbulo makes after lustration, showing military leadership.",
-          "The passage uses fecundity to highlight a celebratory dedication and harangue to describe a commanding rally of troops."
+          "Flattery means over-the-top praise to please Nero, seen in voting a shrine, temple, and priest for his baby, while mockery means a humiliating joke or pretense, seen in Parthians requesting what they already took.",
+          "In Part 1, flattery is lavish praise shown by deifying the infant; in Part 2, mockery is scornful irony shown by petitioning Rome for territory already wrested away.",
+          "Flattery refers to exaggerated praise through voting divine honors, and mockery refers to derisive insult through asking for something already taken by force."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "celebratory meaning of fecundity",
+            "label": "flattery and its clue",
             "terms": [
-              "fertility",
-              "abundance",
-              "celebration",
-              "temple"
+              "praise",
+              "deification",
+              "deifying",
+              "divine",
+              "temple",
+              "shrine",
+              "priest"
             ]
           },
           {
-            "label": "military meaning of harangue",
+            "label": "mockery and its clue",
             "terms": [
-              "speech",
-              "address",
-              "command",
-              "rally"
+              "insult",
+              "pretense",
+              "irony",
+              "joke",
+              "scorn",
+              "derisive",
+              "seized",
+              "took",
+              "wrested",
+              "taken"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "games",
-              "contests",
-              "Actium"
+              "Paetus",
+              "despatch",
+              "centurion"
             ],
-            "note": "These describe the festivities but do not define fecundity."
-          },
-          {
-            "terms": [
-              "lustration",
-              "purification",
-              "army"
-            ],
-            "note": "These relate to the ritual preceding the speech, not the definition of harangue."
+            "note": "These explain how Rome learned the truth, not what flattery or mockery mean."
           }
         ],
         "not_required": [
-          "the specific number of legions mentioned later in Part 3",
-          "the detail that the two Fortunes were set on Jupiter’s throne"
+          "the detail that Nero was excessive in his grief",
+          "the debate over accepting a dangerous war or a disgraceful peace"
         ],
-        "confirm": "Correct. Fecundity reflects a celebratory focus on fertility, while harangue reflects a commanding military speech, each supported by the cited clauses.",
-        "miss_explanation": "The passage ties fecundity to a temple for a fertility goddess (celebration) and harangue to Corbulo’s rallying address after purifying his troops (military command)."
+        "confirm": "Exactly. \"Flattery\" captures excessive praise through voting divine honors for an infant, while \"mockery\" captures derisive pretense in requesting already-seized land.",
+        "miss_explanation": "Voting a temple and priest for a four-month-old infant signals excessive \"flattery,\" whereas asking Rome for territory already taken by force signals \"mockery.\""
       },
       "two_choices": {
-        "prompt": "How do “fecundity” and “harangue” each illustrate the passage’s contrasting themes?",
+        "prompt": "How do \"flattery\" and \"mockery\" contrast across Parts 1 and 2?",
         "options": [
           {
             "key": "A",
-            "text": "Fecundity highlights a festive celebration of fertility, while harangue denotes a forceful military speech rallying troops."
+            "text": "Both terms describe sincere religious respect shown toward Roman rulers and foreign kings."
           },
           {
             "key": "B",
-            "text": "Both words refer to religious rituals performed at the Capitol to honor the gods."
+            "text": "Flattery is excessive praise through divine honors, while mockery is insulting pretense over seized land."
           }
         ],
-        "correct_key": "A",
-        "why_right": "Option A matches the textual evidence: fecundity is linked to a temple dedication, and harangue to a pre-battle address.",
-        "why_wrong": "Option B misreads the passage; harangue is a speech, not a ritual, and fecundity is not a ritual itself."
+        "correct_key": "B",
+        "why_right": "Voting a temple and priest for an infant illustrates exaggerated praise, while petitioning for territory already wrested away illustrates insulting pretense.",
+        "why_wrong": "Neither term reflects sincerity: the senators are indulging Nero, and the Parthians are mocking Rome after taking Armenia."
       }
     }
   ]

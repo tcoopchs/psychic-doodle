@@ -23,302 +23,305 @@
       "id": "q1",
       "type": "short_answer",
       "show_part": "part_1",
-      "prompt": "How does the author define the term “electroencephalography (EEG)” in Part 1, and what part of the sentence tells you this?",
-      "watch_for": "Look for the phrase that explains what EEG actually does, not just its abbreviation.",
-      "target_clue": "We can measure brain waves using a technique known as electroencephalography (EEG), in which small detectors, called electrodes, are placed on a person’s head",
-      "coaching_guidance": "Accept any clear statement that EEG is a technique for measuring brain-wave activity by putting electrodes on the head. If a response mentions only “EEG” without the idea of a technique or measuring brain activity, point them to the clause “using a technique … to measure brain waves”.",
+      "prompt": "In Part 1, what does the author mean by describing neurons as \"chatty,\" and which detail in the next sentence clarifies that meaning?",
+      "watch_for": "Look at the comparison right after the word and notice how neurons actually share information.",
+      "target_clue": "These neurons are very chatty, just like students in a classroom. Instead of using words, neurons communicate via tiny electrical signals that they generate.",
+      "coaching_guidance": "Accept answers explaining that \"chatty\" means neurons actively communicate or send messages to one another, supported by the clue that they communicate through tiny electrical signals (or the comparison to students in a classroom). If a student takes \"chatty\" literally to mean talking aloud, remind them of the phrase \"Instead of using words.\"",
       "grading": {
-        "core_idea": "EEG is a technique that records brain-wave activity by placing electrodes on a person’s head.",
+        "core_idea": "Calling neurons \"chatty\" means they actively communicate or pass signals to each other, which is shown by the detail that they communicate using tiny electrical signals rather than words.",
         "accept_ideas": [
-          "EEG is a method for measuring brain waves with electrodes on the scalp.",
-          "It is a technique that uses small detectors on the head to capture electrical brain activity.",
-          "Electroencephalography means measuring brain waves by attaching electrodes to the head."
+          "It means neurons constantly send messages to one another, as shown by the text saying they communicate via tiny electrical signals.",
+          "The word describes how neurons are active communicators, which the next sentence explains by noting they send electrical signals instead of using words.",
+          "Neurons are \"chatty\" in the sense that they exchange signals with each other, just as the passage says they communicate through electrical signals."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the kind of method being described",
+            "label": "what 'chatty' means for neurons",
             "terms": [
-              "technique",
-              "procedure",
-              "approach"
+              "communicat",
+              "messag",
+              "exchang",
+              "interact",
+              "pass",
+              "send",
+              "share"
             ]
           },
           {
-            "label": "what the method measures and how",
+            "label": "the supporting context clue",
             "terms": [
-              "brain waves",
-              "electrical activity",
-              "record"
+              "electrical",
+              "word",
+              "classroom",
+              "student"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "up to 256",
-              "cap",
-              "headset"
+              "86 billion",
+              "roughly 86 billion"
             ],
-            "note": "These details appear in Part 1 but describe how many electrodes can be used, not what EEG means."
+            "note": "This detail from Part 1 gives the number of neurons in the brain, not what 'chatty' means."
           }
         ],
         "not_required": [
-          "the fact that electrodes are called small detectors",
-          "the empty brackets"
+          "the exact number of neurons in the brain",
+          "the name of the measurement technique EEG"
         ],
-        "confirm": "Correct. EEG is a technique that records brain-wave activity by placing electrodes on the head.",
-        "miss_explanation": "The sentence says EEG is a technique for measuring brain waves with electrodes on the head."
+        "confirm": "Right. \"Chatty\" means neurons actively communicate with one another, shown by the detail that they do so via tiny electrical signals instead of words.",
+        "miss_explanation": "The surrounding sentences show that \"chatty\" refers to how neurons communicate with one another using tiny electrical signals rather than spoken words."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — what does “electroencephalography (EEG)” refer to in Part 1?",
+        "prompt": "Weigh these two readings - what does describing neurons as \"chatty\" mean in Part 1?",
         "options": [
           {
             "key": "A",
-            "text": "A technique that measures brain-wave activity by attaching small detectors to a person’s head."
+            "text": "They make faint audible sounds inside the brain that can be heard like voices in a classroom."
           },
           {
             "key": "B",
-            "text": "A special type of brain cell that generates electricity on its own."
+            "text": "They actively communicate with one another by sending tiny electrical signals instead of using spoken words."
           }
         ],
-        "correct_key": "A",
-        "why_right": "The passage explicitly calls EEG a technique for measuring brain waves with electrodes on the head.",
-        "why_wrong": "The passage never describes EEG as a brain cell; it describes it as a measurement technique."
+        "correct_key": "B",
+        "why_right": "The next sentence clarifies that neurons communicate by generating tiny electrical signals rather than using words.",
+        "why_wrong": "The passage explicitly states that neurons do not use words and instead communicate via electrical signals."
       }
     },
     {
       "id": "q2",
       "type": "short_answer",
       "show_part": "part_2",
-      "prompt": "What are “electrodes” according to the description in Part 2, and which phrase signals that meaning?",
-      "watch_for": "Notice the clause that tells you what role the electrodes play in EEG.",
-      "target_clue": "A detector placed at the scalp, used in EEG to record the electrical currents generated by neurons in the brain.",
-      "coaching_guidance": "Accept any answer that says electrodes are detectors placed on the scalp to record neuronal electrical currents. If a student only says “electrodes are parts of the cap,” ask them to point to the phrase “used in EEG to record the electrical currents.”",
+      "prompt": "Based on the ocean comparison in Part 2, what does the word \"ripples\" suggest about fast brain waves compared to slow ones?",
+      "watch_for": "Contrast the image of a ship on the ocean with what happens on the surface of the water.",
+      "target_clue": "You can think about slow brain waves as large waves in the ocean, moving a ship up and down, and fast brain waves as small ripples on the water’s surface.",
+      "coaching_guidance": "Accept answers explaining that \"ripples\" suggests fast brain waves are much smaller, lighter, or shallower motions than slow brain waves (which are compared to large ocean waves moving a ship). If a student only repeats \"small,\" prompt them to contrast ripples with the large ocean waves in the same sentence.",
       "grading": {
-        "core_idea": "Electrodes are detectors placed on the scalp that record the electrical currents produced by neurons during EEG.",
+        "core_idea": "Calling fast brain waves \"ripples\" suggests they are tiny, rapid surface-level motions, much smaller and less sweeping than slow brain waves.",
         "accept_ideas": [
-          "They are scalp-mounted detectors that capture neuronal electrical activity.",
-          "Electrodes are the small sensors placed on the head to record brain currents.",
-          "A detector on the scalp used in EEG to record neuronal electricity."
+          "It shows that fast brain waves are small, quick movements rather than big, heavy swells.",
+          "Ripples mean fast brain waves have a much smaller size and lighter motion than slow waves.",
+          "The word suggests fast waves are tiny, quick disturbances on a small scale compared to large slow waves."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "where the devices are placed",
+            "label": "size or scale of fast brain waves",
             "terms": [
-              "scalp",
-              "head",
-              "placed",
-              "on the head"
-            ]
-          },
-          {
-            "label": "what they record",
-            "terms": [
-              "electrical",
-              "currents",
-              "neurons",
-              "brain activity"
+              "small",
+              "tiny",
+              "minor",
+              "light",
+              "shallow",
+              "quick",
+              "rapid"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "cap",
-              "headset",
-              "up to 256"
+              "mixture",
+              "happening at the same time"
             ],
-            "note": "These are mentioned in Part 2 but describe how electrodes are held, not what electrodes are."
+            "note": "Part 2 notes that EEG records a mixture of fast and slow waves at once, which does not explain what 'ripples' suggests."
           }
         ],
         "not_required": [
-          "the exact number of electrodes that can be used",
-          "the word “detector” itself"
+          "the fact that EEG captures a mixture of waves",
+          "the definition of electrodes"
         ],
-        "confirm": "Right. Electrodes are scalp-mounted detectors that record the electrical currents generated by neurons during EEG.",
-        "miss_explanation": "The sentence defines electrodes as a detector placed at the scalp used in EEG to record neuronal electrical currents."
+        "confirm": "Correct. Comparing fast brain waves to \"ripples\" shows they are tiny, rapid motions on a much smaller scale than slow brain waves.",
+        "miss_explanation": "By contrasting \"small ripples on the water's surface\" with \"large waves in the ocean, moving a ship,\" the author shows that fast brain waves are much smaller, lighter motions."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — what does “electrodes” mean in Part 2?",
+        "prompt": "Weigh these two readings - what does the word \"ripples\" suggest about fast brain waves in Part 2?",
         "options": [
           {
             "key": "A",
-            "text": "Small batteries that power the EEG machine."
+            "text": "They are tiny, quick motions on a much smaller scale than the big swells of slow waves."
           },
           {
             "key": "B",
-            "text": "Detectors placed on the scalp that record the brain’s electrical currents during EEG."
+            "text": "They are powerful ocean-sized swells capable of lifting and rocking an entire ship up and down."
           }
         ],
-        "correct_key": "B",
-        "why_right": "The passage says electrodes are a detector placed at the scalp to record electrical currents.",
-        "why_wrong": "The passage never mentions batteries; it describes electrodes as detectors."
+        "correct_key": "A",
+        "why_right": "The analogy contrasts small ripples on the water's surface (fast waves) with large ocean waves moving a ship (slow waves).",
+        "why_wrong": "Moving a ship up and down describes slow brain waves, not the small ripples used to describe fast brain waves."
       }
     },
     {
       "id": "q3",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "In Part 3, how does the author explain the term “frequency” and what clue signals that definition?",
-      "watch_for": "Focus on the sentence that names the concept and links it to speed.",
-      "target_clue": "The speed of brain waves is called the frequency.",
-      "coaching_guidance": "Accept any answer that identifies frequency as the speed (how fast the waves go up and down). If a student says it is the size of the waves, ask them to locate the word “speed.”",
+      "prompt": "In Part 3, what does the word \"state\" mean in \"the state you are in,\" and which example from the paragraph shows that meaning?",
+      "watch_for": "Notice what the two contrasting scenarios in the opening sentences have in common.",
+      "target_clue": "Imagine yourself early in the morning, not quite awake and still dreamy. ... Now imagine you are at school taking an exam, focusing intensely. ... These examples show that the speed of the brain waves is related to the state you are in.",
+      "coaching_guidance": "Accept answers saying \"state\" means a person's mental condition, alertness, or level of focus at a given time, backed by either the sleepy/dreamy morning example or the intensely focusing during an exam example. If a student defines \"state\" as a geographic place or government, point them back to the morning and exam scenarios.",
       "grading": {
-        "core_idea": "Frequency is the speed at which brain waves oscillate, i.e., how many times they go up and down per second.",
+        "core_idea": "Here, \"state\" means a person's mental condition or level of alertness, shown by examples like being sleepy and dreamy in the morning or focusing intensely on an exam.",
         "accept_ideas": [
-          "Frequency refers to the speed of brain waves.",
-          "It is the rate at which brain waves repeat their cycles.",
-          "The term means how fast the brain waves move."
+          "\"State\" refers to how awake, alert, or focused your mind is at a moment, such as feeling dreamy early in the morning.",
+          "It means your mental condition or mood of focus, like concentrating hard while taking a school test.",
+          "The word means the condition of your brain's alertness, illustrated by the contrast between waking up drowsy and focusing on an exam."
         ],
-        "require_both_parts": false,
+        "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the property being described",
+            "label": "what 'state' means here",
             "terms": [
-              "speed",
-              "rate",
-              "frequency",
-              "how fast"
+              "mental",
+              "condition",
+              "alert",
+              "awake",
+              "focus",
+              "mood",
+              "mind"
             ]
           },
           {
-            "label": "the phenomenon it applies to",
+            "label": "an example from the paragraph",
             "terms": [
-              "oscillation",
-              "cycle"
+              "morning",
+              "dreamy",
+              "awake",
+              "exam",
+              "test",
+              "school",
+              "focus"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Delta range",
-              "slow brain waves",
-              "1-4 times in a second"
+              "1-4 times in a second",
+              "Delta range"
             ],
-            "note": "These details appear later in Part 3 but describe a specific frequency band, not the definition of the word itself."
+            "note": "These details later in Part 3 name a specific frequency band rather than explaining what 'state' means."
           }
         ],
         "not_required": [
-          "the exact numerical range of the Delta band",
-          "the phrase “unit of frequency”"
+          "citing both examples when one clear example is given",
+          "the exact frequency in Hertz"
         ],
-        "confirm": "Exactly. Frequency is the speed of the brain waves.",
-        "miss_explanation": "The sentence says the speed of brain waves is called the frequency."
+        "confirm": "Exactly. \"State\" means your mental condition or level of alertness, illustrated by being dreamy in the morning or focusing intensely on an exam.",
+        "miss_explanation": "The examples of being half-awake in the morning and focusing hard on an exam show that \"state\" means your mental condition or alertness, not a physical location."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — what does “frequency” mean in Part 3?",
+        "prompt": "Weigh these two readings - what does \"state\" mean in Part 3?",
         "options": [
           {
             "key": "A",
-            "text": "The speed at which brain waves repeat their cycles."
+            "text": "The physical place where you are located, such as your bedroom at home versus a school building."
           },
           {
             "key": "B",
-            "text": "The loudness of the brain waves as heard by the ears."
+            "text": "Your mental condition or level of alertness, such as being half-asleep versus concentrating hard on an exam."
           }
         ],
-        "correct_key": "A",
-        "why_right": "The passage directly links frequency to the speed of brain waves.",
-        "why_wrong": "The passage never mentions loudness; it defines frequency as speed."
+        "correct_key": "B",
+        "why_right": "Both examples contrast levels of alertness and focus (dreamy vs. focusing intensely) to show what \"state\" means.",
+        "why_wrong": "Although morning and school are mentioned, the contrast is between being dreamy and focusing intensely, not between buildings."
       }
     },
     {
       "id": "q4",
       "type": "short_answer",
       "show_part": "part_3",
-      "prompt": "What does the author mean by “Hertz (Hz)” in Part 3, and which phrase gives you that meaning?",
-      "watch_for": "Find the clause that tells you what a Hertz measures.",
-      "target_clue": "1–4 Hertz (Hz), which is the unit of frequency.",
-      "coaching_guidance": "Accept any answer that says Hertz is the unit used to measure frequency (cycles per second). If a student says Hertz measures wave height, point them to the phrase “unit of frequency.”",
+      "prompt": "In Part 3, what does the phrase \"corresponds to\" mean when the author explains that the Delta range \"corresponds to relatively slow brain waves that go up and down 1-4 times in a second\"?",
+      "watch_for": "Look at how the named category on the left relates to the numerical wave measurement on the right.",
+      "target_clue": "We can identify different frequency ranges using EEG. For example, the Delta range corresponds to relatively slow brain waves that go up and down 1–4 times in a second, or 1–4 Hertz (Hz), which is the unit of frequency.",
+      "coaching_guidance": "Accept answers explaining that \"corresponds to\" means matches, aligns with, or refers to that specific wave speed (1-4 Hz). If a student thinks the Delta range causes or creates slow brain waves, remind them that Delta is simply a name for one of the \"different frequency ranges\" scientists identify.",
       "grading": {
-        "core_idea": "Hertz (Hz) is the unit that measures frequency, indicating how many cycles occur per second.",
+        "core_idea": "In this sentence, \"corresponds to\" means matches or refers to, showing that the label \"Delta range\" lines up with brain waves oscillating 1-4 times per second.",
         "accept_ideas": [
-          "Hertz is the unit for frequency, counting cycles per second.",
-          "It means one cycle per second.",
-          "Hz tells you how many times a wave repeats each second."
+          "It means the Delta range matches or stands for that specific speed of slow brain waves.",
+          "The phrase means aligns with or is defined by waves going up and down 1-4 times a second.",
+          "It shows that the name Delta range pairs with or represents the 1-4 Hz frequency band."
         ],
         "require_both_parts": false,
         "key_concepts": [
           {
-            "label": "the phenomenon being quantified",
+            "label": "meaning of 'corresponds to'",
             "terms": [
-              "frequency",
-              "cycles",
-              "rate"
-            ]
-          },
-          {
-            "label": "the unit used",
-            "terms": [
-              "Hertz",
-              "Hz",
-              "unit"
+              "match",
+              "align",
+              "refer",
+              "stand for",
+              "represent",
+              "pair",
+              "line up",
+              "equal",
+              "mean"
             ]
           }
         ],
         "true_off_target_examples": [
           {
             "terms": [
-              "Delta range",
-              "slow brain waves",
-              "1-4 times in a second"
+              "unit of frequency",
+              "Hertz"
             ],
-            "note": "These numbers appear in the same sentence but describe a specific frequency band, not the definition of Hertz."
+            "note": "Hertz is the unit used to measure wave speed, which does not explain what 'corresponds to' means."
           }
         ],
         "not_required": [
-          "the exact numeric range 1-4",
-          "the phrase “unit of frequency”"
+          "defining what a Hertz is",
+          "mentioning the dreamy morning example"
         ],
-        "confirm": "Correct. Hertz (Hz) is the unit that measures frequency, i.e., cycles per second.",
-        "miss_explanation": "The passage says Hertz is the unit of frequency."
+        "confirm": "Correct. \"Corresponds to\" means matches or refers to, linking the label \"Delta range\" with the 1-4 Hz wave speed.",
+        "miss_explanation": "Here, \"Delta range\" is a category label, so \"corresponds to\" means it matches or refers to waves cycling 1-4 times per second - not that it causes them."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — what does “Hertz (Hz)” refer to in Part 3?",
+        "prompt": "Weigh these two readings - what does \"corresponds to\" mean in this sentence from Part 3?",
         "options": [
           {
             "key": "A",
-            "text": "A unit that tells how many cycles occur each second."
+            "text": "Matches or refers to a specific category of slow brain waves in the 1-4 Hz range."
           },
           {
             "key": "B",
-            "text": "A measure of how large a brain wave is in millimeters."
+            "text": "Causes or slows down fast brain waves until they drop to 1-4 cycles per second."
           }
         ],
         "correct_key": "A",
-        "why_right": "The passage defines Hertz as the unit of frequency, not a size measure.",
-        "why_wrong": "The passage never links Hertz to physical size; it links it to cycles per second."
+        "why_right": "The preceding sentence introduces \"different frequency ranges,\" so \"Delta range\" is a label that matches that 1-4 Hz measurement.",
+        "why_wrong": "The Delta range is a classification for slow brain waves, not a force that slows fast brain waves down."
       }
     },
     {
       "id": "q5",
       "type": "short_answer",
       "show_part": "all",
-      "prompt": "How do the two analogies in the passage help explain brain-wave activity, and what specific details support each comparison?",
-      "watch_for": "Combine the clapping-audience picture from Part 1 with the ocean-wave picture from Part 2; notice what each analogy is meant to illustrate.",
-      "target_clue": "Imagine a music festival with thousands of people. When only one person claps, the band on the stage will not hear it, but when the whole audience claps at the same time, they surely will. ... You can think about slow brain waves as large waves in the ocean, moving a ship up and down, and fast brain waves as small ripples on the water’s surface.",
-      "coaching_guidance": "Accept any answer that says the clapping analogy shows that many neurons must fire together for EEG to detect a signal, and the ocean-wave analogy shows that slow brain waves are big, low-frequency motions while fast brain waves are small, high-frequency ripples. If a student mentions only one analogy, prompt them to address the other as well.",
+      "prompt": "How do the two analogies in Parts 1 and 2 clarify what brain-wave measurement and brain-wave speed mean, and what details support each comparison?",
+      "watch_for": "Notice what the clapping-crowd image in Part 1 and the ocean-wave image in Part 2 each explain about how EEG and brain waves work.",
+      "target_clue": "These currents can only be measured when many neurons transmit similar electrical signals at the same time. ... When only one person claps, the band on the stage will not hear it, but when the whole audience claps at the same time, they surely will. ... You can think about slow brain waves as large waves in the ocean, moving a ship up and down, and fast brain waves as small ripples on the water’s surface.",
+      "coaching_guidance": "Accept answers explaining that the clapping audience shows EEG can only detect electrical signals when many neurons act together at the same time, and the ocean comparison shows slow brain waves are big, sweeping swells while fast brain waves are small surface ripples. If a student explains only one analogy, prompt them to add the other.",
       "grading": {
-        "core_idea": "The clapping-audience analogy illustrates that EEG detects collective neuronal activity (many neurons firing together), while the ocean-wave analogy illustrates that slow brain waves are large, low-frequency motions and fast brain waves are small, high-frequency ripples.",
+        "core_idea": "The clapping-audience analogy shows that EEG detects electrical currents only when many neurons fire together, while the ocean-wave analogy shows that slow brain waves are large, sweeping motions and fast brain waves are small ripples.",
         "accept_ideas": [
-          "The crowd-clapping picture shows that many neurons must fire together for a signal to be heard, and the ocean-wave picture shows the difference between slow, large waves and fast, tiny ripples.",
-          "Clapping together demonstrates the need for synchronized neuronal firing, and the ocean analogy compares slow waves to big swells and fast waves to tiny ripples.",
-          "The festival example explains why EEG needs many neurons acting at once, and the ocean example explains the size-speed relationship of slow versus fast brain waves."
+          "A crowd clapping at once shows why many neurons must signal together for EEG to pick them up, and the ocean comparison shows slow waves are big swells while fast waves are tiny ripples.",
+          "Clapping together illustrates synchronized neuronal firing, and the ocean analogy contrasts large slow waves that rock a ship with small fast ripples.",
+          "The festival example explains why EEG needs many neurons acting at once, and the ocean example explains how slow waves are large and fast waves are tiny."
         ],
         "require_both_parts": true,
         "key_concepts": [
           {
-            "label": "the idea of many neurons firing together",
+            "label": "the idea of many neurons acting together",
             "terms": [
-              "clap",
-              "audience",
               "together",
+              "same time",
+              "at once",
               "synchron",
               "collective",
-              "simultaneous"
+              "simultaneous",
+              "whole audience",
+              "many neuron"
             ]
           },
           {
@@ -346,7 +349,7 @@
           {
             "terms": [
               "ship up and down",
-              "water’s surface"
+              "water's surface"
             ],
             "note": "These describe the ocean scene without explicitly linking to wave speed."
           }
@@ -355,24 +358,24 @@
           "the exact number of people at the festival",
           "the specific image of a ship moving"
         ],
-        "confirm": "Exactly. The clapping analogy shows that EEG needs many neurons firing together, and the ocean analogy shows how slow waves are big and fast waves are tiny.",
-        "miss_explanation": "The passage uses a crowd clapping together to illustrate collective neuronal activity and ocean waves to contrast slow-large with fast-small brain waves."
+        "confirm": "Exactly. The clapping analogy shows that EEG needs many neurons firing together, and the ocean analogy shows how slow waves are large and fast waves are tiny.",
+        "miss_explanation": "The passage uses a crowd clapping together to show EEG requires synchronized activity from many neurons, and ocean waves to contrast large slow waves with small fast ripples."
       },
       "two_choices": {
-        "prompt": "Weigh these two readings — how do the analogies in the passage explain brain-wave activity?",
+        "prompt": "Weigh these two readings - how do the analogies in the passage clarify brain-wave concepts?",
         "options": [
           {
             "key": "A",
-            "text": "They show that EEG detects synchronized neuronal firing (the clapping crowd) and that slow waves are large, low-frequency motions while fast waves are small, high-frequency ripples (the ocean)."
+            "text": "The clapping crowd shows EEG needs many neurons firing together to detect a signal, while the ocean waves show slow waves are large motions and fast waves are small ripples."
           },
           {
             "key": "B",
-            "text": "They compare brain waves to traffic lights changing colors and to musical notes varying in pitch."
+            "text": "The clapping crowd shows EEG works best in noisy places like classrooms, while the ocean waves show fast brain waves are much larger and stronger than slow ones."
           }
         ],
         "correct_key": "A",
-        "why_right": "Option A matches the clapping-audience and ocean-wave analogies described in the passage.",
-        "why_wrong": "Option B introduces unrelated analogies that are not present in the text."
+        "why_right": "Option A accurately matches both the synchronized audience clapping in Part 1 and the slow-large versus fast-small wave comparison in Part 2.",
+        "why_wrong": "Option B misreads the festival analogy as being about noisy places and reverses the ocean comparison of slow and fast waves."
       }
     }
   ]
