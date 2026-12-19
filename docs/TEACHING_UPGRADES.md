@@ -6,28 +6,23 @@ Durable design note capturing the high-leverage teaching upgrades discussed for 
 
 ## Current Status & Resume Point (2026-12-19)
 
-- **Active Git Branch:** `feat/skill-polish-and-linter` (branched off `main`, ready to commit Workstream B)
-- **Chosen Build Order:** Option 1 — **Workstream B** (Content Polish + Linters — **COMPLETE & PROMOTED**) → **Workstream A** (Interactive Reading Workbench) → **Workstream C** (Pattern Debrief + Skill-Aware Routing + `/teacher` Triage).
-- **Completed (Workstream B — Promoted to `lessons/`):**
-  1. Added `$0` Stage 2 linters in `coach/schema.py`:
-     - `find_ungrounded_visual_refs` (catches missing-figure hallucinations like `"shown as triangles"` / `"Figure 2"`, allows passage-grounded visuals & rhetorical `"illustration"`).
-     - Skipped-part / unshown-clue check (catches `q1` skipping `part_1` or `target_clue` referencing an unshown earlier part).
-     - CLI skips non-lesson JSON files (e.g., `manifest.json`).
-  2. Built generalized selective polish tool `tools/polish_lessons.py` covering all 6 canonical skills with tailored editorial rubrics (`argument_evidence`, `inference`, `vocab`, `craft_and_perspective`, `main_idea`, `text_structure`), `--max-tokens 32768`, `--resume`, `--bands`, and automatic repair of pre-polish linter errors.
-  3. Live-tested 3 pilot lessons across `argument_evidence`, `vocab`, and `inference`, then fixed newly discovered coaching & rubric bugs before running full batches:
-     - **Fixed Try-2 miss drift & A/B spoiler (`coach/grader.py`):** Added `ATTEMPT_2_ADDENDUM` (`system_prompt_for_attempt`), `turn_mode` payload field, and deterministic `$0` post-guard (`_sanitize_attempt_2_miss_feedback`) so a failed Try 2 never copies `previous_coaching`, never asks an open-ended question or points to a nonexistent `"highlighted line below"`, and always directs the student to weigh Choice A vs. B.
-     - **Fixed Try-1 "Half-Question Trap" (`coach/grader.py`):** Added explicit `SYSTEM_PROMPT` guardrail requiring Try-1 nudges on `require_both_parts: true` misses to prompt for *both* required parts.
-     - **Expanded `$0` refusal handling (`coach/engine.py`):** Added `"idn"`, `"dunno"`, `"no idea"`, `"i have no idea"`, `"not sure"`, `"i'm not sure"`, `"im not sure"` to `REFUSAL_WORDS`.
-     - **Tuned `tools/polish_lessons.py` rubrics:** Complete yet tight `target_clue`s, balanced single-focus vs. two-part prompts, stronger Band-appropriate A/B distractors, and fair 1-clue crediting for `vocab`.
-  4. Ran full 18-lesson batches (`openrouter:google/gemini-4-hydrogen`) and promoted all **54/54** lessons into `lessons/` (`passage` and `meta` 100% byte-for-byte preserved):
-     - `argument_evidence`: **18/18 valid**, 81/90 items rewritten (`staging/argument_evidence_polish/REPORT.md`)
-     - `inference`: **18/18 valid**, 83/90 items rewritten (`staging/inference_polish/REPORT.md`) — repaired `inference_band_8_1_0105` and `inference_band_7_1_0104`
-     - `vocab`: **18/18 valid**, 86/90 items rewritten (`staging/vocab_polish/REPORT.md`) — repaired `vocab_band_4_2_0108`
-  5. Verified **114/114** catalog lessons pass `python -m coach.schema --strict-quality lessons` and **107/107** unit & FastAPI tests pass (`.venv/bin/python -m unittest discover -s tests -v`).
+- **Active Git Branch:** `feat/reading-workbench` (branched off `main` after merging Workstream B commit `6e004b5`)
+- **Chosen Build Order:** Option 1 — **Workstream B** (**MERGED TO `main`**) → **Workstream A** (**BUILT ON `feat/reading-workbench`, READY FOR LIVE BROWSER TEST**) → **Workstream C** (Pattern Debrief + Skill-Aware Routing + `/teacher` Triage).
+- **Completed (Workstream A — Interactive Reading Workbench & Lesson Grade):**
+  1. Added `$0` deterministic module `coach/workbench.py`: verbatim-preserving paragraph & sentence segmentation and multi-segment (`...`) `target_clue` matching (**570/570** catalog items & 100% of segments verified).
+  2. Extended `SessionState` and `LessonEngine` in `coach/engine.py` with:
+     - **Consistent Try-1 / Try-2 / Turn-3 workbench behavior across all bands (4–12):** 100% clean unmarked prose on Try 1 (optional personal bookmarks), immediate in-place auto-highlighting of single- and multi-segment `target_clue`s on Try 2 (unlocked composer, zero friction), and soft highlight during Turn-3 A/B weigh-in.
+     - **End-of-lesson Mastery & Effort Grade (`compute_lesson_grade`):** Deterministic 100-point score & letter grade (`20` Unaided / `16` Coached after genuine Try 1 / `12` Coached after Try-1 skip or copy-paste / `10` Miss caught on A/B / `5` Missed / `0` Double-skip no effort) plus compact per-item `item_diagnostics` (ready for Workstream C).
+  3. Fixed Try-2 cumulative-credit fairness and Replay Official strictness in `coach/grader.py` (never revoke Try-1 affirmed credit, honor plain-English paraphrases and `not_required`), live-verified against `xai:grok-4.20-0309-non-reasoning`.
+  4. Built Side-by-Side Reading Workbench & Teacher Check-In Grade Card in `web/static/student.html`, `web/static/styles.css`, and `web/static/student.js`: pinned verbatim passage pane on the left, clean chat feed in the center, compact progress rail on the right, and an end-of-lesson **Grade + 5-item Effort Strip + *"Call your teacher over now"*** check-in banner.
+  5. Added `tests/test_workbench.py` — full suite verified.
 
 ### Next Steps
-1. **Commit Workstream B** on `feat/skill-polish-and-linter` (and optionally polish `main_idea` / `text_structure` later if needed).
-2. **Start Workstream A (Interactive Reading Workbench):** Lock the band-tier split first — **3-tier** (`4–6` auto-highlight / `7–9` paragraph spotlight + Spot the Line / `10–12` full-section Spot the Line) vs. **2-tier** (`4–6` vs. `7–12`).
+1. **Live-test the Reading Workbench** across all 3 tiers (`Band 4–6`, `Band 7–9`, `Band 10–12` + a `vocab` lesson):
+   ```bash
+   .venv/bin/uvicorn web.app:app --host 127.0.0.1 --port 8001 --reload
+   ```
+2. **Commit & merge Workstream A**, then branch for **Workstream C** (End-of-Lesson Pattern Debrief, 6-Skill `CarryState` routing, and `/teacher` Class Triage).
 
 ---
 
@@ -56,19 +51,11 @@ Durable design note capturing the high-leverage teaching upgrades discussed for 
    - Render passage text into clickable sentence spans (while preserving verbatim human prose, paragraph breaks, and quotes intact).
    - Optional student-initiated personal highlight/bookmark on any sentence during `ATTEMPT_1` (never mandatory on Try 1 so strong unaided readers aren't slowed down).
 
-2. **Graduated Scaffolding Across Attempts *and* Bands (`coach/engine.py`, `web/app.py`, `student.js`):**
-   - **Try 1 (`ATTEMPT_1`) — All Bands:** Clean text, **no clue highlight**. Student answers directly.
-     - **Vocab UX exception (from pilot testing):** On `skill == "vocab"` items, lightly mark/underline **only the target vocabulary word itself** right from `ATTEMPT_1` (never the surrounding context clue) so students don't waste energy hunting for one word in a 400-word passage while still doing the full context-clue / "Spot the Line" thinking.
-   - **Try 2 (`ATTEMPT_2`) — Band-tiered support after Try-1 miss / `partial` / `true_off_target` / refusal:**
-     - **Bands 4–6 (Supported Spotlight):** Immediately highlight `target_clue` **in place** inside the pinned passage and scroll to it (instead of clipping it out of context into chat). Student reads it in context and answers in their own words.
-     - **Bands 7–9 (Paragraph Spotlight → 2-Click "Spot the Line"):** Spotlight/frame the paragraph containing `target_clue` and invite the student to click the proving sentence (`$0` deterministic check).
-       - Hit → locks highlighted in green and unlocks Try-2 text box.
-       - Miss twice (or click *"Show me the line"*) → smoothly reveals the exact `target_clue` highlight in place (prevents click-mining and preserves pacing).
-     - **Bands 10–12 (Full-Section Hunt → Progressive Narrow):** Same 2-click "Spot the Line" across all revealed text for `show_part`, with no paragraph spotlight on Click 1.
-       - Click 1 miss → narrows to the right paragraph (*"Closer — check paragraph N"*).
-       - Click 2 miss (or *"Show me the line"*) → reveals `target_clue` in place.
+2. **Consistent In-Place Scaffolding + Mastery & Effort Grade (`coach/engine.py`, `web/app.py`, `student.js`):**
+   - **Try 1 (`ATTEMPT_1`) — All Bands & All Skills:** 100% clean unmarked prose (no pre-highlighted clues or target words, so students read the passage without visual shortcuts and behavior stays consistent across bands). Optional personal sentence bookmarking remains available.
+   - **Try 2 (`ATTEMPT_2`) — All Bands:** Immediately auto-highlight `target_clue` (all single- or multi-segment `...` sentences) **in place** inside the pinned passage and scroll directly to it — composer stays unlocked (zero friction, zero band-to-band confusion).
    - **Turn 3 (`TWO_CHOICE`) — All Bands:** Keep `target_clue` softly highlighted in context inside the passage while weighing Choice A vs. B.
-   - **Optional upper-band synthesis mode (future enhancement):** On Bands 8–12 Q4/Q5 synthesis items, allow/prompt *"Pin 1–2 evidence sentences + explain the connection in your own words"* to physically separate citing from reasoning and reduce copy-pasting.
+   - **End-of-Lesson Grade & Teacher Check-In:** Display a 100-point Mastery & Effort Grade (`20` Unaided / `16` Coached after real Try 1 / `12` Coached after Try-1 skip or copy-paste / `10` A/B weigh-in / `5` Miss / `0` Double-skip), a 5-item effort glance strip, and a *"Call your teacher over now"* banner so teachers can verify effort in 2 seconds and Try-1 throwaway gaming is visibly reflected in the grade.
 
 3. **Multi-Segment `target_clue` Handling (`207/570` items use `...`):**
    - Split `target_clue` on `...` and match each verbatim segment to its containing sentence span(s) in the revealed passage.

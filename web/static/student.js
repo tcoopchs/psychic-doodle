@@ -14,6 +14,13 @@
   const turnPill = document.getElementById("turnPill");
   const skillChip = document.getElementById("skillChip");
   const launchErrorBanner = document.getElementById("launchErrorBanner");
+  const passageBody = document.getElementById("passageBody");
+  const passagePartCount = document.getElementById("passagePartCount");
+  const passageHint = document.getElementById("passageHint");
+  const clearBookmarksBtn = document.getElementById("clearBookmarksBtn");
+  const spotBanner = document.getElementById("spotBanner");
+  const spotBannerText = document.getElementById("spotBannerText");
+  const revealLineBtn = document.getElementById("revealLineBtn");
 
   let appConfig = { app_env: "dev", show_inspector: true, bands: [], skills: [] };
   let catalogLessons = [];
@@ -28,6 +35,12 @@
   let isLessonLocked = false;
   let activeQuestionNumber = null;
   let lastStudentMessageEl = null;
+  let currentPhase = "READY";
+  let currentWorkbench = null;
+  let personalBookmarks = new Set();
+  let prevRevealedPartKeys = new Set();
+  let lastWorkbenchFocusKey = "";
+  let spotPending = false;
 
   async function apiJson(url, options = {}) {
     const res = await fetch(url, {
@@ -560,20 +573,217 @@
       div.appendChild(ra);
     }
 
-    if (m.clue) {
-      const callout = document.createElement("div");
-      callout.className = "clue-callout";
-      const lbl = document.createElement("div");
-      lbl.className = "clue-label";
-      lbl.textContent = "Look back at this line";
-      const body = document.createElement("div");
-      body.textContent = "“" + m.clue + "”";
-      callout.appendChild(lbl);
-      callout.appendChild(body);
-      div.appendChild(callout);
-    }
     feed.appendChild(div);
     return div;
+  }
+
+  function scrollPassageToElement(el, offset = 20) {
+    if (!el || !passageBody) return;
+    const bodyRect = passageBody.getBoundingClientRect();
+    const elRect = el.getBoundingClientRect();
+    const targetTop = passageBody.scrollTop + (elRect.top - bodyRect.top) - offset;
+    passageBody.scrollTo({ top: Math.max(0, targetTop), behavior: "smooth" });
+  }
+
+  function updateBookmarkControls() {
+    const canBookmark = currentPhase === "ATTEMPT_1" && currentWorkbench && !currentWorkbench.spot_active && (currentWorkbench.parts || []).length > 0;
+    passageHint.classList.toggle("hidden", !canBookmark);
+    clearBookmarksBtn.classList.toggle("hidden", personalBookmarks.size === 0 || (currentWorkbench && currentWorkbench.spot_active));
+  }
+
+  function renderWorkbench(wb, phase) {
+    currentWorkbench = wb || null;
+    currentPhase = phase || "READY";
+    if (!wb || !Array.isArray(wb.parts) || wb.parts.length === 0) {
+      passagePartCount.textContent = "Ready";
+      spotBanner.classList.add("hidden");
+      revealLineBtn.classList.add("hidden");
+      passageBody.innerHTML = '<div class="passage-empty">Click <strong>Start Reading</strong> to open Part 1 of the passage.</div>';
+      updateBookmarkControls();
+      return;
+    }
+
+    const parts = wb.parts;
+    passagePartCount.textContent = `${parts.length} ${parts.length === 1 ? "part" : "parts"}`;
+
+    // Contextual Spot-the-Line / Evidence Banner
+    if (wb.banner) {
+      spotBannerText.textContent = wb.banner;
+      spotBanner.className = "spot-banner";
+      if (!wb.spot_active) {
+        if (wb.highlight_style === "found") spotBanner.classList.add("found");
+        else if (wb.highlight_style === "weigh_in") spotBanner.classList.add("weigh-in");
+        else if (wb.highlight_style === "clue") spotBanner.classList.add("clue");
+      }
+      spotBanner.classList.remove("hidden");
+      revealLineBtn.classList.toggle("hidden", !wb.spot_active);
+      revealLineBtn.disabled = spotPending;
+    } else {
+      spotBanner.classList.add("hidden");
+      revealLineBtn.classList.add("hidden");
+    }
+
+    const spotlightSet = new Set(wb.spotlight_paragraph_ids || []);
+    const highlightSet = new Set(wb.highlighted_sentence_ids || []);
+    const missedSet = new Set(wb.missed_sentence_ids || []);
+    const vocabMatchBySid = new Map();
+    if (wb.vocab_target && Array.isArray(wb.vocab_target.matches)) {
+      for (const m of wb.vocab_target.matches) {
+        if (!vocabMatchBySid.has(m.sid)) vocabMatchBySid.set(m.sid, m);
+      }
+    }
+
+    const newPartKeys = new Set();
+    for (const part of parts) {
+      if (!prevRevealedPartKeys.has(part.key)) {
+        newPartKeys.add(part.key);
+      }
+    }
+    prevRevealedPartKeys = new Set(parts.map((p) => p.key));
+
+    const canBookmark = phase === "ATTEMPT_1" && !wb.spot_active;
+    const isHunting = Boolean(wb.spot_active);
+
+    passageBody.innerHTML = "";
+    let firstHighlightEl = null;
+    let firstSpotlightEl = null;
+    let firstVocabEl = null;
+    let firstNewPartEl = null;
+
+    for (const part of parts) {
+      const partDiv = document.createElement("div");
+      const isNewPart = newPartKeys.has(part.key);
+      partDiv.className = "wb-part" + (isNewPart ? " is-new" : "");
+      partDiv.dataset.partKey = part.key;
+      if (isNewPart && !firstNewPartEl) firstNewPartEl = partDiv;
+
+      const head = document.createElement("div");
+      head.className = "wb-part-head";
+      const lbl = document.createElement("span");
+      lbl.className = "wb-part-label";
+      lbl.textContent = part.label;
+      head.appendChild(lbl);
+      if (isNewPart) {
+        const badge = document.createElement("span");
+        badge.className = "wb-new-badge";
+        badge.textContent = "New";
+        head.appendChild(badge);
+      }
+      partDiv.appendChild(head);
+
+      for (const para of part.paragraphs || []) {
+        const pEl = document.createElement("p");
+        const isSpot = spotlightSet.has(para.pid);
+        pEl.className = "wb-para" + (isSpot ? " spotlight" : "");
+        pEl.dataset.pid = para.pid;
+        if (isSpot && !firstSpotlightEl) firstSpotlightEl = pEl;
+
+        for (const sent of para.sentences || []) {
+          const span = document.createElement("span");
+          span.className = "wb-sent";
+          span.dataset.sid = sent.sid;
+
+          const isHighlighted = highlightSet.has(sent.sid);
+          const isMissed = missedSet.has(sent.sid);
+
+          if (isHighlighted) {
+            if (wb.highlight_style === "found") span.classList.add("clue-found");
+            else if (wb.highlight_style === "weigh_in") span.classList.add("clue-weigh-in");
+            else span.classList.add("clue-active");
+            if (!firstHighlightEl) firstHighlightEl = span;
+          } else if (isMissed) {
+            span.classList.add("spot-missed");
+          } else if (isHunting) {
+            span.classList.add("huntable");
+            span.setAttribute("role", "button");
+            span.setAttribute("tabindex", "0");
+          } else if (canBookmark) {
+            span.classList.add("bookmarkable");
+            if (personalBookmarks.has(sent.sid)) span.classList.add("bookmarked");
+          }
+
+          // Render exact verbatim text, optionally underlining ONLY the vocab target word on Try 1
+          const vmatch = vocabMatchBySid.get(sent.sid);
+          if (vmatch && vmatch.start >= 0 && vmatch.end <= sent.text.length && vmatch.start < vmatch.end) {
+            const before = sent.text.slice(0, vmatch.start);
+            const target = sent.text.slice(vmatch.start, vmatch.end);
+            const after = sent.text.slice(vmatch.end);
+            if (before) span.appendChild(document.createTextNode(before));
+            const mark = document.createElement("span");
+            mark.className = "vocab-target-word";
+            mark.textContent = target;
+            if (!firstVocabEl) firstVocabEl = mark;
+            span.appendChild(mark);
+            if (after) span.appendChild(document.createTextNode(after));
+          } else {
+            span.appendChild(document.createTextNode(sent.text));
+          }
+
+          if (isHunting && !isMissed) {
+            span.addEventListener("click", () => submitSpot({ sentenceId: sent.sid }));
+            span.addEventListener("keydown", (ev) => {
+              if (ev.key === "Enter" || ev.key === " ") {
+                ev.preventDefault();
+                submitSpot({ sentenceId: sent.sid });
+              }
+            });
+          } else if (canBookmark) {
+            span.addEventListener("click", () => {
+              if (personalBookmarks.has(sent.sid)) {
+                personalBookmarks.delete(sent.sid);
+                span.classList.remove("bookmarked");
+              } else {
+                personalBookmarks.add(sent.sid);
+                span.classList.add("bookmarked");
+              }
+              updateBookmarkControls();
+            });
+          }
+
+          pEl.appendChild(span);
+          if (sent.sep) {
+            pEl.appendChild(document.createTextNode(sent.sep));
+          }
+        }
+        partDiv.appendChild(pEl);
+      }
+      passageBody.appendChild(partDiv);
+    }
+
+    updateBookmarkControls();
+
+    // Smart auto-scroll inside the pinned passage pane only when the focus target changes
+    const focusKey = [
+      phase,
+      activeQuestionNumber || 0,
+      (wb.highlighted_sentence_ids || []).join(","),
+      (wb.spotlight_paragraph_ids || []).join(","),
+      wb.vocab_target ? wb.vocab_target.word : "",
+      [...newPartKeys].join(","),
+    ].join("|");
+
+    if (focusKey !== lastWorkbenchFocusKey) {
+      lastWorkbenchFocusKey = focusKey;
+      const scrollTarget = firstHighlightEl || firstSpotlightEl || firstVocabEl || firstNewPartEl;
+      if (scrollTarget) {
+        requestAnimationFrame(() => scrollPassageToElement(scrollTarget, 24));
+      }
+    }
+  }
+
+  function updateComposerState(data) {
+    const done = data.phase === "DONE" || data.phase === "STOPPED";
+    const spotLocked = Boolean(data.workbench && data.workbench.spot_active);
+    input.disabled = done || spotLocked;
+    sendBtn.disabled = done || spotLocked;
+    input.placeholder =
+      data.phase === "READY" ? "Type 'read' or click Start Reading..." :
+      spotLocked ? "Spot the proving sentence on the left (or click 'Show me the line') to unlock Try 2..." :
+      data.phase === "ATTEMPT_2" ? "Try again using the highlighted evidence in the passage..." :
+      data.phase === "TWO_CHOICE" ? "Click Choice A or B above (or type A / B)..." :
+      done ? "Lesson complete. Copy and save your exit ticket for tomorrow." :
+      "Type your answer...";
+    if (!done && !spotLocked) input.focus();
   }
 
   function renderBriefing(meta) {
@@ -622,19 +832,13 @@
   function renderItemView(view) {
     if (!view) return null;
     let anchorEl = null;
-    if (view.passage_text) {
-      const box = document.createElement("div");
-      box.className = "passage-box";
-      box.id = `question-anchor-${view.item_number}`;
-      anchorEl = box;
-      const lbl = document.createElement("div");
-      lbl.className = "passage-label";
-      lbl.textContent = view.passage_label;
-      const body = document.createElement("div");
-      body.textContent = view.passage_text;
-      box.appendChild(lbl);
-      box.appendChild(body);
-      feed.appendChild(box);
+    if (view.passage_label) {
+      const pill = document.createElement("div");
+      pill.className = "passage-unlocked-pill";
+      pill.id = `question-anchor-${view.item_number}`;
+      pill.textContent = `${view.passage_label} opened in the Reading Passage ←`;
+      anchorEl = pill;
+      feed.appendChild(pill);
     }
     const q = document.createElement("div");
     q.className = "question-box";
@@ -807,9 +1011,97 @@
     const box = document.createElement("div");
     box.className = "summary-box";
 
+    if (summary && summary.done === summary.total) {
+      const checkin = document.createElement("div");
+      checkin.className = "teacher-checkin-banner";
+      const strong = document.createElement("strong");
+      strong.textContent = "Call your teacher over now ";
+      checkin.appendChild(strong);
+      checkin.appendChild(
+        document.createTextNode("to review your grade, effort strip, and exit ticket for credit.")
+      );
+      box.appendChild(checkin);
+    }
+
     const heading = document.createElement("strong");
-    heading.textContent = "Lesson Summary & HMAC-Signed Exit Ticket";
+    heading.textContent = "Lesson Grade, Summary & HMAC-Signed Exit Ticket";
     box.appendChild(heading);
+
+    if (summary && summary.grade) {
+      const g = summary.grade;
+      const tierClass = g.percent >= 80 ? "grade-strong" : g.percent >= 70 ? "grade-mid" : "grade-low";
+
+      const gradeCard = document.createElement("div");
+      gradeCard.className = `grade-hero ${tierClass}`;
+
+      const badge = document.createElement("div");
+      badge.className = "grade-badge";
+      const letterEl = document.createElement("div");
+      letterEl.className = "grade-letter";
+      letterEl.textContent = g.letter;
+      const pctEl = document.createElement("div");
+      pctEl.className = "grade-percent";
+      pctEl.textContent = `${g.percent}%`;
+      badge.appendChild(letterEl);
+      badge.appendChild(pctEl);
+
+      const meta = document.createElement("div");
+      meta.className = "grade-meta";
+      const ptsLine = document.createElement("div");
+      ptsLine.className = "grade-pts";
+      ptsLine.textContent = `Assignment Score: ${g.points} / ${g.max_points} pts`;
+      meta.appendChild(ptsLine);
+
+      const subLine = document.createElement("div");
+      subLine.className = "grade-sub";
+      subLine.textContent = "Try 1 Unaided = 20 · Coached = 16 · Skipped Try 1 → Coached = 12 · Weigh-In = 10";
+      meta.appendChild(subLine);
+
+      const flags = [];
+      if (g.try1_skips > 0) {
+        flags.push(`Try-1 skips/blanks: ${g.try1_skips}`);
+      }
+      if (summary.yellow_cards > 0) {
+        flags.push(`Copy-paste warnings: ${summary.yellow_cards}`);
+      }
+      if (summary.challenges_used > 0) {
+        flags.push(`Replay challenges: ${summary.challenges_upheld || 0}/${summary.challenges_used} upheld`);
+      }
+      if (flags.length > 0) {
+        const flagRow = document.createElement("div");
+        flagRow.className = "grade-flags";
+        for (const f of flags) {
+          const pill = document.createElement("span");
+          pill.className = "flag-pill";
+          pill.textContent = f;
+          flagRow.appendChild(pill);
+        }
+        meta.appendChild(flagRow);
+      }
+
+      gradeCard.appendChild(badge);
+      gradeCard.appendChild(meta);
+      box.appendChild(gradeCard);
+
+      if (Array.isArray(g.items) && g.items.length > 0) {
+        const strip = document.createElement("div");
+        strip.className = "effort-strip";
+        for (const it of g.items) {
+          const chip = document.createElement("div");
+          chip.className = `effort-chip status-${it.status}`;
+          const top = document.createElement("div");
+          top.className = "effort-chip-top";
+          top.textContent = `Q${it.item} · ${it.points}/${it.max_points}`;
+          const lbl = document.createElement("div");
+          lbl.className = "effort-chip-lbl";
+          lbl.textContent = it.tag;
+          chip.appendChild(top);
+          chip.appendChild(lbl);
+          strip.appendChild(chip);
+        }
+        box.appendChild(strip);
+      }
+    }
 
     if (summary) {
       const grid = document.createElement("div");
@@ -834,22 +1126,6 @@
         grid.appendChild(tile);
       }
       box.appendChild(grid);
-      if (summary.yellow_cards > 0) {
-        const ycNote = document.createElement("div");
-        ycNote.style.fontSize = "0.82rem";
-        ycNote.style.color = "#854d0e";
-        ycNote.style.marginBottom = "8px";
-        ycNote.textContent = `Yellow cards issued for copy-pasting: ${summary.yellow_cards}`;
-        box.appendChild(ycNote);
-      }
-      if (summary.challenges_used > 0) {
-        const chNote = document.createElement("div");
-        chNote.style.fontSize = "0.82rem";
-        chNote.style.color = "#475569";
-        chNote.style.marginBottom = "8px";
-        chNote.textContent = `Replay challenges used: ${summary.challenges_used} (${summary.challenges_upheld || 0} upheld)`;
-        box.appendChild(chNote);
-      }
     }
 
     if (ticket) {
@@ -958,6 +1234,7 @@
       `Question ${data.progress.item_index} / ${data.progress.total_items}`;
     turnPill.textContent =
       data.phase === "ATTEMPT_1" ? "Try 1 of 2" :
+      (data.phase === "ATTEMPT_2" && data.workbench && data.workbench.spot_active) ? "Try 2 — Spot the Line" :
       data.phase === "ATTEMPT_2" ? "Try 2 of 2 (Coached)" :
       data.phase === "TWO_CHOICE" ? "Turn 3 of 3 (Weigh-In)" :
       "Max 3 turns / item";
@@ -1012,6 +1289,7 @@
     }
     const newItemEls = data.item_view ? renderItemView(data.item_view) : null;
     if (data.item_view) activeQuestionNumber = data.item_view.item_number;
+    renderWorkbench(data.workbench, data.phase);
     const choiceEl = data.two_choices_view ? renderTwoChoices(data.two_choices_view, data.challenge) : null;
     const summaryEl = (data.summary || data.ticket)
       ? renderSummaryAndTicket(data.summary, data.ticket, data.next_step)
@@ -1029,16 +1307,32 @@
       newItemEls,
     });
 
-    const done = data.phase === "DONE" || data.phase === "STOPPED";
-    input.disabled = done;
-    sendBtn.disabled = done;
-    input.placeholder =
-      data.phase === "READY" ? "Type 'read' or click Start Reading..." :
-      data.phase === "ATTEMPT_2" ? "Try again using the highlighted clue..." :
-      data.phase === "TWO_CHOICE" ? "Click Choice A or B above (or type A / B)..." :
-      done ? "Lesson complete. Copy and save your exit ticket for tomorrow." :
-      "Type your answer...";
-    if (!done) input.focus();
+    updateComposerState(data);
+  }
+
+  async function submitSpot({ sentenceId = null, reveal = false } = {}) {
+    if (spotPending || !stateToken) return;
+    spotPending = true;
+    revealLineBtn.disabled = true;
+    try {
+      const data = await apiJson("/api/spot", {
+        method: "POST",
+        body: JSON.stringify({
+          state_token: stateToken,
+          ...(sentenceId ? { sentence_id: sentenceId } : {}),
+          ...(reveal ? { reveal: true } : {}),
+        }),
+      });
+      stateToken = data.state_token;
+      renderWorkbench(data.workbench, data.phase);
+      updateHeader(data);
+      updateComposerState(data);
+    } catch (e) {
+      appendMessage({ kind: "miss", text: `Error checking sentence: ${e.message}` });
+    } finally {
+      spotPending = false;
+      revealLineBtn.disabled = false;
+    }
   }
 
   async function submitAnswer(rawValue, displayLabel = null) {
@@ -1096,6 +1390,11 @@
     feed.innerHTML = "";
     activeQuestionNumber = null;
     lastStudentMessageEl = null;
+    personalBookmarks = new Set();
+    prevRevealedPartKeys = new Set();
+    lastWorkbenchFocusKey = "";
+    currentWorkbench = null;
+    spotPending = false;
     guideDrawer.classList.remove("open");
     passageDrawer.classList.remove("open");
 
@@ -1162,6 +1461,12 @@
     passageDrawer.classList.toggle("open");
   });
   document.getElementById("passageCloseBtn").addEventListener("click", () => passageDrawer.classList.remove("open"));
+
+  revealLineBtn.addEventListener("click", () => submitSpot({ reveal: true }));
+  clearBookmarksBtn.addEventListener("click", () => {
+    personalBookmarks.clear();
+    if (currentWorkbench) renderWorkbench(currentWorkbench, currentPhase);
+  });
 
   document.getElementById("includeLegacyCheckbox").addEventListener("change", (e) => {
     includeLegacy = e.target.checked;

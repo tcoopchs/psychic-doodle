@@ -63,9 +63,13 @@ class TestLearnLMGraderConfig(unittest.TestCase):
         self.assertIn("without ever saying \"target clue\"", lower)
         # Multi-part Try-1 guardrail (prevents narrowing nudge to 1 half when both parts are required)
         self.assertIn("prompt for both required parts", lower)
+        # Plain-English comprehension & cumulative-credit fairness guardrails
+        self.assertIn("never revoke credit", lower)
+        self.assertIn("judge comprehension, not formal vocabulary", lower)
         # Stage-specific system prompt adds ATTEMPT_2_ADDENDUM only on attempt >= 2
         self.assertEqual(system_prompt_for_attempt(1), SYSTEM_PROMPT)
         self.assertIn(ATTEMPT_2_ADDENDUM, system_prompt_for_attempt(2))
+        self.assertIn("CUMULATIVE CREDIT FIRST", ATTEMPT_2_ADDENDUM)
 
     def test_attempt_2_miss_payload_and_post_guard_prevent_try1_drift(self):
         p1 = build_grading_payload(

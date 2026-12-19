@@ -612,6 +612,15 @@ def create_app(
         except (ValueError, KeyError) as exc:
             raise HTTPException(status_code=400, detail=str(exc)) from exc
 
+    def _sanitize_student_response(res: dict[str, Any]) -> dict[str, Any]:
+        """Strip internal inspector fields and hide raw clue quotes while Spot the Line is active."""
+        res.pop("inspector", None)
+        wb = res.get("workbench") or {}
+        if wb.get("spot_active"):
+            for m in res.get("messages") or []:
+                m.pop("clue", None)
+        return res
+
     @app.post("/api/start")
     async def start_lesson(request: Request):
         body = await _read_json(request)
@@ -650,8 +659,7 @@ def create_app(
             raise HTTPException(status_code=400, detail=str(exc)) from exc
 
         engine = LessonEngine(lesson, _current_grader(), rt.signer)
-        res = engine.start(carry=carry)
-        res.pop("inspector", None)
+        res = _sanitize_student_response(engine.start(carry=carry))
         res["lock_lesson"] = lock_lesson
         return res
 
@@ -672,7 +680,7 @@ def create_app(
 
         engine = LessonEngine(lesson, _current_grader(), rt.signer)
         res = await run_in_threadpool(engine.step, state_token, answer)
-        res.pop("inspector", None)
+        _sanitize_student_response(res)
 
         # Attach stateless progression outcome + one-click next lesson launch token upon completion
         if res.get("phase") == "DONE" and res.get("ticket"):
@@ -681,6 +689,30 @@ def create_app(
             except Exception:
                 res["next_step"] = None
         return res
+
+    @app.post("/api/spot")
+    async def spot_evidence(request: Request):
+        if not rt.rate_limiter.allow("step", _client_ip(request), limit=180, window_sec=60.0):
+            raise HTTPException(status_code=429, detail="Too many requests. Wait a few seconds and try again.")
+        body = await _read_json(request)
+        state_token = str(body.get("state_token", "")).strip()
+        sentence_id = body.get("sentence_id")
+        reveal = bool(body.get("reveal", False))
+        if not state_token:
+            raise HTTPException(status_code=400, detail="Missing state_token.")
+        try:
+            state = rt.signer.verify_state(state_token)
+            lesson = rt.catalog.get(state.lesson_id)
+        except (ValueError, KeyError) as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+        engine = LessonEngine(lesson, _current_grader(), rt.signer)
+        res = engine.spot_evidence(
+            state_token,
+            sentence_id=str(sentence_id) if sentence_id is not None else None,
+            reveal=reveal,
+        )
+        return _sanitize_student_response(res)
 
     @app.post("/api/challenge")
     async def challenge_call(request: Request):
@@ -699,7 +731,7 @@ def create_app(
 
         engine = LessonEngine(lesson, _current_grader(), rt.signer)
         res = await run_in_threadpool(engine.challenge, state_token, defense)
-        res.pop("inspector", None)
+        _sanitize_student_response(res)
 
         if res.get("phase") == "DONE" and res.get("ticket"):
             try:

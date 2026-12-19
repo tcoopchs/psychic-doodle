@@ -84,6 +84,26 @@
 
   <!-- Active Lesson Workspace -->
   <main id="layout" class="workspace hidden">
+    <section id="passagePanel" class="panel passage-panel" aria-label="Reading Passage">
+      <div class="passage-panel-head">
+        <div class="passage-head-left">
+          <span class="passage-head-title">Reading Passage</span>
+          <span id="passagePartCount" class="pill">Ready</span>
+        </div>
+        <div class="passage-head-actions">
+          <span id="passageHint" class="passage-hint">Click a line to bookmark</span>
+          <button id="clearBookmarksBtn" type="button" class="mini-btn hidden" title="Clear your personal sentence bookmarks">Clear marks</button>
+        </div>
+      </div>
+      <div id="spotBanner" class="spot-banner hidden" role="status" aria-live="polite">
+        <div id="spotBannerText" class="spot-banner-text"></div>
+        <button id="revealLineBtn" type="button" class="mini-btn spot-reveal-btn hidden">Show me the line</button>
+      </div>
+      <div id="passageBody" class="passage-body">
+        <div class="passage-empty">Click <strong>Start Reading</strong> to open Part 1 of the passage.</div>
+      </div>
+    </section>
+
     <section class="panel chat-panel">
       <div id="feed" class="feed"></div>
       <form id="composer" class="composer">

@@ -33,9 +33,126 @@ from typing import Any
 from .grader import ChallengeResult, GradeResult, SemanticGrader
 from .progression import DEFAULT_CARRY
 from .schema import resolve_skill_guide
+from .workbench import (
+    locate_clue_targets,
+    locate_vocab_target,
+    scaffolding_tier_for_grade,
+    segment_passage_parts,
+    strip_internal_fields,
+)
 
 
 ANCHOR_CODES = {"unaided": "u", "guided": "g", "miss": "x"}
+
+
+def letter_grade_for_percent(percent: int) -> str:
+    """Convert a 0-100 integer percentage into a standard school letter grade."""
+    p = max(0, min(100, int(percent)))
+    for cutoff, letter in (
+        (93, "A"),
+        (90, "A-"),
+        (87, "B+"),
+        (83, "B"),
+        (80, "B-"),
+        (77, "C+"),
+        (73, "C"),
+        (70, "C-"),
+        (67, "D+"),
+        (63, "D"),
+        (60, "D-"),
+    ):
+        if p >= cutoff:
+            return letter
+    return "F"
+
+
+_LOW_EFFORT_VERDICTS = {"refusal", "copy_paste", "off_task"}
+
+
+def compute_lesson_grade(
+    item_diagnostics: list[dict[str, Any]],
+    *,
+    total_items: int,
+    yellow_cards: int = 0,
+) -> dict[str, Any]:
+    """Compute a deterministic ($0) 100-point Mastery & Effort Grade for teacher check-in.
+
+    Per-item scoring (for standard 5-item lessons, 20 pts each):
+      - Unaided (Try 1):                                   20 / 20 (100%)
+      - Guided (Try 2) after genuine Try-1 attempt:        16 / 20 (80%)
+      - Guided (Try 2) after Try-1 skip/copy-paste:        12 / 20 (60%)
+      - Miss caught on Turn-3 A/B weigh-in:                10 / 20 (50%)
+      - Miss missed on Turn-3 A/B (genuine effort):         5 / 20 (25%)
+      - Miss missed on Turn-3 A/B (low effort both tries):  0 / 20 (0%)
+    """
+    n = max(1, int(total_items))
+    per_item_max = 100 // n if 100 % n == 0 else 20
+    max_points = per_item_max * n
+
+    breakdown: list[dict[str, Any]] = []
+    earned = 0
+    try1_skips = 0
+    low_effort_items = 0
+
+    for idx in range(n):
+        if idx < len(item_diagnostics):
+            d = item_diagnostics[idx]
+            outcome = str(d.get("outcome", "miss"))
+            a1 = str(d.get("a1", ""))
+            a2 = str(d.get("a2", ""))
+            wc = bool(d.get("wc", False))
+            a1_low = a1 in _LOW_EFFORT_VERDICTS
+            a2_low = a2 in _LOW_EFFORT_VERDICTS
+            if a1 in ("refusal", "off_task"):
+                try1_skips += 1
+            if a1_low:
+                low_effort_items += 1
+
+            if outcome == "unaided":
+                pts = per_item_max
+                tag, status = "Try 1 ✓", "unaided"
+            elif outcome == "guided":
+                if a1_low:
+                    pts = round(per_item_max * 0.60)
+                    tag = "Copy → Coached" if a1 == "copy_paste" else "Skip → Coached"
+                    status = "guided_low"
+                else:
+                    pts = round(per_item_max * 0.80)
+                    tag, status = "Coached", "guided"
+            else:
+                if wc:
+                    pts = round(per_item_max * 0.50)
+                    tag, status = "Miss (A/B ✓)", "miss_caught"
+                elif a1_low and a2_low:
+                    pts = 0
+                    tag, status = "No Effort", "miss_zero"
+                else:
+                    pts = round(per_item_max * 0.25)
+                    tag, status = "Missed", "miss"
+        else:
+            pts = 0
+            tag, status = "Incomplete", "incomplete"
+
+        earned += pts
+        breakdown.append({
+            "item": idx + 1,
+            "points": pts,
+            "max_points": per_item_max,
+            "tag": tag,
+            "status": status,
+        })
+
+    percent = round((earned / max_points) * 100) if max_points > 0 else 0
+    return {
+        "points": earned,
+        "max_points": max_points,
+        "percent": percent,
+        "letter": letter_grade_for_percent(percent),
+        "try1_skips": try1_skips,
+        "low_effort_items": low_effort_items,
+        "yellow_cards": int(yellow_cards),
+        "items": breakdown,
+    }
 
 
 def anchor_code(results: list[str]) -> str:
@@ -196,14 +313,21 @@ class SessionState:
     attempt_1_verdict: str = ""
     attempt_1_feedback: str = ""
     attempt_2_text: str = ""
+    attempt_2_verdict: str = ""
     attempt_2_feedback: str = ""
     two_choice_reminded: bool = False
     yellow_card_used: bool = False
     yellow_cards: int = 0
+    item_yellow_cards: int = 0
     off_task_count: int = 0
     challenges_used: int = 0
     challenges_upheld: int = 0
     challenge_used_on_item: bool = False
+    spot_status: str = ""  # "" | "hunting" | "found_1" | "found_2" | "revealed" | "auto_highlight"
+    spot_attempts: int = 0
+    spot_missed_ids: list[str] = field(default_factory=list)
+    spot_narrowed: bool = False
+    item_diagnostics: list[dict[str, Any]] = field(default_factory=list)
     results: list[str] = field(default_factory=list)  # "unaided" | "guided" | "miss"
     weigh_in_caught: int = 0
     weigh_in_items: list[int] = field(default_factory=list)  # 0-based indices caught on Turn 3
@@ -220,14 +344,21 @@ class SessionState:
             "attempt_1_verdict": self.attempt_1_verdict,
             "attempt_1_feedback": self.attempt_1_feedback,
             "attempt_2_text": self.attempt_2_text,
+            "attempt_2_verdict": self.attempt_2_verdict,
             "attempt_2_feedback": self.attempt_2_feedback,
             "two_choice_reminded": self.two_choice_reminded,
             "yellow_card_used": self.yellow_card_used,
             "yellow_cards": self.yellow_cards,
+            "item_yellow_cards": self.item_yellow_cards,
             "off_task_count": self.off_task_count,
             "challenges_used": self.challenges_used,
             "challenges_upheld": self.challenges_upheld,
             "challenge_used_on_item": self.challenge_used_on_item,
+            "spot_status": self.spot_status,
+            "spot_attempts": self.spot_attempts,
+            "spot_missed_ids": self.spot_missed_ids,
+            "spot_narrowed": self.spot_narrowed,
+            "item_diagnostics": self.item_diagnostics,
             "results": self.results,
             "weigh_in_caught": self.weigh_in_caught,
             "weigh_in_items": self.weigh_in_items,
@@ -242,10 +373,17 @@ class SessionState:
         payload.setdefault("off_task_count", 0)
         payload.setdefault("attempt_1_feedback", "")
         payload.setdefault("attempt_2_text", "")
+        payload.setdefault("attempt_2_verdict", "")
         payload.setdefault("attempt_2_feedback", "")
         payload.setdefault("challenges_used", 0)
         payload.setdefault("challenges_upheld", 0)
         payload.setdefault("challenge_used_on_item", False)
+        payload.setdefault("item_yellow_cards", 0)
+        payload.setdefault("spot_status", "")
+        payload.setdefault("spot_attempts", 0)
+        payload.setdefault("spot_missed_ids", [])
+        payload.setdefault("spot_narrowed", False)
+        payload.setdefault("item_diagnostics", [])
         return cls(**payload)
 
 
@@ -594,6 +732,7 @@ class LessonEngine:
           cannot stall the 3-turn cap by repeatedly pasting.
         """
         state.yellow_cards += 1
+        state.item_yellow_cards += 1
         debug = {
             "handler": handler,
             "used_llm": used_llm,
@@ -626,9 +765,10 @@ class LessonEngine:
             state.attempt_1_text = "(copied from passage)"
             state.attempt_1_verdict = "copy_paste"
             state.attempt_1_feedback = ""
+            self._init_attempt_2_spot(state)
             msg = (
                 "That's a second copy-paste on this question, so this counts as your first try. "
-                "Look at the highlighted line below and explain what it means in your own words — keep it short and natural."
+                "Use the passage evidence to explain the answer in your own words — keep it short and natural."
             )
             return self._response(
                 state=state,
@@ -643,11 +783,22 @@ class LessonEngine:
             )
 
         # Second copy-paste during Attempt 2 -> immediately record miss + Two-Choice weigh-in
+        state.attempt_2_verdict = "copy_paste"
         msg = (
             "That's another copy-paste from the passage, so we have to record this question as a miss. "
             "Weigh the two choices below so you still walk away with the reasoning."
         )
         return self._enter_two_choice(state, item, miss_message=msg, debug=debug)
+
+    def _scaffolding_tier(self) -> str:
+        return scaffolding_tier_for_grade(self.lesson["meta"].get("target_grade"))
+
+    def _init_attempt_2_spot(self, state: SessionState) -> None:
+        """Auto-highlight proving line(s) in place on Try 2 across all bands (consistent, zero friction)."""
+        state.spot_attempts = 0
+        state.spot_missed_ids = []
+        state.spot_status = "auto_highlight"
+        state.spot_narrowed = False
 
     def _advance_or_finish(
         self,
@@ -658,21 +809,58 @@ class LessonEngine:
     ) -> dict[str, Any]:
         if outcome is not None:
             state.results.append(outcome)
+
+        # Persist compact per-item diagnostic record (feeds Grade Card & Workstream C debrief/triage)
+        final_outcome = outcome if outcome is not None else (
+            state.results[state.item_index] if state.item_index < len(state.results) else "miss"
+        )
+        if final_outcome == "unaided":
+            a1_verdict = "correct"
+            a2_verdict = ""
+            spot_outcome = "unaided"
+        else:
+            a1_verdict = state.attempt_1_verdict or "miss"
+            a2_verdict = "correct" if final_outcome == "guided" else (state.attempt_2_verdict or "miss")
+            spot_outcome = (
+                state.spot_status
+                if state.spot_status in ("auto_highlight", "found_1", "found_2", "revealed")
+                else "skipped"
+            )
+        state.item_diagnostics.append({
+            "item": state.item_index + 1,
+            "outcome": final_outcome,
+            "a1": a1_verdict,
+            "a2": a2_verdict,
+            "spot": spot_outcome,
+            "wc": state.item_index in state.weigh_in_items,
+            "yc": state.item_yellow_cards,
+        })
+
         state.item_index += 1
         state.attempt_1_text = ""
         state.attempt_1_verdict = ""
         state.attempt_1_feedback = ""
         state.attempt_2_text = ""
+        state.attempt_2_verdict = ""
         state.attempt_2_feedback = ""
         state.two_choice_reminded = False
         state.yellow_card_used = False
+        state.item_yellow_cards = 0
         state.off_task_count = 0
         state.challenge_used_on_item = False
+        state.spot_status = ""
+        state.spot_attempts = 0
+        state.spot_missed_ids = []
+        state.spot_narrowed = False
 
         if state.item_index >= len(self.items):
             state.phase = "DONE"
             ticket = self.signer.sign_ticket(state, stopped=False)
-            messages.append({"role": "tutor", "kind": "ok", "text": "That wraps up the reading. Here is your summary and signed ticket."})
+            messages.append({
+                "role": "tutor",
+                "kind": "ok",
+                "text": "That wraps up the reading. Call your teacher over to review your grade and signed exit ticket for credit.",
+            })
             return self._response(state=state, messages=messages, ticket=ticket, debug=debug)
 
         state.phase = "ATTEMPT_1"
@@ -713,19 +901,21 @@ class LessonEngine:
             state.attempt_1_text = ""
             state.attempt_1_verdict = "off_task"
             state.attempt_1_feedback = ""
+            self._init_attempt_2_spot(state)
             return self._response(
                 state=state,
                 messages=[{
                     "role": "tutor",
                     "kind": "redirect",
                     "badge": "Try 1 Used — Back to the Reading",
-                    "text": f"{redirect_text} Since we've had several off-task messages, this counts as your first try — use the highlighted line below to answer.",
+                    "text": f"{redirect_text} Since we've had several off-task messages, this counts as your first try — check the passage evidence and answer.",
                     "reanchor": item["prompt"],
                     "clue": item["target_clue"],
                 }],
                 debug=debug,
             )
 
+        state.attempt_2_verdict = "off_task"
         miss_msg = (
             f"{redirect_text} Since we've stayed off-task on your second try, we'll record this one as a miss — "
             "pick Choice A or B below so we can keep moving."
@@ -753,6 +943,7 @@ class LessonEngine:
             state.attempt_1_text = ""
             state.attempt_1_verdict = "side_question"
             state.attempt_1_feedback = ""
+            self._init_attempt_2_spot(state)
             return self._response(
                 state=state,
                 messages=[{
@@ -768,6 +959,7 @@ class LessonEngine:
 
         # On Try 2, answer their honest question directly in the sandboxed aside,
         # then close the 2-attempt open window cleanly into Turn 3 (Two-Choice weigh-in).
+        state.attempt_2_verdict = "side_question"
         state.results.append("miss")
         state.phase = "TWO_CHOICE"
         state.two_choice_reminded = False
@@ -818,15 +1010,16 @@ class LessonEngine:
         passage_excerpt: str,
         student_text: str,
     ) -> dict[str, Any]:
-        # Fast deterministic refusal/blank check ($0) -> Coaching Nudge 1 with target clue
+        # Fast deterministic refusal/blank check ($0) -> Coaching Nudge 1 with in-place highlight
         if is_refusal(student_text):
             state.phase = "ATTEMPT_2"
             state.attempt_1_text = student_text
-            state.attempt_1_verdict = "miss"
+            state.attempt_1_verdict = "refusal"
             state.attempt_1_feedback = ""
+            self._init_attempt_2_spot(state)
             nudge = (
                 "No problem — let's zero in on one part of the text together. "
-                "Re-read the line highlighted below and give it a try in your own words."
+                "Re-read the highlighted line in the passage and give it a try in your own words."
             )
             return self._response(
                 state=state,
@@ -911,6 +1104,7 @@ class LessonEngine:
         state.attempt_1_text = student_text
         state.attempt_1_verdict = res.verdict
         state.attempt_1_feedback = res.student_feedback
+        self._init_attempt_2_spot(state)
         return self._response(
             state=state,
             messages=[{
@@ -932,6 +1126,7 @@ class LessonEngine:
     ) -> dict[str, Any]:
         # Fast deterministic refusal/blank check ($0) -> record miss & move to Two-Choice
         if is_refusal(student_text):
+            state.attempt_2_verdict = "refusal"
             msg = (
                 "We'll record this one as a miss since we didn't get a second try in. "
                 "Before we move on, weigh these two choices to see how the text clue connects to the question."
@@ -1021,6 +1216,7 @@ class LessonEngine:
         if "miss" not in miss_msg.lower():
             miss_msg = f"Recorded as a miss — {miss_msg}"
         state.attempt_2_text = student_text
+        state.attempt_2_verdict = res.verdict
         state.attempt_2_feedback = miss_msg
         return self._enter_two_choice(state, item, miss_message=miss_msg, debug=debug)
 
@@ -1339,6 +1535,223 @@ class LessonEngine:
             debug=debug,
         )
 
+    def spot_evidence(
+        self,
+        state_token: str,
+        *,
+        sentence_id: str | None = None,
+        reveal: bool = False,
+    ) -> dict[str, Any]:
+        """Deterministic $0 handler for 2-click 'Spot the Line' evidence finding on Try 2.
+
+        - Bands 7-9: Paragraph spotlight is active immediately; student gets 2 clicks or 'Show me the line'.
+        - Bands 10-12: Full revealed passage on Click 1; Click 1 miss narrows to the target paragraph;
+          Click 2 miss (or 'Show me the line') reveals the exact target_clue in place.
+        - Multi-segment (`...`) clues: hitting ANY segment succeeds and highlights companion segments too.
+        """
+        state = self.signer.verify_state(state_token)
+        if state.phase != "ATTEMPT_2" or state.spot_status != "hunting" or state.item_index >= len(self.items):
+            return self._response(
+                state=state,
+                messages=[],
+                debug={"handler": "deterministic:spot_noop", "used_llm": False},
+            )
+
+        item = self.items[state.item_index]
+        structured = segment_passage_parts(self._revealed_passages(state))
+        clue_targets = locate_clue_targets(item["target_clue"], structured)
+        valid_sids = {
+            sent["sid"]
+            for part in structured
+            for para in part["paragraphs"]
+            for sent in para["sentences"]
+        }
+
+        if reveal:
+            state.spot_status = "revealed"
+            state.spot_narrowed = True
+            fb = "Highlighted the proving line in the passage — read it in context and answer in your own words."
+            return self._response(
+                state=state,
+                messages=[],
+                spot_feedback=fb,
+                debug={
+                    "handler": "deterministic:spot_reveal",
+                    "used_llm": False,
+                    "spot_status": state.spot_status,
+                },
+            )
+
+        sid = (sentence_id or "").strip()
+        if not sid or sid not in valid_sids:
+            return self._response(
+                state=state,
+                messages=[],
+                spot_feedback="Click a sentence directly inside the passage to check it.",
+                debug={"handler": "deterministic:spot_invalid_sid", "used_llm": False},
+            )
+
+        if sid in state.spot_missed_ids:
+            return self._response(
+                state=state,
+                messages=[],
+                spot_feedback="You already checked that sentence — try a different line, or click 'Show me the line'.",
+                debug={"handler": "deterministic:spot_duplicate_miss", "used_llm": False},
+            )
+
+        if sid in clue_targets["sentence_ids"]:
+            state.spot_attempts += 1
+            state.spot_status = "found_1" if state.spot_attempts == 1 else "found_2"
+            state.spot_narrowed = True
+            if clue_targets["segment_count"] > 1:
+                fb = (
+                    "Good eye — you found the evidence! Notice how it connects to the companion highlighted line too. "
+                    "Now answer in your own words."
+                )
+            else:
+                fb = "Good eye — you spotted the proving line! Now answer in your own words."
+            return self._response(
+                state=state,
+                messages=[],
+                spot_feedback=fb,
+                debug={
+                    "handler": "deterministic:spot_hit",
+                    "used_llm": False,
+                    "spot_status": state.spot_status,
+                    "spot_attempts": state.spot_attempts,
+                },
+            )
+
+        # Missed click
+        state.spot_attempts += 1
+        state.spot_missed_ids.append(sid)
+        if state.spot_attempts >= 2:
+            state.spot_status = "revealed"
+            state.spot_narrowed = True
+            fb = "Close — I've highlighted the proving line in the passage for you. Read it in context and give Try 2 your best shot."
+            return self._response(
+                state=state,
+                messages=[],
+                spot_feedback=fb,
+                debug={
+                    "handler": "deterministic:spot_miss_reveal",
+                    "used_llm": False,
+                    "spot_status": state.spot_status,
+                    "spot_attempts": state.spot_attempts,
+                },
+            )
+
+        was_narrowed = state.spot_narrowed
+        state.spot_narrowed = True
+        para_hint = self._format_paragraph_hint(structured, clue_targets["paragraph_ids"])
+        if not was_narrowed and para_hint:
+            fb = f"Closer — check {para_hint} (spotlighted in blue). 1 click left, or click 'Show me the line'."
+        else:
+            fb = "Not quite that sentence — try one more line inside the spotlighted paragraph, or click 'Show me the line'."
+        return self._response(
+            state=state,
+            messages=[],
+            spot_feedback=fb,
+            debug={
+                "handler": "deterministic:spot_miss_narrow",
+                "used_llm": False,
+                "spot_status": state.spot_status,
+                "spot_attempts": state.spot_attempts,
+                "spot_narrowed": state.spot_narrowed,
+            },
+        )
+
+    @staticmethod
+    def _format_paragraph_hint(structured: list[dict[str, Any]], paragraph_ids: list[str]) -> str:
+        if not paragraph_ids:
+            return ""
+        pid_set = set(paragraph_ids)
+        labels: list[str] = []
+        multi_part = len(structured) > 1
+        for part in structured:
+            for para in part["paragraphs"]:
+                if para["pid"] in pid_set:
+                    if multi_part:
+                        labels.append(f"{part['label']}, Paragraph {para['index']}")
+                    else:
+                        labels.append(f"Paragraph {para['index']}")
+        if not labels:
+            return ""
+        if len(labels) == 1:
+            return labels[0]
+        return f"{labels[0]} and {labels[1]}"
+
+    def _build_workbench_view(
+        self,
+        state: SessionState,
+        *,
+        spot_feedback: str | None = None,
+    ) -> dict[str, Any]:
+        """Build the stateless Reading Workbench view (zero spoilers on unread parts or unspotted clues)."""
+        revealed = self._revealed_passages(state)
+        structured = segment_passage_parts(revealed)
+        tier = self._scaffolding_tier()
+        active_phase = state.prev_phase_before_stop if state.phase == "STOP_CONFIRM" else state.phase
+        has_active_item = active_phase in ("ATTEMPT_1", "ATTEMPT_2", "TWO_CHOICE") and state.item_index < len(self.items)
+        item = self.items[state.item_index] if has_active_item else None
+
+        spot_active = bool(has_active_item and active_phase == "ATTEMPT_2" and state.spot_status == "hunting")
+        highlighted_sids: list[str] = []
+        spotlight_pids: list[str] = []
+        highlight_style = ""
+        vocab_target: dict[str, Any] | None = None
+        banner = spot_feedback or ""
+
+        if item is not None:
+            if active_phase == "ATTEMPT_1":
+                # Keep Try 1 100% clean unmarked prose across all skills and bands
+                # so students read the passage without visual shortcuts.
+                pass
+            elif active_phase == "ATTEMPT_2":
+                clue_targets = locate_clue_targets(item["target_clue"], structured)
+                if spot_active:
+                    if state.spot_narrowed:
+                        spotlight_pids = list(clue_targets["paragraph_ids"])
+                    if not banner:
+                        clicks_left = max(0, 2 - state.spot_attempts)
+                        clicks_word = "try" if clicks_left == 1 else "tries"
+                        if state.spot_narrowed:
+                            banner = f"Spot the Line — Click the proving sentence in the spotlighted paragraph ({clicks_left} {clicks_word} left)."
+                        else:
+                            banner = f"Spot the Line — Click the sentence in the passage that proves the answer ({clicks_left} {clicks_word} left)."
+                else:
+                    highlighted_sids = list(clue_targets["sentence_ids"])
+                    highlight_style = "found" if state.spot_status in ("found_1", "found_2") else "clue"
+                    if not banner:
+                        if state.spot_status == "auto_highlight":
+                            banner = "Key evidence highlighted in context — re-read it and answer in your own words."
+                        elif state.spot_status in ("found_1", "found_2"):
+                            banner = "Evidence found — now explain the answer in your own words."
+                        elif state.spot_status == "revealed":
+                            banner = "Proving line highlighted — read it in context and answer in your own words."
+            elif active_phase == "TWO_CHOICE":
+                clue_targets = locate_clue_targets(item["target_clue"], structured)
+                highlighted_sids = list(clue_targets["sentence_ids"])
+                highlight_style = "weigh_in"
+                if not banner:
+                    banner = "Compare the highlighted passage evidence against Choice A and Choice B."
+
+        return {
+            "tier": tier,
+            "active_part_key": item["show_part"] if item is not None else None,
+            "spot_active": spot_active,
+            "spot_status": state.spot_status,
+            "spot_clicks_remaining": max(0, 2 - state.spot_attempts) if spot_active else 0,
+            "spot_narrowed": bool(state.spot_narrowed) if spot_active else False,
+            "spotlight_paragraph_ids": spotlight_pids,
+            "highlighted_sentence_ids": highlighted_sids,
+            "highlight_style": highlight_style,
+            "missed_sentence_ids": list(state.spot_missed_ids) if active_phase == "ATTEMPT_2" else [],
+            "vocab_target": vocab_target,
+            "banner": banner,
+            "parts": strip_internal_fields(structured),
+        }
+
     def _response(
         self,
         state: SessionState,
@@ -1347,12 +1760,18 @@ class LessonEngine:
         two_choices_view: dict[str, Any] | None = None,
         ticket: str | None = None,
         debug: dict[str, Any] | None = None,
+        spot_feedback: str | None = None,
     ) -> dict[str, Any]:
         u = sum(1 for r in state.results if r == "unaided")
         g = sum(1 for r in state.results if r == "guided")
         x = sum(1 for r in state.results if r == "miss")
         summary = None
         if state.phase in ("DONE", "STOPPED"):
+            grade = compute_lesson_grade(
+                state.item_diagnostics,
+                total_items=len(self.items),
+                yellow_cards=state.yellow_cards,
+            )
             summary = {
                 "done": len(state.results),
                 "total": len(self.items),
@@ -1363,6 +1782,8 @@ class LessonEngine:
                 "yellow_cards": state.yellow_cards,
                 "challenges_used": state.challenges_used,
                 "challenges_upheld": state.challenges_upheld,
+                "item_diagnostics": list(state.item_diagnostics),
+                "grade": grade,
             }
         return {
             "state_token": self.signer.sign_state(state),
@@ -1380,6 +1801,7 @@ class LessonEngine:
             },
             "skill_guide": resolve_skill_guide(self.lesson),
             "revealed_passages": self._revealed_passages(state),
+            "workbench": self._build_workbench_view(state, spot_feedback=spot_feedback),
             "progress": {
                 "item_index": min(state.item_index + 1, len(self.items)),
                 "total_items": len(self.items),
@@ -1396,6 +1818,7 @@ class LessonEngine:
                 "phase": state.phase,
                 "turn": self._turn_number(state.phase),
                 "results": state.results,
+                "item_diagnostics": list(state.item_diagnostics),
                 "counts": {
                     "done": len(state.results),
                     "u": u,
