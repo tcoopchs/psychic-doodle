@@ -5,6 +5,19 @@
   const loginError = document.getElementById("loginError");
 
   let catalogData = null;
+  let lastDecodedResults = [];
+  let lastTriage = null;
+  let activeTriageFilter = "all";
+  let activeSkillFilter = "";
+
+  const SKILL_SHORT_LABELS = {
+    vocab: "Vocab",
+    main_idea: "Main Idea",
+    inference: "Inference",
+    text_structure: "Structure",
+    argument_evidence: "Arg/Evid",
+    craft_and_perspective: "Craft",
+  };
 
   async function apiJson(url, options = {}) {
     const res = await fetch(url, {
@@ -134,6 +147,28 @@
         "Missing timestamp";
       tsLine.textContent = `Completed: ${when} · Status: ${statusText}`;
       card.appendChild(tsLine);
+    }
+
+    if (prog.skill_health && prog.skill_health.vector && prog.skill_health.vector !== "------") {
+      const shWrap = document.createElement("div");
+      shWrap.className = "skill-health-strip";
+      const shLbl = document.createElement("span");
+      shLbl.className = "muted";
+      shLbl.style.fontSize = "0.78rem";
+      shLbl.textContent = "Band Skill Health:";
+      shWrap.appendChild(shLbl);
+      const order = prog.skill_health.order || Object.keys(SKILL_SHORT_LABELS);
+      const bySk = prog.skill_health.by_skill || {};
+      for (const sk of order) {
+        const st = bySk[sk] || "-";
+        const badge = document.createElement("span");
+        badge.className = `skill-health-pill state-${st === "-" ? "unseen" : st}`;
+        const icon = st === "1" ? "✓" : st === "0" ? "!" : st === "m" ? "~" : "·";
+        badge.textContent = `${SKILL_SHORT_LABELS[sk] || sk} ${icon}`;
+        badge.title = `${sk}: ${st === "1" ? "Cleared" : st === "m" ? "Instructional" : st === "0" ? "Frustration" : "Unseen"}`;
+        shWrap.appendChild(badge);
+      }
+      card.appendChild(shWrap);
     }
 
     if (prog.flag_details && prog.flag_details.length > 0) {
@@ -365,20 +400,214 @@
     loginCard.classList.remove("hidden");
   });
 
+  function matchesTriageFilter(item, filterKey, skillKey) {
+    if (!item.valid) return filterKey === "all" && !skillKey;
+    if (skillKey && (item.completed_lesson.skill || "") !== skillKey) return false;
+    if (filterKey === "all") return true;
+    const prog = item.progression;
+    const acc = item.accounting;
+    const flags = prog.flags || [];
+    if (filterKey === "held") return Boolean(prog.held);
+    if (filterKey === "frustration") return prog.bucket === "0";
+    if (filterKey === "clear") return prog.bucket === "1";
+    if (filterKey === "writing_gap") {
+      return flags.includes("recognition_vs_writing_gap") || (acc.x >= 2 && acc.wc >= 2);
+    }
+    if (filterKey === "copy_paste") {
+      return flags.includes("copy_paste_habit") || acc.yc >= 2;
+    }
+    if (filterKey === "bottleneck") {
+      return flags.some((f) => f.startsWith("skill_bottleneck:"));
+    }
+    return true;
+  }
+
+  function renderFilteredDecodedList() {
+    const box = document.getElementById("decodeResults");
+    box.innerHTML = "";
+    const shown = lastDecodedResults.filter((it) => matchesTriageFilter(it, activeTriageFilter, activeSkillFilter));
+    if (shown.length === 0) {
+      const empty = document.createElement("div");
+      empty.className = "muted";
+      empty.textContent = "No decoded tickets match this filter.";
+      box.appendChild(empty);
+      return;
+    }
+    for (const item of shown) {
+      box.appendChild(renderDecodedTicket(item));
+    }
+  }
+
+  function renderTriageFilterBar(triage) {
+    const bar = document.getElementById("decodeFilterBar");
+    bar.innerHTML = "";
+    if (!triage || triage.valid_count === 0) {
+      bar.classList.add("hidden");
+      return;
+    }
+    bar.classList.remove("hidden");
+    const fc = triage.filter_counts || {};
+    const chips = [
+      ["all", `All (${fc.all || 0})`],
+      ["held", `Held (${fc.held || 0})`],
+      ["frustration", `Frustration (${fc.frustration || 0})`],
+      ["writing_gap", `Writing Gap (${fc.writing_gap || 0})`],
+      ["copy_paste", `Copy-Paste (${fc.copy_paste || 0})`],
+      ["bottleneck", `Skill Bottleneck (${fc.bottleneck || 0})`],
+      ["clear", `Clear (${fc.clear || 0})`],
+    ];
+    for (const [key, label] of chips) {
+      if (key !== "all" && (fc[key] || 0) === 0 && activeTriageFilter !== key) continue;
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip-btn" + (activeTriageFilter === key && !activeSkillFilter ? " active" : "");
+      btn.textContent = label;
+      btn.addEventListener("click", () => {
+        activeTriageFilter = key;
+        activeSkillFilter = "";
+        renderTriageFilterBar(triage);
+        renderFilteredDecodedList();
+      });
+      bar.appendChild(btn);
+    }
+    if (activeSkillFilter) {
+      const clearSk = document.createElement("button");
+      clearSk.type = "button";
+      clearSk.className = "chip-btn active";
+      clearSk.textContent = `Skill: ${SKILL_SHORT_LABELS[activeSkillFilter] || activeSkillFilter} ✕`;
+      clearSk.addEventListener("click", () => {
+        activeSkillFilter = "";
+        renderTriageFilterBar(triage);
+        renderFilteredDecodedList();
+      });
+      bar.appendChild(clearSk);
+    }
+  }
+
+  function renderTriageSummary(triage) {
+    const wrap = document.getElementById("triageSummary");
+    wrap.innerHTML = "";
+    if (!triage || triage.valid_count === 0) {
+      wrap.classList.add("hidden");
+      return;
+    }
+    wrap.classList.remove("hidden");
+
+    const card = document.createElement("div");
+    card.className = "triage-card";
+
+    const head = document.createElement("div");
+    head.className = "triage-head";
+    const hTitle = document.createElement("strong");
+    hTitle.textContent = `5-Second Class Triage (${triage.valid_count} valid${triage.invalid_count ? `, ${triage.invalid_count} invalid` : ""})`;
+    head.appendChild(hTitle);
+    card.appendChild(head);
+
+    if (triage.mini_lesson_hint) {
+      const hint = document.createElement("div");
+      hint.className = "triage-hint";
+      hint.textContent = triage.mini_lesson_hint;
+      card.appendChild(hint);
+    }
+
+    const kpis = document.createElement("div");
+    kpis.className = "triage-kpis";
+    const b = triage.buckets || {};
+    const d = triage.decisions || {};
+    const tiles = [
+      [b["1"] || 0, "Clear (4–5u)", "ok"],
+      [b["m"] || 0, "Instructional", "mid"],
+      [b["0"] || 0, "Frustration", "miss"],
+      [d.HOLD || 0, "Teacher Holds", "warn"],
+      [d.UP || 0, "Moving Up", "ok"],
+    ];
+    for (const [val, lbl, cls] of tiles) {
+      const tile = document.createElement("div");
+      tile.className = `stat-tile triage-tile-${cls}`;
+      const num = document.createElement("div");
+      num.className = "stat-num";
+      num.textContent = String(val);
+      const text = document.createElement("div");
+      text.className = "stat-lbl";
+      text.textContent = lbl;
+      tile.appendChild(num);
+      tile.appendChild(text);
+      kpis.appendChild(tile);
+    }
+    card.appendChild(kpis);
+
+    if (Array.isArray(triage.by_skill) && triage.by_skill.length > 0) {
+      const tblWrap = document.createElement("div");
+      tblWrap.className = "table-wrap";
+      const tbl = document.createElement("table");
+      tbl.innerHTML =
+        "<thead><tr><th>Skill (click to filter)</th><th>Tickets</th><th>Clear</th><th>Instructional</th><th>Frustration</th><th>Avg Try-1 Unaided</th></tr></thead>";
+      const tbody = document.createElement("tbody");
+      for (const row of triage.by_skill) {
+        const tr = document.createElement("tr");
+        tr.className = "triage-skill-row";
+        tr.style.cursor = "pointer";
+        tr.addEventListener("click", () => {
+          activeSkillFilter = activeSkillFilter === row.skill ? "" : row.skill;
+          activeTriageFilter = "all";
+          renderTriageFilterBar(triage);
+          renderFilteredDecodedList();
+        });
+        for (const cellText of [
+          row.skill_name,
+          String(row.total),
+          String(row.clear),
+          String(row.instructional),
+          String(row.frustration),
+          `${row.avg_unaided} / 5`,
+        ]) {
+          const td = document.createElement("td");
+          td.textContent = cellText;
+          tr.appendChild(td);
+        }
+        tbody.appendChild(tr);
+      }
+      tbl.appendChild(tbody);
+      tblWrap.appendChild(tbl);
+      card.appendChild(tblWrap);
+    }
+
+    if (Array.isArray(triage.flag_counts) && triage.flag_counts.length > 0) {
+      const fRow = document.createElement("div");
+      fRow.style.marginTop = "10px";
+      for (const fc of triage.flag_counts) {
+        const pill = document.createElement("span");
+        pill.className = "flag-pill";
+        pill.title = fc.description;
+        pill.textContent = `${fc.code} (${fc.count})`;
+        fRow.appendChild(pill);
+      }
+      card.appendChild(fRow);
+    }
+
+    wrap.appendChild(card);
+  }
+
   document.getElementById("decodeForm").addEventListener("submit", async (e) => {
     e.preventDefault();
     const raw = document.getElementById("decodeInput").value.trim();
     const box = document.getElementById("decodeResults");
     box.innerHTML = "";
+    document.getElementById("triageSummary").classList.add("hidden");
+    document.getElementById("decodeFilterBar").classList.add("hidden");
     if (!raw) return;
     try {
       const data = await apiJson("/api/teacher/decode", {
         method: "POST",
         body: JSON.stringify({ ticket: raw }),
       });
-      for (const item of data.results || []) {
-        box.appendChild(renderDecodedTicket(item));
-      }
+      lastDecodedResults = data.results || [];
+      lastTriage = data.triage || null;
+      activeTriageFilter = "all";
+      activeSkillFilter = "";
+      renderTriageSummary(lastTriage);
+      renderTriageFilterBar(lastTriage);
+      renderFilteredDecodedList();
     } catch (err) {
       box.textContent = `Error: ${err.message}`;
     }

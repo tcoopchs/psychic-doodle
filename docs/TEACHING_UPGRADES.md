@@ -4,25 +4,23 @@ Durable design note capturing the high-leverage teaching upgrades discussed for 
 
 ---
 
-## Current Status & Resume Point (2026-12-19)
+## Current Status (2026-12-26)
 
-- **Active Git Branch:** `feat/reading-workbench` (branched off `main` after merging Workstream B commit `6e004b5`)
-- **Chosen Build Order:** Option 1 — **Workstream B** (**MERGED TO `main`**) → **Workstream A** (**BUILT ON `feat/reading-workbench`, READY FOR LIVE BROWSER TEST**) → **Workstream C** (Pattern Debrief + Skill-Aware Routing + `/teacher` Triage).
-- **Completed (Workstream A — Interactive Reading Workbench & Lesson Grade):**
-  1. Added `$0` deterministic module `coach/workbench.py`: verbatim-preserving paragraph & sentence segmentation and multi-segment (`...`) `target_clue` matching (**570/570** catalog items & 100% of segments verified).
-  2. Extended `SessionState` and `LessonEngine` in `coach/engine.py` with:
-     - **Consistent Try-1 / Try-2 / Turn-3 workbench behavior across all bands (4–12):** 100% clean unmarked prose on Try 1 (optional personal bookmarks), immediate in-place auto-highlighting of single- and multi-segment `target_clue`s on Try 2 (unlocked composer, zero friction), and soft highlight during Turn-3 A/B weigh-in.
-     - **End-of-lesson Mastery & Effort Grade (`compute_lesson_grade`):** Deterministic 100-point score & letter grade (`20` Unaided / `16` Coached after genuine Try 1 / `12` Coached after Try-1 skip or copy-paste / `10` Miss caught on A/B / `5` Missed / `0` Double-skip no effort) plus compact per-item `item_diagnostics` (ready for Workstream C).
-  3. Fixed Try-2 cumulative-credit fairness and Replay Official strictness in `coach/grader.py` (never revoke Try-1 affirmed credit, honor plain-English paraphrases and `not_required`), live-verified against `xai:grok-4.20-0309-non-reasoning`.
-  4. Built Side-by-Side Reading Workbench & Teacher Check-In Grade Card in `web/static/student.html`, `web/static/styles.css`, and `web/static/student.js`: pinned verbatim passage pane on the left, clean chat feed in the center, compact progress rail on the right, and an end-of-lesson **Grade + 5-item Effort Strip + *"Call your teacher over now"*** check-in banner.
-  5. Added `tests/test_workbench.py` — full suite verified.
-
-### Next Steps
-1. **Live-test the Reading Workbench** across all 3 tiers (`Band 4–6`, `Band 7–9`, `Band 10–12` + a `vocab` lesson):
-   ```bash
-   .venv/bin/uvicorn web.app:app --host 127.0.0.1 --port 8001 --reload
-   ```
-2. **Commit & merge Workstream A**, then branch for **Workstream C** (End-of-Lesson Pattern Debrief, 6-Skill `CarryState` routing, and `/teacher` Class Triage).
+- **All 3 Workstreams Merged to `main`:**
+  - **Workstream B** (Skill-Rigor Content Polish + `$0` Linters) — **MERGED TO `main`** (`6e004b5`)
+  - **Workstream A** (Side-by-Side Reading Workbench + Try-2 Auto-Highlight + End-of-Lesson Mastery & Effort Grade + Grader Fairness Fixes) — **MERGED TO `main`** (`4ff560d`)
+  - **Workstream C** (Coach's Habit Debrief + 6-Skill `CarryState` Routing + `/teacher` 5-Second Class Triage) — **MERGED TO `main`**
+- **Completed (Workstream C):**
+  1. **End-of-Lesson Coach's Habit Debrief (`coach/engine.py`, `web/static/student.js`, `styles.css`):** Added deterministic `$0` `build_habit_debrief()` consuming `item_diagnostics` to name the student's recurring reading habit (`strong_unaided`, `try1_skip_habit`, `true_off_target_pattern`, `partial_pattern`, `recognition_vs_writing_gap`, `copy_paste_habit`, etc.) alongside an optional, non-blocking 1-line student reflection box.
+  2. **6-Skill Health Vector & Skill-Aware Routing (`coach/progression.py`, `coach/catalog.py`, `web/app.py`):**
+     - Extended `CarryState` with an optional backward-compatible `,sk<6-chars>` vector (`vocab`, `main_idea`, `inference`, `text_structure`, `argument_evidence`, `craft_and_perspective`); legacy 8-part tickets continue parsing & serializing unchanged.
+     - Enforced clearing >=2 distinct skills before moving `UP` (`needs_second_skill_clear`).
+     - Added isolated skill-bottleneck protection (`skill_bottleneck:<skill>`): keeps students at the same band for targeted Rung-2 practice on an isolated weak skill instead of dropping text complexity prematurely (still allows `DOWN` if they frustrate again on that retry).
+     - Added `LessonCatalog.next_lesson_for_carry()` so students rotate cleanly through all unseen skills at their current band (even if starting mid-rung) and target Rung 2 on bottleneck skills.
+  3. **5-Second Classroom Triage in `/teacher` (`web/app.py`, `teacher.html`, `teacher.js`, `styles.css`):**
+     - `POST /api/teacher/decode` now returns a deterministic `triage` rollup (KPI counts, mini-lesson recommendation, clickable skill breakdown table, habit/flag rollup, and one-click filter counts).
+     - Rendered Class Triage Summary + clickable filter chips (`All`, `Held`, `Frustration`, `Writing Gap`, `Copy-Paste`, `Skill Bottleneck`, `Clear`) and per-student Band Skill Health mini-strips in `/teacher`.
+  4. Added `tests/test_workstream_c.py` covering all three pillars end-to-end.
 
 ---
 

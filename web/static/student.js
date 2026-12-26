@@ -1103,6 +1103,35 @@
       }
     }
 
+    if (summary && summary.debrief && summary.debrief.body) {
+      const debriefBox = document.createElement("div");
+      debriefBox.className = "debrief-box";
+      const dHead = document.createElement("div");
+      dHead.className = "debrief-head";
+      dHead.textContent = summary.debrief.headline || "Coach's Takeaway";
+      const dBody = document.createElement("div");
+      dBody.className = "debrief-body";
+      dBody.textContent = summary.debrief.body;
+      debriefBox.appendChild(dHead);
+      debriefBox.appendChild(dBody);
+
+      if (summary.done === summary.total) {
+        const reflWrap = document.createElement("div");
+        reflWrap.className = "reflection-row";
+        const reflLbl = document.createElement("label");
+        reflLbl.className = "reflection-label";
+        reflLbl.textContent = "One thing I'll watch next time (optional):";
+        const reflInput = document.createElement("input");
+        reflInput.type = "text";
+        reflInput.maxLength = 140;
+        reflInput.placeholder = "e.g., Check both halves of the question before sending Try 1";
+        reflWrap.appendChild(reflLbl);
+        reflWrap.appendChild(reflInput);
+        debriefBox.appendChild(reflWrap);
+      }
+      box.appendChild(debriefBox);
+    }
+
     if (summary) {
       const grid = document.createElement("div");
       grid.className = "summary-grid";

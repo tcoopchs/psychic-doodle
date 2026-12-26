@@ -41,9 +41,35 @@ from typing import Any
 VALID_ANCHORS = ("u", "g", "x", "-")
 VALID_BUCKETS = ("1", "m", "0")
 VALID_HOLDS = ("", "2d", "rx")
+SKILL_VECTOR_ORDER = (
+    "vocab",
+    "main_idea",
+    "inference",
+    "text_structure",
+    "argument_evidence",
+    "craft_and_perspective",
+)
+VALID_SKILL_STATES = ("-", "1", "m", "0")
+EMPTY_SKILL_VECTOR = "-" * len(SKILL_VECTOR_ORDER)
 RUNG_LENGTH = 6
 MAX_RUNG_LENGTH = 12
 WINDOW_SIZE = 3
+
+
+def update_skill_vector(skills: str, skill: str | None, bucket: str | None) -> str:
+    """Return a new 6-char skill health vector with `skill` updated to `bucket`."""
+    base = skills if (len(skills) == len(SKILL_VECTOR_ORDER) and all(c in VALID_SKILL_STATES for c in skills)) else EMPTY_SKILL_VECTOR
+    if not skill or not bucket or skill not in SKILL_VECTOR_ORDER or bucket not in VALID_BUCKETS:
+        return base
+    idx = SKILL_VECTOR_ORDER.index(skill)
+    chars = list(base)
+    chars[idx] = bucket
+    return "".join(chars)
+
+
+def skill_vector_to_dict(skills: str) -> dict[str, str]:
+    base = skills if len(skills) == len(SKILL_VECTOR_ORDER) else EMPTY_SKILL_VECTOR
+    return {sk: base[i] for i, sk in enumerate(SKILL_VECTOR_ORDER)}
 
 
 def _normalize_day(today: date | str | None) -> str:
@@ -78,6 +104,7 @@ class CarryState:
     yc_streak: int = 0
     last_move_day: str = ""
     hold: str = ""
+    skills: str = EMPTY_SKILL_VECTOR
     max_seq: int = field(default=RUNG_LENGTH, repr=False, compare=False)
 
     def __post_init__(self) -> None:
@@ -92,6 +119,8 @@ class CarryState:
             raise ValueError(f"Invalid last_move_day: {self.last_move_day!r}")
         if self.hold not in VALID_HOLDS:
             raise ValueError(f"Invalid hold code: {self.hold!r}")
+        if len(self.skills) != len(SKILL_VECTOR_ORDER) or any(ch not in VALID_SKILL_STATES for ch in self.skills):
+            raise ValueError(f"Invalid skill vector: {self.skills!r}")
 
     @classmethod
     def initial(cls, *, max_seq: int = RUNG_LENGTH) -> "CarryState":
@@ -101,24 +130,32 @@ class CarryState:
         w = self.window if self.window else "-"
         ld = self.last_move_day if self.last_move_day else "-"
         h = self.hold if self.hold else "-"
-        return (
+        base = (
             f"s{self.seq},w{w},d{self.downs},m{self.m_streak},"
             f"wc{self.wc_streak},yc{self.yc_streak},ld{ld},h{h}"
         )
+        if self.skills != EMPTY_SKILL_VECTOR:
+            return f"{base},sk{self.skills}"
+        return base
 
     @classmethod
     def parse(cls, raw: str | None, *, max_seq: int = RUNG_LENGTH) -> "CarryState":
         if not raw or raw.strip() in ("", "1.0..0"):
             return cls.initial(max_seq=max_seq)
         parts = raw.strip().split(",")
-        if len(parts) != 8:
+        if len(parts) not in (8, 9):
             raise ValueError(f"Malformed carry string: {raw!r}")
         prefixes = ("s", "w", "d", "m", "wc", "yc", "ld", "h")
         vals: dict[str, str] = {}
-        for part, pref in zip(parts, prefixes):
+        for part, pref in zip(parts[:8], prefixes):
             if not part.startswith(pref):
                 raise ValueError(f"Expected prefix {pref!r} in carry part {part!r}")
             vals[pref] = part[len(pref):]
+        skills_val = EMPTY_SKILL_VECTOR
+        if len(parts) == 9:
+            if not parts[8].startswith("sk"):
+                raise ValueError(f"Expected prefix 'sk' in carry part {parts[8]!r}")
+            skills_val = parts[8][2:]
         seq_val = int(vals["s"])
         eff_max = max(max_seq, MAX_RUNG_LENGTH if seq_val > RUNG_LENGTH else RUNG_LENGTH)
         return cls(
@@ -130,6 +167,7 @@ class CarryState:
             yc_streak=int(vals["yc"]),
             last_move_day="" if vals["ld"] == "-" else vals["ld"],
             hold="" if vals["h"] == "-" else vals["h"],
+            skills=skills_val,
             max_seq=eff_max,
         )
 
@@ -144,6 +182,7 @@ class CarryState:
             yc_streak=self.yc_streak,
             last_move_day=self.last_move_day,
             hold="",
+            skills=EMPTY_SKILL_VECTOR if reset_seq else self.skills,
             max_seq=self.max_seq,
         )
 
@@ -239,6 +278,7 @@ class ProgressionResult:
     next_carry: CarryState
     flags: tuple[str, ...]
     rationale: str
+    recommended_skill: str | None = None
 
     @property
     def band_delta(self) -> int:
@@ -312,6 +352,7 @@ def evaluate_progression(
     rung_length: int = RUNG_LENGTH,
     today: date | str | None = None,
     carry_override: CarryState | None = None,
+    skill: str | None = None,
 ) -> ProgressionResult:
     """Evaluate a completed lesson outcome and return the next band, sequence, carry, and teacher flags."""
     if not (min_band <= current_band <= max_band):
@@ -356,7 +397,7 @@ def evaluate_progression(
     if next_wc_streak >= 2:
         flags.append("recognition_vs_writing_gap")
 
-    # Stopped / incomplete lesson: keep band, seq, window, downs, and m_streak intact
+    # Stopped / incomplete lesson: keep band, seq, window, downs, m_streak, and skills intact
     if bucket is None:
         next_carry = CarryState(
             seq=carry.seq,
@@ -367,6 +408,8 @@ def evaluate_progression(
             yc_streak=next_yc_streak,
             last_move_day=carry.last_move_day,
             hold="",
+            skills=carry.skills,
+            max_seq=eff_rung,
         )
         return ProgressionResult(
             bucket=None,
@@ -379,6 +422,11 @@ def evaluate_progression(
             rationale=bucket_reason,
         )
 
+    # Update per-band 6-skill health vector when skill is provided
+    valid_skill = skill if skill in SKILL_VECTOR_ORDER else None
+    prev_skill_status = carry.skills[SKILL_VECTOR_ORDER.index(valid_skill)] if valid_skill else "-"
+    next_skills = update_skill_vector(carry.skills, valid_skill, bucket)
+
     # Update rolling 3-lesson window
     next_window = (carry.window + bucket)[-WINDOW_SIZE:]
     clears = next_window.count("1")
@@ -390,6 +438,54 @@ def evaluate_progression(
         proposed = "UP"
     elif frustrations >= 2:
         proposed = "DOWN"
+
+    # Skill-aware guard 1: require clearing >= 2 distinct skills before promoting UP
+    # (applies when skill tracking is active and the student has only cleared 1 distinct skill)
+    if proposed == "UP" and valid_skill and next_skills.count("1") < 2:
+        flags.append("needs_second_skill_clear")
+        proposed = "STAY"
+
+    # Skill-aware guard 2: isolated skill bottleneck protection
+    # If struggle is isolated to 1-2 skills while the student has already cleared another skill
+    # at this band (and hasn't already frustrated on this exact skill once before), target extra
+    # practice on that weak skill at the same band rather than dropping text complexity prematurely.
+    if (
+        proposed == "DOWN"
+        and valid_skill
+        and bucket == "0"
+        and prev_skill_status != "0"
+        and next_skills.count("1") >= 1
+        and next_skills.count("0") <= 2
+        and carry.seq < eff_rung
+    ):
+        flags.append(f"skill_bottleneck:{valid_skill}")
+        next_seq = carry.seq + 1
+        next_carry = CarryState(
+            seq=next_seq,
+            window="0",
+            downs=carry.downs,
+            m_streak=next_m_streak,
+            wc_streak=next_wc_streak,
+            yc_streak=next_yc_streak,
+            last_move_day=carry.last_move_day,
+            hold="",
+            skills=next_skills,
+            max_seq=eff_rung,
+        )
+        return ProgressionResult(
+            bucket=bucket,
+            decision="STAY",
+            prev_band=current_band,
+            next_band=current_band,
+            next_seq=next_seq,
+            next_carry=next_carry,
+            flags=tuple(flags),
+            rationale=(
+                f"{bucket_reason} Struggle appears isolated to '{valid_skill}' while clearing other Band {current_band} skills "
+                f"-> STAY at Band {current_band} with targeted '{valid_skill}' practice instead of dropping band."
+            ),
+            recommended_skill=valid_skill,
+        )
 
     # Max 1 band move per calendar day
     if proposed in ("UP", "DOWN") and today_str and carry.last_move_day == today_str:
@@ -404,6 +500,7 @@ def evaluate_progression(
             yc_streak=next_yc_streak,
             last_move_day=carry.last_move_day,
             hold="",
+            skills=next_skills,
             max_seq=eff_rung,
         )
         return ProgressionResult(
@@ -431,6 +528,7 @@ def evaluate_progression(
                 yc_streak=next_yc_streak,
                 last_move_day=today_str or carry.last_move_day,
                 hold="",
+                skills=next_skills,
                 max_seq=eff_rung,
             )
             return ProgressionResult(
@@ -454,6 +552,7 @@ def evaluate_progression(
             yc_streak=next_yc_streak,
             last_move_day=today_str or carry.last_move_day,
             hold="",
+            skills=EMPTY_SKILL_VECTOR,
             max_seq=eff_rung,
         )
         return ProgressionResult(
@@ -489,6 +588,7 @@ def evaluate_progression(
                 yc_streak=next_yc_streak,
                 last_move_day=today_str or carry.last_move_day,
                 hold="2d",
+                skills=EMPTY_SKILL_VECTOR,
                 max_seq=eff_rung,
             )
             return ProgressionResult(
@@ -514,6 +614,7 @@ def evaluate_progression(
             yc_streak=next_yc_streak,
             last_move_day=today_str or carry.last_move_day,
             hold="",
+            skills=EMPTY_SKILL_VECTOR,
             max_seq=eff_rung,
         )
         decision = "STAY" if at_bottom else "DOWN"
@@ -543,6 +644,7 @@ def evaluate_progression(
             yc_streak=next_yc_streak,
             last_move_day=carry.last_move_day,
             hold="rx",
+            skills=next_skills,
             max_seq=eff_rung,
         )
         return ProgressionResult(
@@ -573,7 +675,13 @@ def evaluate_progression(
         yc_streak=next_yc_streak,
         last_move_day=carry.last_move_day,
         hold="",
+        skills=next_skills,
         max_seq=eff_rung,
+    )
+    stay_note = (
+        f" Cleared only 1 distinct skill so far — need a 2nd distinct skill clear before moving up."
+        if "needs_second_skill_clear" in flags
+        else ""
     )
     return ProgressionResult(
         bucket=bucket,
@@ -583,5 +691,5 @@ def evaluate_progression(
         next_seq=next_seq,
         next_carry=next_carry,
         flags=tuple(flags),
-        rationale=f"{bucket_reason} Window '{next_window}' -> STAY in Band {current_band}.{next_seq}.",
+        rationale=f"{bucket_reason} Window '{next_window}' -> STAY in Band {current_band}.{next_seq}.{stay_note}",
     )

@@ -222,6 +222,79 @@ class LessonCatalog:
             return band_entries[(max(1, seq) - 1) % len(band_entries)]
         raise KeyError(f"No lessons available for Band {band}")
 
+    def next_lesson_for_carry(
+        self,
+        *,
+        band: int,
+        seq: int,
+        skills: str = "------",
+        preferred_skill: str | None = None,
+        completed_lesson_id: str | None = None,
+        completed_seq: int | None = None,
+    ) -> CatalogEntry:
+        """Skill-aware lesson picker for a band rung.
+
+        Priority:
+          1. If `preferred_skill` is set (e.g., isolated skill bottleneck), pick a fresh lesson
+             (preferring Rung 2 / different lesson_id) for that skill at `band`.
+          2. If the 6-skill health vector is active (`skills != '------'`), rotate into unseen
+             skills ('-') in Rung 1 first (wrapping past `completed_seq` so starting mid-rung
+             still visits all 6 skills cleanly).
+          3. Once all 6 skills have been seen, prioritize Rung-2 practice on any frustrated ('0')
+             or instructional ('m') skill different from `completed_lesson_id`.
+          4. Fallback cleanly to `lesson_for_slot(band, seq)`.
+        """
+        from .progression import EMPTY_SKILL_VECTOR, SKILL_VECTOR_ORDER
+
+        slots = self._rungs.get(band)
+        if not slots:
+            return self.lesson_for_slot(band, seq)
+
+        ordered = [slots[k] for k in sorted(slots.keys())]
+
+        def _pick_for_skill(target_skill: str, *, prefer_rung2: bool = False) -> CatalogEntry | None:
+            matches = [e for e in ordered if e.skill == target_skill]
+            if not matches:
+                return None
+            if prefer_rung2:
+                diff = [e for e in reversed(matches) if e.lesson_id != completed_lesson_id]
+                if diff:
+                    return diff[0]
+            diff = [e for e in matches if e.lesson_id != completed_lesson_id]
+            return diff[0] if diff else matches[0]
+
+        # 1. Explicit bottleneck / preferred skill target
+        if preferred_skill:
+            picked = _pick_for_skill(preferred_skill, prefer_rung2=True)
+            if picked is not None:
+                return picked
+
+        # 2. Active 6-skill vector routing
+        if skills and len(skills) == len(SKILL_VECTOR_ORDER) and skills != EMPTY_SKILL_VECTOR:
+            unseen = {sk for i, sk in enumerate(SKILL_VECTOR_ORDER) if skills[i] == "-"}
+            if unseen:
+                # Pick lowest rung_seq per unseen skill; prefer the next slot after completed_seq, wrapping around
+                first_for_unseen: list[CatalogEntry] = []
+                seen_sk: set[str] = set()
+                for e in ordered:
+                    if e.skill in unseen and e.skill not in seen_sk and e.lesson_id != completed_lesson_id:
+                        first_for_unseen.append(e)
+                        seen_sk.add(e.skill)
+                if first_for_unseen:
+                    anchor = completed_seq or 0
+                    after = [e for e in first_for_unseen if (e.rung_seq or 0) > anchor]
+                    return after[0] if after else first_for_unseen[0]
+
+            # All 6 skills seen: target any '0' skill first, then 'm' skill (preferring Rung 2)
+            for status_target in ("0", "m"):
+                for i, sk in enumerate(SKILL_VECTOR_ORDER):
+                    if skills[i] == status_target:
+                        picked = _pick_for_skill(sk, prefer_rung2=True)
+                        if picked is not None and picked.lesson_id != completed_lesson_id:
+                            return picked
+
+        return self.lesson_for_slot(band, seq)
+
     def list_entries(
         self,
         *,

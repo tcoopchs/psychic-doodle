@@ -1124,6 +1124,49 @@ main.workspace {
   color: var(--miss);
 }
 
+.debrief-box {
+  margin: 10px 0 12px;
+  padding: 12px 14px;
+  border-radius: 9px;
+  background: var(--coach-soft);
+  border: 1px solid var(--coach-border);
+  border-left: 4px solid var(--coach);
+}
+
+.debrief-head {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--coach);
+  margin-bottom: 4px;
+}
+
+.debrief-body {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.reflection-row {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--coach-border);
+}
+
+.reflection-label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--coach);
+  margin-bottom: 4px;
+}
+
+.reflection-row input {
+  font-size: 0.84rem;
+  padding: 6px 10px;
+}
+
 .summary-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -1391,3 +1434,71 @@ th {
   background: #fff;
   border: 1px solid var(--border);
 }
+
+/* Teacher 5-Second Class Triage */
+.triage-card {
+  background: #f8fafc;
+  border: 1px solid var(--coach-border);
+  border-left: 4px solid var(--coach);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.triage-head {
+  font-size: 0.96rem;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+
+.triage-hint {
+  background: var(--coach-soft);
+  border: 1px solid var(--coach-border);
+  color: #312e81;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 0.87rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.triage-kpis {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 700px) {
+  .triage-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.triage-tile-ok { background: var(--ok-soft); border-color: var(--ok-border); }
+.triage-tile-miss { background: var(--miss-soft); border-color: var(--miss-border); }
+.triage-tile-warn { background: var(--warn-soft); border-color: var(--warn-border); }
+.triage-tile-mid { background: var(--accent-soft); border-color: #bfdbfe; }
+
+.triage-skill-row:hover {
+  background: var(--accent-soft);
+}
+
+.skill-health-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  margin-top: 8px;
+}
+
+.skill-health-pill {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: #f8fafc;
+  color: var(--muted);
+}
+
+.skill-health-pill.state-1 { background: var(--ok-soft); border-color: var(--ok-border); color: var(--ok); }
+.skill-health-pill.state-m { background: var(--accent-soft); border-color: #bfdbfe; color: var(--accent); }
+.skill-health-pill.state-0 { background: var(--miss-soft); border-color: var(--miss-border); color: var(--miss); }

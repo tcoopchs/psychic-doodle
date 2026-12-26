@@ -47,9 +47,11 @@ from coach.grader import (
 )
 from coach.progression import (
     DEFAULT_CARRY,
+    SKILL_VECTOR_ORDER,
     CarryState,
     LessonOutcome,
     evaluate_progression,
+    skill_vector_to_dict,
 )
 from coach.schema import CANONICAL_SKILLS
 
@@ -71,7 +73,170 @@ FLAG_DESCRIPTIONS: dict[str, str] = {
     "teacher_hold_two_downs": "HOLD (2d): 2 consecutive downward band moves — teacher check-in required before resuming.",
     "teacher_hold_rung_exhausted": "HOLD (rx): Completed all lessons in this band's rung without moving — teacher check-in required.",
     "rung_1_complete": "Completed Rung 1 (6 lessons in this band); continuing into Rung 2.",
+    "needs_second_skill_clear": "Cleared 1 distinct skill at this band; requires a 2nd distinct skill clear before moving up.",
 }
+
+
+def _describe_flag(code: str) -> str:
+    if code in FLAG_DESCRIPTIONS:
+        return FLAG_DESCRIPTIONS[code]
+    if code.startswith("skill_bottleneck:"):
+        sk = code.split(":", 1)[1]
+        sk_name = CANONICAL_SKILLS.get(sk, sk)
+        return (
+            f"Isolated struggle in {sk_name} while clearing other skills at this band — "
+            f"staying at the same band for targeted {sk_name} practice."
+        )
+    return code
+
+
+def _build_class_triage(decoded: list[dict[str, Any]]) -> dict[str, Any]:
+    """Build a 5-second stateless classroom triage rollup from a batch of decoded exit tickets."""
+    valid_items = [d for d in decoded if d.get("valid")]
+    invalid_count = len(decoded) - len(valid_items)
+
+    decisions = {"UP": 0, "STAY": 0, "DOWN": 0, "HOLD": 0}
+    buckets = {"1": 0, "m": 0, "0": 0, "incomplete": 0}
+    skill_stats: dict[str, dict[str, Any]] = {}
+    flag_counts: dict[str, int] = {}
+    filter_counts = {
+        "all": len(valid_items),
+        "held": 0,
+        "frustration": 0,
+        "writing_gap": 0,
+        "copy_paste": 0,
+        "bottleneck": 0,
+        "clear": 0,
+    }
+
+    for item in valid_items:
+        prog = item["progression"]
+        acc = item["accounting"]
+        lesson = item["completed_lesson"]
+
+        dec = str(prog.get("decision") or "STAY")
+        if dec in decisions:
+            decisions[dec] += 1
+
+        b = prog.get("bucket")
+        if b in ("1", "m", "0"):
+            buckets[b] += 1
+        else:
+            buckets["incomplete"] += 1
+
+        flags = list(prog.get("flags") or [])
+        for f in flags:
+            flag_counts[f] = flag_counts.get(f, 0) + 1
+
+        is_held = bool(prog.get("held"))
+        is_writing_gap = (
+            "recognition_vs_writing_gap" in flags
+            or (int(acc.get("x", 0)) >= 2 and int(acc.get("wc", 0)) >= 2)
+        )
+        is_copy_paste = "copy_paste_habit" in flags or int(acc.get("yc", 0)) >= 2
+        is_bottleneck = any(f.startswith("skill_bottleneck:") for f in flags)
+
+        if is_held:
+            filter_counts["held"] += 1
+        if b == "0":
+            filter_counts["frustration"] += 1
+        if b == "1":
+            filter_counts["clear"] += 1
+        if is_writing_gap:
+            filter_counts["writing_gap"] += 1
+        if is_copy_paste:
+            filter_counts["copy_paste"] += 1
+        if is_bottleneck:
+            filter_counts["bottleneck"] += 1
+
+        sk = str(lesson.get("skill") or "unknown")
+        sk_name = str(lesson.get("skill_name") or CANONICAL_SKILLS.get(sk, sk))
+        st = skill_stats.setdefault(
+            sk,
+            {
+                "skill": sk,
+                "skill_name": sk_name,
+                "total": 0,
+                "clear": 0,
+                "instructional": 0,
+                "frustration": 0,
+                "incomplete": 0,
+                "_u_sum": 0,
+            },
+        )
+        st["total"] += 1
+        st["_u_sum"] += int(acc.get("u", 0))
+        if b == "1":
+            st["clear"] += 1
+        elif b == "m":
+            st["instructional"] += 1
+        elif b == "0":
+            st["frustration"] += 1
+        else:
+            st["incomplete"] += 1
+
+    by_skill: list[dict[str, Any]] = []
+    for st in skill_stats.values():
+        avg_u = round(st["_u_sum"] / st["total"], 1) if st["total"] else 0.0
+        by_skill.append({
+            "skill": st["skill"],
+            "skill_name": st["skill_name"],
+            "total": st["total"],
+            "clear": st["clear"],
+            "instructional": st["instructional"],
+            "frustration": st["frustration"],
+            "incomplete": st["incomplete"],
+            "avg_unaided": avg_u,
+        })
+    by_skill.sort(key=lambda r: (-r["frustration"], r["avg_unaided"], -r["total"], r["skill_name"]))
+
+    sorted_flags = [
+        {"code": code, "count": cnt, "description": _describe_flag(code)}
+        for code, cnt in sorted(flag_counts.items(), key=lambda kv: (-kv[1], kv[0]))
+    ]
+
+    # Concise 1-sentence deterministic mini-lesson recommendation
+    mini_lesson_hint = ""
+    if valid_items:
+        top_frust = next((s for s in by_skill if s["frustration"] > 0), None)
+        if filter_counts["held"] >= 2:
+            mini_lesson_hint = (
+                f"{filter_counts['held']} students have active teacher holds — filter to Held first to run quick 1-on-1 check-ins and hand out resume links."
+            )
+        elif top_frust and (top_frust["frustration"] >= 2 or (top_frust["frustration"] / max(1, top_frust["total"])) >= 0.4):
+            mini_lesson_hint = (
+                f"Top class focus: {top_frust['skill_name']} had {top_frust['frustration']}/{top_frust['total']} frustration tickets "
+                f"(avg {top_frust['avg_unaided']}/5 unaided) — consider a 5-minute mini-lesson before tomorrow's reading."
+            )
+        elif filter_counts["writing_gap"] >= 2:
+            mini_lesson_hint = (
+                f"{filter_counts['writing_gap']} students show a recognition-vs-writing gap (missed open tries but caught A/B weigh-ins) — "
+                "model turning a highlighted line into a 1-sentence paraphrase together."
+            )
+        elif filter_counts["copy_paste"] >= 2:
+            mini_lesson_hint = (
+                f"{filter_counts['copy_paste']} students triggered copy-paste warnings — run a quick 2-minute 'read, look away, say it in your own words' warm-up."
+            )
+        elif buckets["1"] >= max(1, len(valid_items) // 2):
+            mini_lesson_hint = (
+                f"Strong class momentum: {buckets['1']}/{len(valid_items)} tickets earned Clear (4–5/5 unaided)."
+            )
+        else:
+            mini_lesson_hint = (
+                f"Productive stretch across the group ({buckets['1']} Clear · {buckets['m']} Instructional · {buckets['0']} Frustration) — check individual cards below for targeted nudges."
+            )
+
+    return {
+        "total_tickets": len(decoded),
+        "valid_count": len(valid_items),
+        "invalid_count": invalid_count,
+        "decisions": decisions,
+        "buckets": buckets,
+        "by_skill": by_skill,
+        "flag_counts": sorted_flags,
+        "filter_counts": filter_counts,
+        "mini_lesson_hint": mini_lesson_hint,
+    }
 
 
 class _RateLimiter:
@@ -231,6 +396,7 @@ def _build_route_payload(
             yc_streak=carry_before.yc_streak,
             last_move_day=carry_before.last_move_day,
             hold=carry_before.hold,
+            skills=carry_before.skills,
             max_seq=rung_length,
         )
 
@@ -242,9 +408,20 @@ def _build_route_payload(
         rung_length=rung_length,
         today=current_day,
         carry_override=carry_override,
+        skill=completed_entry.skill if completed_entry else None,
     )
 
-    next_entry = rt.catalog.lesson_for_slot(prog.next_band, prog.next_seq)
+    if prog.decision in ("UP", "DOWN") or prog.held:
+        next_entry = rt.catalog.lesson_for_slot(prog.next_band, prog.next_seq)
+    else:
+        next_entry = rt.catalog.next_lesson_for_carry(
+            band=prog.next_band,
+            seq=prog.next_seq,
+            skills=prog.next_carry.skills,
+            preferred_skill=prog.recommended_skill,
+            completed_lesson_id=outcome.lesson_id,
+            completed_seq=completed_entry.rung_seq if completed_entry else None,
+        )
 
     completed_at_raw = fields.get("completed_at")
     completed_at: int | None = int(completed_at_raw) if completed_at_raw is not None else None
@@ -322,9 +499,15 @@ def _build_route_payload(
             "hold_code": prog.next_carry.hold,
             "flags": list(prog.flags),
             "flag_details": [
-                {"code": f, "description": FLAG_DESCRIPTIONS.get(f, f)}
+                {"code": f, "description": _describe_flag(f)}
                 for f in prog.flags
             ],
+            "skill_health": {
+                "vector": prog.next_carry.skills,
+                "by_skill": skill_vector_to_dict(prog.next_carry.skills),
+                "order": list(SKILL_VECTOR_ORDER),
+                "recommended_skill": prog.recommended_skill,
+            },
             "rationale": prog.rationale,
         },
         "cooldown": {
@@ -851,7 +1034,7 @@ def create_app(
                 decoded.append(info)
             except (ValueError, KeyError) as exc:
                 decoded.append({"valid": False, "raw": raw[:80], "error": str(exc)})
-        return {"results": decoded}
+        return {"results": decoded, "triage": _build_class_triage(decoded)}
 
     @app.post("/api/teacher/mint-link")
     async def teacher_mint_link(request: Request):

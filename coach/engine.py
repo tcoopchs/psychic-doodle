@@ -155,6 +155,141 @@ def compute_lesson_grade(
     }
 
 
+def build_habit_debrief(
+    item_diagnostics: list[dict[str, Any]],
+    *,
+    skill_name: str,
+    yellow_cards: int = 0,
+    total_items: int = 5,
+) -> dict[str, str]:
+    """Generate a concise, deterministic ($0) Coach's Takeaway naming the student's recurring reading habit."""
+    done = len(item_diagnostics)
+    if done == 0:
+        return {
+            "pattern": "incomplete",
+            "headline": "Coach's Takeaway",
+            "body": f"You stopped before finishing any questions on {skill_name}. Next time, read Part 1 carefully and try Question 1 in your own words to get rolling.",
+        }
+
+    u = sum(1 for d in item_diagnostics if d.get("outcome") == "unaided")
+    g = sum(1 for d in item_diagnostics if d.get("outcome") == "guided")
+    x = sum(1 for d in item_diagnostics if d.get("outcome") == "miss")
+    wc = sum(1 for d in item_diagnostics if d.get("wc"))
+    partials = sum(1 for d in item_diagnostics if d.get("a1") == "partial")
+    off_targets = sum(1 for d in item_diagnostics if d.get("a1") == "true_off_target")
+    skips = sum(1 for d in item_diagnostics if d.get("a1") in ("refusal", "off_task"))
+    cp_items = sum(1 for d in item_diagnostics if d.get("a1") == "copy_paste" or d.get("yc", 0) > 0)
+
+    if done < total_items:
+        return {
+            "pattern": "stopped_early",
+            "headline": "Coach's Takeaway — Paused Mid-Lesson",
+            "body": (
+                f"You completed {done} of {total_items} questions ({u} unaided, {g} with coaching). "
+                "When you restart, aim to finish all 5 questions in one sitting so your progress carries forward."
+            ),
+        }
+
+    if u == done and yellow_cards == 0:
+        return {
+            "pattern": "strong_unaided",
+            "headline": "Coach's Takeaway — Strong Independent Reading",
+            "body": (
+                f"You nailed all {done} questions on {skill_name} on your first try without needing highlights. "
+                "Keep up that habit of checking your draft against the passage evidence before sending."
+            ),
+        }
+
+    if yellow_cards >= 2 or cp_items >= 2:
+        return {
+            "pattern": "copy_paste_habit",
+            "headline": "Coach's Takeaway — Put Ideas in Your Own Words",
+            "body": (
+                f"You triggered {yellow_cards} copy-paste warnings today. "
+                "Next lesson, look away from the passage for two seconds after reading the evidence and explain the idea in plain words as if telling a classmate."
+            ),
+        }
+
+    if skips >= 2:
+        return {
+            "pattern": "try1_skip_habit",
+            "headline": "Coach's Takeaway — Trust Your First Read",
+            "body": (
+                f"You skipped Try 1 on {skips} questions before seeing the highlighted line, which lowered your assignment score even when you got it right on Try 2. "
+                "Next lesson, write your best first read on Try 1 before leaning on the highlight—you often know more than you think."
+            ),
+        }
+
+    if off_targets >= 2:
+        return {
+            "pattern": "true_off_target_pattern",
+            "headline": "Coach's Takeaway — Match the Exact Question",
+            "body": (
+                f"{off_targets} times today you pulled a real fact from the paragraph that answered a slightly different question than the one asked. "
+                "Next lesson, check your draft against the exact verb in the question before hitting Send."
+            ),
+        }
+
+    if partials >= 2 and x <= 1:
+        return {
+            "pattern": "partial_pattern",
+            "headline": "Coach's Takeaway — Finish Both Halves on Try 1",
+            "body": (
+                f"You were consistently on the right track—{partials} times you caught the first piece on Try 1 and completed the reasoning once the evidence was highlighted. "
+                "Next lesson, re-read the prompt once after drafting so you don't leave off the 'why' or second half."
+            ),
+        }
+
+    if x >= 2 and wc >= 2:
+        return {
+            "pattern": "recognition_vs_writing_gap",
+            "headline": "Coach's Takeaway — Turning Clues Into Your Own Words",
+            "body": (
+                f"You spotted the right reading on {wc} of {x} A/B weigh-ins after missing the open tries—that shows you recognize the evidence, and the main stretch is putting it into your own sentence. "
+                "Next lesson, name the key detail first, then add one short 'so...' or 'because...' phrase explaining what it shows."
+            ),
+        }
+
+    if u >= 3 and x == 0:
+        return {
+            "pattern": "steady_mastery",
+            "headline": "Coach's Takeaway — Strong Reading with Clean Recovery",
+            "body": (
+                f"You answered {u} of {done} questions independently on {skill_name} and used the highlighted evidence cleanly to recover on the rest. "
+                "Next lesson, click to bookmark a proving line as you read so even more questions click on Try 1."
+            ),
+        }
+
+    if g >= 2:
+        return {
+            "pattern": "guided_growth",
+            "headline": "Coach's Takeaway — Good Use of Highlighted Evidence",
+            "body": (
+                f"You landed {u} unaided and recovered on {g} more once the proving line was highlighted—showing you can reason from the text when focused on the right spot. "
+                "Next lesson, pause to re-read the key paragraph in the left pane before sending Try 1."
+            ),
+        }
+
+    if x >= 3:
+        return {
+            "pattern": "tough_passage",
+            "headline": "Coach's Takeaway — Slow Down With the Reading Tip",
+            "body": (
+                f"This passage pushed hard on {skill_name} today ({u} unaided, {g} coached, {x} missed), and you stayed with it through all {done} questions. "
+                "Next lesson, use each question's Reading Tip as a quick checklist before you read the paragraph and bookmark key lines as you go."
+            ),
+        }
+
+    return {
+        "pattern": "balanced_effort",
+        "headline": "Coach's Takeaway — Solid Effort Across the Passage",
+        "body": (
+            f"You finished {skill_name} with {u} unaided, {g} coached, and {x} missed. "
+            "Next lesson, check both the Reading Tip and the exact wording of the question before sending Try 1."
+        ),
+    }
+
+
 def anchor_code(results: list[str]) -> str:
     """Return unambiguous Q1 anchor outcome: 'u', 'g', 'x', or '-' if not yet answered."""
     if not results:
@@ -1772,6 +1907,12 @@ class LessonEngine:
                 total_items=len(self.items),
                 yellow_cards=state.yellow_cards,
             )
+            debrief = build_habit_debrief(
+                state.item_diagnostics,
+                skill_name=self.lesson["meta"]["skill_name"],
+                yellow_cards=state.yellow_cards,
+                total_items=len(self.items),
+            )
             summary = {
                 "done": len(state.results),
                 "total": len(self.items),
@@ -1784,6 +1925,7 @@ class LessonEngine:
                 "challenges_upheld": state.challenges_upheld,
                 "item_diagnostics": list(state.item_diagnostics),
                 "grade": grade,
+                "debrief": debrief,
             }
         return {
             "state_token": self.signer.sign_state(state),
